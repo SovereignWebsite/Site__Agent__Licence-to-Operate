@@ -97,5 +97,16 @@
       "written_by": "cl-2.licence-to-operate@dinis",
       "written_at": "2026-12-07T15:26Z"
     }
+  ],
+  "published_copies": [
+    {
+      "repository": "SovereignWebsite/Site__Agent__AWS",
+      "commit": "8eedfc5",
+      "path": "site/factory/dinis-cruz/cl-2/iam/licence/licence.json",
+      "sha256": "73f7e662f3ad3d21956b96f4aa809f916badf9ad9d52367437ab8edf23b6dfc4",
+      "result": "byte-identical to licence.json here",
+      "checked": "2026-12-07T15:27Z",
+      "by": "cl-2.licence-to-operate gen 3"
+    }
   ]
 }
