@@ -15,11 +15,11 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 ## Round table (account B)
 | Candidate | JML | ABP | Security | Accountant | Licence |
 |---|---|---|---|---|---|
-| b.maestro gen 9 | conditions (JML 4e3ad8b: J1 setup.json, J2 Wrong session and recycle; J3 name, not blocking) | conditions (ABP ab8531c: role.md yes-gates, Wrong session line) | conditions (Security 0a0abd7: key history, vault-keys.json, least access) | waits | |
-| cl-2.aws.conductor | waits | waits | waits | waits | |
-| cl-2.services.conductor | waits | waits | waits | waits | |
-| cl-2.crm.conductor | waits | waits | waits | waits | |
-| cl-2.aws.iam | waits | waits | waits | waits | |
+| b.maestro gen 9 | conditions (JML 4e3ad8b: J1 setup.json, J2 Wrong session and recycle; J3 name, not blocking) | conditions (ABP ab8531c: role.md yes-gates, Wrong session line) | conditions (Security 0a0abd7: key history, vault-keys.json, least access) | conditions (Accountant c8c9ae1: cost line, budget block, recycle before 367k autocompact) | |
+| cl-2.aws.conductor gen 1 | waits | waits | waits | conditions (Accountant c8c9ae1: cost line, budget block) | |
+| cl-2.services.conductor gen 1 | waits | waits | waits | conditions (Accountant c8c9ae1: cost line, budget block) | |
+| cl-2.crm.conductor gen 1 | waits | waits | waits | conditions (Accountant c8c9ae1: cost line, budget block) | |
+| cl-2.aws.iam gen 1 | waits | waits | waits | conditions (Accountant c8c9ae1: cost line, budget block) | |
 | cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant | waits | waits | waits | waits | |
 | cl-2.licence-to-operate gen 1 (me) | waits | waits | waits | waits | b.maestro signs |
 Reviewers message me repository, commit and paths; I verify each commit against the reviewer's published key and copy into licences/<agent>/gen<N>/ with manifest.json.
