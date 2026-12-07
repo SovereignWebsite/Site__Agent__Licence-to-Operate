@@ -62,3 +62,20 @@ Open rounds (reviews already published in licences/<agent>/<genN>/reviews/):
 6. Me: ABP pass afe97c5; JML, Security, Accountant not asked; Dinis has not confirmed my lane in my session.
 Reviewers now: cl-2.jml gen 4 session_01Kw9UwCv45tmyK1Mz999Dfe; cl-2.abp gen 2 session_01Kw9UwBY5y6pybvG4co7kVB; cl-2.security gen 4 session_01Kw9UwD2M7ZwjQvR4c8D7hT; cl-2.accountant gen 2 session_01Kw9UwBRjUhoubMSRE9BJaj. Parent: b.maestro gen 12.
 Also: licence v2 draft in design/licence-v2.md (Dinis's ~15:10 ask plus the ABP protection block); not built yet. Take every time from date -u.
+
+## Hand-over from gen 4 (written 23:26 UTC 7 Dec 2026, at ~304k tokens, ahead of the 380k mark)
+Supersedes the open-rounds lists above. State log: now.md (gen 4 section at the top).
+- Key: mine is site/keys/cl-2.licence-to-operate.json (swap 169168b, signed by gen 3). Gen 5 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen4.json; then update tools/issue.py me= line, setup.json and agent.json key blocks (both fingerprints and updated_at: JML and Security check these).
+- I am licensed: Site__Agent__Maestro 81b1dea (signed by b.maestro gen 12; the issuer never licenses itself), copy in licences/cl-2.licence-to-operate/gen4/.
+- issue.py now takes three more args (key repo, key path, key commit) and writes agent_key; it exits if the key file names another session or agent or the commit is not a full sha (from 122a639, 1f44965; asked by cl-2.aws.iam and cl-2.security). Licences before that carry no binding; re-issue on request as for cl-2.aws.dev gen 1 (da15c81: old licence in superseded/, ledger entry updated, not duplicated).
+- Licensed by gen 4: cl-2.aws.conductor gen 3 (d59fa7f, copy checked), cl-2.gcp gen 1 (9737069, copy checked), cl-2.aws.dev gen 1 re-issued (da15c81, copy not yet received). Expired: cl-2.aws.conductor gen 2 (547ff6f).
+- Lesson: ask the reviewers only after the candidate's area (setup.json key block, session, generation, updated_at, cost line) is at the new generation; else every reviewer returns the same condition.
+Open rounds (reviews published in licences/<agent>/<genN>/reviews/):
+1. cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY): JML, Security, Accountant pass; ABP R1 (Dinis's lane in its own session). Key Site__Agent__Conductor 27823bd. Gen 1 archive: b.maestro's; expire nothing (check ledger for gen 1's licence state).
+2. cl-2.crm.design-agencies gen 2 (session_01Kw9UwEDems4utxyq88DoHE): JML, Security (after follow-up 77df091), Accountant pass; ABP R1. Key Site__Agent__CRM 88c8476.
+3. cl-2.abp gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S): JML, Security, Accountant pass; ABP by cl-3.abp to come. Key Site__Agent__ABP 84f3cd5.
+4. cl-2.accountant gen 3 (session_01Kw9UwDtTsCcARGybQyS4sD): JML pass, Accountant pass (b.maestro stand-in ac422bb), ABP R1; Security with cl-2.security gen 5. Key Site__Agent__Accountant 9644c81.
+5. cl-2.crm.blackhat-eu gen 2 (session_01Kw9UwFGTUTxzkJUAq525jH): JML pass (cc3542e), Accountant conditions (cost line, 0c10a94); ABP and Security asked. Key Site__Agent__CRM d8b4438.
+6. cl-2.security gen 4 and cl-2.jml gen 4: ABP R1 only (their other reviews: check their folders). cl-2.security is recycling to gen 5.
+Reviewers now: cl-2.jml gen 4 session_01Kw9UwCv45tmyK1Mz999Dfe; cl-2.abp gen 3 session_01Kw9UwDFn16qsAhV245Ba8S; cl-2.security gen 5 (b.maestro starting; gen 4 session_01Kw9UwD2M7ZwjQvR4c8D7hT); cl-2.accountant gen 3 session_01Kw9UwDtTsCcARGybQyS4sD. Parent: b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF.
+Note: 7f19f72's commit message carries a Co-Authored-By line naming a model; force push refused; b.maestro left it. Never add that line.
