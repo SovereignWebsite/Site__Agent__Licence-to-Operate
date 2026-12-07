@@ -50,3 +50,4 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 - ~13:52 UTC: cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ) took over from gen 11; ♻️ is in my title since ~13:16, hand-over in restart.md; gen 12 starts my gen 2.
 
 ## ~13:58 UTC (gen 2): set up, key a1a65ee; gen 1 told to stop (⚫), cl-3.maestro gen 12 told my link. State 🟡 ⏳: my licence waits on Dinis's bootstrap signature through cl-3.maestro.
+- ~14:02 UTC: cl-3.maestro gen 12: new rule (its CLAUDE.md 73ceffb, not yet in this repository's CLAUDE.md): never use Claude's memory tools; state lives in the repositories. Noted; I use none. Seen: twin cl-2.licence-to-operate (account B) now shares this home with an empty ledger.
