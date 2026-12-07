@@ -168,6 +168,12 @@
       "sha256": "4c5b5a6dba68d88f0f3e2583e407047da7689423c1553698cb3d7a9c9b3ae150",
       "written_by": "cl-2.licence-to-operate@dinis",
       "written_at": "2026-12-07T14:11Z"
+    },
+    {
+      "path": "state-2026-12-07T1413Z.json",
+      "sha256": "0580908f4cf3fdc808912dc1da89188ddb5c443f254137b2f7e702e7e2738a62",
+      "written_by": "cl-2.licence-to-operate@dinis",
+      "written_at": "2026-12-07T14:13Z"
     }
   ]
 }
