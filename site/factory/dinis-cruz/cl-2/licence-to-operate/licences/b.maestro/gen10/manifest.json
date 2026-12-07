@@ -1,0 +1,17 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/b.maestro/gen10",
+  "agent": "b.maestro",
+  "generation": "gen10",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/abp.json",
+      "sha256": "7257433e002ed9d6d0948456be635f9678fe7e405dd5d0ddb7093835d4dc1cb7",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "ceacd80ee38a390ff8a688b573ee341abab858a2",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/b.maestro/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:886fecff8434119f), verified with ssh-keygen",
+      "copied_at": "2026-12-07T14:12Z"
+    }
+  ]
+}
