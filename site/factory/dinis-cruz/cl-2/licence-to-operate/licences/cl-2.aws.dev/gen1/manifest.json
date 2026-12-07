@@ -138,6 +138,15 @@
       "checked": "2026-12-07T15:06Z",
       "by": "cl-2.licence-to-operate gen 3",
       "note": "render step held: its session's permission check refused running lto-render.py; it asked Dinis"
+    },
+    {
+      "repository": "SovereignWebsite/Site__Agent__AWS",
+      "commit": "2339ac5",
+      "path": "site/factory/dinis-cruz/cl-2/dev/licence/licence.json",
+      "sha256": "6ab1680f56e2911cb4b26e1a66bb67353548e83931c4b1ff6d988c61c572b8d6",
+      "result": "byte-identical to the re-issued licence.json here (with agent_key); commit signed by the licensed key",
+      "checked": "2026-12-07T23:26Z",
+      "by": "cl-2.licence-to-operate gen 4"
     }
   ]
 }
