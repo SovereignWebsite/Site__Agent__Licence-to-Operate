@@ -4,7 +4,10 @@
   "session": "https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d",
   "generation": 1,
   "account": "cl-2 (account B)",
-  "parent": {"agent": "b.maestro (gen 9)", "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"},
+  "parent": {
+    "agent": "b.maestro (gen 9)",
+    "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"
+  },
   "started_at": "2026-12-07T13:59Z",
   "basis": {
     "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
@@ -17,7 +20,10 @@
   "lane": "issue, renew, suspend and revoke Licences to Operate on account B, once the four separate reviewers (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant) have signed; keep the account B ledger",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
   "policy": {
-    "may_change": ["site/factory/dinis-cruz/cl-2/licence-to-operate/", "site/keys/cl-2.licence-to-operate.json"],
+    "may_change": [
+      "site/factory/dinis-cruz/cl-2/licence-to-operate/",
+      "site/keys/cl-2.licence-to-operate.json"
+    ],
     "anything_else": "a patch or a message to its owner",
     "public_mirror": "no push without Dinis's word",
     "broadcasts": "none",
@@ -30,17 +36,57 @@
     "access": "push (session source; key commit 6b21d5e pushed)"
   },
   "working_repositories": [
-    {"repo": "SovereignWebsite/Site__Agent__Maestro", "branch": "dev", "role": "my start prompt and the account C experiment notes", "access": "read (shallow clone)", "push_needed": false, "checked": "2026-12-07T13:59Z dc60772"},
-    {"repo": "SovereignWebsite/Site__Licences-To-Operate", "branch": "dev", "role": "public mirror of the signed ledgers (site/cl-1/, site/cl-3/); kept by cl-1.licence-to-operate", "access": "read (shallow clone); the start prompt's SovereignWeb-Site/ owner did not answer an unauthenticated clone, SovereignWebsite/ did (2397b36)", "push_needed": "not without Dinis's word", "checked": "2026-12-07T14:05Z"}
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "branch": "dev",
+      "role": "my start prompt and the account C experiment notes",
+      "access": "read (shallow clone)",
+      "push_needed": false,
+      "checked": "2026-12-07T13:59Z dc60772"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Licences-To-Operate",
+      "branch": "dev",
+      "role": "public mirror of the signed ledgers (site/cl-1/, site/cl-3/); kept by cl-1.licence-to-operate",
+      "access": "read (shallow clone); the start prompt's SovereignWeb-Site/ owner did not answer an unauthenticated clone, SovereignWebsite/ did (2397b36)",
+      "push_needed": "not without Dinis's word",
+      "checked": "2026-12-07T14:05Z"
+    }
   ],
-  "key": {"file": "site/keys/cl-2.licence-to-operate.json", "commit": "6b21d5e", "fingerprint": "sha256:1421fa9f8b2e7cde", "signing_fingerprint": "sha256:866133ebfed308e1"},
-  "title": "🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 1)",
+  "key": {
+    "file": "site/keys/cl-2.licence-to-operate.json",
+    "commit": "6b21d5e",
+    "fingerprint": "sha256:1421fa9f8b2e7cde",
+    "signing_fingerprint": "sha256:866133ebfed308e1"
+  },
+  "title": "🟣 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 1)",
   "wake": "messages from b.maestro and the four reviewers through send_message; Dinis in this session",
-  "budget": {"owner": "Dinis Cruz", "model": "opus (served claude-opus-5-5)", "plan": "Dinis's account B plan", "paid_tools": "none", "quote_rule": "quote in my session before any paid run; Dinis's yes first", "cost_line": "now.md"},
-  "recycle": {"mark": 250000, "recycle_by": 300000, "handover_file": "restart.md", "successor_started_by": "b.maestro"},
-  "licence": {"file": "", "commit": "", "state": "none yet; my own licence cannot be self-issued (proposal 7.6)"},
-  "credentials_used": {"used": ["GitHub (session)"], "not_used": "no other credential"},
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "opus (served claude-opus-5-5)",
+    "plan": "Dinis's account B plan",
+    "paid_tools": "none",
+    "quote_rule": "quote in my session before any paid run; Dinis's yes first",
+    "cost_line": "now.md"
+  },
+  "recycle": {
+    "mark": 250000,
+    "recycle_by": 300000,
+    "handover_file": "restart.md",
+    "successor_started_by": "b.maestro"
+  },
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "none yet; reviewed by the four like any candidate, bootstrap licence signed by b.maestro"
+  },
+  "credentials_used": {
+    "used": [
+      "GitHub (session)"
+    ],
+    "not_used": "no other credential"
+  },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
-  "updated_at": "2026-12-07T14:05Z"
+  "updated_at": "2026-12-07T14:10Z"
 }

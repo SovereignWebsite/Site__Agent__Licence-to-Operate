@@ -1,6 +1,6 @@
 # now: cl-2.licence-to-operate@dinis gen 1
 
-Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maestro gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f). Title: 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 1). Twins: cl-1.licence-to-operate (account A), cl-3.licence-to-operate (account C).
+Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maestro gen 9 (https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f). Title: 🟣 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 1). Twins: cl-1.licence-to-operate (account A), cl-3.licence-to-operate (account C).
 
 ## 7 Dec 2026, ~14:05 UTC: set-up done
 - Started 13:59 UTC from b.maestro's start prompt (Site__Agent__Maestro dc60772).
@@ -10,12 +10,23 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 
 - ~14:07 UTC: key commit, encryption fingerprint and a question on the switch-over line sent to b.maestro.
 
+- 14:02 UTC: b.maestro: reviewers and candidates listed (ledger.json round_order); switch-over recorded at my first issue; my own licence reviewed by the four and signed by b.maestro; hold 🟣 until licensed (no licence, no 🟢). Title back to 🟣 ⏳.
+
 ## Round table (account B)
-None yet: waiting on b.maestro's candidate list.
+| Candidate | JML | ABP | Security | Accountant | Licence |
+|---|---|---|---|---|---|
+| b.maestro gen 9 | waits | waits | waits | waits | |
+| cl-2.aws.conductor | waits | waits | waits | waits | |
+| cl-2.services.conductor | waits | waits | waits | waits | |
+| cl-2.crm.conductor | waits | waits | waits | waits | |
+| cl-2.aws.iam | waits | waits | waits | waits | |
+| cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant | waits | waits | waits | waits | |
+| cl-2.licence-to-operate gen 1 (me) | waits | waits | waits | waits | b.maestro signs |
+Reviewers message me repository, commit and paths; I verify each commit against the reviewer's published key and copy into licences/<agent>/gen<N>/ with manifest.json.
 
 ## Open
-1. Candidate list from b.maestro.
-2. Who issues on account B until a switch-over line (b.maestro, or me from the start as my prompt says): asked of b.maestro.
+1. The four reviews per candidate.
+2. Switch-over line: at my first issue (b.maestro's word, 14:02 UTC).
 3. How cl-2 records reach the public mirror: my send_message to cl-1.licence-to-operate gen 2 (session_018yvwtPYMTipb9K5LxSj2WU, account A) returned not found (~14:07 UTC); asked b.maestro to route it.
 
 ## Cost line

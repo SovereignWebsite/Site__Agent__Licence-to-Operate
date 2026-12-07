@@ -1,11 +1,21 @@
 {
   "schema": "licence-ledger/0.1",
   "about": "Ledger of agent licences on account B (cl-2), kept by cl-2.licence-to-operate@dinis (proposal.md section 7). One signed commit per issue, renewal, suspension, revocation or halt. No account B licence has been issued yet (7 Dec 2026).",
-  "issuer_now": "cl-2.licence-to-operate@dinis, per its start prompt from b.maestro (Site__Agent__Maestro dc60772); whether a switch-over line is needed on account B is open with b.maestro",
+  "issuer_now": "cl-2.licence-to-operate@dinis from its first issue (switch-over line to be recorded then; b.maestro gen 9's word, 14:02 UTC 7 Dec 2026); its own bootstrap licence is signed by b.maestro",
   "switch_over": null,
   "halt": null,
-  "states": ["issued", "suspended", "revoked", "expired"],
-  "reviewers": ["cl-2.jml@dinis", "cl-2.abp@dinis", "cl-2.security@dinis", "cl-2.accountant@dinis"],
+  "states": [
+    "issued",
+    "suspended",
+    "revoked",
+    "expired"
+  ],
+  "reviewers": {
+    "cl-2.jml@dinis": "session_01Kw9UwCjAjjjDmN9DYymL1u",
+    "cl-2.abp@dinis": "session_01Kw9UwF1YJM4paFXY9np9mx",
+    "cl-2.security@dinis": "session_01Kw9UwBHTtx4DLjq57fuvex",
+    "cl-2.accountant@dinis": "session_01Kw9UwDai2UvhmsbLsMqv67"
+  },
   "standing_conditions": [
     {
       "id": "8.1",
@@ -15,6 +25,18 @@
       "local_check": "bash checks/no-private-repos.sh"
     }
   ],
-  "round_order": [],
+  "round_order": [
+    "b.maestro (gen 9)",
+    "cl-2.aws.conductor (gen 1)",
+    "cl-2.services.conductor (gen 1)",
+    "cl-2.crm.conductor (gen 1)",
+    "cl-2.aws.iam (gen 1)",
+    "cl-2.jml",
+    "cl-2.abp",
+    "cl-2.security",
+    "cl-2.accountant",
+    "cl-2.licence-to-operate (gen 1)",
+    "conductors' children as they start (cl-2.crm.design-agencies next)"
+  ],
   "licences": []
 }
