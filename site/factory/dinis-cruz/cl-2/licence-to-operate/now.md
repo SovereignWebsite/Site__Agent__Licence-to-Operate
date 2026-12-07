@@ -15,7 +15,7 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 ## Round table (account B), 14:10 UTC
 | Candidate | JML | ABP | Security | Accountant | Licence |
 |---|---|---|---|---|---|
-| b.maestro gen10 | pass (8fe055f) | pass (ceacd80) | conditions (31db7ea: vault-keys.json master_vault gen 10) | pass (ed9c506) | |
+| b.maestro gen10 | pass (8fe055f) | pass (ceacd80) | pass (11a11eb, cl-2.security gen 2) | pass (ed9c506) | issued (14:16) |
 | b.maestro gen9 | pass (1c0f2bb) | pass (70d0644) | pass (27c0108) | pass (e821fe5) | issued 3a2951f, expired 14:13 (archived) |
 | cl-2.aws.conductor gen1 | pass (29749e7) | pass (70d0644) | pass (3f8ca5c) | pass (17b1b17) | issued 96ae7d4 |
 | cl-2.services.conductor gen1 | pass (29749e7) | conditions (70d0644) | pass (3f8ca5c) | pass (043f54c) |  |
@@ -32,6 +32,7 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 - 14:09 UTC: b.maestro is recycling: gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn) started 14:08 and will ask for its own round. Gen 9's licence (3a2951f) stays as the record; when gen 9 is archived I write state-<time>.json 'expired' in its folder and update the ledger.
 - 14:11 UTC: b.maestro gen 10 asked for its round (key Site__Agent__Maestro c108b87, area key 3edd476, setup.json and agent.json 132be98; role.md unchanged since gen 9's round). Asked the four reviewers.
 - 14:13 UTC: b.maestro gen 10 met Security's vault-keys item (Site__Agent__Maestro 19e0ae8); re-check asked of cl-2.security gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw). Its re-check is verified against the key in its commit, so gen 2's new key must be published there.
+- 14:16 UTC: b.maestro gen 10 licensed.
 - Security's environment item is now a standing note (Site__Agent__Security 3f8ca5c environment.json), copied into each licensed folder as evidence/.
 - ABP open items for crm.conductor, services.conductor, accountant and me: Dinis to confirm the lane in each own session. cl-2.abp's own ABP review: cl-3.abp, asked by b.maestro (Site__Agent__Maestro 0321707).
 A re-check replaces reviews/<reviewer>.json; the earlier one moves to reviews/superseded/<reviewer>-<commit>.json, both in manifest.json.
