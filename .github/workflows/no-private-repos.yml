@@ -1,0 +1,48 @@
+# Standing condition 8.1 (no private repositories), CI check. No secret: uses the run's own read-only token.
+# Fails if this repository is private, or if any repository listed in a ledger.json here is missing from the
+# organisation's public listing (private, renamed or deleted). It cannot see a private repository nobody has listed:
+# the full check (every organisation repository) needs an organisation read token and belongs to IaC CI
+# (site/factory/dinis-cruz/cl-3/licence-to-operate/ci-design-no-private-repos.md).
+name: no-private-repos
+on:
+  push:
+    branches: [dev]
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: This repository is public
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          p=$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)
+          if [ "$p" != false ]; then echo "::error::8.1: $GITHUB_REPOSITORY is private"; exit 1; fi
+          echo "pass: $GITHUB_REPOSITORY is public"
+      - name: Every ledger repository is in the public listing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -c 'import json,glob
+          for f in glob.glob("site/factory/*/*/licence-to-operate/ledger.json"):
+              for r in json.load(open(f)).get("repositories", []): print(r.lower())' | sort -u > listed.txt
+          : > public.txt
+          for org in $(cut -d/ -f1 listed.txt | sort -u); do
+            page=1
+            while :; do
+              n=$(gh api "orgs/$org/repos?type=public&per_page=100&page=$page" --jq '.[].full_name' | tr 'A-Z' 'a-z' | tee -a public.txt | wc -l)
+              [ "$n" -lt 100 ] && break; page=$((page+1))
+            done
+          done
+          sort -u -o public.txt public.txt
+          missing=$(comm -23 listed.txt public.txt)
+          if [ -n "$missing" ]; then
+            for r in $missing; do echo "::error::8.1: $r is not in the public listing (private, renamed or deleted)"; done
+            exit 1
+          fi
+          echo "8.1 no-private-repositories: pass ($(wc -l < listed.txt) listed, $(wc -l < public.txt) public in the organisation)"
