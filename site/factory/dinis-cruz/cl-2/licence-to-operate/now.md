@@ -12,18 +12,22 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 
 - 14:02 UTC: b.maestro: reviewers and candidates listed (ledger.json round_order); switch-over recorded at my first issue; my own licence reviewed by the four and signed by b.maestro; hold 🟣 until licensed (no licence, no 🟢). Title back to 🟣 ⏳.
 
-## Round table (account B)
-| Candidate | JML | ABP | Security | Accountant | Licence |
-|---|---|---|---|---|---|
-| b.maestro gen 9 | pass (JML 1c0f2bb) | conditions (ABP ab8531c: role.md yes-gates, Wrong session line) | conditions (Security 33f6585: only the environment-level least access item, with Dinis) | pass (Accountant e821fe5) | |
-| cl-2.aws.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | env item only (Security 929f8a2) | pass (Accountant 17b1b17 re-check) | |
-| cl-2.services.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | pass (Accountant 043f54c) | |
-| cl-2.crm.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | env item only (Security 929f8a2) | pass (Accountant 17b1b17 re-check) | |
-| cl-2.aws.iam gen 1 | conditions (JML e4be732) | conditions (ABP b7cc5ab) | conditions (Security b9c1993) | pass (Accountant e821fe5) | |
-| cl-2.jml, cl-2.security, cl-2.accountant gen 1 | waits | conditions (ABP 5faf163) | waits | waits | |
-| cl-2.abp gen 1 | waits | another ABP reviewer needed (cl-1.abp or cl-3.abp), b.maestro's call | waits | waits | |
-| cl-2.crm.design-agencies gen 1 | conditions (JML 5e0835f: J1 setup.json shape) | waits | waits | waits | |
-| cl-2.licence-to-operate gen 1 (me) | waits | conditions (ABP 5faf163: Dinis to confirm my lane in this session) | waits | waits | b.maestro signs |
+## Round table (account B), 14:08 UTC
+| Candidate | JML | ABP | Security | Accountant |
+|---|---|---|---|---|
+| b.maestro gen9 | pass (1c0f2bb) | pass (70d0644) | conditions (only the environment-level item, which is not the agent's) (33f6585) | pass (e821fe5) |
+| cl-2.aws.conductor gen1 | pass (29749e7) | pass (70d0644) | conditions (only the environment-level item, which is not the agent's) (929f8a2) | pass (17b1b17) |
+| cl-2.services.conductor gen1 | pass (29749e7) | conditions (70d0644) | conditions (only the environment-level item, which is not the agent's) (db799a2) | pass (043f54c) |
+| cl-2.crm.conductor gen1 | pass (29749e7) | conditions (70d0644) | conditions (only the environment-level item, which is not the agent's) (929f8a2) | pass (17b1b17) |
+| cl-2.aws.iam gen1 | pass (29749e7) | pass (70d0644) | conditions (only the environment-level item, which is not the agent's) (db799a2) | pass (e821fe5) |
+| cl-2.jml gen1 | waits | conditions (5faf163) | waits | waits |
+| cl-2.abp gen1 | waits | waits | waits | waits |
+| cl-2.security gen1 | waits | conditions (5faf163) | waits | waits |
+| cl-2.accountant gen1 | waits | conditions (70d0644) | waits | waits |
+| cl-2.licence-to-operate gen1 | waits | conditions (5faf163) | waits | waits |
+| cl-2.crm.design-agencies gen1 | conditions (5e0835f) | waits | waits | waits |
+- Security: every candidate's only open item is the environment-level least access (account B's environment), put to Dinis by b.maestro 14:07 UTC; cl-2.security may make it a standing note.
+- ABP open items for crm.conductor, services.conductor, accountant and me: Dinis to confirm the lane in each own session. cl-2.abp's own ABP review: cl-3.abp, asked by b.maestro (Site__Agent__Maestro 0321707).
 A re-check replaces reviews/<reviewer>.json; the earlier one moves to reviews/superseded/<reviewer>-<commit>.json, both in manifest.json.
 Reviewers message me repository, commit and paths; I verify each commit against the reviewer's published key and copy into licences/<agent>/gen<N>/ with manifest.json.
 
