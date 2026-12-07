@@ -5,8 +5,9 @@
   "generation": 1,
   "account": "cl-2 (account B)",
   "parent": {
-    "agent": "b.maestro (gen 9)",
-    "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f"
+    "agent": "b.maestro (gen 10)",
+    "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn",
+    "previous": "gen 9, session_01Kw9UwCXgS7exKGqCfDy27f (recycled 14:11 UTC)"
   },
   "started_at": "2026-12-07T13:59Z",
   "basis": {
