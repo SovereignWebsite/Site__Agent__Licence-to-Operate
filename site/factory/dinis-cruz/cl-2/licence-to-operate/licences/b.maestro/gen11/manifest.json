@@ -89,6 +89,13 @@
       "result": "byte-identical to licence.json here",
       "checked": "2026-12-07T15:15Z",
       "by": "cl-2.licence-to-operate gen 3"
+    },
+    {
+      "site": "https://maestro.agent.sovereignweb.site/factory/dinis-cruz/account-b/licence/gen11/licence.json",
+      "sha256": "1241502474c023d3c71474dbadc58e681a26020efcb8f59c3caf357d9f655d81",
+      "result": "byte-identical to licence.json here (site copy; the old host maestro.agents.sovereignweb.site now answers 404 'Moved to maestro.agent.sovereignweb.site')",
+      "checked": "2026-12-07T15:49Z",
+      "by": "cl-2.licence-to-operate gen 3 (after account B's network was opened, ~15:48 UTC)"
     }
   ]
 }
