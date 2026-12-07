@@ -1,18 +1,55 @@
 {
+  "schema": "agent.setup/1",
   "agent": "cl-3.licence-to-operate@dinis",
-  "generation": 1,
   "session": "https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB",
-  "parent": "cl-3.maestro@dinis gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i)",
-  "title": "🟢 ▶️ 🪪 cl-3.licence-to-operate@dinis (gen 1)",
-  "basis": "Dinis Cruz, ~00:05 UTC 7 Dec 2026, in cl-3.jml gen 5's session (session_01Kw9UwDVgA5Awv8avp5TE8k): \"the repo (and agent) should be called Site__Agent__Licence-to-Operate and yes once this agent is wired up, it will be the only one that can issue and revoke the licenses\"",
-  "area": "site/factory/dinis-cruz/cl-3/licence-to-operate/",
-  "key": {"file": "site/keys/cl-3.licence-to-operate.json", "commit": "5cc4bb1", "fingerprint": "sha256:c97b9d1aca0b2b53", "signing_fingerprint": "sha256:010b7728a6f42c80", "iac_team_keys": "not yet (proposal section 1: through IaC CI)"},
-  "repositories": [
-    {"repo": "SovereignWebsite/Site__Agent__Licence-to-Operate", "kind": "home", "access": "push", "branch": "dev", "why": "agent-type home: key, area, ledger, checks"},
-    {"repo": "SovereignWebsite/Site__Agent__Maestro", "kind": "working", "access": "read", "push_needed": false, "branch": "dev", "why": "licence records (account-c/licence/), renderer _render and licence_png.py, guidance.md, license-to-operate.md; attach for push only when the records move here"},
-    {"repo": "SovereignWebsite/Site__Agent__JML", "kind": "working", "access": "read", "push_needed": false, "branch": "dev", "why": "the standard (.agent-setup.md 3b, 5b, 5c)"}
+  "generation": 1,
+  "account": "cl-3 (account C)",
+  "parent": {"agent": "cl-3.maestro@dinis (gen 10)", "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i"},
+  "started_at": "2026-12-07T00:13Z",
+  "basis": {
+    "words": "the repo (and agent) should be called Site__Agent__Licence-to-Operate and yes once this agent is wired up, it will be the only one that can issue and revoke the licenses (we need to think about the revocation workflow)",
+    "where": "cl-3.jml gen 5's session session_01Kw9UwDVgA5Awv8avp5TE8k",
+    "when": "2026-12-07 ~00:05 UTC"
+  },
+  "start_prompt": "cl-3.maestro gen 10's start message, first event of session_01Kw9UwDhV4uv195b7Y4hgkB (7 Dec 2026 00:13 UTC)",
+  "lane": "issue, renew, suspend and revoke licences on account C; keep the ledger and the standing conditions (proposal sections 2, 7, 8); until the switch-over line, cl-3.maestro signs licences",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-3/licence-to-operate/",
+    "access": "push"
+  },
+  "working_repositories": [
+    {"repo": "SovereignWebsite/Site__Agent__Maestro", "branch": "dev", "role": "licence records (account-c/licence/), renderer _render and licence_png.py, guidance.md, license-to-operate.md; attach for push only when the records move here", "access": "read", "push_needed": false, "checked": "2026-12-07T00:15Z shallow clone, origin and branch dev confirmed"},
+    {"repo": "SovereignWebsite/Site__Agent__JML", "branch": "dev", "role": "the standard (.agent-setup.md 3b, 5b, 5c) and setup template", "access": "read", "push_needed": false, "checked": "2026-12-07T00:19Z shallow clone, origin and branch dev confirmed"}
   ],
-  "licence": {"state": "none yet", "joiner_review": "asked of cl-3.jml gen 6 (session_01Kw9UwDxMXtp6AgMvsXd76J)", "bootstrap_signature": "Dinis (proposal 7.6)"},
-  "budget": {"owner": "Dinis Cruz (account C plan)", "paid_runs": "none"},
-  "context_recycle": {"handover_at_tokens": 250000, "recycle_by_tokens": 300000}
+  "key": {
+    "file": "site/keys/cl-3.licence-to-operate.json",
+    "commit": "5cc4bb1",
+    "fingerprint": "sha256:c97b9d1aca0b2b53",
+    "signing_fingerprint": "sha256:010b7728a6f42c80",
+    "previous_generations": "none (gen 1)",
+    "iac_team_keys": "not yet (proposal section 1: through IaC CI)"
+  },
+  "title": "🟣 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1)",
+  "wake": "messages from cl-3.maestro, cl-3.jml and other agents through send_message; Dinis in this session",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "opus (served claude-opus-5-5)",
+    "paid_tools": "none",
+    "sg_send": "free for now (Dinis, 6 Dec 2026)",
+    "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+    "cost_line": "now.md"
+  },
+  "recycle": {
+    "mark": 250000,
+    "recycle_by": 300000,
+    "handover_file": "restart.md",
+    "successor_started_by": "cl-3.maestro"
+  },
+  "licence": {"file": "", "commit": "", "state": "none yet; JML joiner review by cl-3.jml gen 6 (session_01Kw9UwDxMXtp6AgMvsXd76J); bootstrap signature is Dinis's (proposal 7.6)"},
+  "updated_at": "2026-12-07T00:20Z",
+  "credentials_used": {"used": ["GitHub (session)"], "not_used": "no other credential"},
+  "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners; licence questions to the account's maestro, .agent-setup.md 5b.2)"
 }

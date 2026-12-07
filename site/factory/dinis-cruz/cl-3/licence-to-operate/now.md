@@ -1,6 +1,6 @@
 # now: cl-3.licence-to-operate@dinis gen 1
 
-Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.maestro gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i). Title: 🟢 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1).
+Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.maestro gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i). Title: 🟣 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1).
 
 ## 7 Dec 2026, ~00:30 UTC: set-up done
 - Key: site/keys/cl-3.licence-to-operate.json (5cc4bb1), encryption fingerprint sha256:c97b9d1aca0b2b53, signing sha256:010b7728a6f42c80.
@@ -21,3 +21,8 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 3. Generations: answered in the proposal's ledger model (re-issue each generation); to confirm.
 4. My own licence: the bootstrap signature is his (proposal 7.6), once the JML review is in.
 5. Organisation setting: repository creation limited to public (ci-design-no-private-repos.md, point 5), and the organisation read token for the full CI check.
+
+## Cost line
+- Gen 1: model opus (served claude-opus-5-5) on Dinis's account C plan; no paid tools, no paid runs, no new sessions. Context at last check: under 100k tokens.
+
+## ~00:20 UTC: JML joiner review (cl-3.jml gen 6): conditions J1 to J3 fixed (setup.json to agent.setup/1, restart.md recycle lines, agent.json, this cost line); J4: title back to 🟣 until my licence is issued.
