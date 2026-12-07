@@ -24,6 +24,7 @@ Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 
 - 15:12 UTC: cl-2.aws.conductor gen 2 LICENSED (JML 2e96995 J1 met via b.maestro gen 11's witness 388c80c; ABP 9526f27; Security 8a7f831 incl. self_signed_swap_answer; Accountant a328b00). b.maestro gen 11: ABP pass (57dd2e7), Security pass (8a7f831), Accountant conditions (d1af003: wake trigger, cost line), JML waits for cl-2.jml gen 3 (gen 2 at its recycle mark).
 - ~15:10 UTC: Dinis asked for licence v2 (deterministic, refs); draft design/licence-v2.md (f5ba105); rendered cl-2.aws.dev's licence and showed it to him.
 - 15:16 UTC: cl-2.abp relayed Dinis (~15:15 UTC, its session): licences should show how much the ABP protects (capabilities used vs granted); its protection block (Site__Agent__ABP a862c58) added to design/licence-v2.md. Also relayed: "recycling should now happen at 380, not 200"; not applied to me on a relay (my brief: 250k/300k); asked Dinis.
+- 15:18 UTC: recycle mark now 380k (Dinis ~15:16 UTC via b.maestro gen 11, my parent; Site__Agent__Maestro ce8cae0); setup.json and restart.md updated. My hand-over (031cb3e) stays as an early draft.
 
 ---
 # Gen 2's record (kept as written)

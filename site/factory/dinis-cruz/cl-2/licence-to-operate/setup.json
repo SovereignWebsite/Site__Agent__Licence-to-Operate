@@ -71,10 +71,11 @@
     "cost_line": "now.md"
   },
   "recycle": {
-    "mark": 250000,
-    "recycle_by": 300000,
+    "mark": 380000,
+    "recycle_by": 380000,
     "handover_file": "restart.md",
-    "successor_started_by": "b.maestro"
+    "successor_started_by": "b.maestro",
+    "basis": "Dinis Cruz ~15:16 UTC 7 Dec 2026 in b.maestro gen 11's session, relayed by b.maestro gen 11 (parent) 15:18 UTC; Site__Agent__Maestro CLAUDE.md ce8cae0"
   },
   "licence": {
     "file": "",
