@@ -54,7 +54,7 @@ Supersedes the open-rounds lines above. Licensed by gen 3: cl-2.aws.dev gen 1 (c
 Open rounds (reviews already published in licences/<agent>/<genN>/reviews/):
 1. cl-2.gcp gen 1 (session_01Kw9UwCLUk3L7UeHnsoMbY8, parent b.maestro): JML 7ef1ec0, Accountant c56bcec, Security d267813 pass; ABP 5143aae conditions (R1: Dinis's lane in its session). Issue when cl-2.abp re-checks.
 2. cl-2.security gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT): Security (b.maestro stand-in d59a44b), JML dc85364, Accountant ca45543 pass; ABP df526df conditions (R1 lane).
-3. b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF): ABP pass 047e7ee (key chain fine: dd0f3b1 delete signed by gen 11), Accountant pass 9a7845a (b15c9d2 superseded), Security pass 0b54394; JML now with cl-2.jml gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe). Site key self-published 19b8df5 after gen 11's delete: flagged to ABP and Security. Gen 11's licence d68be97: expire when gen 11 is archived.
+3. DONE: b.maestro gen 12 LICENSED (JML f4d819b by cl-2.jml gen 4). Was: ABP pass 047e7ee (key chain fine: dd0f3b1 delete signed by gen 11), Accountant pass 9a7845a (b15c9d2 superseded), Security pass 0b54394; JML now with cl-2.jml gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe). Site key self-published 19b8df5 after gen 11's delete: flagged to ABP and Security. Gen 11's licence d68be97: expire when gen 11 is archived.
 4. cl-2.accountant gen 2: JML pass 8958746; ABP db3f25e conditions (lane); Security pass (gen 1's 5dcf7a5).
 5. cl-2.abp gen 2: JML, Security, Accountant pass; ABP by cl-3.abp (B1, B2 met in Site__Agent__ABP d69bcf3; re-check routed via b.maestro outbox).
 6. Me: ABP pass afe97c5; JML, Security, Accountant not asked; Dinis has not confirmed my lane in my session.
