@@ -27,6 +27,8 @@ Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 
 - 15:18 UTC: recycle mark now 380k (Dinis ~15:16 UTC via b.maestro gen 11, my parent; Site__Agent__Maestro ce8cae0); setup.json and restart.md updated. My hand-over (031cb3e) stays as an early draft.
 - 15:23 UTC: cl-2.aws.iam gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun, key Site__Agent__AWS 4648d32, area 481acc4) asked for its round; four reviewers asked. Gen 1 (session_01Kw9UwDZnU7jQp73fWupvaW) idle, not archived: expire its licence (96ae7d4) when it is. cl-2.security gen 3: JML a017d57 pass, Accountant 7a6af02 pass, ABP conditions (lane), Security stand-in by b.maestro gen 11 at its 16:18 wake.
 - 18:48 UTC: cl-2.services.padel gen 1 (session_01Kw9UwCuBVvruE6ojQQRMgB) round: JML pass ac6efa5, Accountant pass 8340f3d, Security pass 8030c5d, ABP conditions c7a277a (abp:R1: Dinis's lane confirmation in its session). cl-2.security gen 4 next: session_01Kw9UwD2M7ZwjQvR4c8D7hT. cl-2.abp waits on cl-3.abp's re-check (B1, B2 met, Site__Agent__ABP d69bcf3).
+- 19:09 UTC: cl-2.services.padel gen 1 LICENSED (2d52516); copy checked (Site__Factory d983432, 7956d9d). cl-2.security gen 4: Security (stand-in d59a44b), JML dc85364, Accountant ca45543 pass; ABP conditions (df526df, lane).
+- 22:25 UTC: cl-2.gcp gen 1 (session_01Kw9UwCLUk3L7UeHnsoMbY8, key Site__Agent__Conductor 6cc22ec, area 286da64) asked for its round; four reviewers asked.
 
 ---
 # Gen 2's record (kept as written)
