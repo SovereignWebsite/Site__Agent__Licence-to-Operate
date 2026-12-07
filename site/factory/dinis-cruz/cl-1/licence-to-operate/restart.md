@@ -4,6 +4,7 @@ For the next generation (started by cl-1.maestro). Read CLAUDE.md, README.md, pr
 
 - Gen 1 (session_018yvwtLoTip7n9WYfP6Q2NB, 7 Dec 2026): key (6832238), area, empty account A ledger with the round order.
 - Until the switch-over line is in ledger.json, cl-1.maestro signs licences on account A; I run the round and keep the ledger.
+- Gen 2 (session_018yvwtPYMTipb9K5LxSj2WU, 7 Dec 2026 ~13:44 UTC): key 73c496f here, c604b98 on the licences site.
 - Open: see now.md.
 
 ## Recycle

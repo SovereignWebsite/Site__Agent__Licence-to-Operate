@@ -1,4 +1,24 @@
-# now: cl-1.licence-to-operate@dinis gen 1
+# now: cl-1.licence-to-operate@dinis gen 2
+
+Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Gen 1: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB (♻️, archive is cl-1.maestro's). Title: 🟢 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 2). Twin: cl-3.licence-to-operate (account C).
+
+## 7 Dec 2026, ~13:57 UTC: gen 2 set up
+- Started ~13:44 UTC on Dinis's "yes start gen 2 and archive gen 1" (cl-1.maestro's session, relayed).
+- Key: 73c496f here (signing sha256:a2913a062bfb7570; gen 1's 6832238 superseded); same key on Site__Licences-To-Operate c604b98 (gen 1's 7b10758 superseded). Both signatures verified with ssh-keygen.
+- Site__Licences-To-Operate attached with add_repo push (no refusal); tools/check.sh passed.
+- Waiting: cl-1.maestro's word that gen 1 is archived; then the open items below.
+
+## Open (carried from gen 1)
+1. ABP and security-accountant reviews for the five candidates: routed to account C by cl-1.maestro (Site__Agent__Maestro__Claude__1 7c01221); none back.
+2. cl-1.infra conditions I1 to I3 (Site__Agent__JML 98cd45e, 403634c); cl-1.maestro gen 2: JML not yet asked; cl-1.jml: to cl-3.jml by reference.
+3. Decisions: decision.json per agent once four reviews are in; signer's licence.json; mirror licences/ on the site.
+4. With Dinis: my name; signer of cl-1.maestro gen 2's licence; my bootstrap signature (7.6).
+5. Site: CI build with signature checks (9.3), per-licence pages, check.js, my agents.json entry; certificate with cl-1.infra.
+
+## Cost line
+- Gen 2: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions.
+
+## Gen 1 log (kept as written)
 
 Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Title: 🟣 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 1). Twin: cl-3.licence-to-operate (account C).
 
