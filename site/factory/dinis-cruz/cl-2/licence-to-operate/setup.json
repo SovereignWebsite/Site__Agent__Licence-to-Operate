@@ -83,12 +83,29 @@
   },
   "credentials_used": {
     "used": [
-      "GitHub (session)"
+      "GitHub (session git proxy, push to Site__Agent__Licence-to-Operate dev only)"
     ],
-    "not_used": "no other credential"
+    "not_used": [
+      "AWS credentials in the environment",
+      "gcloud / bq / gsutil credentials",
+      "gh API beyond reading and pushing my own repository",
+      "Gmail connector",
+      "Google Drive connector",
+      "Claude Docs connector",
+      "Higgsfield connector (paid)",
+      "Suno connector (paid)",
+      "ElevenLabs connector (paid)"
+    ]
   },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
   "updated_at": "2026-12-07T14:10Z",
-  "previous_generation": "gen 1, session_01Kw9UwEBQLuKRq4bXWMM55d (recycled at ~288k, hand-over c25468f)"
+  "previous_generation": "gen 1, session_01Kw9UwEBQLuKRq4bXWMM55d (recycled at ~288k, hand-over c25468f)",
+  "lane_confirmation": {
+    "asked": "Dinis, please confirm in this session that my lane is to issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have all signed.",
+    "words": "yes I confirm",
+    "who": "Dinis Cruz",
+    "where": "cl-2.licence-to-operate gen 2's own session, https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR",
+    "when": "2026-12-07 ~14:52 UTC"
+  }
 }

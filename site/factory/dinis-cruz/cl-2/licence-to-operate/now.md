@@ -9,6 +9,7 @@ Session: https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR (started 14:49 
 - cl-2.jml is now gen 2: session_01Kw9UwFA8UPdowpbws3t7d3 (gen 1 told me, 14:49 UTC).
 - 14:52 UTC: cl-2.security gen 2 re-check of cl-2.aws.dev gen 1: pass (Site__Agent__Security 7c5cbe9), published. Only ABP open (b43153f, Dinis's lane confirmation in its own session).
 - My own round (gen 2, licences/cl-2.licence-to-operate/gen2/): ABP conditions carried to gen 2 (Site__Agent__ABP d8f02d1, lane confirmation only; published 14:52 UTC); Security pass 705647f was of gen 1; JML and Accountant not yet.
+- 14:52 UTC: Dinis in this session, to my question on my lane (issue, renew, suspend and revoke account B licences once the four have signed): "yes I confirm". Recorded in setup.json lane_confirmation; credentials_used names what I do not use (Security guidance, 80122c9). Security pass for gen 2 published (80122c9). ABP re-check asked of cl-2.abp.
 
 ---
 # Gen 1's record (kept as written)
