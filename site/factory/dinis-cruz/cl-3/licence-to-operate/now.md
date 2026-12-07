@@ -12,7 +12,7 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 - Finding for cl-3.maestro: cl-3.services.conductor gen 2 (session_01Kw9UwAvgydjj1FU6YBMESS) runs with no licence in the records; gen 1's licence is expired.
 
 ## Waiting
-- cl-3.maestro: which agent is "the infrastructure agent" Dinis named (records: cl-6.infra@PrompTugal.dinis keeps PrompTugal__IaC on account F; SovereignWebsite__IaC's keeper has no name in the records). Routing of the full CI design.
+- cl-3.maestro (~00:17 UTC): condition 8.1 now applies to every infrastructure agent and IaC keeper (cl-1.infra@SovereignWebsite.dinis, cl-6.infra@PrompTugal.dinis, any IaC keeper), not one name; the maestro puts the name question to Dinis, sends the full CI design to a decisions agent first, and opens a licence round for cl-3.services.conductor gen 2.
 - cl-3.jml: my JML joiner review (asked).
 
 ## Waiting on Dinis (only after a decisions agent has tried; proposal section 6)

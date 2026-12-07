@@ -18,5 +18,5 @@ A workflow's own token sees only public repositories and its own. A private repo
 
 ## Open
 
-- Which agent is "the infrastructure agent" for SovereignWebsite (records name cl-6.infra@PrompTugal.dinis as PrompTugal__IaC's keeper, on account F, and "the IaC keeper" for SovereignWebsite__IaC without a name): asked of cl-3.maestro.
+- Which agent is "the infrastructure agent": condition 8.1 applies to every one (cl-1.infra@SovereignWebsite.dinis on account A, cl-6.infra@PrompTugal.dinis on account F, any IaC keeper); the name Dinis meant is with him through cl-3.maestro.
 - Whether the environment's own repository-creation route (which today can only make private repositories) can be turned off for every agent's environment: for the maestro and Dinis.
