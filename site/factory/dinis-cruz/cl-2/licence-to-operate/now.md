@@ -15,7 +15,7 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 ## Round table (account B)
 | Candidate | JML | ABP | Security | Accountant | Licence |
 |---|---|---|---|---|---|
-| b.maestro gen 9 | waits | waits | waits | waits | |
+| b.maestro gen 9 | waits | conditions (ABP ab8531c: role.md yes-gates, Wrong session line) | waits | waits | |
 | cl-2.aws.conductor | waits | waits | waits | waits | |
 | cl-2.services.conductor | waits | waits | waits | waits | |
 | cl-2.crm.conductor | waits | waits | waits | waits | |
