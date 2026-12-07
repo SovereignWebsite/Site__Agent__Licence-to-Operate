@@ -128,6 +128,16 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.aws.iam/gen2/",
       "licence": "licences/cl-2.aws.iam/gen2/licence.json"
+    },
+    {
+      "agent": "cl-2.services.padel@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
+      "state": "issued",
+      "state_at": "2026-12-07T19:09Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.services.padel/gen1/",
+      "licence": "licences/cl-2.services.padel/gen1/licence.json"
     }
   ],
   "standing_notes": [
