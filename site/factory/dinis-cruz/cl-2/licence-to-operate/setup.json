@@ -63,7 +63,7 @@
   "wake": "messages from b.maestro and the four reviewers through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
-    "model": "opus (served claude-opus-5-5)",
+    "model": "read from get_session",
     "plan": "Dinis's account B plan",
     "paid_tools": "none",
     "quote_rule": "quote in my session before any paid run; Dinis's yes first",

@@ -15,20 +15,23 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 ## Round table (account B)
 | Candidate | JML | ABP | Security | Accountant | Licence |
 |---|---|---|---|---|---|
-| b.maestro gen 9 | pass (JML 1c0f2bb re-check; J3 name, J4 setup fields open, not blocking) | conditions (ABP ab8531c: role.md yes-gates, Wrong session line) | conditions (Security 0a0abd7: key history, vault-keys.json, least access) | conditions (Accountant c8c9ae1: cost line, budget block, recycle before 367k autocompact) | |
+| b.maestro gen 9 | pass (JML 1c0f2bb) | conditions (ABP ab8531c: role.md yes-gates, Wrong session line) | conditions (Security 33f6585: only the environment-level least access item, with Dinis) | pass (Accountant e821fe5) | |
 | cl-2.aws.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | pass (Accountant 17b1b17 re-check) | |
 | cl-2.services.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | conditions (Accountant c8c9ae1: cost line, budget block) | |
 | cl-2.crm.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | pass (Accountant 17b1b17 re-check) | |
-| cl-2.aws.iam gen 1 | conditions (JML e4be732) | conditions (ABP b7cc5ab) | conditions (Security b9c1993) | conditions (Accountant c8c9ae1: cost line, budget block) | |
-| cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant | waits | waits | waits | waits | |
-| cl-2.licence-to-operate gen 1 (me) | waits | waits | waits | waits | b.maestro signs |
+| cl-2.aws.iam gen 1 | conditions (JML e4be732) | conditions (ABP b7cc5ab) | conditions (Security b9c1993) | pass (Accountant e821fe5) | |
+| cl-2.jml, cl-2.security, cl-2.accountant gen 1 | waits | conditions (ABP 5faf163) | waits | waits | |
+| cl-2.abp gen 1 | waits | another ABP reviewer needed (cl-1.abp or cl-3.abp), b.maestro's call | waits | waits | |
+| cl-2.licence-to-operate gen 1 (me) | waits | conditions (ABP 5faf163: Dinis to confirm my lane in this session) | waits | waits | b.maestro signs |
 A re-check replaces reviews/<reviewer>.json; the earlier one moves to reviews/superseded/<reviewer>-<commit>.json, both in manifest.json.
 Reviewers message me repository, commit and paths; I verify each commit against the reviewer's published key and copy into licences/<agent>/gen<N>/ with manifest.json.
 
 ## Open
+0. Dinis: confirm my lane in this session (my ABP condition, 5faf163): issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have signed.
+0b. Security's environment-level least access item (account B's environment gives every session AWS, gcloud and GitHub tokens and paid connectors): no candidate can meet it alone; Dinis's.
 1. The four reviews per candidate.
 2. Switch-over line: at my first issue (b.maestro's word, 14:02 UTC).
 3. How cl-2 records reach the public mirror: my send_message to cl-1.licence-to-operate gen 2 (session_018yvwtPYMTipb9K5LxSj2WU, account A) returned not found (~14:07 UTC); asked b.maestro to route it.
 
 ## Cost line
-- Gen 1: model opus (served claude-opus-5-5) on Dinis's account B plan; no paid tools or runs, no new sessions.
+- Gen 1: model read from get_session on Dinis's account B plan; no paid tools or runs, no new sessions.
