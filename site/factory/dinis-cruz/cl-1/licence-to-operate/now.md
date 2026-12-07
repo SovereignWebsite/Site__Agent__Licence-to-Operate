@@ -8,10 +8,12 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 - Site__Licences-To-Operate attached with add_repo push (no refusal); tools/check.sh passed.
 - 13:45 UTC: cl-1.maestro: gen 1 archived (Site__Agent__Maestro__Claude__1 9e7fc48); get_session shows it archived. Carrying on.
 
+- 13:51 UTC: cl-1.jml JML review of me gen 2: conditions G1 to G3 (Site__Agent__JML 6998ce5), published b9dc8db. G1: gen 1's public key kept at site/keys/retired/cl-1.licence-to-operate-gen1.json. I published my own gen 2 key in place because gen 1 was already archived (restart.md asks the successor to). Signers: this repository has no Signers workflow; the only check on 73c496f is no-private-repos (check: success, run 47834005604). G2 restart.md names gen 3; G3 setup.json Site__Agent__Maestro role and previous_generations.
+
 ## Round table (account A), ~14:00 UTC
 | Candidate | JML (cl-1.jml) | ABP | Security-accountant | Signer |
 |---|---|---|---|---|
-| cl-1.licence-to-operate gen 2 | asked of cl-1.jml ~14:00 (gen 1's pass, folder gen1, is superseded by the generation) | waits on account C | waits on account C | Dinis (7.6) |
+| cl-1.licence-to-operate gen 2 | conditions G1 to G3 (6998ce5), folder gen2; G1 to G3 fixed, re-check asked | waits on account C | waits on account C | Dinis (7.6) |
 | cl-1.jml gen 1 | to cl-3.jml by reference (7c01221) | waits | waits | cl-1.maestro |
 | cl-1.maestro gen 2 | pass, folder gen2 (conditions M1 and on, not blocking) | waits | waits | Dinis (to confirm) |
 | cl-1.infra gen 1 | pass after 653d773 (Site__Agent__JML 7138822), folder gen1 | waits | waits | cl-1.maestro |

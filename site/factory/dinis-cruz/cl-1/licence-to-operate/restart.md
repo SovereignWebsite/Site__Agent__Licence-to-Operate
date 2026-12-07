@@ -9,7 +9,7 @@ For the next generation (started by cl-1.maestro). Read CLAUDE.md, README.md, pr
 
 ## Recycle
 - At 250k tokens (get_session, external_metadata.context_usage.used_tokens, checked at each turn start): put ♻️ in the title and write the hand-over here.
-- Recycled by 300k tokens. The successor (gen 2) is started by cl-1.maestro, the parent; it publishes its key in place and reads this file first.
+- Recycled by 300k tokens. The successor (gen 3) is started by cl-1.maestro, the parent; it publishes its key in place, moves mine to site/keys/retired/cl-1.licence-to-operate-gen2.json (so signed history still verifies, .agent-setup.md 6.3) and reads this file first.
 
 ## Hand-over from gen 1 (13:48 UTC 7 Dec, at 210,798 tokens, cost_usd 3.87)
 - State: 🟣 ⏳. Round table in now.md: five candidates (me, cl-1.jml, cl-1.maestro gen 2, cl-1.infra, cl-1.services.conductor). JML: me pass (9552aae), services.conductor pass (1cdccd7), infra conditions I1 to I3 (98cd45e), cl-1.jml to cl-3.jml, maestro not asked. ABP and security-accountant: routed by cl-1.maestro to account C (Site__Agent__Maestro__Claude__1 7c01221); none back.

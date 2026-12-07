@@ -40,7 +40,7 @@
     {
       "repo": "SovereignWebsite/Site__Agent__Maestro",
       "branch": "dev",
-      "role": "account C experiment results and learnings (account-c/license-to-operate.md, account-c/licence/); proposed record place for account A: site/factory/dinis-cruz/account-a/licence/ (to agree with cl-1.jml and cl-1.maestro)",
+      "role": "account C experiment results and learnings (account-c/license-to-operate.md, account-c/licence/); routing notes for account A at site/factory/dinis-cruz/account-a/outbox/ (f0e4110). Account A licence records are NOT kept there: only the LtO agent publishes them, one folder per decision in this repository (Dinis Cruz ~13:45 UTC 7 Dec 2026, in cl-1.maestro gen 2's session; licence-records.md)",
       "access": "read",
       "push_needed": false,
       "checked": "2026-12-07T12:48Z shallow clone of dev"
@@ -67,7 +67,7 @@
     "commit": "73c496f",
     "fingerprint": "see key file",
     "signing_fingerprint": "sha256:a2913a062bfb7570",
-    "previous_generations": "gen 1: 6832238, signing sha256:d110d311753644f3 (superseded)",
+    "previous_generations": "gen 1 (session https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB): 6832238, signing sha256:d110d311753644f3, superseded; public half kept at site/keys/retired/cl-1.licence-to-operate-gen1.json",
     "iac_team_keys": "not yet (proposal section 1: through IaC CI)"
   },
   "title": "🟢 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 2)",
@@ -100,7 +100,7 @@
   },
   "role_file": "role.md next to this file: Do, Never, Policy, Wrong session",
   "secrets_incidents": [],
-  "updated_at": "2026-12-07T13:57Z",
+  "updated_at": "2026-12-07T13:56Z",
   "predecessor": {
     "generation": 1,
     "session": "https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB",
