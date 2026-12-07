@@ -23,6 +23,6 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 5. Organisation setting: repository creation limited to public (ci-design-no-private-repos.md, point 5), and the organisation read token for the full CI check.
 
 ## Cost line
-- Gen 1: model opus (served claude-opus-5-5) on Dinis's account C plan; no paid tools, no paid runs, no new sessions. Context at last check (00:20 UTC): about 153k tokens.
+- Gen 1: model opus (served claude-opus-5-5) on Dinis's account C plan; no paid tools, no paid runs, no new sessions. At 00:21 UTC (get_session): 162,077 context tokens, session cost_usd 2.69.
 
 ## ~00:20 UTC: JML joiner review (cl-3.jml gen 6): conditions J1 to J3 fixed (setup.json to agent.setup/1, restart.md recycle lines, agent.json, this cost line); J4: title back to 🟣 until my licence is issued.
