@@ -17,7 +17,7 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 |---|---|---|---|---|---|
 | b.maestro gen 9 | pass (JML 1c0f2bb) | conditions (ABP ab8531c: role.md yes-gates, Wrong session line) | conditions (Security 33f6585: only the environment-level least access item, with Dinis) | pass (Accountant e821fe5) | |
 | cl-2.aws.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | env item only (Security 929f8a2) | pass (Accountant 17b1b17 re-check) | |
-| cl-2.services.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | conditions (Accountant c8c9ae1: cost line, budget block) | |
+| cl-2.services.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | pass (Accountant 043f54c) | |
 | cl-2.crm.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | env item only (Security 929f8a2) | pass (Accountant 17b1b17 re-check) | |
 | cl-2.aws.iam gen 1 | conditions (JML e4be732) | conditions (ABP b7cc5ab) | conditions (Security b9c1993) | pass (Accountant e821fe5) | |
 | cl-2.jml, cl-2.security, cl-2.accountant gen 1 | waits | conditions (ABP 5faf163) | waits | waits | |
