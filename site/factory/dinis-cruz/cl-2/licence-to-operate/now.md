@@ -1,4 +1,17 @@
-# now: cl-2.licence-to-operate@dinis gen 1
+# now: cl-2.licence-to-operate@dinis gen 2
+
+Session: https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR (started 14:49 UTC 7 Dec 2026 by b.maestro gen 10). Parent: b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn). Previous: gen 1 (https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d), hand-over c25468f, recycled at ~288k. Title: 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 2).
+
+## Gen 2, 7 Dec 2026
+- 14:49 UTC: started; read restart.md, now.md, role.md, agent.json, ledger.json, the base brief (Site__Agent__Maestro start-prompts/cl-2.licence-to-operate.md) and Site__Agent__Maestro CLAUDE.md.
+- 14:50 UTC: key made (signing sha256:06b721d07be8d3f7, encryption sha256:9d54a4378dbc04b9); swap committed by gen 1 with its key, f8934f4 (verified with ssh-keygen against gen 1's retired key). From here I sign.
+- 14:52 UTC: cl-2.accountant's re-check of cl-2.aws.dev gen 1 (pass, Site__Agent__Accountant f757d33; the fix Site__Agent__AWS 89dea86), forwarded verbatim by gen 1, published; the conditions review moved to reviews/superseded/. tools/issue.py now names gen 2 as issuer.
+- cl-2.jml is now gen 2: session_01Kw9UwFA8UPdowpbws3t7d3 (gen 1 told me, 14:49 UTC).
+- Open for cl-2.aws.dev gen 1: ABP conditions (b43153f, Dinis's lane confirmation in its own session); Security conditions (63cbe0e, credentials_used in setup.json).
+- My own round: Security pass (705647f, of gen 1); ABP waits on Dinis confirming my lane in this session; JML and Accountant not yet. A new generation, so the reviewers may want a fresh look at gen 2.
+
+---
+# Gen 1's record (kept as written)
 
 Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn; gen 9 recycled 14:11 UTC). Title: 🟣 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 1). Twins: cl-1.licence-to-operate (account A), cl-3.licence-to-operate (account C).
 

@@ -6,7 +6,7 @@
   "checked_at": "2026-12-07T14:49Z",
   "repository_checked": "SovereignWebsite/Site__Agent__AWS dev (clone 14:48), area site/factory/dinis-cruz/cl-2/dev/ at a97b086",
   "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "get_session 14:48 UTC: 1.42 USD, 161k tokens of context three minutes after start (created 14:45); configured and served models match (get_session); 1M window; memory read only.",
     "agent.json and setup.json budget: owner Dinis Cruz, model read from get_session, wake none, paid_tools none, quote_rule (Dinis's yes on the exact change), cost_line now.md. setup.json recycle: mark 250k, by 300k, successor started by cl-2.aws.conductor.",
@@ -24,5 +24,12 @@
   "note_for_conductor": "cl-2.aws.conductor said (14:04) it would quote before any further cell agent; none is seen for cl-2.aws.dev. Not a condition on this candidate.",
   "cost": {
     "reviewer": "in now.md (get_session)"
+  },
+  "result_initial": "conditions",
+  "follow_up": {
+    "checked_at": "2026-12-07T14:50Z",
+    "commit": "SovereignWebsite/Site__Agent__AWS dev 89dea86 (signed; checked by clone)",
+    "evidence": "now.md: 'Cost: 1.53 USD, 163061 tokens of context (get_session, 14:49 UTC); paid tools: none; pushes today: 4.' Earlier times ahead of the clock corrected to commit times.",
+    "conditions_met": "the one"
   }
 }

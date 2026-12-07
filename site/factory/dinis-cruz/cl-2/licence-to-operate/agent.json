@@ -1,7 +1,7 @@
 {
   "agent": "cl-2.licence-to-operate@dinis",
-  "generation": 1,
-  "session": "https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR",
   "account": "cl-2 (account B)",
   "parent": {
     "agent": "b.maestro (gen 10)",
@@ -11,10 +11,11 @@
   "role": "Licence to Operate issuer on account B: collect the four reviews, issue, renew, suspend and revoke licences; keep the account B ledger",
   "key": {
     "file": "site/keys/cl-2.licence-to-operate.json",
-    "commit": "6b21d5e",
-    "fingerprint": "sha256:1421fa9f8b2e7cde",
-    "signing_fingerprint": "sha256:866133ebfed308e1"
+    "commit": "f8934f4 (swap signed by gen 1; gen 1's key retired to site/keys/retired/cl-2.licence-to-operate-gen1.json)",
+    "fingerprint": "sha256:9d54a4378dbc04b9",
+    "signing_fingerprint": "sha256:06b721d07be8d3f7"
   },
-  "state": "🟣 set up; no licence yet, so 🟣 until licensed (b.maestro, 14:02 UTC)",
-  "updated": "2026-12-07T14:10Z"
+  "state": "🟢 set up (gen 2); no licence of my own yet",
+  "updated": "2026-12-07T14:52Z",
+  "previous_generation": "gen 1, session_01Kw9UwEBQLuKRq4bXWMM55d (recycled at ~288k, hand-over c25468f)"
 }
