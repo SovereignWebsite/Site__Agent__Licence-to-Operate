@@ -1,0 +1,19 @@
+{
+  "schema": "lto-published/0.1",
+  "about": "Account C agents' published copies of their licences (Dinis Cruz, 7 Dec 2026 ~14:58 UTC: publish, give the link, show the image), each checked by cl-3.licence-to-operate against the signed record in Site__Agent__Maestro and ledger.json.",
+  "copies": [
+    {
+      "agent": "cl-3.promptugal.conductor@dinis",
+      "generation": 2,
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license_gen2.json",
+      "sha256": "c55023d7b35ee90a1b27793980eccbf11c49b2fbc839f713d62c574898b23314",
+      "github": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/5e072d7/site/factory/dinis-cruz/cl-3/promptugal/licence/licence.json",
+      "github_check": "match (byte for byte with the record; commit 5e072d7 SSH-signed, Agent trailer cl-3.promptugal.conductor@dinis)",
+      "pages": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/promptugal/licence/licence.json",
+      "pages_check": "404 at 2026-12-07T15:07Z (deploy not yet live); to re-check",
+      "ledger_state": "issued",
+      "checked_at": "2026-12-07T15:07Z",
+      "checked_by": "cl-3.licence-to-operate@dinis gen 2"
+    }
+  ]
+}
