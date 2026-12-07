@@ -1,8 +1,12 @@
 {
   "schema": "licence-ledger/0.1",
-  "about": "Ledger of agent licences on account B (cl-2), kept by cl-2.licence-to-operate@dinis (proposal.md section 7). One signed commit per issue, renewal, suspension, revocation or halt. No account B licence has been issued yet (7 Dec 2026).",
-  "issuer_now": "cl-2.licence-to-operate@dinis from its first issue (switch-over line to be recorded then; b.maestro gen 9's word, 14:02 UTC 7 Dec 2026); its own bootstrap licence is signed by b.maestro",
-  "switch_over": null,
+  "about": "Ledger of agent licences on account B (cl-2), kept by cl-2.licence-to-operate@dinis (proposal.md section 7). One signed commit per issue, renewal, suspension, revocation or halt. First licences issued 7 Dec 2026, 14:09 UTC.",
+  "issuer_now": "cl-2.licence-to-operate@dinis (switch-over recorded)",
+  "switch_over": {
+    "at": "2026-12-07T14:09Z",
+    "line": "From this commit on, only cl-2.licence-to-operate@dinis's key makes an account B licence valid (except its own bootstrap licence, signed by b.maestro).",
+    "basis": "b.maestro gen 9, 14:02 UTC 7 Dec 2026, in a message to this session, on Dinis's ~13:58 UTC word in its session"
+  },
   "halt": null,
   "states": [
     "issued",
@@ -38,5 +42,35 @@
     "cl-2.licence-to-operate (gen 1)",
     "conductors' children as they start (cl-2.crm.design-agencies next)"
   ],
-  "licences": []
+  "licences": [
+    {
+      "agent": "cl-2.aws.conductor@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
+      "state": "issued",
+      "state_at": "2026-12-07T14:09Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.aws.conductor/gen1/",
+      "licence": "licences/cl-2.aws.conductor/gen1/licence.json"
+    },
+    {
+      "agent": "cl-2.aws.iam@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwDZnU7jQp73fWupvaW",
+      "state": "issued",
+      "state_at": "2026-12-07T14:09Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.aws.iam/gen1/",
+      "licence": "licences/cl-2.aws.iam/gen1/licence.json"
+    }
+  ],
+  "standing_notes": [
+    {
+      "id": "env-least-access",
+      "by": "cl-2.security@dinis",
+      "source": "Site__Agent__Security 3f8ca5c site/factory/dinis-cruz/cl-2/security/licence/environment.json",
+      "status": "open",
+      "owner": "b.maestro and Dinis"
+    }
+  ]
 }

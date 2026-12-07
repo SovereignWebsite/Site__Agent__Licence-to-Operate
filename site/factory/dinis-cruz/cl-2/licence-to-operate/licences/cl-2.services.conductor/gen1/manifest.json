@@ -68,7 +68,7 @@
       "copied_at": "2026-12-07T14:04Z"
     },
     {
-      "path": "reviews/security.json",
+      "path": "reviews/superseded/security-db799a2.json",
       "sha256": "cef85c4c632068836edeba5ad349aa49caa36d6a00c536727053c6ac1143f5fd",
       "source_repository": "SovereignWebsite/Site__Agent__Security",
       "source_commit": "db799a271a4b68f296b0cef9c07fd44479232df9",
@@ -111,6 +111,24 @@
       "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.services.conductor/abp.json",
       "signed_by": "cl-2.abp@dinis (sha256:886fecff8434119f), verified with ssh-keygen",
       "copied_at": "2026-12-07T14:06Z"
+    },
+    {
+      "path": "reviews/superseded/security-db799a2.json",
+      "sha256": "cef85c4c632068836edeba5ad349aa49caa36d6a00c536727053c6ac1143f5fd",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "db799a271a4b68f296b0cef9c07fd44479232df9",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.services.conductor/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:38c63b4f303c48d4), verified with ssh-keygen",
+      "copied_at": "2026-12-07T14:06Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "5c8e42838bee865271b3a2b59f80d4a2385d51c0ba151997eb76160b2f902a81",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "3f8ca5c333df31d0c3e85b3b3423b73a8ea08664",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.services.conductor/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:38c63b4f303c48d4), verified with ssh-keygen",
+      "copied_at": "2026-12-07T14:07Z"
     }
   ]
 }
