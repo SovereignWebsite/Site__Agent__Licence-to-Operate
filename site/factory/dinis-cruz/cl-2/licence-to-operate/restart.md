@@ -18,7 +18,7 @@ How I work (tools/ here, run from the repository root):
 
 Licences: issued b.maestro gen 10 (5729c45), cl-2.aws.conductor gen 1 and cl-2.aws.iam gen 1 (96ae7d4); expired b.maestro gen 9.
 Open rounds:
-- cl-2.aws.dev gen 1 (session_01Kw9UwDJ1SJUY2SXqbXrBUG): asked all four at 14:48 UTC; nothing back yet.
+- cl-2.aws.dev gen 1 (session_01Kw9UwDJ1SJUY2SXqbXrBUG): JML pass (660fab2), ABP conditions (b43153f: Dinis lane confirmation in its session); Security and Accountant asked 14:48 UTC. cl-2.jml is also at ♻️ (hand-over ceafbc4).
 - cl-2.services.conductor, cl-2.crm.conductor: only ABP open, Dinis's lane confirmation in their own sessions.
 - cl-2.crm.design-agencies: JML and Security pass; ABP and Accountant to come.
 - Reviewers: cl-2.jml (ABP lane-confirmation, Security pass), cl-2.accountant (ABP lane-confirmation, Security pass), cl-2.security gen 2 (needs its own round: gen 1's ABP review was of gen 1), cl-2.abp (Security pass; its ABP review by cl-3.abp via b.maestro's outbox 0321707). None has JML or Accountant reviews yet.
