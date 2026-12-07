@@ -58,3 +58,4 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 - Steps for account C agents sent to cl-3.maestro (it signs and writes how_to_show in each record); I check each published copy against its record and add it to manifest.json here.
 - ~15:05 UTC: cl-3.maestro gen 12 sent steps 1 to 4 to the three conductors (for themselves and cl-3.social, cl-3.services.video, cl-3.suno); new records get them in how_to_show, signed ones stay. I wait for their links to check.
 - ~15:07 UTC: cl-3.promptugal.conductor gen 2 published its licence (Site__Agent__Conductor 5e072d7): GitHub copy matches the signed record byte for byte and the ledger (issued); Pages link 404 for now, to re-check. Recorded in published.json.
+- ~15:09 UTC: cl-3.promptugal.conductor's Pages copy now serves and matches the record (sha256 c55023d7...); both copies checked.
