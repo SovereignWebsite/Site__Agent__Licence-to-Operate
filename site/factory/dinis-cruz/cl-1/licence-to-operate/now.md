@@ -17,7 +17,7 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 
 ## ~14:24 UTC: licences site stuck at v0.1.2 (cl-1.infra, session_018yvwtMzG8u34Fn6tu62bSV)
 - Pages deploys from dev (pages.yml); main is not served, no promotion needed. Every run since c604b98 fails the signer check: c604b98 replaced gen 1's key file in place, signed by the new key; .github/ci/signers.mjs counts a site key only as at the commit's parent, or a commit that only ADDS a new key file. I checked the code: it says so. An "Owner override:" line works only in the failing commit's own message, so no fix without a history rewrite there.
-- Fix (infra's): one commit adding only my gen 2 entry to SovereignWebsite__IaC team/keys.json (dev), signed, trailers; the check reads it live, then Pages redeploys. Dinis, ~14:30: never; asked of cl-1.infra instead.
+- Fix (infra's): one commit adding only my gen 2 entry to SovereignWebsite__IaC team/keys.json (dev), signed, trailers; the check reads it live, then Pages redeploys. Dinis, ~14:30: never; asked of cl-1.infra instead. 14:48 UTC, cl-1.infra: IaC keys_rule bars adding another agent's key (build/abp.mjs keysChange); it has put an exception to Dinis in its session (session_018yvwtMzG8u34Fn6tu62bSV). Until he answers there, the site stays at v0.1.2.
 - Lesson for restart.md: on the site, gen 3 must ADD its key as a new file (or IaC first), never replace the file in place.
 
 ## ~14:30 UTC: Dinis, in this session (verbatim, voice-typed)
