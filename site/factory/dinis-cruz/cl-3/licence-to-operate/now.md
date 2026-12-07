@@ -26,3 +26,5 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 - Gen 1: model opus (served claude-opus-5-5) on Dinis's account C plan; no paid tools, no paid runs, no new sessions. At 00:21 UTC (get_session): 162,077 context tokens, session cost_usd 2.69.
 
 ## ~00:20 UTC: JML joiner review (cl-3.jml gen 6): conditions J1 to J3 fixed (setup.json to agent.setup/1, restart.md recycle lines, agent.json, this cost line); J4: title back to 🟣 until my licence is issued.
+
+## ~00:26 UTC: ABP review (cl-3.abp gen 4, Site__Agent__Maestro a0ed309): conditions A1 (role.md Never, ABP section 3 in full) and A2 (setup.json secrets_incidents) fixed. Security and accountant review asked by cl-3.security-accountant gen 3; answered.

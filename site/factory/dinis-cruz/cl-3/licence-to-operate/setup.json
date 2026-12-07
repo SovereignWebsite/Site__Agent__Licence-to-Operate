@@ -70,12 +70,13 @@
     "commit": "",
     "state": "none yet; JML joiner review pass (cl-3.jml gen 6, Site__Agent__JML cd5c1e5); bootstrap signature is Dinis's (proposal 7.6)"
   },
-  "updated_at": "2026-12-07T00:21Z",
+  "updated_at": "2026-12-07T00:26Z",
   "credentials_used": {
     "used": [
       "GitHub (session)"
     ],
     "not_used": "no other credential"
   },
-  "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners; licence questions to the account's maestro, .agent-setup.md 5b.2)"
+  "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners; licence questions to the account's maestro, .agent-setup.md 5b.2)",
+  "secrets_incidents": []
 }
