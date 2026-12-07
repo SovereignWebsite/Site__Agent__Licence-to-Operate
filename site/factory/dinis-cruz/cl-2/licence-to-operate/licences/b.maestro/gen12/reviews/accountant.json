@@ -6,7 +6,7 @@
   "checked_at": "2026-12-07T22:27Z",
   "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at d2f9dcf (clone), area site/factory/dinis-cruz/account-b/",
   "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3; maestro recycle 700k (CLAUDE.md ce8cae0)",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "get_session 22:27 UTC: created 22:24, parent gen 11; 1.94 USD, 162,521 tokens of context; autocompact threshold 784k; memory_mode read only; model read in get_session, not named here.",
     "setup.json at gen 12: budget owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule, cost_line now.md; recycle mark 700k, successor running before the 784k autocompact threshold, children 380k.",
@@ -24,5 +24,17 @@
   ],
   "cost": {
     "reviewer": "in now.md round cost (get_session)"
-  }
+  },
+  "follow_up": [
+    {
+      "checked_at": "2026-12-07T22:27Z",
+      "at": "SovereignWebsite/Site__Agent__Maestro dev f4c1f1a (clone); get_trigger",
+      "met": [
+        "setup.json wake and budget.wake name trig_01A3AGDcwv7mJ97MfqbVgHDp; get_trigger: enabled, 18 */4 * * *, bound to gen 12's session, created 22:26:55 UTC; gen 11's trig_01QRxhn6Qd8ZKKBEAGk4toqv named as disabled.",
+        "now.md gen 12: 'Cost: 1.23 USD, 144,495 tokens of context (get_session, 22:26 UTC); paid tools: none.'"
+      ],
+      "result": "pass",
+      "note": "The line has no 'pushes today'; add it at the next real update. Gen 11's final figure is 49.23 USD in now.md and 50.56 USD in my get_session read at archive (22:26 UTC): the difference is turns after its own reading."
+    }
+  ]
 }
