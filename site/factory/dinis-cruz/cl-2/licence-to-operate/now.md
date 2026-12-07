@@ -25,7 +25,7 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 | cl-2.security gen1 | waits | conditions (5faf163) | waits | waits |
 | cl-2.accountant gen1 | waits | conditions (70d0644) | waits | waits |
 | cl-2.licence-to-operate gen1 | waits | conditions (5faf163) | waits | waits |
-| cl-2.crm.design-agencies gen1 | conditions (5e0835f) | waits | waits | waits |
+| cl-2.crm.design-agencies gen1 | pass (8c851d4) | waits | waits | waits |
 - Security: every candidate's only open item is the environment-level least access (account B's environment), put to Dinis by b.maestro 14:07 UTC; cl-2.security may make it a standing note.
 - ABP open items for crm.conductor, services.conductor, accountant and me: Dinis to confirm the lane in each own session. cl-2.abp's own ABP review: cl-3.abp, asked by b.maestro (Site__Agent__Maestro 0321707).
 A re-check replaces reviews/<reviewer>.json; the earlier one moves to reviews/superseded/<reviewer>-<commit>.json, both in manifest.json.
