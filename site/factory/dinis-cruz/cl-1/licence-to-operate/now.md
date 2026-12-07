@@ -1,0 +1,20 @@
+# now: cl-1.licence-to-operate@dinis gen 1
+
+Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Title: 🟣 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 1). Twin: cl-3.licence-to-operate (account C).
+
+## 7 Dec 2026, ~12:55 UTC: set-up done
+- Key: site/keys/cl-1.licence-to-operate.json (6832238), signing sha256:d110d311753644f3, signature verified with ssh-keygen.
+- Area: role.md, setup.json (agent.setup/1), ledger.json (account A, no licences yet, round order), restart.md, agent.json.
+- Read: account C experiment (Site__Agent__Maestro account-c/license-to-operate.md, licence/learnings/*.md) and the standard (Site__Agent__JML cl-3/.agent-setup.md).
+
+## First round (order: me, cl-1.jml, cl-1.maestro gen 2)
+- Record place proposed: Site__Agent__Maestro site/factory/dinis-cruz/account-a/licence/<agent>/<reviewer>.json, licence signed by cl-1.maestro at <agent>/license.json; to agree with cl-1.jml (session_018yvwtMMsPCgoT8t6abvXxS).
+- Measure: tokens (get_session) and wall time per review and per round, as on account C.
+
+## Blocked
+1. ABP and security-accountant reviews: by reference to cl-3.abp and cl-3.security-accountant, but they are on account C and I cannot message them; cl-1.maestro to route (or Dinis to decide account A reviewers), through a decisions agent first.
+2. My own licence: Dinis's signature (proposal 7.6), once the four reviews are in.
+3. The agent name on account A follows cl-3's, still open with Dinis.
+
+## Cost line
+- Gen 1: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools, no paid runs, no new sessions. At 12:55 UTC get_session reported 0 context tokens (new sessions report none at first); own estimate about 40k.

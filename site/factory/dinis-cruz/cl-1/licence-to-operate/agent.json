@@ -1,0 +1,11 @@
+{
+  "agent": "cl-1.licence-to-operate@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB",
+  "account": "cl-1 (account A)",
+  "parent": {"agent": "cl-1.maestro@dinis (gen 2)", "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"},
+  "role": "Licence to Operate on account A: run the round, issue, renew, suspend and revoke licences; keep the ledger and the standing conditions (proposal.md sections 2, 7, 8)",
+  "key": {"file": "site/keys/cl-1.licence-to-operate.json", "commit": "6832238", "signing_fingerprint": "sha256:d110d311753644f3"},
+  "state": "🟣 ⏳ set-up done; licence round to run; reviewers for ABP and security-accountant to route",
+  "updated": "2026-12-07T12:55Z"
+}
