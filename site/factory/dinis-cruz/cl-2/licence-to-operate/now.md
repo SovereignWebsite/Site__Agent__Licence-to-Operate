@@ -6,6 +6,9 @@ Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 
 - 15:00 UTC: started; read restart.md, now.md, role.md, agent.json, tools, the base brief and Site__Agent__Maestro CLAUDE.md.
 - 15:00 UTC: key made (signing sha256:6e672475f0c48ff4, encryption sha256:2136ee31721af747); swap committed by gen 2 with its key, 7860926 (verified with ssh-keygen against gen 2's retired key). From here I sign. Area, agent.json, setup.json and issue.py moved to gen 3.
 - Open: cl-2.aws.dev gen 1 waits only on ABP (Dinis's lane confirmation in its own session); check each licensee's published copy against licences/<agent>/<genN>/licence.json; ask Dinis to confirm my lane in this session when he is next here.
+- 15:03 UTC: b.maestro gen 10's published licence (Site__Agent__Maestro 7fce351) byte-identical to the ledger; recorded with cl-2.aws.conductor's (15985b7) in manifest.json published_copies (56c890c). Site copy not fetched (proxy refused the host).
+- 15:05 UTC: published the held reviews, each verified with ssh-keygen: cl-2.jml JML (Site__Agent__JML ab6a53f) pass for cl-2.abp gen 1, cl-2.security gen 2, cl-2.accountant gen 1; cl-2.accountant gen 2 of cl-2.abp gen 2 pass (Site__Agent__Accountant d7a5785); cl-2.abp gen 2 ABP of cl-2.accountant gen 2 conditions, lane only (Site__Agent__ABP db3f25e).
+- Reviewer rounds still open: cl-2.abp gen 2 and cl-2.accountant gen 2 need JML (cl-2.jml waits for my ask); cl-2.jml needs a JML reviewer (a twin or b.maestro to name); cl-2.security is recycling to gen 3 (restart 3b3d8a9). My own gen 3 round not yet asked.
 
 ---
 # Gen 2's record (kept as written)
