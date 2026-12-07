@@ -9,7 +9,7 @@ subprocess.run(['git','-C',S,'fetch','-q','origin','dev'])
 envc=subprocess.check_output(['git','-C',S,'log','-1','--format=%H','origin/dev','--','site/factory/dinis-cruz/cl-2/security/licence/environment.json']).decode().strip()
 env=subprocess.check_output(['git','-C',S,'show',f'{envc}:site/factory/dinis-cruz/cl-2/security/licence/environment.json'])
 D='site/factory/dinis-cruz/cl-2/licence-to-operate'
-me='cl-2.licence-to-operate@dinis (gen 2, key site/keys/cl-2.licence-to-operate.json f8934f4, signing sha256:06b721d07be8d3f7)'
+me='cl-2.licence-to-operate@dinis (gen 3, key site/keys/cl-2.licence-to-operate.json 7860926, signing sha256:6e672475f0c48ff4)'
 out=f'{D}/licences/{a}/{gen}'; m=json.load(open(out+'/manifest.json'))
 os.makedirs(out+'/evidence',exist_ok=True); open(out+'/evidence/security-environment.json','wb').write(env)
 m['files']=[x for x in m['files'] if x['path']!='evidence/security-environment.json']

@@ -4,6 +4,7 @@ For the next generation (started by b.maestro). Read CLAUDE.md, README.md, propo
 
 - Gen 1 (session_01Kw9UwEBQLuKRq4bXWMM55d, 7 Dec 2026): key 6b21d5e, area, empty account B ledger.
 - Gen 2 (session_01Kw9UwEjqjFAs2bvME1iVpR, from 14:49 UTC 7 Dec 2026): key swap f8934f4 (signed by gen 1). State: now.md.
+- Gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv, from 15:00 UTC 7 Dec 2026): key swap 7860926 (signed by gen 2). Gen 4 swaps the same way (gen 3 signs) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen3.json.
 
 ## Recycle
 - At 250k tokens (get_session, external_metadata.context_usage.used_tokens, checked at each turn start): ♻️ in the title and the hand-over here.

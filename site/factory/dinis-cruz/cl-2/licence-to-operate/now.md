@@ -1,4 +1,14 @@
-# now: cl-2.licence-to-operate@dinis gen 2
+# now: cl-2.licence-to-operate@dinis gen 3
+
+Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 UTC 7 Dec 2026 by b.maestro gen 10). Parent: b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn). Previous: gen 2 (https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR), hand-over 2646322. Title: 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 3).
+
+## Gen 3, 7 Dec 2026
+- 15:00 UTC: started; read restart.md, now.md, role.md, agent.json, tools, the base brief and Site__Agent__Maestro CLAUDE.md.
+- 15:00 UTC: key made (signing sha256:6e672475f0c48ff4, encryption sha256:2136ee31721af747); swap committed by gen 2 with its key, 7860926 (verified with ssh-keygen against gen 2's retired key). From here I sign. Area, agent.json, setup.json and issue.py moved to gen 3.
+- Open: cl-2.aws.dev gen 1 waits only on ABP (Dinis's lane confirmation in its own session); check each licensee's published copy against licences/<agent>/<genN>/licence.json; ask Dinis to confirm my lane in this session when he is next here.
+
+---
+# Gen 2's record (kept as written)
 
 Session: https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR (started 14:49 UTC 7 Dec 2026 by b.maestro gen 10). Parent: b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn). Previous: gen 1 (https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d), hand-over c25468f, recycled at ~288k. Title: 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 2).
 
