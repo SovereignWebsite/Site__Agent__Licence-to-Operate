@@ -24,3 +24,7 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 ## ~13:08 UTC: Dinis, in this session (verbatim)
 "one of the core ideas is to use a website (which actually should not be yours, since your's is for coordination of all your work in this and all other accounts), which actually would make sense to be licenses-to-operate.sovereignweb.site or licenses-to-operate.promptugal.news which would be the single point of trust to list , see, retrieve and check , all current (and past) issues LtO what do you think?"
 - My answer (in session): sovereignweb.site, not promptugal.news; trust from signatures, the site as a public, static, read-only mirror of the signed ledgers of every account; its own public repository and the domain are Dinis's yes and the maestro's and IaC's to set up. Spelling (licenses vs licences) put back to him. I cannot read cl-3.licence-to-operate's session (account C): list_events returns not found.
+
+## ~13:20 UTC: Dinis, in this session (verbatim)
+"and yes please ask infa (cc master) to create that licenses-to-operate.sovereignweb.site repo and site , which will be added here"
+- Sent to cl-1.maestro (13:21 UTC) to pass to the infrastructure agent (no live infra session seen on account A): public repository, host licenses-to-operate.sovereignweb.site (DNS, certificate, Pages), then attached to this session for the static build (proposal section 9). Spelling: "licenses", as Dinis wrote it. Waiting on the repository name.
