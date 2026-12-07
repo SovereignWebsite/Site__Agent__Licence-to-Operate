@@ -28,4 +28,5 @@ m=json.load(open(mf)) if os.path.exists(mf) else {"folder":out,"agent":agent,"ge
 m['files']=[f for f in m['files'] if f['path']!=f'reviews/{rev}.json']
 m['files'].append({"path":f'reviews/{rev}.json',"sha256":hashlib.sha256(body).hexdigest(),"source_repository":repo,"source_commit":full,"source_path":src,"signed_by":f"{k['agent']} ({k['signing_fingerprint']}), verified with ssh-keygen","copied_at":datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ')})
 json.dump(m,open(mf,'w'),indent=2,ensure_ascii=False); open(mf,'a').write('\n')
-print('ok',p,json.loads(body).get('result'))
+_d=json.loads(body); _g=_d.get('generations',{}).get(gen) or {}
+print('ok',p,_g.get('result') or _d.get('result_after_follow_up') or _d.get('result'),'(generations.'+gen+')' if _g else '')

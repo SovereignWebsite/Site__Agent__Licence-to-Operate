@@ -11,6 +11,9 @@ Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 
 - Reviewer rounds still open: cl-2.abp gen 2 and cl-2.accountant gen 2 need JML (cl-2.jml waits for my ask); cl-2.jml needs a JML reviewer (a twin or b.maestro to name); cl-2.security is recycling to gen 3 (restart 3b3d8a9). My own gen 3 round not yet asked.
 - 15:05 UTC: cl-2.abp gen 2 ABP pass carried to me gen 3 (Site__Agent__ABP afe97c5), published; its guidance item done: role.md Never line reconciled with the twins words. cl-2.aws.dev reports Dinis's lane confirmation in its session at 15:02 UTC (Site__Agent__AWS 7eb4541); ABP re-check asked of cl-2.abp gen 2.
 - 15:07 UTC: b.maestro gen 10 stands in as JML reviewer for cl-2.jml gen 2: pass (Site__Agent__Maestro f79cbf3), published in licences/cl-2.jml/gen2/. cl-2.security gen 3 started: session_01Kw9UwBtqdRspRATDfiXkqA.
+- 15:04 UTC (date -u; my earlier lines said 15:05 to 15:07 by estimate, cl-2.jml noted the drift): cl-2.abp gen 2 ABP re-check of cl-2.aws.dev gen 1 pass (Site__Agent__ABP d09ce7a); cl-2.jml JML gen 2 results (Site__Agent__JML 42f01ea): cl-2.abp gen 2 pass, cl-2.accountant gen 2 conditions (J1, setup.json still gen 1). All published.
+- Fix: publish.py and issue.py read the top-level result, which for a mover is gen 1's; both now prefer generations.<genN>.result (cl-2.accountant gen 2 had shown 'pass').
+- 15:05 UTC: cl-2.aws.dev gen 1 LICENSED (four passes: JML 660fab2, ABP d09ce7a, Security 7c5cbe9, Accountant f757d33).
 
 ---
 # Gen 2's record (kept as written)
