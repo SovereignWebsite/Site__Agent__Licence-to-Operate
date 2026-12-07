@@ -81,11 +81,12 @@
       "agent": "maestro.b@account-b.dinis (b.maestro)",
       "generation": 10,
       "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn",
-      "state": "issued",
-      "state_at": "2026-12-07T14:16Z",
+      "state": "expired",
+      "state_at": "2026-12-07T15:15Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/b.maestro/gen10/",
-      "licence": "licences/b.maestro/gen10/licence.json"
+      "licence": "licences/b.maestro/gen10/licence.json",
+      "state_file": "licences/b.maestro/gen10/state-2026-12-07T1515Z.json"
     },
     {
       "agent": "cl-2.aws.dev@dinis",
