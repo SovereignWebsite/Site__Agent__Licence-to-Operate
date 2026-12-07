@@ -28,6 +28,9 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 - Found: SovereignWebsite/Site__Agent__AWS dev, site/factory/dinis-cruz/cl-2/iam/briefs/2026-12-07__licence-to-execute.md (v0.1 by cl-2.aws.iam gen 1, session_01Kw9UwDZnU7jQp73fWupvaW; cited at 8005646; design only), its Q&A in cl-2/iam/now.md, and the dev agent building PoC 0 to 8 (cl-2/dev/, a97b086).
 - Touches my lane: the browser checks the agent's Licence to Operate, published key and ledger halt before signing (C3 to C6); section 7 makes a Licence to Operate countersigned by Dinis with Google sign-in (nonce = sha256 of licence.json), which fits "we will add later my workflow to sign licences" (~14:20). The licences site (halt.json, /<account>/ledger.json, /<account>/licences/) is what those pages would read. Nothing to do here until the cell asks.
 
+## ~15:05 UTC: decisions first (relayed by cl-1.maestro, Dinis's words in its session)
+- Recorded in role.md. Open questions to Dinis now: none of mine (name and signers settled ~14:20; the IaC key exception is cl-1.infra's, in its session). My 14:24 IaC yes/no went to Dinis directly, before this rule; next time it is a decision request first.
+
 ## Round table (account A), ~14:00 UTC
 | Candidate | JML (cl-1.jml) | ABP | Security-accountant | Signer |
 |---|---|---|---|---|
