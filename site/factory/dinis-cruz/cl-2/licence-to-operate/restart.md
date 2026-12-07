@@ -60,6 +60,7 @@ Open rounds (reviews already published in licences/<agent>/<genN>/reviews/):
 4. cl-2.accountant gen 2: JML pass 8958746; ABP db3f25e conditions (lane); Security pass (gen 1's 5dcf7a5).
 5. cl-2.abp gen 2: JML, Security, Accountant pass; ABP by cl-3.abp (B1, B2 met in Site__Agent__ABP d69bcf3; re-check routed via b.maestro outbox).
 6. Me: ABP pass afe97c5; JML, Security, Accountant not asked; Dinis has not confirmed my lane in my session.
+7. cl-2.security gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv): JML, ABP, Accountant asked 23:27; Security by b.maestro stand-in. Key Site__Agent__Security df6e5c1. Expire nothing for gen 4 unless the ledger shows it licensed.
 Reviewers now: cl-2.jml gen 4 session_01Kw9UwCv45tmyK1Mz999Dfe; cl-2.abp gen 2 session_01Kw9UwBY5y6pybvG4co7kVB; cl-2.security gen 4 session_01Kw9UwD2M7ZwjQvR4c8D7hT; cl-2.accountant gen 2 session_01Kw9UwBRjUhoubMSRE9BJaj. Parent: b.maestro gen 12.
 Also: licence v2 draft in design/licence-v2.md (Dinis's ~15:10 ask plus the ABP protection block); not built yet. Take every time from date -u.
 
@@ -77,5 +78,5 @@ Open rounds (reviews published in licences/<agent>/<genN>/reviews/):
 4. cl-2.accountant gen 3 (session_01Kw9UwDtTsCcARGybQyS4sD): JML pass, Accountant pass (b.maestro stand-in ac422bb), ABP R1; Security with cl-2.security gen 5. Key Site__Agent__Accountant 9644c81.
 5. cl-2.crm.blackhat-eu gen 2 (session_01Kw9UwFGTUTxzkJUAq525jH): JML pass (cc3542e), Accountant conditions (cost line, 0c10a94); ABP and Security asked. Key Site__Agent__CRM d8b4438.
 6. cl-2.security gen 4 and cl-2.jml gen 4: ABP R1 only (their other reviews: check their folders). cl-2.security is recycling to gen 5.
-Reviewers now: cl-2.jml gen 4 session_01Kw9UwCv45tmyK1Mz999Dfe; cl-2.abp gen 3 session_01Kw9UwDFn16qsAhV245Ba8S; cl-2.security gen 5 (b.maestro starting; gen 4 session_01Kw9UwD2M7ZwjQvR4c8D7hT); cl-2.accountant gen 3 session_01Kw9UwDtTsCcARGybQyS4sD. Parent: b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF.
+Reviewers now: cl-2.jml gen 4 session_01Kw9UwCv45tmyK1Mz999Dfe; cl-2.abp gen 3 session_01Kw9UwDFn16qsAhV245Ba8S; cl-2.security gen 5 session_01Kw9UwEkm3a1YbKrtBdJEGv; cl-2.accountant gen 3 session_01Kw9UwDtTsCcARGybQyS4sD. Parent: b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF.
 Note: 7f19f72's commit message carries a Co-Authored-By line naming a model; force push refused; b.maestro left it. Never add that line.
