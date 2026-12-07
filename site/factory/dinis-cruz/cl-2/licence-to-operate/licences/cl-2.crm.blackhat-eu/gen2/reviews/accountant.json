@@ -6,7 +6,7 @@
  "checked_at": "2026-12-07T23:24Z",
  "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at 0ea338f (clone), area site/factory/dinis-cruz/cl-2/blackhat-eu/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 23:24 UTC: created 23:18 UTC, 2.78 USD, 167,810 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only; idle. Model not named here.",
   "Key swap d8b4438 (signed by gen 1's key, as the issuer verified); setup.json and agent.json at generation 2 and this session.",
@@ -23,5 +23,15 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-07T23:25Z",
+   "at": "Site__Agent__CRM dev d8d33fc (clone)",
+   "met": [
+    "now.md cost line in the standard form: 2.78 USD, 167810 tokens (get_session 23:24 UTC), paid tools none, pushes today 4; matches my get_session read. The 4 counts gen 2's own commits since 23:18 UTC (4 in my clone); the area has 14 today across both generations."
+   ],
+   "result": "pass"
+  }
+ ]
 }
