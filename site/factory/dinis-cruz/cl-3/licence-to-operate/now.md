@@ -1,6 +1,6 @@
 # now: cl-3.licence-to-operate@dinis gen 2
 
-Session: https://claude.ai/code/session_01Kw9UwE9NZMbE2AfuiAhzYz. Parent: cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ). Gen 1: session_01Kw9UwDhV4uv195b7Y4hgkB (stopping, ⚫). Title: 🟣 ▶️ 🪪 cl-3.licence-to-operate@dinis (gen 2).
+Session: https://claude.ai/code/session_01Kw9UwE9NZMbE2AfuiAhzYz. Parent: cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ). Gen 1: session_01Kw9UwDhV4uv195b7Y4hgkB (stopping, ⚫). Title: 🟡 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 2).
 
 ## 7 Dec 2026, ~13:55 UTC: gen 2 set-up
 - Read the hand-over (restart.md). Key gen 2 published in place (id cl-3.licence-to-operate-2); gen 1's moved to site/keys/retired/cl-3.licence-to-operate-gen1.json.
@@ -48,3 +48,5 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 - Dinis's idea (13:08 UTC, cl-1's session, recorded by cl-1 in 2e115f8). I put one shared plan in proposal.md section 9 (both twins' points, credited), not a second copy: source ledgers, signed-ledger build checked against IaC team/keys.json, static API from 4.9, halt first, past licences kept, no secret needed. Decisions stay with Dinis and the maestros.
 - Context at 13:12 UTC: 235,589 tokens, cost_usd 6.14. Hand-over written in restart.md; ♻️ at 250k.
 - ~13:52 UTC: cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ) took over from gen 11; ♻️ is in my title since ~13:16, hand-over in restart.md; gen 12 starts my gen 2.
+
+## ~13:58 UTC (gen 2): set up, key a1a65ee; gen 1 told to stop (⚫), cl-3.maestro gen 12 told my link. State 🟡 ⏳: my licence waits on Dinis's bootstrap signature through cl-3.maestro.
