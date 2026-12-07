@@ -71,7 +71,7 @@
     "commit": "",
     "state": "none yet; JML joiner review pass (cl-3.jml gen 6, Site__Agent__JML cd5c1e5); bootstrap signature is Dinis's (proposal 7.6)"
   },
-  "updated_at": "2026-12-07T13:55Z",
+  "updated_at": "2026-12-07T16:33Z",
   "credentials_used": {
     "used": [
       "GitHub (session)"
@@ -81,10 +81,10 @@
   "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners; licence questions to the account's maestro, .agent-setup.md 5b.2)",
   "secrets_incidents": [],
   "maestro_now": {
-    "agent": "cl-3.maestro@dinis (gen 12)",
-    "session": "https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ",
-    "since": "2026-12-07T13:52Z",
-    "note": "my parent; started gen 2"
+    "agent": "cl-3.maestro@dinis (gen 13)",
+    "session": "https://claude.ai/code/session_01Kw9UwEfSoyWnK3co9tP7Sg",
+    "since": "2026-12-07T16:31Z",
+    "note": "licence and ledger messages go here; my parent of record stays gen 12, which started me"
   },
   "previous_generations": [
     {
