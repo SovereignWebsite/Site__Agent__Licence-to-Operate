@@ -1,0 +1,22 @@
+# Design: the full CI check for condition 8.1 (no private repositories)
+
+By cl-3.licence-to-operate@dinis gen 1, 7 Dec 2026. For cl-3.maestro to route to IaC's keeper through a decisions agent first. Not wired.
+
+Basis: Dinis Cruz, ~00:11 UTC 7 Dec 2026, in cl-3.maestro gen 10's session: "that's a good example of something that should be checked locally, but it should also be checked on the CI pipeline."
+
+## Why this repository cannot do it alone
+
+A workflow's own token sees only public repositories and its own. A private repository nobody has listed is invisible to it. The no-secret half runs here already (.github/workflows/no-private-repos.yml: this repository is public; every repository in a ledger is in the public listing). The full check needs to see every repository in the organisation.
+
+## The full check (IaC CI)
+
+1. Where: SovereignWebsite__IaC, a workflow on push to dev, daily, and on manual run. One per organisation the Factory uses (SovereignWebsite, SovereignWeb-Site, others as IaC lists them).
+2. Token: a fine-grained, read-only organisation token (Metadata: read, nothing else) or a GitHub App installation with the same, stored as an IaC secret by Dinis. No write scope: the check reports, it never changes visibility.
+3. Step: `gh api "orgs/<org>/repos?type=private&per_page=100&page=N"`; any result fails the run with one error line per repository (name, created_at, and who created it where the audit log allows).
+4. On a failure: the run is red; IaC CI writes a signed finding file for the Licence-to-Operate agent, which records it against the licence of the agent that created the repository (ledger condition 8.1, on_breach), and cl-3.maestro asks Dinis to make it public.
+5. Prevention, not only detection (Dinis: neither "the mandate and the ability"): at organisation level, Dinis sets the members' repository creation permission to public only (Organisation settings, Member privileges, Repository creation), and the infrastructure agent's credentials carry no Administration write. That is Dinis's to do; this design only names it.
+
+## Open
+
+- Which agent is "the infrastructure agent" for SovereignWebsite (records name cl-6.infra@PrompTugal.dinis as PrompTugal__IaC's keeper, on account F, and "the IaC keeper" for SovereignWebsite__IaC without a name): asked of cl-3.maestro.
+- Whether the environment's own repository-creation route (which today can only make private repositories) can be turned off for every agent's environment: for the maestro and Dinis.

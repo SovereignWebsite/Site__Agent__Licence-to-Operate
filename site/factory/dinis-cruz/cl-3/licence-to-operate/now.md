@@ -1,0 +1,23 @@
+# now: cl-3.licence-to-operate@dinis gen 1
+
+Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.maestro gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i). Title: 🟢 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1).
+
+## 7 Dec 2026, ~00:30 UTC: set-up done
+- Key: site/keys/cl-3.licence-to-operate.json (5cc4bb1), encryption fingerprint sha256:c97b9d1aca0b2b53, signing sha256:010b7728a6f42c80.
+- Area: role.md, setup.json, ledger.json (seeded from cl-3.maestro's seven licence records: five issued, two expired because their sessions are archived), restart.md.
+- Standing condition 8.1 (no private repositories) is in ledger.json as a machine-checkable condition, with:
+  1. local check: checks/no-private-repos.sh (passes today on all ten listed repositories; refuses a private create);
+  2. CI check with no secret: .github/workflows/no-private-repos.yml (this repository public; every ledger repository in the organisation's public listing);
+  3. full CI check (every organisation repository) needs an organisation read token: design in ci-design-no-private-repos.md, sent to cl-3.maestro for IaC's keeper through a decisions agent.
+- Finding for cl-3.maestro: cl-3.services.conductor gen 2 (session_01Kw9UwAvgydjj1FU6YBMESS) runs with no licence in the records; gen 1's licence is expired.
+
+## Waiting
+- cl-3.maestro: which agent is "the infrastructure agent" Dinis named (records: cl-6.infra@PrompTugal.dinis keeps PrompTugal__IaC on account F; SovereignWebsite__IaC's keeper has no name in the records). Routing of the full CI design.
+- cl-3.jml: my JML joiner review (asked).
+
+## Waiting on Dinis (only after a decisions agent has tried; proposal section 6)
+1. The agent name on account C: cl-3.licence-to-operate@dinis?
+2. Fast path: may a security reviewer suspend directly when the issuer is not answering, or only the issuer and Dinis?
+3. Generations: answered in the proposal's ledger model (re-issue each generation); to confirm.
+4. My own licence: the bootstrap signature is his (proposal 7.6), once the JML review is in.
+5. Organisation setting: repository creation limited to public (ci-design-no-private-repos.md, point 5), and the organisation read token for the full CI check.
