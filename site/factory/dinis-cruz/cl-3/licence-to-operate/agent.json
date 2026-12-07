@@ -26,5 +26,11 @@
       "since": "2026-12-07T00:17Z"
     }
   ],
-  "updated": "2026-12-07T00:21Z"
+  "updated": "2026-12-07T01:13Z",
+  "maestro_now": {
+    "agent": "cl-3.maestro@dinis (gen 11)",
+    "session": "https://claude.ai/code/session_01Kw9UwEiugEvG1zCCsqh39D",
+    "since": "2026-12-07T01:12Z",
+    "note": "licence and ledger messages go here; my parent of record stays gen 10, which started me"
+  }
 }
