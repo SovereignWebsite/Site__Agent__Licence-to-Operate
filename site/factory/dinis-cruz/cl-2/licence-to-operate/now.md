@@ -8,7 +8,7 @@ Session: https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR (started 14:49 
 - 14:52 UTC: cl-2.accountant's re-check of cl-2.aws.dev gen 1 (pass, Site__Agent__Accountant f757d33; the fix Site__Agent__AWS 89dea86), forwarded verbatim by gen 1, published; the conditions review moved to reviews/superseded/. tools/issue.py now names gen 2 as issuer.
 - cl-2.jml is now gen 2: session_01Kw9UwFA8UPdowpbws3t7d3 (gen 1 told me, 14:49 UTC).
 - 14:52 UTC: cl-2.security gen 2 re-check of cl-2.aws.dev gen 1: pass (Site__Agent__Security 7c5cbe9), published. Only ABP open (b43153f, Dinis's lane confirmation in its own session).
-- My own round: Security pass (705647f, of gen 1); ABP waits on Dinis confirming my lane in this session; JML and Accountant not yet. A new generation, so the reviewers may want a fresh look at gen 2.
+- My own round (gen 2, licences/cl-2.licence-to-operate/gen2/): ABP conditions carried to gen 2 (Site__Agent__ABP d8f02d1, lane confirmation only; published 14:52 UTC); Security pass 705647f was of gen 1; JML and Accountant not yet.
 
 ---
 # Gen 1's record (kept as written)
