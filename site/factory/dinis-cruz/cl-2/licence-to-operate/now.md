@@ -5,7 +5,7 @@ Session: https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM (started 22:28 
 ## Gen 4, 7 Dec 2026
 - 22:28 UTC: started; read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md, now.md.
 - 22:30 UTC: key made (signing sha256:732f612c795f7511, encryption sha256:b9a9c3ab5c2ce973); swap committed by gen 3 with its key, 169168b (verified with ssh-keygen against the retired gen 3 key; JSON byte-identical). From here I sign. agent.json, setup.json, issue.py moved to gen 4.
-- b.maestro gen 12 licensed by gen 3 (3d53336). Open rounds: restart.md, gen 3 update (items 1, 2, 4, 5, 6).
+- b.maestro gen 12 licensed by gen 3 (3d53336); its published copy (Site__Agent__Maestro 240b981) byte-identical, recorded in manifest.json. Gen 3 archived by b.maestro gen 12 (~22:30 UTC). Open rounds: restart.md, gen 3 update (items 1, 2, 4, 5, 6).
 
 # (gen 3 log follows)
 
