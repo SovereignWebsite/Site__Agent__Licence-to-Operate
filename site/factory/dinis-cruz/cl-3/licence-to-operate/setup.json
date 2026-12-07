@@ -61,10 +61,11 @@
     "cost_line": "now.md"
   },
   "recycle": {
-    "mark": 250000,
-    "recycle_by": 300000,
+    "mark": 380000,
+    "recycle_by": "successor running soon after 380k, before the autocompact threshold (784k today)",
     "handover_file": "restart.md",
-    "successor_started_by": "cl-3.maestro"
+    "successor_started_by": "cl-3.maestro",
+    "basis": "CLAUDE.md Recycle points (Dinis Cruz, 7 Dec 2026 ~15:16 UTC); supersedes 250k/300k"
   },
   "licence": {
     "file": "",

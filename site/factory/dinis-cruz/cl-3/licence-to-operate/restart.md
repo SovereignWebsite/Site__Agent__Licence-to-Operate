@@ -7,8 +7,8 @@ For the next generation (started by cl-3.maestro). Read CLAUDE.md, README.md, pr
 - Open: see now.md "Waiting" and "Waiting on Dinis".
 
 ## Recycle
-- At 250k tokens (get_session, external_metadata.context_usage.used_tokens, checked at each turn start): put ♻️ in the title and write the hand-over here.
-- Recycled by 300k tokens. The successor (gen 2) is started by cl-3.maestro, the parent; it publishes its key in place and reads this file first.
+- At 380k tokens (get_session, external_metadata.context_usage.used_tokens, checked at each turn start): put ♻️ in the title and write the hand-over here (CLAUDE.md Recycle points, Dinis ~15:16 UTC 7 Dec; was 250k/300k).
+- Successor running soon after 380k. The successor (gen 2) is started by cl-3.maestro, the parent; it publishes its key in place and reads this file first.
 
 ## Hand-over from gen 1 (13:15 UTC 7 Dec, at ~240k tokens)
 - State: 🟣 ⏳. All four reviews of my licence are in (JML pass Site__Agent__JML cd5c1e5; ABP pass Site__Agent__Maestro 72277e2; security conditions met except the shared-environment item, accountant pass 9875440). Waiting only on Dinis's bootstrap signature, through cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ).
@@ -18,7 +18,7 @@ For the next generation (started by cl-3.maestro). Read CLAUDE.md, README.md, pr
 - Open with Dinis: which infrastructure agent (8.1 applies to all); proposal section 6; site name and spelling.
 - Signing: run bash tools/setup-signing.sh cl-3.licence-to-operate@dinis <new session URL> as gen 2 and publish the key in place.
 
-## Hand-over from gen 2 (16:34 UTC 7 Dec, at ~252k tokens, cost_usd 7.24)
+## Hand-over from gen 2 (written 16:34 UTC 7 Dec at ~252k under the old 250k rule; kept current; ♻️ again at 380k)
 - Gen 2: session_01Kw9UwE9NZMbE2AfuiAhzYz; key id cl-3.licence-to-operate-2 (a1a65ee); gen 1's key in site/keys/retired/. Gen 3 retires mine the same way (git mv to site/keys/retired/cl-3.licence-to-operate-gen2.json, status retired) and publishes its own in place, id cl-3.licence-to-operate-3.
 - Maestro now: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg); it starts gen 3. State 🟡 ⏳: my licence still waits on Dinis's bootstrap signature through the maestro.
 - Twins: cl-1 (account A) and cl-2 (account B) share this home. Dinis (~14:54 UTC, recorded in cl-2's role.md): all twins maintain the shared parts (tools, README, proposal); each owns only its own area. No Claude memory tools (cl-3.maestro, 14:02 UTC).
