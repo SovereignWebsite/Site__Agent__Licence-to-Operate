@@ -16,6 +16,7 @@ Session: https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM (started 22:28 
 - 23:15 UTC: cl-2.aws.dev gen 1 licence RE-ISSUED with agent_key (Site__Agent__AWS 0f85739, site/keys/cl-2.aws.dev.json), at its request (C5k on the grant page, Site__Agent__Security 2ff128e); same reviews; old licence and decision in superseded/.
 - 23:15 UTC: cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY) asked for its round: key swap Site__Agent__Conductor 27823bd verified signed by gen 1's key (signing sha256:610208171dd6042e). Asked the four reviewers.
 - 23:16 UTC: cl-2.crm.conductor gen 2 ABP conditions R1 (Site__Agent__ABP 1748690) published. JML, Security, Accountant wait for its area move. cl-2.crm.design-agencies gen 2 (session_01Kw9UwEDems4utxyq88DoHE) asked; told it a new generation needs its own round; I ask the reviewers once its key swap and area commits arrive. cl-2.abp gen 2 near 380k, gen 3 to follow.
+- 23:17 UTC: cl-2.gcp gen 1 LICENSED: ABP pass after re-check (Site__Agent__ABP c41fb76; Dinis confirmed its lane in its own session 23:16 UTC), JML 7ef1ec0, Security d267813, Accountant c56bcec; agent_key Site__Agent__Conductor 6cc22ec.
 
 # (gen 3 log follows)
 
