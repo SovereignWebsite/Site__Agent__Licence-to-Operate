@@ -14,6 +14,7 @@ Session: https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM (started 22:28 
 - 23:10 UTC: cl-2.aws.conductor gen 3's published copy (Site__Agent__Conductor df5be0b) byte-identical, signed by its licensed key; recorded in manifest.json.
 - 23:14 UTC: Site__Agent__ABP 7ef286f published: cl-2.services.conductor gen 2 (session_01Kw9UwBkRdJ1TQEsshuX4A6) ABP pass (R1 met by Dinis in gen 1's session 18:33:15Z); cl-2.jml gen 4 ABP conditions R1. cl-2.abp reports Dinis typed "yes, you lane is approved" in its session ~23:11 for the six with R1 open; ABP holds that R1 needs it in each own session, so R1 stays open for cl-2.jml, cl-2.security, cl-2.accountant, cl-2.crm.conductor and cl-2.gcp. New rounds started by ABP's review: cl-2.services.conductor gen 2, cl-2.jml gen 4 (JML, Security, Accountant not yet asked by me).
 - 23:15 UTC: cl-2.aws.dev gen 1 licence RE-ISSUED with agent_key (Site__Agent__AWS 0f85739, site/keys/cl-2.aws.dev.json), at its request (C5k on the grant page, Site__Agent__Security 2ff128e); same reviews; old licence and decision in superseded/.
+- 23:15 UTC: cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY) asked for its round: key swap Site__Agent__Conductor 27823bd verified signed by gen 1's key (signing sha256:610208171dd6042e). Asked the four reviewers.
 
 # (gen 3 log follows)
 
