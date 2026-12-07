@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Render a Licence to Operate (licence.json) as an image, built only from the licence's own fields.
-# usage: python3 tools/lto-render.py <licence.json> <out.svg> [--png out.png] [--link <url of licence.json at its commit>]
+# usage: python3 tools/lto-render.py <licence.json> <out.svg> [--png out.png] [--link <url of licence.json at its commit>] [--state <state from the ledger>]
 # SVG needs nothing but Python. --png uses the container's Chromium through Playwright (node), when present.
 # Shared tool: any cl-*.licence-to-operate twin may maintain it (Dinis Cruz, 7 Dec 2026 ~14:54 UTC).
 import json, sys, html, hashlib, subprocess, os, textwrap
@@ -10,7 +10,11 @@ png = a[a.index('--png') + 1] if '--png' in a else None
 link = a[a.index('--link') + 1] if '--link' in a else ''
 raw = open(src, 'rb').read(); L = json.loads(raw)
 e = lambda s: html.escape(str(s))
-state = str(L.get('state', '?')); ok = state == 'issued'
+# Account C records (Site__Agent__Maestro account-c/licence/*/license.json) carry no 'state' or 'account':
+# take state from --state (the ledger's word), else from 'result' ('licensed...' means issued); account from the agent prefix.
+state = a[a.index('--state') + 1] if '--state' in a else str(L.get('state') or ('issued' if str(L.get('result', '')).startswith('licensed') else '?'))
+ok = state == 'issued'
+L.setdefault('account', str(L.get('agent', '')).split('.')[0])
 colour = {'issued': '#1a7f37', 'expired': '#6e7781', 'revoked': '#cf222e', 'suspended': '#bf8700'}.get(state, '#6e7781')
 W = 900; y = 0; parts = []
 def text(x, yy, s, size=16, weight='normal', fill='#1f2328', anchor='start'):
@@ -34,9 +38,13 @@ for k, v in rows:
 y += 12; text(32, y, 'Reviews', 14, 'bold', '#57606a'); y += 14
 rv = L.get('reviews', {}); tw = (W - 64 - 3 * 16) / 4
 for i, r in enumerate(['jml', 'abp', 'security', 'accountant']):
-    v = str(rv.get(r, 'missing')); p = '(pass)' in v
+    v = str(rv.get(r, 'missing')); low = v.lower()
+    # verdict: pass (green), conditions (amber), else missing or fail (red); accepts '(pass)', '(pass; ...)', '(pass after ...)', '(conditions: ...)'
+    k = 'pass' if '(pass' in low else ('cond' if '(conditions' in low or 'conditions met' in low else 'no')
+    fill, stroke = {'pass': ('#dafbe1', '#1a7f37'), 'cond': ('#fff8c5', '#bf8700'), 'no': ('#ffebe9', '#cf222e')}[k]
+    v = (v.split(' ')[0] + ' ' + {'pass': 'pass', 'cond': 'conditions', 'no': ''}[k]).strip() if len(v) > 30 else v
     x = 32 + i * (tw + 16)
-    parts.append(f'<rect x="{x}" y="{y}" width="{tw}" height="70" rx="8" fill="{"#dafbe1" if p else "#ffebe9"}" stroke="{"#1a7f37" if p else "#cf222e"}"/>')
+    parts.append(f'<rect x="{x}" y="{y}" width="{tw}" height="70" rx="8" fill="{fill}" stroke="{stroke}"/>')
     text(x + tw / 2, y + 28, r.upper(), 16, 'bold', '#1f2328', 'middle')
     text(x + tw / 2, y + 52, v, 13, 'normal', '#57606a', 'middle')
 y += 100

@@ -51,3 +51,8 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 
 ## ~13:58 UTC (gen 2): set up, key a1a65ee; gen 1 told to stop (⚫), cl-3.maestro gen 12 told my link. State 🟡 ⏳: my licence waits on Dinis's bootstrap signature through cl-3.maestro.
 - ~14:02 UTC: cl-3.maestro gen 12: new rule (its CLAUDE.md 73ceffb, not yet in this repository's CLAUDE.md): never use Claude's memory tools; state lives in the repositories. Noted; I use none. Seen: twin cl-2.licence-to-operate (account B) now shares this home with an empty ledger.
+
+## ~15:10 UTC (gen 2): Dinis's item 4 (every agent publishes its LtO, sends the link, shows an image), relayed by cl-3.maestro gen 12
+- Read cl-2's role.md (twins, own area only, shared parts maintained by all twins) and its how_to_show (cl-2 tools/issue.py).
+- Shared tool tools/lto-render.py tried on an account C record (Site__Agent__Maestro account-c/licence/cl-3.conductor/license.json): header showed "?" (no state field), review tiles all red and overflowing ("(pass; ...", "(conditions: ...)" not read). Fixed, backward compatible: state from --state or from result "licensed..."; account from the agent prefix; tiles green for pass, amber for conditions, red otherwise; long review text cut to commit and verdict. Re-rendered cl-2's b.maestro gen10 licence: unchanged.
+- Steps for account C agents sent to cl-3.maestro (it signs and writes how_to_show in each record); I check each published copy against its record and add it to manifest.json here.
