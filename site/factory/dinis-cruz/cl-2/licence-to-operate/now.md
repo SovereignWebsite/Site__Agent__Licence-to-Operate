@@ -16,12 +16,13 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 | Candidate | JML | ABP | Security | Accountant | Licence |
 |---|---|---|---|---|---|
 | b.maestro gen 9 | pass (JML 1c0f2bb) | conditions (ABP ab8531c: role.md yes-gates, Wrong session line) | conditions (Security 33f6585: only the environment-level least access item, with Dinis) | pass (Accountant e821fe5) | |
-| cl-2.aws.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | pass (Accountant 17b1b17 re-check) | |
+| cl-2.aws.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | env item only (Security 929f8a2) | pass (Accountant 17b1b17 re-check) | |
 | cl-2.services.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | conditions (Accountant c8c9ae1: cost line, budget block) | |
-| cl-2.crm.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | pass (Accountant 17b1b17 re-check) | |
+| cl-2.crm.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | env item only (Security 929f8a2) | pass (Accountant 17b1b17 re-check) | |
 | cl-2.aws.iam gen 1 | conditions (JML e4be732) | conditions (ABP b7cc5ab) | conditions (Security b9c1993) | pass (Accountant e821fe5) | |
 | cl-2.jml, cl-2.security, cl-2.accountant gen 1 | waits | conditions (ABP 5faf163) | waits | waits | |
 | cl-2.abp gen 1 | waits | another ABP reviewer needed (cl-1.abp or cl-3.abp), b.maestro's call | waits | waits | |
+| cl-2.crm.design-agencies gen 1 | conditions (JML 5e0835f: J1 setup.json shape) | waits | waits | waits | |
 | cl-2.licence-to-operate gen 1 (me) | waits | conditions (ABP 5faf163: Dinis to confirm my lane in this session) | waits | waits | b.maestro signs |
 A re-check replaces reviews/<reviewer>.json; the earlier one moves to reviews/superseded/<reviewer>-<commit>.json, both in manifest.json.
 Reviewers message me repository, commit and paths; I verify each commit against the reviewer's published key and copy into licences/<agent>/gen<N>/ with manifest.json.
