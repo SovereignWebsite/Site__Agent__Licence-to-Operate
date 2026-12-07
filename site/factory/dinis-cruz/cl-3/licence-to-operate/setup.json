@@ -4,7 +4,10 @@
   "session": "https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB",
   "generation": 1,
   "account": "cl-3 (account C)",
-  "parent": {"agent": "cl-3.maestro@dinis (gen 10)", "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i"},
+  "parent": {
+    "agent": "cl-3.maestro@dinis (gen 10)",
+    "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i"
+  },
   "started_at": "2026-12-07T00:13Z",
   "basis": {
     "words": "the repo (and agent) should be called Site__Agent__Licence-to-Operate and yes once this agent is wired up, it will be the only one that can issue and revoke the licenses (we need to think about the revocation workflow)",
@@ -21,8 +24,22 @@
     "access": "push"
   },
   "working_repositories": [
-    {"repo": "SovereignWebsite/Site__Agent__Maestro", "branch": "dev", "role": "licence records (account-c/licence/), renderer _render and licence_png.py, guidance.md, license-to-operate.md; attach for push only when the records move here", "access": "read", "push_needed": false, "checked": "2026-12-07T00:15Z shallow clone, origin and branch dev confirmed"},
-    {"repo": "SovereignWebsite/Site__Agent__JML", "branch": "dev", "role": "the standard (.agent-setup.md 3b, 5b, 5c) and setup template", "access": "read", "push_needed": false, "checked": "2026-12-07T00:19Z shallow clone, origin and branch dev confirmed"}
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "branch": "dev",
+      "role": "licence records (account-c/licence/), renderer _render and licence_png.py, guidance.md, license-to-operate.md; attach for push only when the records move here",
+      "access": "read",
+      "push_needed": false,
+      "checked": "2026-12-07T00:15Z shallow clone, origin and branch dev confirmed"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__JML",
+      "branch": "dev",
+      "role": "the standard (.agent-setup.md 3b, 5b, 5c) and setup template",
+      "access": "read",
+      "push_needed": false,
+      "checked": "2026-12-07T00:19Z shallow clone, origin and branch dev confirmed"
+    }
   ],
   "key": {
     "file": "site/keys/cl-3.licence-to-operate.json",
@@ -48,8 +65,17 @@
     "handover_file": "restart.md",
     "successor_started_by": "cl-3.maestro"
   },
-  "licence": {"file": "", "commit": "", "state": "none yet; JML joiner review by cl-3.jml gen 6 (session_01Kw9UwDxMXtp6AgMvsXd76J); bootstrap signature is Dinis's (proposal 7.6)"},
-  "updated_at": "2026-12-07T00:20Z",
-  "credentials_used": {"used": ["GitHub (session)"], "not_used": "no other credential"},
+  "licence": {
+    "file": "",
+    "commit": "",
+    "state": "none yet; JML joiner review pass (cl-3.jml gen 6, Site__Agent__JML cd5c1e5); bootstrap signature is Dinis's (proposal 7.6)"
+  },
+  "updated_at": "2026-12-07T00:21Z",
+  "credentials_used": {
+    "used": [
+      "GitHub (session)"
+    ],
+    "not_used": "no other credential"
+  },
   "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners; licence questions to the account's maestro, .agent-setup.md 5b.2)"
 }

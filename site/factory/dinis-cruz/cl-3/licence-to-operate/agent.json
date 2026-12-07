@@ -3,13 +3,28 @@
   "generation": 1,
   "session": "https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB",
   "account": "cl-3 (account C)",
-  "parent": {"agent": "cl-3.maestro@dinis (gen 10)", "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i"},
+  "parent": {
+    "agent": "cl-3.maestro@dinis (gen 10)",
+    "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i"
+  },
   "role": "Licence to Operate: issue, renew, suspend and revoke licences; keep the ledger and the standing conditions (proposal.md sections 2, 7, 8)",
-  "key": {"file": "site/keys/cl-3.licence-to-operate.json", "commit": "5cc4bb1", "signing_fingerprint": "sha256:010b7728a6f42c80"},
-  "state": "🟣 ⏳ set-up pushed; waiting on JML re-check and Dinis's bootstrap signature",
+  "key": {
+    "file": "site/keys/cl-3.licence-to-operate.json",
+    "commit": "5cc4bb1",
+    "signing_fingerprint": "sha256:010b7728a6f42c80"
+  },
+  "state": "🟣 ⏳ JML joiner pass; waiting on Dinis's bootstrap signature",
   "waiting_on": [
-    {"what": "JML joiner re-check (conditions J1 to J3 fixed)", "who": "cl-3.jml@dinis gen 6", "since": "2026-12-07T00:20Z"},
-    {"what": "which agent is 'the infrastructure agent'; my bootstrap licence signature; proposal section 6", "who": "Dinis, through cl-3.maestro and a decisions agent", "since": "2026-12-07T00:17Z"}
+    {
+      "what": "bootstrap licence signature (proposal 7.6)",
+      "who": "Dinis, through cl-3.maestro",
+      "since": "2026-12-07T00:21Z"
+    },
+    {
+      "what": "which agent is 'the infrastructure agent'; my bootstrap licence signature; proposal section 6",
+      "who": "Dinis, through cl-3.maestro and a decisions agent",
+      "since": "2026-12-07T00:17Z"
+    }
   ],
-  "updated": "2026-12-07T00:20Z"
+  "updated": "2026-12-07T00:21Z"
 }
