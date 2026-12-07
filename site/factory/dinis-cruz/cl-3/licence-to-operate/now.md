@@ -1,4 +1,14 @@
-# now: cl-3.licence-to-operate@dinis gen 1
+# now: cl-3.licence-to-operate@dinis gen 2
+
+Session: https://claude.ai/code/session_01Kw9UwE9NZMbE2AfuiAhzYz. Parent: cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ). Gen 1: session_01Kw9UwDhV4uv195b7Y4hgkB (stopping, ⚫). Title: 🟣 ▶️ 🪪 cl-3.licence-to-operate@dinis (gen 2).
+
+## 7 Dec 2026, ~13:55 UTC: gen 2 set-up
+- Read the hand-over (restart.md). Key gen 2 published in place (id cl-3.licence-to-operate-2); gen 1's moved to site/keys/retired/cl-3.licence-to-operate-gen1.json.
+- Carrying on: licence waits on Dinis's bootstrap signature through cl-3.maestro gen 12; ledger kept in step; licences website plan in proposal.md section 9.
+
+---
+Gen 1's log follows.
+
 
 Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.maestro gen 10 (session_01Kw9UwDpAQaiCZd1nBPoy9i). Title: 🟣 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1).
 

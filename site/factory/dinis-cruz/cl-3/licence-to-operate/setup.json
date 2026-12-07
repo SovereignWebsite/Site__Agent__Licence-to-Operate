@@ -1,14 +1,14 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-3.licence-to-operate@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB",
-  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwE9NZMbE2AfuiAhzYz",
+  "generation": 2,
   "account": "cl-3 (account C)",
   "parent": {
-    "agent": "cl-3.maestro@dinis (gen 10)",
-    "session": "https://claude.ai/code/session_01Kw9UwDpAQaiCZd1nBPoy9i"
+    "agent": "cl-3.maestro@dinis (gen 12)",
+    "session": "https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ"
   },
-  "started_at": "2026-12-07T00:13Z",
+  "started_at": "2026-12-07T13:51Z",
   "basis": {
     "words": "the repo (and agent) should be called Site__Agent__Licence-to-Operate and yes once this agent is wired up, it will be the only one that can issue and revoke the licenses (we need to think about the revocation workflow)",
     "where": "cl-3.jml gen 5's session session_01Kw9UwDVgA5Awv8avp5TE8k",
@@ -43,13 +43,14 @@
   ],
   "key": {
     "file": "site/keys/cl-3.licence-to-operate.json",
-    "commit": "5cc4bb1",
-    "fingerprint": "sha256:c97b9d1aca0b2b53",
-    "signing_fingerprint": "sha256:010b7728a6f42c80",
-    "previous_generations": "none (gen 1)",
-    "iac_team_keys": "not yet (proposal section 1: through IaC CI)"
+    "commit": "this commit",
+    "fingerprint": "sha256:4281ef8b2ac93026",
+    "signing_fingerprint": "sha256:5efd1818fbc14d03",
+    "previous_generations": "gen 1: site/keys/retired/cl-3.licence-to-operate-gen1.json (5cc4bb1, sha256:c97b9d1aca0b2b53)",
+    "iac_team_keys": "not yet (proposal section 1: through IaC CI)",
+    "id": "cl-3.licence-to-operate-2"
   },
-  "title": "🟣 ⏳ 🪪 cl-3.licence-to-operate@dinis (gen 1)",
+  "title": "🟣 ▶️ 🪪 cl-3.licence-to-operate@dinis (gen 2)",
   "wake": "messages from cl-3.maestro, cl-3.jml and other agents through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
@@ -70,7 +71,7 @@
     "commit": "",
     "state": "none yet; JML joiner review pass (cl-3.jml gen 6, Site__Agent__JML cd5c1e5); bootstrap signature is Dinis's (proposal 7.6)"
   },
-  "updated_at": "2026-12-07T01:13Z",
+  "updated_at": "2026-12-07T13:55Z",
   "credentials_used": {
     "used": [
       "GitHub (session)"
@@ -80,9 +81,16 @@
   "role_file": "role.md next to this file: Do, Never, Wrong session (naming owners; licence questions to the account's maestro, .agent-setup.md 5b.2)",
   "secrets_incidents": [],
   "maestro_now": {
-    "agent": "cl-3.maestro@dinis (gen 11)",
-    "session": "https://claude.ai/code/session_01Kw9UwEiugEvG1zCCsqh39D",
-    "since": "2026-12-07T01:12Z",
-    "note": "licence and ledger messages go here; my parent of record stays gen 10, which started me"
-  }
+    "agent": "cl-3.maestro@dinis (gen 12)",
+    "session": "https://claude.ai/code/session_01Kw9UwE61uSXwbXASqqy6xJ",
+    "since": "2026-12-07T13:52Z",
+    "note": "my parent; started gen 2"
+  },
+  "previous_generations": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB",
+      "parent": "cl-3.maestro gen 10"
+    }
+  ]
 }
