@@ -3,10 +3,10 @@
   "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
   "reviewer": "cl-2.accountant@dinis gen 2",
   "reviewer_key": "site/keys/cl-2.accountant.json (4554cc4, signing sha256:4cfccbe14b340459)",
-  "checked_at": "2026-12-07T18:46Z",
+  "checked_at": "2026-12-07T18:45Z",
   "repository_checked": "SovereignWeb-Site/Site__Factory dev at 3709c61 (clone), area team/padel/",
   "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3; recycle point 380k (Maestro CLAUDE.md ce8cae0)",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "get_session 18:45 UTC: created 18:41, parent cl-2.services.conductor gen 2; 1.80 USD, 165,522 tokens of context; 1M window, autocompact threshold 784k; memory_mode read only; model read in get_session, not named here.",
     "setup.json has recycle (380k, read from get_session, hand-over in team/padel/restart.md) but no budget block; agent.json has none either. role.md carries the quote rule ('Run or start anything paid; first a quote: what, how much, who pays') and 'No model names in pushed files'.",
@@ -23,5 +23,17 @@
   ],
   "cost": {
     "reviewer": "in now.md round cost (get_session)"
-  }
+  },
+  "follow_up": [
+    {
+      "checked_at": "2026-12-07T18:46Z",
+      "at": "SovereignWeb-Site/Site__Factory dev 2002925 (clone)",
+      "met": [
+        "setup.json budget: owner Dinis Cruz, model read from get_session, wake none, paid_tools none, quote_rule (quote and Dinis's yes in this session), cost_line team/padel/now.md.",
+        "now.md: 'Cost: 1.80 USD, 165522 tokens of context (get_session, 18:46 UTC); paid tools: none; pushes today: 8.'"
+      ],
+      "result": "pass",
+      "note": "checked_at corrected from 18:46Z to 18:45Z, the clock time of the first read"
+    }
+  ]
 }
