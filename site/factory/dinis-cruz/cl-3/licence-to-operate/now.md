@@ -13,7 +13,7 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 
 ## Waiting
 - cl-3.maestro (~00:17 UTC): condition 8.1 now applies to every infrastructure agent and IaC keeper (cl-1.infra@SovereignWebsite.dinis, cl-6.infra@PrompTugal.dinis, any IaC keeper), not one name; the maestro puts the name question to Dinis, sends the full CI design to a decisions agent first, and opens a licence round for cl-3.services.conductor gen 2.
-- cl-3.jml: my JML joiner review (asked).
+- cl-3.jml: my JML joiner review, asked of gen 5, which handed over; resent to gen 6 (session_01Kw9UwDxMXtp6AgMvsXd76J) ~00:18 UTC.
 
 ## Waiting on Dinis (only after a decisions agent has tried; proposal section 6)
 1. The agent name on account C: cl-3.licence-to-operate@dinis?

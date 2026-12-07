@@ -12,7 +12,7 @@
     {"repo": "SovereignWebsite/Site__Agent__Maestro", "kind": "working", "access": "read", "push_needed": false, "branch": "dev", "why": "licence records (account-c/licence/), renderer _render and licence_png.py, guidance.md, license-to-operate.md; attach for push only when the records move here"},
     {"repo": "SovereignWebsite/Site__Agent__JML", "kind": "working", "access": "read", "push_needed": false, "branch": "dev", "why": "the standard (.agent-setup.md 3b, 5b, 5c)"}
   ],
-  "licence": {"state": "none yet", "joiner_review": "asked of cl-3.jml (session_01Kw9UwDVgA5Awv8avp5TE8k)", "bootstrap_signature": "Dinis (proposal 7.6)"},
+  "licence": {"state": "none yet", "joiner_review": "asked of cl-3.jml gen 6 (session_01Kw9UwDxMXtp6AgMvsXd76J)", "bootstrap_signature": "Dinis (proposal 7.6)"},
   "budget": {"owner": "Dinis Cruz (account C plan)", "paid_runs": "none"},
   "context_recycle": {"handover_at_tokens": 250000, "recycle_by_tokens": 300000}
 }
