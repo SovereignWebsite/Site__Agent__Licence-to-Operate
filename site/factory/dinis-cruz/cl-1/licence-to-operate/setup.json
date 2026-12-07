@@ -100,10 +100,38 @@
   },
   "role_file": "role.md next to this file: Do, Never, Policy, Wrong session",
   "secrets_incidents": [],
-  "updated_at": "2026-12-07T14:24Z",
+  "updated_at": "2026-12-07T14:32Z",
   "predecessor": {
     "generation": 1,
     "session": "https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB",
     "state": "♻️, hand-over in restart.md; archive is cl-1.maestro's"
+  },
+  "repositories": {
+    "may_attach": [
+      {
+        "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+        "access": "push",
+        "why": "home and ledger"
+      },
+      {
+        "repo": "SovereignWebsite/Site__Licences-To-Operate",
+        "access": "push",
+        "why": "keeper of the licences site"
+      }
+    ],
+    "read_by_clone_only": [
+      "SovereignWebsite/Site__Agent__JML",
+      "SovereignWebsite/Site__Agent__Maestro",
+      "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+      "SovereignWebsite/Site__Agent__ABP"
+    ],
+    "never_attach": [
+      {
+        "repo": "SovereignWebsite/SovereignWebsite__IaC",
+        "why": "only the infrastructure team that has access to it changes it; I send it requests"
+      }
+    ],
+    "rule": "Every licence names the repositories its agent may attach and, explicitly, those it may never attach (the agent behaviour policy).",
+    "basis": "Dinis Cruz, ~14:30 UTC 7 Dec 2026, in this session (session_018yvwtPYMTipb9K5LxSj2WU), voice-typed (\"AIC\" is SovereignWebsite__IaC): \"No, you can never push to AIC. In fact, your license to operate need to include repos you can attach, and also needs to be very explicit actually on the repos that you can never attach, which actually is, in fact, that's the agent behavior policy actually. So you should never make it. So that change that you have needs to be done by the infrastructure team, literally by the team that has access to that repo.\""
   }
 }

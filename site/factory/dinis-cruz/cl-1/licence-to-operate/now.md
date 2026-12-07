@@ -17,8 +17,12 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 
 ## ~14:24 UTC: licences site stuck at v0.1.2 (cl-1.infra, session_018yvwtMzG8u34Fn6tu62bSV)
 - Pages deploys from dev (pages.yml); main is not served, no promotion needed. Every run since c604b98 fails the signer check: c604b98 replaced gen 1's key file in place, signed by the new key; .github/ci/signers.mjs counts a site key only as at the commit's parent, or a commit that only ADDS a new key file. I checked the code: it says so. An "Owner override:" line works only in the failing commit's own message, so no fix without a history rewrite there.
-- Fix (infra's): one commit adding only my gen 2 entry to SovereignWebsite__IaC team/keys.json (dev), signed, trailers; the check reads it live, then Pages redeploys. Needs push on SovereignWebsite__IaC, beyond my own repositories: put to Dinis in this session (role.md: no publishing beyond my repositories without his yes).
+- Fix (infra's): one commit adding only my gen 2 entry to SovereignWebsite__IaC team/keys.json (dev), signed, trailers; the check reads it live, then Pages redeploys. Dinis, ~14:30: never; asked of cl-1.infra instead.
 - Lesson for restart.md: on the site, gen 3 must ADD its key as a new file (or IaC first), never replace the file in place.
+
+## ~14:30 UTC: Dinis, in this session (verbatim, voice-typed)
+"No, you can never push to AIC. In fact, your license to operate need to include repos you can attach, and also needs to be very explicit actually on the repos that you can never attach, which actually is, in fact, that's the agent behavior policy actually. So you should never make it. So that change that you have needs to be done by the infrastructure team, literally by the team that has access to that repo."
+- So: no IaC attach, ever; the key entry goes to the infrastructure team (cl-1.infra) as a request. Recorded: role.md Never line; setup.json repositories (may_attach, read_by_clone_only, never_attach); licence-records.md: every licence.json carries may_attach and never_attach. The reviews already in do not check this field; I will ask the reviewers (JML, ABP) to add it to their checks.
 
 ## Round table (account A), ~14:00 UTC
 | Candidate | JML (cl-1.jml) | ABP | Security-accountant | Signer |

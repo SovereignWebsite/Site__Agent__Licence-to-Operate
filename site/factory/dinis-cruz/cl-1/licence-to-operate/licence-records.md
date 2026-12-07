@@ -14,7 +14,7 @@ e.g. `site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.infra/gen1/`
 | `evidence/...` | the reviewer, copied verbatim | any number of supporting files (screenshots, logs, check output); names are the reviewer's |
 | `manifest.json` | me | every file in the folder: path, sha256, source repository, source commit, source path, who signed the source commit, copied_at |
 | `decision.json` | me | issue or withhold: reviews by sha256, conditions carried, result, decided_at; until my switch-over line, it names the signer (cl-1.maestro, or Dinis for my own and for the maestro's) |
-| `licence.json` | the signer, published by me | the licence itself (shape of account C's license.json); then `licence.png`, page, badge |
+| `licence.json` | the signer, published by me | the licence itself (shape of account C's license.json), which must carry `repositories: {may_attach: [{repo, access}], never_attach: [{repo, why}]}` (Dinis, ~14:30 UTC 7 Dec, in cl-1.licence-to-operate gen 2's session: the agent behaviour policy); then `licence.png`, page, badge |
 | `state-<YYYY-MM-DDTHHMMZ>.json` | me | each later state change: state, reason, evidence, request, by |
 
 ## How reviewers hand files to me
