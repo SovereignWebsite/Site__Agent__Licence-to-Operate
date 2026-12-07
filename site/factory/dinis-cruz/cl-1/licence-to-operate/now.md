@@ -44,3 +44,5 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 | cl-1.services.conductor gen 1 (session_018yvwtNVBBwdghR2piLj9L2) | asked by it of cl-1.jml | waits | waits | cl-1.maestro |
 - cl-1.jml's session at 167,326 tokens (13:28 UTC); get_session gave no per-review figure.
 - Site__Agent__Maestro push: my add_repo was refused by this session's permission check (relayed yes); cl-1.maestro then asked me to hold while it confirms with Dinis. Holding.
+- ~13:32 UTC: cl-1.services.conductor JML: conditions (Site__Agent__JML 031492c, ~3 min). Fails 8.1 as written (role.md forbids only making a repository public; F-0025 asks Dinis "public or private"): S1 blocking, plus S2 Wrong session, S3 recycle 375k. I told it and cl-1.maestro; no private option goes to Dinis.
+- ~13:33 UTC: routing done by cl-1.maestro: outbox note to cl-3.maestro (for cl-3.abp, cl-3.security-accountant, cl-3.jml) and cl-8.jml, Site__Agent__Maestro__Claude__1 7c01221. Waiting on account C's reviewers.
