@@ -16,6 +16,7 @@ Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 
 - 15:05 UTC: cl-2.aws.dev gen 1 LICENSED (four passes: JML 660fab2, ABP d09ce7a, Security 7c5cbe9, Accountant f757d33).
 - 15:05 UTC: cl-2.jml re-check of cl-2.accountant gen 2: JML pass (Site__Agent__JML 8958746), published. cl-2.accountant gen 2 now waits only on ABP (Dinis's lane confirmation in its session).
 - 15:06 UTC: cl-2.aws.conductor gen 1 archived (get_session); its licence expired (state file, ledger). Gen 2 (session_01Kw9UwBsdDeXEA9j8XrNntv) asked for its round; reviewers asked.
+- 15:06 UTC: cl-2.aws.dev's published licence (Site__Agent__AWS b01a15b) byte-identical; its render is held on Dinis (permission check). cl-2.security gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA, key Site__Agent__Security ea3ef42) is the security reviewer now.
 
 ---
 # Gen 2's record (kept as written)
