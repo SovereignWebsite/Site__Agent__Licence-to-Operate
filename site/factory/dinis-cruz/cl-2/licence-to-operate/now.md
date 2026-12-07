@@ -48,4 +48,5 @@ Reviewers message me repository, commit and paths; I verify each commit against 
 3. How cl-2 records reach the public mirror: my send_message to cl-1.licence-to-operate gen 2 (session_018yvwtPYMTipb9K5LxSj2WU, account A) returned not found (~14:07 UTC); asked b.maestro to route it.
 
 ## Cost line
+- 14:50 UTC (get_session): 287,514 context tokens, cost_usd 8.93; past the 250k mark, ♻️ set, hand-over in restart.md, b.maestro gen 10 asked for gen 2.
 - Gen 1: model read from get_session on Dinis's account B plan; no paid tools or runs, no new sessions.
