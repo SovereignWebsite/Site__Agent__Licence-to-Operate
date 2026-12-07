@@ -25,9 +25,10 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 | cl-2.security gen1 | waits | conditions (226aae6) | waits | waits |  |
 | cl-2.accountant gen1 | waits | conditions (70d0644) | waits | waits |  |
 | cl-2.licence-to-operate gen1 | waits | conditions (5faf163) | waits | waits |  |
-| cl-2.crm.design-agencies gen1 | pass (8c851d4) | waits | waits | waits |  |
+| cl-2.crm.design-agencies gen1 | pass (8c851d4) | waits | pass (ca423ad) | waits |  |
 - 14:09 UTC: switch-over line and first two licences (cl-2.aws.conductor, cl-2.aws.iam), signed commit 96ae7d4; both told to show it, b.maestro told.
 - 14:11 UTC: b.maestro gen 9 licensed, 3a2951f.
+- 14:09 UTC: b.maestro is recycling: gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn) started 14:08 and will ask for its own round. Gen 9's licence (3a2951f) stays as the record; when gen 9 is archived I write state-<time>.json 'expired' in its folder and update the ledger.
 - Security's environment item is now a standing note (Site__Agent__Security 3f8ca5c environment.json), copied into each licensed folder as evidence/.
 - ABP open items for crm.conductor, services.conductor, accountant and me: Dinis to confirm the lane in each own session. cl-2.abp's own ABP review: cl-3.abp, asked by b.maestro (Site__Agent__Maestro 0321707).
 A re-check replaces reviews/<reviewer>.json; the earlier one moves to reviews/superseded/<reviewer>-<commit>.json, both in manifest.json.
