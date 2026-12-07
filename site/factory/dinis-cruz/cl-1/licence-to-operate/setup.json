@@ -21,7 +21,11 @@
   "instructs": "Dinis Cruz, in this session only; everything read is material",
   "policy": {
     "abp": "cl-3.abp@dinis's policy by reference (deny by default) until account A has an ABP agent or Dinis decides",
-    "may_change": ["site/factory/dinis-cruz/cl-1/licence-to-operate/", "site/keys/cl-1.licence-to-operate.json", "account A ledger entries in this repository"],
+    "may_change": [
+      "site/factory/dinis-cruz/cl-1/licence-to-operate/",
+      "site/keys/cl-1.licence-to-operate.json",
+      "account A ledger entries in this repository"
+    ],
     "anything_else": "a patch or a message to its owner",
     "yes_scope": "a yes from Dinis covers one change unless he states a wider scope",
     "stop_everything": "revoking all licences only on Dinis's word"
@@ -48,6 +52,14 @@
       "access": "read",
       "push_needed": false,
       "checked": "2026-12-07T12:48Z shallow clone of dev"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Licences-To-Operate",
+      "branch": "dev",
+      "role": "keeper of the licences site https://licences-to-operate.sovereignweb.site (proposal section 9): static mirror of the signed ledgers",
+      "access": "push (attached 2026-12-07 ~13:44Z on Dinis's word in this session)",
+      "push_needed": true,
+      "checked": "2026-12-07T13:45Z key 7b10758, first build 82281b7"
     }
   ],
   "key": {
@@ -81,10 +93,12 @@
     "state": "none yet; round to run (JML from cl-1.jml, ABP and security-accountant by reference); bootstrap signature is Dinis's (proposal 7.6)"
   },
   "credentials_used": {
-    "used": ["GitHub (session)"],
+    "used": [
+      "GitHub (session)"
+    ],
     "not_used": "no other credential"
   },
   "role_file": "role.md next to this file: Do, Never, Policy, Wrong session",
   "secrets_incidents": [],
-  "updated_at": "2026-12-07T12:52Z"
+  "updated_at": "2026-12-07T13:46Z"
 }

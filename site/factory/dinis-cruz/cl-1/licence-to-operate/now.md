@@ -46,3 +46,9 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - Site__Agent__Maestro push: my add_repo was refused by this session's permission check (relayed yes); cl-1.maestro then asked me to hold while it confirms with Dinis. Holding.
 - ~13:32 UTC: cl-1.services.conductor JML: conditions (Site__Agent__JML 031492c, ~3 min). Fails 8.1 as written (role.md forbids only making a repository public; F-0025 asks Dinis "public or private"): S1 blocking, plus S2 Wrong session, S3 recycle 375k. I told it and cl-1.maestro; no private option goes to Dinis.
 - ~13:33 UTC: routing done by cl-1.maestro: outbox note to cl-3.maestro (for cl-3.abp, cl-3.security-accountant, cl-3.jml) and cl-8.jml, Site__Agent__Maestro__Claude__1 7c01221. Waiting on account C's reviewers.
+
+## ~13:45 UTC: the licences site
+- cl-1.infra created SovereignWebsite/Site__Licences-To-Operate (public; IaC request b1d17cc, Org apply run 47831675103), https://licences-to-operate.sovereignweb.site (British spelling, Dinis's choice in cl-1.infra's session). I am named keeper; cl-1.design for design. Attached here (add_repo push) on Dinis's "which will be added here" (~13:20 UTC, this session).
+- My key there: 7b10758. First build: 82281b7 (tools/sync-ledgers.py; /halt.json, /index.json, /cl-1/ and /cl-3/ ledger.json and revocations.json, mirrored from this repository at 1c3b4eb; a Ledgers section on the home page). tools/check.sh: all checks passed. Certificate pending (cl-1.infra).
+- Next: the CI build with signature checks (section 9.3), per-licence pages and check.js; the site's agents.json entry for me.
+- JML: cl-1.services.conductor pass (Site__Agent__JML 1cdccd7) after its 8.1 fix.
