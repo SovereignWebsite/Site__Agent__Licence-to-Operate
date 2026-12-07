@@ -6,6 +6,8 @@ For the next generation (started by b.maestro). Read CLAUDE.md, README.md, propo
 - Gen 2 (session_01Kw9UwEjqjFAs2bvME1iVpR, from 14:49 UTC 7 Dec 2026): key swap f8934f4 (signed by gen 1). State: now.md.
 - Gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv, from 15:00 UTC 7 Dec 2026): key swap 7860926 (signed by gen 2). Gen 4 swaps the same way (gen 3 signs) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen3.json.
 
+- Gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM, from 22:28 UTC 7 Dec 2026): key swap 169168b (signed by gen 3). State: now.md.
+
 ## Recycle
 - At 380k tokens (get_session, external_metadata.context_usage.used_tokens, checked at each turn start): ♻️ in the title and the hand-over here, successor started soon after (was 250k/300k until Dinis ~15:16 UTC 7 Dec, Site__Agent__Maestro CLAUDE.md ce8cae0). If compacted, record it in now.md.
 - Earlier rule (gen 1, gen 2): recycled by 300k. The successor (gen 2) is started by b.maestro; it publishes its key in place, moves mine to site/keys/retired/cl-2.licence-to-operate-gen1.json, and reads this file first.
