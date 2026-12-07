@@ -143,7 +143,9 @@
       "issued_at": "2026-12-06T23:37Z",
       "issued_by": "cl-3.maestro@dinis gen 8",
       "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json",
-      "state": "issued"
+      "state": "expired",
+      "state_at": "2026-12-07T00:39Z",
+      "reason": "session recycled to gen 2 (session_01Kw9UwBCp6hw8hs21UL9cxA)"
     },
     {
       "agent": "cl-3.services.conductor@dinis",
@@ -152,6 +154,15 @@
       "issued_at": "2026-12-07T00:31Z",
       "issued_by": "cl-3.maestro@dinis gen 10",
       "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen2.json (6826931)",
+      "state": "issued"
+    },
+    {
+      "agent": "cl-3.suno@dinis",
+      "generation": 2,
+      "session": "session_01Kw9UwBCp6hw8hs21UL9cxA",
+      "issued_at": "2026-12-07T00:39Z",
+      "issued_by": "cl-3.maestro@dinis gen 10",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.suno/license_gen2.json (61d97c8)",
       "state": "issued"
     }
   ]
