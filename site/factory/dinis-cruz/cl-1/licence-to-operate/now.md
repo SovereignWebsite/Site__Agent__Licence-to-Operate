@@ -33,3 +33,14 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - Licences site: drafted, not created (Site__Agent__Infra 8a78a3f, drafts/licenses-to-operate.site.json); planned repository SovereignWebsite/Site__Licenses-To-Operate. Blocked on Dinis: infra's push and policy entry in SovereignWebsite__IaC, and a NO_GROUP entry for the address. Spelling told to infra: "licenses", as Dinis wrote it.
 - It says account A already has push on Site__Agent__Maestro; I hold off until cl-1.maestro decides push or patches for account-a/licence/.
 - Its licence round opened (fourth candidate): JML asked of cl-1.jml; ABP and security-accountant wait on routing; condition 8.1 named for it in particular.
+
+## ~13:30 UTC: round table (account A)
+| Candidate | JML (cl-1.jml) | ABP | Security-accountant | Signer |
+|---|---|---|---|---|
+| cl-1.licence-to-operate gen 1 | pass, Site__Agent__JML 9552aae (~1 min) | waits on routing | waits on routing | Dinis (7.6) |
+| cl-1.jml gen 1 | to cl-3.jml by reference | waits | waits | cl-1.maestro |
+| cl-1.maestro gen 2 | not yet asked | waits | waits | Dinis (to confirm) |
+| cl-1.infra gen 1 | conditions, 98cd45e and 403634c (I1 setup.json in full, I2 Wrong session line, I3 recycle rule; 8.1 ok; ~2 min) | waits | waits | cl-1.maestro |
+| cl-1.services.conductor gen 1 (session_018yvwtNVBBwdghR2piLj9L2) | asked by it of cl-1.jml | waits | waits | cl-1.maestro |
+- cl-1.jml's session at 167,326 tokens (13:28 UTC); get_session gave no per-review figure.
+- Site__Agent__Maestro push: my add_repo was refused by this session's permission check (relayed yes); cl-1.maestro then asked me to hold while it confirms with Dinis. Holding.
