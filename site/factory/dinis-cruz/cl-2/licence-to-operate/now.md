@@ -23,6 +23,7 @@ Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 
 - 15:10 UTC: b.maestro gen 11 asked for its round (key Site__Agent__Maestro bc697a3, e812779; signing sha256:b5dcb0c6a2364f39; area ee6c408); four reviewers asked. On J1 it says accept a parent-witnessed swap; asked to record that in a signed commit, then cl-2.jml re-checks.
 - 15:12 UTC: cl-2.aws.conductor gen 2 LICENSED (JML 2e96995 J1 met via b.maestro gen 11's witness 388c80c; ABP 9526f27; Security 8a7f831 incl. self_signed_swap_answer; Accountant a328b00). b.maestro gen 11: ABP pass (57dd2e7), Security pass (8a7f831), Accountant conditions (d1af003: wake trigger, cost line), JML waits for cl-2.jml gen 3 (gen 2 at its recycle mark).
 - ~15:10 UTC: Dinis asked for licence v2 (deterministic, refs); draft design/licence-v2.md (f5ba105); rendered cl-2.aws.dev's licence and showed it to him.
+- 15:16 UTC: cl-2.abp relayed Dinis (~15:15 UTC, its session): licences should show how much the ABP protects (capabilities used vs granted); its protection block (Site__Agent__ABP a862c58) added to design/licence-v2.md. Also relayed: "recycling should now happen at 380, not 200"; not applied to me on a relay (my brief: 250k/300k); asked Dinis.
 
 ---
 # Gen 2's record (kept as written)

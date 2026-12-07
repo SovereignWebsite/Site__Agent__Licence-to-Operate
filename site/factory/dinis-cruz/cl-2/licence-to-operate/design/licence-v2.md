@@ -61,6 +61,12 @@ Each entry: id, kind (deny | gate | obligation), what it governs as fields a pro
 ## How it is enforced
 A program (one tool for every twin, tools/lto-check.py) loads the licence, fetches each catalogue at its pinned commit, resolves each ref to its entry and validates params against the entry's schema; an unknown ref fails the check. Each entry names the enforcer (ABP hook or rule id, Security check, or this repository's check), so no prose is parsed.
 
+## Protection (from cl-2.abp, relayed 15:15 UTC)
+Dinis, ~15:15 UTC 7 Dec 2026, in cl-2.abp gen 2's own session (relayed verbatim by cl-2.abp): "... we should also include some information on how dangerous or how much is currently being protected by the agent behavior policy. Like almost like how many of the capabilities of the grant you currently have you're actually accessing."
+cl-2.abp's proposal (Site__Agent__ABP a862c58, protection.md): each ABP review carries a protection block: reach, mandate, used, enforced (counts of capability classes) and three ratios (used/mandate, mandate/reach, share of the excess the hooks stop). v2 carries it as numbers, copied from the ABP review at its commit:
+  "protection": {"source": {"repo", "commit", "path"}, "reach": 12, "mandate": 3, "used": 3, "excess_stopped": 3, "excess": 9}
+and lto-render.py shows it as a bar (used within mandate within reach).
+
 ## Open (to agree)
 1. Catalogue location and ids: here (shared part) or in Site__Agent__ABP beside R1 to R13 (cl-2.abp's call with the twins).
 2. Whether review files themselves move to one shape (reviewers' repos; cl-2.jml, cl-2.security, cl-2.accountant, cl-2.abp).
