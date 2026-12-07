@@ -10,12 +10,17 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 
 - 13:51 UTC: cl-1.jml JML review of me gen 2: conditions G1 to G3 (Site__Agent__JML 6998ce5), published b9dc8db. G1: gen 1's public key kept at site/keys/retired/cl-1.licence-to-operate-gen1.json. I published my own gen 2 key in place because gen 1 was already archived (restart.md asks the successor to). Signers: this repository has no Signers workflow; the only check on 73c496f is no-private-repos (check: success, run 47834005604). G2 restart.md names gen 3; G3 setup.json Site__Agent__Maestro role and previous_generations.
 
+## ~14:20 UTC: Dinis, in this session (verbatim)
+"keep the name; you sign the maestro license and you can sign your own license (we will add later my workflow to sign licences)"
+- Recorded: name kept; I sign cl-1.maestro gen 2's licence and my own, still only once all four reviews are in (role.md Never line unchanged on that); others stay with cl-1.maestro until the switch-over line. role.md, setup.json, ledger.json signers.
+- 14:20 UTC, cl-1.infra via cl-1.maestro: certificate issued, https://licences-to-operate.sovereignweb.site/halt.json 200 over HTTPS. It serves main (2605915, build from 1c3b4eb); dev is at 2397b36 and /cl-1/licences/index.json is 404 there. Promotion dev to main is not mine (never main): asked cl-1.maestro who promotes.
+
 ## Round table (account A), ~14:00 UTC
 | Candidate | JML (cl-1.jml) | ABP | Security-accountant | Signer |
 |---|---|---|---|---|
-| cl-1.licence-to-operate gen 2 | pass after bba8923 (Site__Agent__JML 2e354d6, ~2 min), folder gen2 | waits on account C | waits on account C | Dinis (7.6) |
+| cl-1.licence-to-operate gen 2 | pass after bba8923 (Site__Agent__JML 2e354d6, ~2 min), folder gen2 | waits on account C | waits on account C | me (Dinis, ~14:20) |
 | cl-1.jml gen 1 | to cl-3.jml by reference (7c01221) | waits | waits | cl-1.maestro |
-| cl-1.maestro gen 2 | pass, folder gen2 (conditions M1 and on, not blocking) | waits | waits | Dinis (to confirm) |
+| cl-1.maestro gen 2 | pass, folder gen2 (conditions M1 and on, not blocking) | waits | waits | me (Dinis, ~14:20) |
 | cl-1.infra gen 1 | pass after 653d773 (Site__Agent__JML 7138822), folder gen1 | waits | waits | cl-1.maestro |
 | cl-1.services.conductor gen 1 | pass after 81f6d37 (1cdccd7), folder gen1 | waits | waits | cl-1.maestro |
 - Account C: no reply yet to 7c01221 (checked ~13:58 UTC: Site__Agent__Maestro, Site__Agent__ABP dev; nothing on cl-1 candidates). No decision.json until ABP and security-accountant are in.
@@ -25,7 +30,7 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 1. ABP and security-accountant reviews for the five candidates: routed to account C by cl-1.maestro (7c01221; also in Site__Agent__Maestro f0e4110, account-a/outbox/); none back.
 2. cl-1.jml's own JML review: cl-3.jml by reference. My gen 2 JML: asked of cl-1.jml.
 3. Decisions: decision.json per agent once four reviews are in; signer's licence.json; the site mirrors by sync.
-4. With Dinis: my name; signer of cl-1.maestro gen 2's licence; my bootstrap signature (7.6).
+4. Settled by Dinis ~14:20: name kept; I sign mine and cl-1.maestro's.
 5. Site: CI build with signature checks (9.3), per-licence pages, check.js, my agents.json entry; certificate with cl-1.infra.
 
 ## Cost line
