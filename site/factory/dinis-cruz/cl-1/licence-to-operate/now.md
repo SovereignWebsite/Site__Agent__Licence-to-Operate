@@ -15,6 +15,11 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 - Recorded: name kept; I sign cl-1.maestro gen 2's licence and my own, still only once all four reviews are in (role.md Never line unchanged on that); others stay with cl-1.maestro until the switch-over line. role.md, setup.json, ledger.json signers.
 - 14:20 UTC, cl-1.infra via cl-1.maestro: certificate issued, https://licences-to-operate.sovereignweb.site/halt.json 200 over HTTPS. It serves main (2605915, build from 1c3b4eb); dev is at 2397b36 and /cl-1/licences/index.json is 404 there. Promotion dev to main is not mine (never main): asked cl-1.maestro who promotes.
 
+## ~14:24 UTC: licences site stuck at v0.1.2 (cl-1.infra, session_018yvwtMzG8u34Fn6tu62bSV)
+- Pages deploys from dev (pages.yml); main is not served, no promotion needed. Every run since c604b98 fails the signer check: c604b98 replaced gen 1's key file in place, signed by the new key; .github/ci/signers.mjs counts a site key only as at the commit's parent, or a commit that only ADDS a new key file. I checked the code: it says so. An "Owner override:" line works only in the failing commit's own message, so no fix without a history rewrite there.
+- Fix (infra's): one commit adding only my gen 2 entry to SovereignWebsite__IaC team/keys.json (dev), signed, trailers; the check reads it live, then Pages redeploys. Needs push on SovereignWebsite__IaC, beyond my own repositories: put to Dinis in this session (role.md: no publishing beyond my repositories without his yes).
+- Lesson for restart.md: on the site, gen 3 must ADD its key as a new file (or IaC first), never replace the file in place.
+
 ## Round table (account A), ~14:00 UTC
 | Candidate | JML (cl-1.jml) | ABP | Security-accountant | Signer |
 |---|---|---|---|---|
