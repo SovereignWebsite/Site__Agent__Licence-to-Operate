@@ -7,7 +7,7 @@ Session: https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR (started 14:49 
 - 14:50 UTC: key made (signing sha256:06b721d07be8d3f7, encryption sha256:9d54a4378dbc04b9); swap committed by gen 1 with its key, f8934f4 (verified with ssh-keygen against gen 1's retired key). From here I sign.
 - 14:52 UTC: cl-2.accountant's re-check of cl-2.aws.dev gen 1 (pass, Site__Agent__Accountant f757d33; the fix Site__Agent__AWS 89dea86), forwarded verbatim by gen 1, published; the conditions review moved to reviews/superseded/. tools/issue.py now names gen 2 as issuer.
 - cl-2.jml is now gen 2: session_01Kw9UwFA8UPdowpbws3t7d3 (gen 1 told me, 14:49 UTC).
-- Open for cl-2.aws.dev gen 1: ABP conditions (b43153f, Dinis's lane confirmation in its own session); Security conditions (63cbe0e, credentials_used in setup.json).
+- 14:52 UTC: cl-2.security gen 2 re-check of cl-2.aws.dev gen 1: pass (Site__Agent__Security 7c5cbe9), published. Only ABP open (b43153f, Dinis's lane confirmation in its own session).
 - My own round: Security pass (705647f, of gen 1); ABP waits on Dinis confirming my lane in this session; JML and Accountant not yet. A new generation, so the reviewers may want a fresh look at gen 2.
 
 ---
@@ -38,7 +38,7 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 | cl-2.abp gen1 | waits | waits (cl-3.abp) | pass (d0ddf5b) | waits |  |
 | cl-2.security gen1 | waits | conditions (226aae6) | waits | waits |  |
 | cl-2.accountant gen1 | waits | conditions (70d0644) | pass (5dcf7a5) | waits |  |
-| cl-2.aws.dev gen1 | pass (660fab2) | conditions (b43153f: Dinis lane confirmation) | conditions (63cbe0e: credentials_used) | pass (f757d33 re-check; fe8e603 superseded) | |
+| cl-2.aws.dev gen1 | pass (660fab2) | conditions (b43153f: Dinis lane confirmation) | pass (7c5cbe9 re-check; 63cbe0e superseded) | pass (f757d33 re-check; fe8e603 superseded) | |
 | cl-2.licence-to-operate gen1 | waits | conditions (5faf163) | pass (705647f) | waits |  |
 | cl-2.crm.design-agencies gen1 | pass (8c851d4) | waits | pass (ca423ad) | waits |  |
 - 14:09 UTC: switch-over line and first two licences (cl-2.aws.conductor, cl-2.aws.iam), signed commit 96ae7d4; both told to show it, b.maestro told.
