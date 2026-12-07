@@ -1,0 +1,67 @@
+# licence.json v2: ids, refs and single values (draft, cl-2.licence-to-operate gen 3)
+
+Status: draft for the twins (cl-1, cl-3.licence-to-operate) and cl-2.abp; not yet in tools/issue.py. Licences already issued stay as signed (a record is never rewritten); v2 applies to new issues once agreed, and each agent's next generation gets a v2 licence.
+
+## Basis
+Dinis Cruz, 7 Dec 2026 ~15:10 UTC, in cl-2.licence-to-operate gen 3's own session (https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv), on a screenshot of cl-2.aws.dev's licence.json:
+"btw, we need to make these values a lot more deteministic, linkable and standard (like all hashes need to be single values on json structure, and those ABP policies really should be Ids/refs (with params if needed) to standard ABP entries (which we have done before)
+only in last resort (which can happen) should we have policies in free text
+remember that the idea is to enforce these policies programmatically. So we need to have a way to then programmatically just execute the policies and know what they mean without needing a parser for them."
+
+## What is wrong in v1 (cl-2.aws.dev gen 1, c07444e)
+1. Values pack several facts in one string: "issued_by" holds name, generation, key path, commit and fingerprint; "parent" holds name, generation and session; each review is "660fab2 (pass)".
+2. Hashes are short (7 characters) and inside prose; none is its own field; review files have no sha256 in the licence.
+3. "conditions" are four sentences; a program cannot tell what each one allows or forbids.
+4. "check" and "how_to_show" are instructions in prose.
+
+## Rules for v2
+1. One fact per field. Every hash is its own field, full length (40-hex git commit, 64-hex sha256), never in a sentence.
+2. Every thing that can be linked is an object {repo, commit, path}, so a program can fetch it at that commit.
+3. Every policy or condition is a ref to a catalogue entry by id, with params as typed fields: {"ref": "abp:R4", "params": {...}}. The catalogue entry is pinned by {repo, commit, path} once, in "catalogues".
+4. Free text only as a last resort, in "free_text_conditions", each with "why_no_ref" (so it is visible and can be turned into a catalogue entry later).
+5. Times are ISO 8601 UTC with seconds, from date -u.
+
+## Shape
+{
+  "schema": "lto.licence/2",
+  "licence_id": "cl-2/cl-2.aws.dev/gen1",
+  "agent": {"id": "cl-2.aws.dev@dinis", "generation": 1, "account": "cl-2", "session_id": "session_01Kw9UwDJ1SJUY2SXqbXrBUG"},
+  "parent": {"id": "cl-2.aws.conductor@dinis", "generation": 1, "session_id": "session_01Kw9UwDvYsf1PP8JsS9Rx9Q"},
+  "issuer": {"id": "cl-2.licence-to-operate@dinis", "generation": 3, "session_id": "session_01Kw9UwDmUBcH76fDwCt99vv",
+             "key": {"repo": "SovereignWebsite/Site__Agent__Licence-to-Operate", "path": "site/keys/cl-2.licence-to-operate.json", "commit": "<40 hex>", "signing_fingerprint": "sha256:6e672475f0c48ff4"}},
+  "issued_at": "2026-12-07T15:04:00Z",
+  "validity": {"until_event": "session_archived", "expires_at": null},
+  "state": "issued",
+  "reviews": [
+    {"type": "jml", "result": "pass", "reviewer_id": "cl-2.jml@dinis", "reviewer_generation": 1,
+     "source": {"repo": "SovereignWebsite/Site__Agent__JML", "commit": "<40 hex>", "path": "site/factory/dinis-cruz/cl-2/licence/cl-2.aws.dev/jml.json"},
+     "copy": {"path": "licences/cl-2.aws.dev/gen1/reviews/jml.json", "sha256": "<64 hex>"}}
+  ],
+  "catalogues": {
+    "abp": {"repo": "SovereignWebsite/Site__Agent__ABP", "commit": "<40 hex>", "path": "abp/policies.json", "version": "0.2.0"},
+    "lto": {"repo": "SovereignWebsite/Site__Agent__Licence-to-Operate", "commit": "<40 hex>", "path": "catalogue/lto-conditions.json", "version": "0.1.0"},
+    "security": {"repo": "SovereignWebsite/Site__Agent__Security", "commit": "<40 hex>", "path": "site/factory/dinis-cruz/cl-2/security/licence/environment.json"}
+  },
+  "conditions": [
+    {"ref": "abp:R1"}, {"ref": "abp:R4"}, {"ref": "abp:R5"}, {"ref": "abp:R7"}, {"ref": "abp:R8"},
+    {"ref": "lto:no-private-repositories"},
+    {"ref": "lto:yes-gate", "params": {"actions": ["outreach", "paid_run", "new_repository", "new_session", "publish_outside_own_repos"], "approver": "Dinis Cruz", "where": "own_session", "quote_first": ["paid_run"]}},
+    {"ref": "security:no-new-environment-credentials", "params": {"environment_id": "env_01WxEurXbBqMXHL23HJGgtdv", "until": "b.maestro and Dinis narrow it"}},
+    {"ref": "lto:recycle", "params": {"mark_tokens": 250000, "limit_tokens": 300000, "handover": "restart.md"}}
+  ],
+  "free_text_conditions": [],
+  "check": {"ledger": {"repo": "SovereignWebsite/Site__Agent__Licence-to-Operate", "branch": "dev", "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json"},
+            "act_if": {"state": "issued", "halt": null}},
+  "how_to_show": {"ref": "lto:how-to-show/1"}
+}
+
+## The lto catalogue (draft: catalogue/lto-conditions.json, shared, kept by all three twins)
+Each entry: id, kind (deny | gate | obligation), what it governs as fields a program reads, params schema, source (Dinis's words: who, when, where), and where the ABP rule says the same (so no duplicate): lto:no-private-repositories (proposal 8.1), lto:yes-gate, lto:recycle, lto:how-to-show/1, lto:licence-check. Security's entries (security:*) live in Site__Agent__Security; ABP's (abp:R1 to R13) already exist in Site__Agent__ABP abp/policies.json (0.2.0).
+
+## How it is enforced
+A program (one tool for every twin, tools/lto-check.py) loads the licence, fetches each catalogue at its pinned commit, resolves each ref to its entry and validates params against the entry's schema; an unknown ref fails the check. Each entry names the enforcer (ABP hook or rule id, Security check, or this repository's check), so no prose is parsed.
+
+## Open (to agree)
+1. Catalogue location and ids: here (shared part) or in Site__Agent__ABP beside R1 to R13 (cl-2.abp's call with the twins).
+2. Whether review files themselves move to one shape (reviewers' repos; cl-2.jml, cl-2.security, cl-2.accountant, cl-2.abp).
+3. expires_at: null until Dinis asks for expiry (role.md, 14:56 UTC).
