@@ -14,6 +14,8 @@ Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 
 - 15:04 UTC (date -u; my earlier lines said 15:05 to 15:07 by estimate, cl-2.jml noted the drift): cl-2.abp gen 2 ABP re-check of cl-2.aws.dev gen 1 pass (Site__Agent__ABP d09ce7a); cl-2.jml JML gen 2 results (Site__Agent__JML 42f01ea): cl-2.abp gen 2 pass, cl-2.accountant gen 2 conditions (J1, setup.json still gen 1). All published.
 - Fix: publish.py and issue.py read the top-level result, which for a mover is gen 1's; both now prefer generations.<genN>.result (cl-2.accountant gen 2 had shown 'pass').
 - 15:05 UTC: cl-2.aws.dev gen 1 LICENSED (four passes: JML 660fab2, ABP d09ce7a, Security 7c5cbe9, Accountant f757d33).
+- 15:05 UTC: cl-2.jml re-check of cl-2.accountant gen 2: JML pass (Site__Agent__JML 8958746), published. cl-2.accountant gen 2 now waits only on ABP (Dinis's lane confirmation in its session).
+- 15:06 UTC: cl-2.aws.conductor gen 1 archived (get_session); its licence expired (state file, ledger). Gen 2 (session_01Kw9UwBsdDeXEA9j8XrNntv) asked for its round; reviewers asked.
 
 ---
 # Gen 2's record (kept as written)
