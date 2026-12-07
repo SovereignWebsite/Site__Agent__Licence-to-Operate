@@ -60,7 +60,7 @@ Open rounds (reviews already published in licences/<agent>/<genN>/reviews/):
 4. cl-2.accountant gen 2: JML pass 8958746; ABP db3f25e conditions (lane); Security pass (gen 1's 5dcf7a5).
 5. cl-2.abp gen 2: JML, Security, Accountant pass; ABP by cl-3.abp (B1, B2 met in Site__Agent__ABP d69bcf3; re-check routed via b.maestro outbox).
 6. Me: ABP pass afe97c5; JML, Security, Accountant not asked; Dinis has not confirmed my lane in my session.
-7. cl-2.security gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv): JML, ABP, Accountant asked 23:27; Security by b.maestro stand-in. Key Site__Agent__Security df6e5c1. Expire nothing for gen 4 unless the ledger shows it licensed.
+7. cl-2.security gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv): JML, Security (b.maestro 509570d), Accountant pass; ABP R1 (8f12950). Gen 4 archived unlicensed. Key Site__Agent__Security df6e5c1. Expire nothing for gen 4 unless the ledger shows it licensed.
 Reviewers now: cl-2.jml gen 4 session_01Kw9UwCv45tmyK1Mz999Dfe; cl-2.abp gen 2 session_01Kw9UwBY5y6pybvG4co7kVB; cl-2.security gen 4 session_01Kw9UwD2M7ZwjQvR4c8D7hT; cl-2.accountant gen 2 session_01Kw9UwBRjUhoubMSRE9BJaj. Parent: b.maestro gen 12.
 Also: licence v2 draft in design/licence-v2.md (Dinis's ~15:10 ask plus the ABP protection block); not built yet. Take every time from date -u.
 
