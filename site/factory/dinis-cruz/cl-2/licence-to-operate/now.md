@@ -24,7 +24,7 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 | cl-2.jml gen1 | waits | conditions (226aae6) | pass (74a0705) | waits |  |
 | cl-2.abp gen1 | waits | waits | conditions (74a0705: setup.json credentials_used) | waits |  |
 | cl-2.security gen1 | waits | conditions (226aae6) | waits | waits |  |
-| cl-2.accountant gen1 | waits | conditions (70d0644) | conditions (74a0705: setup.json credentials_used) | waits |  |
+| cl-2.accountant gen1 | waits | conditions (70d0644) | pass (5dcf7a5) | waits |  |
 | cl-2.licence-to-operate gen1 | waits | conditions (5faf163) | pass (705647f) | waits |  |
 | cl-2.crm.design-agencies gen1 | pass (8c851d4) | waits | pass (ca423ad) | waits |  |
 - 14:09 UTC: switch-over line and first two licences (cl-2.aws.conductor, cl-2.aws.iam), signed commit 96ae7d4; both told to show it, b.maestro told.
