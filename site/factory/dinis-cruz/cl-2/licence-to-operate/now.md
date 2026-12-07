@@ -25,6 +25,7 @@ Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 
 - ~15:10 UTC: Dinis asked for licence v2 (deterministic, refs); draft design/licence-v2.md (f5ba105); rendered cl-2.aws.dev's licence and showed it to him.
 - 15:16 UTC: cl-2.abp relayed Dinis (~15:15 UTC, its session): licences should show how much the ABP protects (capabilities used vs granted); its protection block (Site__Agent__ABP a862c58) added to design/licence-v2.md. Also relayed: "recycling should now happen at 380, not 200"; not applied to me on a relay (my brief: 250k/300k); asked Dinis.
 - 15:18 UTC: recycle mark now 380k (Dinis ~15:16 UTC via b.maestro gen 11, my parent; Site__Agent__Maestro ce8cae0); setup.json and restart.md updated. My hand-over (031cb3e) stays as an early draft.
+- 15:23 UTC: cl-2.aws.iam gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun, key Site__Agent__AWS 4648d32, area 481acc4) asked for its round; four reviewers asked. Gen 1 (session_01Kw9UwDZnU7jQp73fWupvaW) idle, not archived: expire its licence (96ae7d4) when it is. cl-2.security gen 3: JML a017d57 pass, Accountant 7a6af02 pass, ABP conditions (lane), Security stand-in by b.maestro gen 11 at its 16:18 wake.
 
 ---
 # Gen 2's record (kept as written)
