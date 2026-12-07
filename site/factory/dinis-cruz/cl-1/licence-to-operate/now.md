@@ -24,6 +24,10 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 "No, you can never push to AIC. In fact, your license to operate need to include repos you can attach, and also needs to be very explicit actually on the repos that you can never attach, which actually is, in fact, that's the agent behavior policy actually. So you should never make it. So that change that you have needs to be done by the infrastructure team, literally by the team that has access to that repo."
 - So: no IaC attach, ever; the key entry goes to the infrastructure team (cl-1.infra) as a request. Recorded: role.md Never line; setup.json repositories (may_attach, read_by_clone_only, never_attach); licence-records.md: every licence.json carries may_attach and never_attach. The reviews already in do not check this field; I will ask the reviewers (JML, ABP) to add it to their checks.
 
+## ~14:50 UTC: Dinis asked where account B's "licence to execute" work is (read only)
+- Found: SovereignWebsite/Site__Agent__AWS dev, site/factory/dinis-cruz/cl-2/iam/briefs/2026-12-07__licence-to-execute.md (v0.1 by cl-2.aws.iam gen 1, session_01Kw9UwDZnU7jQp73fWupvaW; cited at 8005646; design only), its Q&A in cl-2/iam/now.md, and the dev agent building PoC 0 to 8 (cl-2/dev/, a97b086).
+- Touches my lane: the browser checks the agent's Licence to Operate, published key and ledger halt before signing (C3 to C6); section 7 makes a Licence to Operate countersigned by Dinis with Google sign-in (nonce = sha256 of licence.json), which fits "we will add later my workflow to sign licences" (~14:20). The licences site (halt.json, /<account>/ledger.json, /<account>/licences/) is what those pages would read. Nothing to do here until the cell asks.
+
 ## Round table (account A), ~14:00 UTC
 | Candidate | JML (cl-1.jml) | ABP | Security-accountant | Signer |
 |---|---|---|---|---|
