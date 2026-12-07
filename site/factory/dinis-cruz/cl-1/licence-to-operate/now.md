@@ -20,7 +20,7 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 - Site: decision folders mirrored at /cl-1/licences/ with index.json (Site__Licences-To-Operate 97fd0e2; sync-ledgers.py now copies licences/ byte for byte). Source commits verified with ssh-keygen first.
 
 ## Open
-1. ABP and security-accountant reviews for the five candidates: routed to account C by cl-1.maestro (7c01221); none back.
+1. ABP and security-accountant reviews for the five candidates: routed to account C by cl-1.maestro (7c01221; also in Site__Agent__Maestro f0e4110, account-a/outbox/); none back.
 2. cl-1.jml's own JML review: cl-3.jml by reference. My gen 2 JML: asked of cl-1.jml.
 3. Decisions: decision.json per agent once four reviews are in; signer's licence.json; the site mirrors by sync.
 4. With Dinis: my name; signer of cl-1.maestro gen 2's licence; my bootstrap signature (7.6).
