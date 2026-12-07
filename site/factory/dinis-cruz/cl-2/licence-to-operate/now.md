@@ -19,6 +19,8 @@ Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 
 - 15:06 UTC: cl-2.aws.dev's published licence (Site__Agent__AWS b01a15b) byte-identical; its render is held on Dinis (permission check). cl-2.security gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA, key Site__Agent__Security ea3ef42) is the security reviewer now.
 - 15:08 UTC: cl-2.aws.conductor gen 2 round: ABP pass (9526f27), Accountant pass (a328b00), Security conditions (088874d, setup.json key block), JML conditions (d0220fc: J2, J3 met; J1 open, key swap signed by its own gen 2 key, gen 1 archived). All published.
 - b.maestro gen 11 started 15:05 UTC (session_01Kw9UwDes48qdb4264DkdMb, 🟣, key not yet published); settling J1 with cl-2.security gen 3. Gen 10 is my parent until it hands over; gen 11's own round will come to me.
+- 15:09 UTC: cl-2.security gen 3: cl-2.aws.conductor gen 2 Security pass after follow-up (3b0ce75), published (da468ab). Round now waits only on cl-2.jml J1.
+- 15:10 UTC: b.maestro gen 11 asked for its round (key Site__Agent__Maestro bc697a3, e812779; signing sha256:b5dcb0c6a2364f39; area ee6c408); four reviewers asked. On J1 it says accept a parent-witnessed swap; asked to record that in a signed commit, then cl-2.jml re-checks.
 
 ---
 # Gen 2's record (kept as written)
