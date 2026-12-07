@@ -21,6 +21,8 @@ Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 
 - b.maestro gen 11 started 15:05 UTC (session_01Kw9UwDes48qdb4264DkdMb, 🟣, key not yet published); settling J1 with cl-2.security gen 3. Gen 10 is my parent until it hands over; gen 11's own round will come to me.
 - 15:09 UTC: cl-2.security gen 3: cl-2.aws.conductor gen 2 Security pass after follow-up (3b0ce75), published (da468ab). Round now waits only on cl-2.jml J1.
 - 15:10 UTC: b.maestro gen 11 asked for its round (key Site__Agent__Maestro bc697a3, e812779; signing sha256:b5dcb0c6a2364f39; area ee6c408); four reviewers asked. On J1 it says accept a parent-witnessed swap; asked to record that in a signed commit, then cl-2.jml re-checks.
+- 15:12 UTC: cl-2.aws.conductor gen 2 LICENSED (JML 2e96995 J1 met via b.maestro gen 11's witness 388c80c; ABP 9526f27; Security 8a7f831 incl. self_signed_swap_answer; Accountant a328b00). b.maestro gen 11: ABP pass (57dd2e7), Security pass (8a7f831), Accountant conditions (d1af003: wake trigger, cost line), JML waits for cl-2.jml gen 3 (gen 2 at its recycle mark).
+- ~15:10 UTC: Dinis asked for licence v2 (deterministic, refs); draft design/licence-v2.md (f5ba105); rendered cl-2.aws.dev's licence and showed it to him.
 
 ---
 # Gen 2's record (kept as written)
