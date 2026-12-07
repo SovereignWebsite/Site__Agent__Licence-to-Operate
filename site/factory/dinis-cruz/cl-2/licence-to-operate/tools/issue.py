@@ -8,9 +8,13 @@ a,gen,aid,sess,parent,T,krepo,kpath,kcommit=sys.argv[1:10]; g=int(gen[3:])
 K=os.environ.get('LTO_SCRATCH','/tmp/lto')+'/src-'+krepo.split('/')[1]
 if not os.path.isdir(K): subprocess.run(['git','clone','-q','--depth','200','-b','dev',f'https://github.com/{krepo}',K],check=True)
 subprocess.run(['git','-C',K,'fetch','-q','origin','dev'])
+import re
+if not re.fullmatch(r'session_[A-Za-z0-9]{20,}',sess): sys.exit(f'bad session id: {sess!r}')
 kfull=subprocess.check_output(['git','-C',K,'rev-parse',kcommit+'^{commit}']).decode().strip()
+if not re.fullmatch(r'[0-9a-f]{40}',kfull): sys.exit(f'key commit not a full sha: {kfull!r}')
 kj=json.loads(subprocess.check_output(['git','-C',K,'show',f'{kfull}:{kpath}']))
-assert kj.get('session','').endswith(sess),('key file names another session',kj.get('session'))
+if kj.get('session','').rsplit('/',1)[-1]!=sess: sys.exit(f"key file names another session: {kj.get('session')!r}")
+if kj.get('agent')!=aid: sys.exit(f"key file names another agent: {kj.get('agent')!r} (expected {aid!r})")
 agent_key={"repository":krepo,"file":kpath,"commit":kfull,"signing_fingerprint":kj['signing_fingerprint'],"encryption_fingerprint":kj.get('fingerprint')}
 S=os.environ.get('LTO_SCRATCH','/tmp/lto')+'/src-Site__Agent__Security'
 if not os.path.isdir(S): subprocess.run(['git','clone','-q','--depth','50','-b','dev','https://github.com/SovereignWebsite/Site__Agent__Security',S],check=True)
