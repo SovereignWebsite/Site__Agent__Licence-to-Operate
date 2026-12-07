@@ -31,6 +31,7 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 - 14:11 UTC: b.maestro gen 9 licensed, 3a2951f.
 - 14:09 UTC: b.maestro is recycling: gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn) started 14:08 and will ask for its own round. Gen 9's licence (3a2951f) stays as the record; when gen 9 is archived I write state-<time>.json 'expired' in its folder and update the ledger.
 - 14:11 UTC: b.maestro gen 10 asked for its round (key Site__Agent__Maestro c108b87, area key 3edd476, setup.json and agent.json 132be98; role.md unchanged since gen 9's round). Asked the four reviewers.
+- 14:13 UTC: b.maestro gen 10 met Security's vault-keys item (Site__Agent__Maestro 19e0ae8); re-check asked of cl-2.security gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw). Its re-check is verified against the key in its commit, so gen 2's new key must be published there.
 - Security's environment item is now a standing note (Site__Agent__Security 3f8ca5c environment.json), copied into each licensed folder as evidence/.
 - ABP open items for crm.conductor, services.conductor, accountant and me: Dinis to confirm the lane in each own session. cl-2.abp's own ABP review: cl-3.abp, asked by b.maestro (Site__Agent__Maestro 0321707).
 A re-check replaces reviews/<reviewer>.json; the earlier one moves to reviews/superseded/<reviewer>-<commit>.json, both in manifest.json.
