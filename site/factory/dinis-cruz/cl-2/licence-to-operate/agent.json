@@ -12,8 +12,8 @@
   "key": {
     "file": "site/keys/cl-2.licence-to-operate.json",
     "commit": "169168b (swap signed by gen 3; gen 3 key retired to site/keys/retired/cl-2.licence-to-operate-gen3.json)",
-    "fingerprint": "sha256:2136ee31721af747",
-    "signing_fingerprint": "sha256:6e672475f0c48ff4"
+    "fingerprint": "sha256:b9a9c3ab5c2ce973",
+    "signing_fingerprint": "sha256:732f612c795f7511"
   },
   "state": "🟢 set up (gen 4); no licence of my own yet",
   "updated": "2026-12-07T15:05Z",
