@@ -13,7 +13,7 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 ## Round table (account A), ~14:00 UTC
 | Candidate | JML (cl-1.jml) | ABP | Security-accountant | Signer |
 |---|---|---|---|---|
-| cl-1.licence-to-operate gen 2 | conditions G1 to G3 (6998ce5), folder gen2; G1 to G3 fixed, re-check asked | waits on account C | waits on account C | Dinis (7.6) |
+| cl-1.licence-to-operate gen 2 | pass after bba8923 (Site__Agent__JML 2e354d6, ~2 min), folder gen2 | waits on account C | waits on account C | Dinis (7.6) |
 | cl-1.jml gen 1 | to cl-3.jml by reference (7c01221) | waits | waits | cl-1.maestro |
 | cl-1.maestro gen 2 | pass, folder gen2 (conditions M1 and on, not blocking) | waits | waits | Dinis (to confirm) |
 | cl-1.infra gen 1 | pass after 653d773 (Site__Agent__JML 7138822), folder gen1 | waits | waits | cl-1.maestro |
