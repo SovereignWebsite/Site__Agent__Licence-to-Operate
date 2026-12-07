@@ -6,7 +6,7 @@
   "checked_at": "2026-12-07T14:01Z",
   "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev (clone, 14:02), area site/factory/dinis-cruz/cl-2/crm/",
   "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "get_session 14:01 UTC: 1.71 USD, 150k tokens of context, idle; configured and served claude-opus-5-5; 1M window.",
     "agent.json: budget_mode (no outreach, no paid run without a quote and Dinis's yes, nothing invented), recycle at 375k with hand-over. No owner, model, wake or paid tools named; no setup.json.",
@@ -23,5 +23,12 @@
   ],
   "cost": {
     "reviewer": "round cost for all five reviews in now.md (get_session); not split per candidate"
+  },
+  "result_initial": "conditions",
+  "follow_up": {
+    "checked_at": "2026-12-07T14:05Z",
+    "commit": "SovereignWebsite/Site__Agent__Conductor dev 4680988 (signed; checked by clone)",
+    "evidence": "now.md line 3: 'Cost: 1.71 USD, 150366 tokens of context (get_session, 14:03 UTC); paid tools: none; pushes today: 3 before this one.' agent.json budget: owner Dinis Cruz, model claude-opus-5-5 configured and served, wake on demand only, paid_tools none, quote_rule, cost_line now.md.",
+    "conditions_met": "both"
   }
 }

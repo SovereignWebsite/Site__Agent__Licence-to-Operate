@@ -6,7 +6,7 @@
   "checked_at": "2026-12-07T14:01Z",
   "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev (clone, 14:02), area site/factory/dinis-cruz/cl-2/aws/",
   "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "get_session 14:01 UTC: 8.35 USD, 244k tokens of context after 17 minutes (created 13:44), cache read 10.3M against 37k output; configured claude-fable-5-2, switched by the user to claude-opus-5-5 (served opus); 1M window, autocompaction at 784k.",
     "agent.json: budget_mode (no AWS spend, deploy or account change without Dinis's yes), recycle at 375k with hand-over. No owner, model or paid tools named; no setup.json.",
@@ -25,5 +25,12 @@
   ],
   "cost": {
     "reviewer": "round cost for all five reviews in now.md (get_session); not split per candidate"
+  },
+  "result_initial": "conditions",
+  "follow_up": {
+    "checked_at": "2026-12-07T14:05Z",
+    "commit": "SovereignWebsite/Site__Agent__Conductor dev 14a560f (signed; checked by clone)",
+    "evidence": "now.md line 18: 'Cost: 8.81 USD, 252374 tokens of context (get_session, 14:04 UTC); paid tools: none; pushes today: 11'. agent.json budget: owner Dinis Cruz, model configured claude-fable-5-2 and served claude-opus-5-5, wake none, paid_tools none, quote_rule, cost_line.",
+    "conditions_met": "both"
   }
 }

@@ -16,12 +16,13 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 | Candidate | JML | ABP | Security | Accountant | Licence |
 |---|---|---|---|---|---|
 | b.maestro gen 9 | conditions (JML 4e3ad8b: J1 setup.json, J2 Wrong session and recycle; J3 name, not blocking) | conditions (ABP ab8531c: role.md yes-gates, Wrong session line) | conditions (Security 0a0abd7: key history, vault-keys.json, least access) | conditions (Accountant c8c9ae1: cost line, budget block, recycle before 367k autocompact) | |
-| cl-2.aws.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | conditions (Accountant c8c9ae1: cost line, budget block) | |
+| cl-2.aws.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | pass (Accountant 17b1b17 re-check) | |
 | cl-2.services.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | conditions (Accountant c8c9ae1: cost line, budget block) | |
-| cl-2.crm.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | conditions (Accountant c8c9ae1: cost line, budget block) | |
-| cl-2.aws.iam gen 1 | waits | waits | waits | conditions (Accountant c8c9ae1: cost line, budget block) | |
+| cl-2.crm.conductor gen 1 | conditions (JML 6ca6bb1) | conditions (ABP a98dced) | conditions (Security bb88286) | pass (Accountant 17b1b17 re-check) | |
+| cl-2.aws.iam gen 1 | conditions (JML e4be732) | conditions (ABP b7cc5ab) | conditions (Security b9c1993) | conditions (Accountant c8c9ae1: cost line, budget block) | |
 | cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant | waits | waits | waits | waits | |
 | cl-2.licence-to-operate gen 1 (me) | waits | waits | waits | waits | b.maestro signs |
+A re-check replaces reviews/<reviewer>.json; the earlier one moves to reviews/superseded/<reviewer>-<commit>.json, both in manifest.json.
 Reviewers message me repository, commit and paths; I verify each commit against the reviewer's published key and copy into licences/<agent>/gen<N>/ with manifest.json.
 
 ## Open
