@@ -28,3 +28,8 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 ## ~13:20 UTC: Dinis, in this session (verbatim)
 "and yes please ask infa (cc master) to create that licenses-to-operate.sovereignweb.site repo and site , which will be added here"
 - Sent to cl-1.maestro (13:21 UTC) to pass to the infrastructure agent (no live infra session seen on account A): public repository, host licenses-to-operate.sovereignweb.site (DNS, certificate, Pages), then attached to this session for the static build (proposal section 9). Spelling: "licenses", as Dinis wrote it. Waiting on the repository name.
+
+## ~13:30 UTC: cl-1.infra@dinis gen 1 (session_018yvwtMzG8u34Fn6tu62bSV)
+- Licences site: drafted, not created (Site__Agent__Infra 8a78a3f, drafts/licenses-to-operate.site.json); planned repository SovereignWebsite/Site__Licenses-To-Operate. Blocked on Dinis: infra's push and policy entry in SovereignWebsite__IaC, and a NO_GROUP entry for the address. Spelling told to infra: "licenses", as Dinis wrote it.
+- It says account A already has push on Site__Agent__Maestro; I hold off until cl-1.maestro decides push or patches for account-a/licence/.
+- Its licence round opened (fourth candidate): JML asked of cl-1.jml; ABP and security-accountant wait on routing; condition 8.1 named for it in particular.
