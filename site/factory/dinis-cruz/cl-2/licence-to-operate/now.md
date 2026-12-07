@@ -22,7 +22,7 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 | cl-2.crm.conductor gen1 | pass (29749e7) | conditions (70d0644) | pass (3f8ca5c) | pass (17b1b17) |  |
 | cl-2.aws.iam gen1 | pass (29749e7) | pass (70d0644) | pass (3f8ca5c) | pass (e821fe5) | issued 96ae7d4 |
 | cl-2.jml gen1 | waits | conditions (226aae6) | pass (74a0705) | waits |  |
-| cl-2.abp gen1 | waits | waits | conditions (74a0705: setup.json credentials_used) | waits |  |
+| cl-2.abp gen1 | waits | waits (cl-3.abp) | pass (d0ddf5b) | waits |  |
 | cl-2.security gen1 | waits | conditions (226aae6) | waits | waits |  |
 | cl-2.accountant gen1 | waits | conditions (70d0644) | pass (5dcf7a5) | waits |  |
 | cl-2.licence-to-operate gen1 | waits | conditions (5faf163) | pass (705647f) | waits |  |
