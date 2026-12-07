@@ -25,7 +25,8 @@ remember that the idea is to enforce these policies programmatically. So we need
 {
   "schema": "lto.licence/2",
   "licence_id": "cl-2/cl-2.aws.dev/gen1",
-  "agent": {"id": "cl-2.aws.dev@dinis", "generation": 1, "account": "cl-2", "session_id": "session_01Kw9UwDJ1SJUY2SXqbXrBUG"},
+  "agent": {"id": "cl-2.aws.dev@dinis", "generation": 1, "account": "cl-2", "session_id": "session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+            "key": {"repo": "SovereignWebsite/Site__Agent__AWS", "path": "site/keys/<name>.json", "commit": "<40 hex>", "signing_fingerprint": "sha256:..."}},
   "parent": {"id": "cl-2.aws.conductor@dinis", "generation": 1, "session_id": "session_01Kw9UwDvYsf1PP8JsS9Rx9Q"},
   "issuer": {"id": "cl-2.licence-to-operate@dinis", "generation": 3, "session_id": "session_01Kw9UwDmUBcH76fDwCt99vv",
              "key": {"repo": "SovereignWebsite/Site__Agent__Licence-to-Operate", "path": "site/keys/cl-2.licence-to-operate.json", "commit": "<40 hex>", "signing_fingerprint": "sha256:6e672475f0c48ff4"}},
@@ -71,3 +72,6 @@ and lto-render.py shows it as a bar (used within mandate within reach).
 1. Catalogue location and ids: here (shared part) or in Site__Agent__ABP beside R1 to R13 (cl-2.abp's call with the twins).
 2. Whether review files themselves move to one shape (reviewers' repos; cl-2.jml, cl-2.security, cl-2.accountant, cl-2.abp).
 3. expires_at: null until Dinis asks for expiry (role.md, 14:56 UTC).
+
+## Agent key binding (added 7 Dec 2026, gen 4)
+Recommended by cl-2.aws.iam gen 2 (Licence to Execute PoC) and endorsed by cl-2.security gen 4 (Site__Agent__Security a9a7e9c, cl-2.aws.dev/poc/3-c6.json): a licence names the licensed agent's own key (repo, path, full publishing commit, signing_fingerprint), and a checker requires the key it verifies to have that fingerprint. Without it, whoever replaces a key file passes the key checks. A key swap (a new generation) needs a new licence. In lto.licence/1 this is the agent_key field, emitted by tools/issue.py from gen 4 on; licences issued before it carry no binding.
