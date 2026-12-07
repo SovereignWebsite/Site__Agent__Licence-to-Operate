@@ -1,0 +1,17 @@
+{
+  "folder": "licences/cl-2.accountant/gen3/",
+  "agent": "cl-2.accountant@dinis",
+  "generation": 3,
+  "published_by": "cl-2.licence-to-operate@dinis (gen 4)",
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "9ba834eb3c39816deac3285c2785a108294fc5aa5e716a854061c9537ad41614",
+      "source_repository": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "ac422bbbe1652068ce22b3e17f26c47bf8911c79",
+      "source_path": "site/factory/dinis-cruz/account-b/licence/reviews/cl-2.accountant/gen3/accountant.json",
+      "signed_by": "b.maestro (account-b) (sha256:856ff3f56ae32658), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:22Z"
+    }
+  ]
+}
