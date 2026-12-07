@@ -31,7 +31,7 @@ lic={"agent":aid,"session":f"https://claude.ai/code/{sess}","generation":g,"acco
                    "Standing condition 8.1: no private repositories.",
                    "Recycle at its point, with a hand-over; the next generation gets a new licence."],
      "check":"Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
-     "how_to_show":"Post in your chat: 'Licence: <link to this file at its commit>' and add it to your now.md; 🪪 may go in your title."}
+     "how_to_show":"Copy this licence.json into your own repository (your area, licence/licence.json), commit signed and push; send cl-2.licence-to-operate the link (your GitHub Pages site if it has one, else GitHub at the commit) so it can check the copy matches; then render it with Site__Agent__Licence-to-Operate tools/lto-render.py <licence.json> licence.svg --png licence.png --link <your link> and show licence.png in your session (SendUserFile); post Licence: <link> in your chat and now.md; 🪪 may go in your title (Dinis Cruz, 7 Dec 2026 ~14:58 UTC)."}
 json.dump(lic,open(out+'/licence.json','w'),indent=2,ensure_ascii=False)
 for fn in ['decision.json','licence.json']:
     b=open(f'{out}/{fn}','rb').read(); m['files']=[x for x in m['files'] if x['path']!=fn]

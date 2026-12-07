@@ -13,6 +13,7 @@ Session: https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR (started 14:49 
 - 14:53 UTC: Dinis "wait!!"; paused (no publish, no messages). 14:54 UTC: Dinis on twins and ownership, recorded in role.md; role.md Wrong-session link now b.maestro gen 10. Held while paused: cl-2.abp re-check of me PASS (Site__Agent__ABP af737fe); cl-2.jml gen 2 (Site__Agent__JML 25a4226): me pass, cl-2.abp pass, cl-2.security conditions (no setup.json), cl-2.accountant conditions (setup.json form), cl-2.jml asks a twin or b.maestro to name its own reviewer.
 - ~14:55 UTC: Dinis: "the key is that we have since source of truth for all agents, sessions and accounts"; recorded in role.md (this repository is the single source of truth).
 - ~14:56 UTC: Dinis on offline issuers (no new licences meanwhile) and later timeouts and expiry dates for licences; recorded in role.md. Held unpublished: cl-2.jml gen 2 re-checks (Site__Agent__JML 4a23f19, ab6a53f): cl-2.abp, cl-2.security, cl-2.accountant and me pass JML, nothing open; cl-2.jml needs another reviewer.
+- ~14:58 UTC: Dinis: every agent publishes its LtO in its own repo, sends me the link, shows an image made from it; "yes carry one and let the maestro known". Relayed verbatim to b.maestro. tools/lto-render.py made; issue.py how_to_show updated. My JML (ab6a53f) and ABP (af737fe) passes published. ~15:00 UTC: ♻️, hand-over in restart.md.
 
 ---
 # Gen 1's record (kept as written)
