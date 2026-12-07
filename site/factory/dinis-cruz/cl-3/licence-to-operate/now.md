@@ -61,3 +61,4 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 - ~15:09 UTC: cl-3.promptugal.conductor's Pages copy now serves and matches the record (sha256 c55023d7...); both copies checked.
 - ~15:14 UTC: ledger: cl-3.conductor gen 7 issued (Site__Agent__Maestro e7405e6, signed by cl-3.maestro gen 12, verified); gen 6 expired.
 - ~15:16 UTC: ledger: cl-3.services.conductor gen 3 issued (Site__Agent__Maestro d952392, signed, verified); gen 2 expired.
+- ~15:17 UTC: cl-3.conductor gen 7's published licence checked: GitHub (f809c08) and Pages both match the record (e7405e6) and the ledger (issued).

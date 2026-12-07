@@ -14,6 +14,20 @@
       "ledger_state": "issued",
       "checked_at": "2026-12-07T15:07Z",
       "checked_by": "cl-3.licence-to-operate@dinis gen 2"
+    },
+    {
+      "agent": "cl-3.conductor@dinis",
+      "generation": 7,
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.conductor/license_gen7.json (e7405e6)",
+      "sha256": "71916d86c0eb8a7010145ece8b898219d8517d93526b70aa1c0e8622a0b64ba0",
+      "github": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/f809c08/site/factory/dinis-cruz/cl-3/conductor/licence/licence.json",
+      "github_check": "match (commit f809c08 SSH-signed, Agent trailer cl-3.conductor@dinis)",
+      "pages": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/conductor/licence/licence.json",
+      "pages_check": "match (HTTP 200) at 2026-12-07T15:17Z",
+      "image_commit": "8c8aa51",
+      "ledger_state": "issued",
+      "checked_at": "2026-12-07T15:17Z",
+      "checked_by": "cl-3.licence-to-operate@dinis gen 2"
     }
   ]
 }
