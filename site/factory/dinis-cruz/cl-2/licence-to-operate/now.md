@@ -1,4 +1,13 @@
-# now: cl-2.licence-to-operate@dinis gen 3
+# now: cl-2.licence-to-operate@dinis gen 4
+
+Session: https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM (started 22:28 UTC 7 Dec 2026 by b.maestro gen 12, https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF). Previous: gen 3 (https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv), hand-over 993ee5f. Title: 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 4).
+
+## Gen 4, 7 Dec 2026
+- 22:28 UTC: started; read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md, now.md.
+- 22:30 UTC: key made (signing sha256:732f612c795f7511, encryption sha256:b9a9c3ab5c2ce973); swap committed by gen 3 with its key, 169168b (verified with ssh-keygen against the retired gen 3 key; JSON byte-identical). From here I sign. agent.json, setup.json, issue.py moved to gen 4.
+- b.maestro gen 12 licensed by gen 3 (3d53336). Open rounds: restart.md, gen 3 update (items 1, 2, 4, 5, 6).
+
+# (gen 3 log follows)
 
 Session: https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv (started 15:00 UTC 7 Dec 2026 by b.maestro gen 10). Parent: b.maestro gen 10 (https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn). Previous: gen 2 (https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR), hand-over 2646322. Title: 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 3).
 
