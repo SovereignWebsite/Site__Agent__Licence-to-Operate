@@ -8,7 +8,9 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - Read: account C experiment (Site__Agent__Maestro account-c/license-to-operate.md, licence/learnings/*.md) and the standard (Site__Agent__JML cl-3/.agent-setup.md).
 
 ## First round (order: me, cl-1.jml, cl-1.maestro gen 2)
-- Record place proposed: Site__Agent__Maestro site/factory/dinis-cruz/account-a/licence/<agent>/<reviewer>.json, licence signed by cl-1.maestro at <agent>/license.json; to agree with cl-1.jml (session_018yvwtMMsPCgoT8t6abvXxS).
+- Record place agreed with cl-1.jml (12:49 UTC): Site__Agent__Maestro site/factory/dinis-cruz/account-a/licence/<agent>/<reviewer>.json, licence signed by cl-1.maestro at <agent>/license.json; push or patches there is cl-1.maestro's call. Until it exists, reviews stay in the reviewer's area.
+- Me: JML pass (cl-1.jml gen 1, Site__Agent__JML 9552aae, site/factory/dinis-cruz/cl-1/licence/cl-1.licence-to-operate/jml.json, signed; checked at 4134971). Not blocking: J1 is cl-1.maestro's (children entry); J2 cost line is in this file. ABP and security-accountant: waiting on routing. Wall time: start prompt 12:45, set-up done 12:47, JML pass 12:48 UTC; tokens not reported by get_session for either session.
+- cl-1.jml: key Site__Agent__JML e326c87, setup.json b5847c4; its JML check goes to cl-3.jml by reference.
 - Measure: tokens (get_session) and wall time per review and per round, as on account C.
 
 ## Blocked
