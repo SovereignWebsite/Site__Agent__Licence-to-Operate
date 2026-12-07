@@ -6,12 +6,23 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 - Started ~13:44 UTC on Dinis's "yes start gen 2 and archive gen 1" (cl-1.maestro's session, relayed).
 - Key: 73c496f here (signing sha256:a2913a062bfb7570; gen 1's 6832238 superseded); same key on Site__Licences-To-Operate c604b98 (gen 1's 7b10758 superseded). Both signatures verified with ssh-keygen.
 - Site__Licences-To-Operate attached with add_repo push (no refusal); tools/check.sh passed.
-- Waiting: cl-1.maestro's word that gen 1 is archived; then the open items below.
+- 13:45 UTC: cl-1.maestro: gen 1 archived (Site__Agent__Maestro__Claude__1 9e7fc48); get_session shows it archived. Carrying on.
 
-## Open (carried from gen 1)
-1. ABP and security-accountant reviews for the five candidates: routed to account C by cl-1.maestro (Site__Agent__Maestro__Claude__1 7c01221); none back.
-2. cl-1.infra conditions I1 to I3 (Site__Agent__JML 98cd45e, 403634c); cl-1.maestro gen 2: JML not yet asked; cl-1.jml: to cl-3.jml by reference.
-3. Decisions: decision.json per agent once four reviews are in; signer's licence.json; mirror licences/ on the site.
+## Round table (account A), ~14:00 UTC
+| Candidate | JML (cl-1.jml) | ABP | Security-accountant | Signer |
+|---|---|---|---|---|
+| cl-1.licence-to-operate gen 2 | asked of cl-1.jml ~14:00 (gen 1's pass, folder gen1, is superseded by the generation) | waits on account C | waits on account C | Dinis (7.6) |
+| cl-1.jml gen 1 | to cl-3.jml by reference (7c01221) | waits | waits | cl-1.maestro |
+| cl-1.maestro gen 2 | pass, folder gen2 (conditions M1 and on, not blocking) | waits | waits | Dinis (to confirm) |
+| cl-1.infra gen 1 | pass after 653d773 (Site__Agent__JML 7138822), folder gen1 | waits | waits | cl-1.maestro |
+| cl-1.services.conductor gen 1 | pass after 81f6d37 (1cdccd7), folder gen1 | waits | waits | cl-1.maestro |
+- Account C: no reply yet to 7c01221 (checked ~13:58 UTC: Site__Agent__Maestro, Site__Agent__ABP dev; nothing on cl-1 candidates). No decision.json until ABP and security-accountant are in.
+- Site: decision folders mirrored at /cl-1/licences/ with index.json (Site__Licences-To-Operate 97fd0e2; sync-ledgers.py now copies licences/ byte for byte). Source commits verified with ssh-keygen first.
+
+## Open
+1. ABP and security-accountant reviews for the five candidates: routed to account C by cl-1.maestro (7c01221); none back.
+2. cl-1.jml's own JML review: cl-3.jml by reference. My gen 2 JML: asked of cl-1.jml.
+3. Decisions: decision.json per agent once four reviews are in; signer's licence.json; the site mirrors by sync.
 4. With Dinis: my name; signer of cl-1.maestro gen 2's licence; my bootstrap signature (7.6).
 5. Site: CI build with signature checks (9.3), per-licence pages, check.js, my agents.json entry; certificate with cl-1.infra.
 
