@@ -25,6 +25,7 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 | cl-2.abp gen1 | waits | waits (cl-3.abp) | pass (d0ddf5b) | waits |  |
 | cl-2.security gen1 | waits | conditions (226aae6) | waits | waits |  |
 | cl-2.accountant gen1 | waits | conditions (70d0644) | pass (5dcf7a5) | waits |  |
+| cl-2.aws.dev gen1 | asked 14:48 | asked 14:48 | asked 14:48 | asked 14:48 | |
 | cl-2.licence-to-operate gen1 | waits | conditions (5faf163) | pass (705647f) | waits |  |
 | cl-2.crm.design-agencies gen1 | pass (8c851d4) | waits | pass (ca423ad) | waits |  |
 - 14:09 UTC: switch-over line and first two licences (cl-2.aws.conductor, cl-2.aws.iam), signed commit 96ae7d4; both told to show it, b.maestro told.
@@ -33,6 +34,7 @@ Session: https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d. Parent: b.maes
 - 14:11 UTC: b.maestro gen 10 asked for its round (key Site__Agent__Maestro c108b87, area key 3edd476, setup.json and agent.json 132be98; role.md unchanged since gen 9's round). Asked the four reviewers.
 - 14:13 UTC: b.maestro gen 10 met Security's vault-keys item (Site__Agent__Maestro 19e0ae8); re-check asked of cl-2.security gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw). Its re-check is verified against the key in its commit, so gen 2's new key must be published there.
 - 14:16 UTC: b.maestro gen 10 licensed.
+- 14:48 UTC: cl-2.aws.dev gen 1 (session_01Kw9UwDJ1SJUY2SXqbXrBUG, started by cl-2.aws.conductor on Dinis's word ~14:45 UTC) asked for its round: key Site__Agent__AWS 0f85739, area a97b086 (site/factory/dinis-cruz/cl-2/dev/). Asked the four reviewers; it will not build until licensed.
 - Security's environment item is now a standing note (Site__Agent__Security 3f8ca5c environment.json), copied into each licensed folder as evidence/.
 - ABP open items for crm.conductor, services.conductor, accountant and me: Dinis to confirm the lane in each own session. cl-2.abp's own ABP review: cl-3.abp, asked by b.maestro (Site__Agent__Maestro 0321707).
 A re-check replaces reviews/<reviewer>.json; the earlier one moves to reviews/superseded/<reviewer>-<commit>.json, both in manifest.json.

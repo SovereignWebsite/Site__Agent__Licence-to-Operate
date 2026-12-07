@@ -41,7 +41,8 @@
     "cl-2.security",
     "cl-2.accountant",
     "cl-2.licence-to-operate (gen 1)",
-    "conductors' children as they start (cl-2.crm.design-agencies next)"
+    "conductors' children as they start (cl-2.crm.design-agencies next)",
+    "cl-2.aws.dev (gen 1), asked 14:48 UTC (child of cl-2.aws.conductor)"
   ],
   "licences": [
     {
