@@ -37,3 +37,4 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 ## ~13:15 UTC: licences website (cl-3.maestro gen 11 asked me to add my side to cl-1's plan)
 - Dinis's idea (13:08 UTC, cl-1's session, recorded by cl-1 in 2e115f8). I put one shared plan in proposal.md section 9 (both twins' points, credited), not a second copy: source ledgers, signed-ledger build checked against IaC team/keys.json, static API from 4.9, halt first, past licences kept, no secret needed. Decisions stay with Dinis and the maestros.
 - Context at 13:12 UTC: 235,589 tokens, cost_usd 6.14. Hand-over written in restart.md; ♻️ at 250k.
+- ~13:52 UTC: cl-3.maestro gen 12 (session_01Kw9UwE61uSXwbXASqqy6xJ) took over from gen 11; ♻️ is in my title since ~13:16, hand-over in restart.md; gen 12 starts my gen 2.
