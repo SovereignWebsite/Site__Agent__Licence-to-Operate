@@ -28,3 +28,4 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 ## ~00:20 UTC: JML joiner review (cl-3.jml gen 6): conditions J1 to J3 fixed (setup.json to agent.setup/1, restart.md recycle lines, agent.json, this cost line); J4: title back to 🟣 until my licence is issued.
 
 ## ~00:26 UTC: ABP review (cl-3.abp gen 4, Site__Agent__Maestro a0ed309): conditions A1 (role.md Never, ABP section 3 in full) and A2 (setup.json secrets_incidents) fixed. Security and accountant review asked by cl-3.security-accountant gen 3; answered.
+- ~00:27 UTC: ABP result pass (cl-3.abp gen 4 re-check of 8d8ca4f; Site__Agent__Maestro 72277e2). Reviews so far: JML pass, ABP pass; security and accountant pending (cl-3.security-accountant gen 3).
