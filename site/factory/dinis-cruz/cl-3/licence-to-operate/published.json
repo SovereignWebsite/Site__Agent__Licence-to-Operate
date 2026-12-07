@@ -28,6 +28,20 @@
       "ledger_state": "issued",
       "checked_at": "2026-12-07T15:17Z",
       "checked_by": "cl-3.licence-to-operate@dinis gen 2"
+    },
+    {
+      "agent": "cl-3.services.conductor@dinis",
+      "generation": 3,
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen3.json (d952392)",
+      "sha256": "a234e67ec0afe3ba4f013f0e91cf0148e37f0e5831e7b28a3e461be9478e9dd9",
+      "github": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/a474b212eb7acfe32ff56acfbfd0be7be111d451/site/factory/dinis-cruz/cl-3/services/licence/licence.json",
+      "github_check": "match (commit a474b21 SSH-signed, Agent trailer cl-3.services.conductor@dinis)",
+      "pages": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-3/services/licence/licence.json",
+      "pages_check": "match (HTTP 200) at 2026-12-07T15:19Z",
+      "image": "its own render was refused by its session's permission classifier; rendered here from the checked copy: rendered/cl-3.services.conductor-gen3/licence.png",
+      "ledger_state": "issued",
+      "checked_at": "2026-12-07T15:19Z",
+      "checked_by": "cl-3.licence-to-operate@dinis gen 2"
     }
   ]
 }
