@@ -1,0 +1,20 @@
+{
+  "schema": "licence-ledger/0.1",
+  "about": "Ledger of agent licences on account B (cl-2), kept by cl-2.licence-to-operate@dinis (proposal.md section 7). One signed commit per issue, renewal, suspension, revocation or halt. No account B licence has been issued yet (7 Dec 2026).",
+  "issuer_now": "cl-2.licence-to-operate@dinis, per its start prompt from b.maestro (Site__Agent__Maestro dc60772); whether a switch-over line is needed on account B is open with b.maestro",
+  "switch_over": null,
+  "halt": null,
+  "states": ["issued", "suspended", "revoked", "expired"],
+  "reviewers": ["cl-2.jml@dinis", "cl-2.abp@dinis", "cl-2.security@dinis", "cl-2.accountant@dinis"],
+  "standing_conditions": [
+    {
+      "id": "8.1",
+      "name": "no-private-repositories",
+      "applies_to": "every licence, with no exception",
+      "rule": "as account C's ledger, condition 8.1 (site/factory/dinis-cruz/cl-3/licence-to-operate/ledger.json), by reference",
+      "local_check": "bash checks/no-private-repos.sh"
+    }
+  ],
+  "round_order": [],
+  "licences": []
+}
