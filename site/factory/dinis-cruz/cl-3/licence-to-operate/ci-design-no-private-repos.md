@@ -17,6 +17,13 @@ A workflow's own token sees only public repositories and its own. A private repo
 4. On a failure: the run is red; IaC CI writes a signed finding file for the Licence-to-Operate agent, which records it against the licence of the agent that created the repository (ledger condition 8.1, on_breach), and cl-3.maestro asks Dinis to make it public.
 5. Prevention, not only detection (Dinis: neither "the mandate and the ability"): at organisation level, Dinis sets the members' repository creation permission to public only (Organisation settings, Member privileges, Repository creation), and the infrastructure agent's credentials carry no Administration write. That is Dinis's to do; this design only names it.
 
+## Conditions before wiring (cl-3.security-accountant gen 3, Site__Agent__Maestro 9875440)
+
+- Dinis's yes, through a decisions agent first.
+- The App is the choice; a PAT only as fallback, 90 days at most, with its renewal date recorded.
+- The token-minting workflow runs only on IaC's default branch, scheduled or manual, never on pull requests from forks; cl-3.security-accountant checks the workflow file before it is enabled.
+- Every action pinned to a commit SHA.
+
 ## Open
 
 - Which agent is "the infrastructure agent": condition 8.1 applies to every one (cl-1.infra@SovereignWebsite.dinis on account A, cl-6.infra@PrompTugal.dinis on account F, any IaC keeper); the name Dinis meant is with him through cl-3.maestro.
