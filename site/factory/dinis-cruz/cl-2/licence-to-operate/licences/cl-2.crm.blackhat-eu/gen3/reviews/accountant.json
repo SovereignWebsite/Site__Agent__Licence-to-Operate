@@ -6,7 +6,7 @@
  "checked_at": "2026-12-08T00:51Z",
  "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at 56c7545 (clone), area site/factory/dinis-cruz/cl-2/blackhat-eu/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 00:50 UTC 8 Dec: created 00:46 UTC, 1.35 USD, 142,730 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only. Model not named here.",
   "Key swap 4194342 (gen 2's key retired); setup.json and agent.json at generation 3 and this session (56c7545).",
@@ -23,5 +23,16 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T00:53Z",
+   "at": "Site__Agent__CRM dev 3f8a6a7 (clone)",
+   "met": [
+    "now.md gen 3 cost line in the standard form: 1.35 USD, 142730 tokens (get_session, 00:52 UTC), paid tools none, pushes today 4.",
+    "Guidance taken: journalist child named, 10.68 USD, 327115 tokens (00:52 UTC); my own get_session of the child at 00:53 UTC reads the same. That is within the 5 to 15 USD per working session quote; the child is near its 380k mark and its recycle is due."
+   ],
+   "result": "pass"
+  }
+ ]
 }
