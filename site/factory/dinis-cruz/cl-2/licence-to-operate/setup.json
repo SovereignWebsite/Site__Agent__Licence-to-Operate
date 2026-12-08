@@ -1,8 +1,8 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.licence-to-operate@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL",
-  "generation": 8,
+  "session": "https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW",
+  "generation": 9,
   "account": "cl-2 (account B)",
   "parent": {
     "agent": "b.maestro (gen 12)",
@@ -34,7 +34,7 @@
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/licence-to-operate/",
-    "access": "push (session source; gen 8 key swap cd37b21)"
+    "access": "push (session source; gen 9 key swap d49ea37)"
   },
   "working_repositories": [
     {
@@ -56,11 +56,11 @@
   ],
   "key": {
     "file": "site/keys/cl-2.licence-to-operate.json",
-    "commit": "cd37b21 (swap signed by gen 7; gen 7 key retired to site/keys/retired/cl-2.licence-to-operate-gen7.json)",
-    "fingerprint": "sha256:4c06bedc323301b7",
-    "signing_fingerprint": "sha256:f1e11035e8dfd4a6"
+    "commit": "d49ea37 (swap signed by gen 8; gen 8 key retired to site/keys/retired/cl-2.licence-to-operate-gen8.json)",
+    "fingerprint": "sha256:e4d9b11956c74a87",
+    "signing_fingerprint": "sha256:d5da27c4e3ed72d1"
   },
-  "title": "🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 8)",
+  "title": "🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 9)",
   "wake": "messages from b.maestro and the four reviewers through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
@@ -102,7 +102,7 @@
   },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
-  "updated_at": "2026-12-08T03:04Z",
+  "updated_at": "2026-12-08T21:13Z",
   "previous_generation": "gen 6, session_01Kw9UwBmuRh4HCUPBYeSx88 (recycled at ~361k, hand-over e70157b and updates to 6909906)",
   "lane_confirmation": {
     "asked": "Dinis, please confirm in this session that my lane is to issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have all signed.",
