@@ -1,0 +1,17 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.crm.ux/gen3",
+  "agent": "cl-2.crm.ux",
+  "generation": "gen3",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "ba880365bff072f447b48175ec0f4b97d14e86344feccc63aa7af93c5fd66740",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "39e0833e56a6542f6c92b82b24445e7b7e2622c4",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.crm.ux/gen3/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:5879957bf9243e9b), verified with ssh-keygen",
+      "copied_at": "2026-12-08T21:17Z"
+    }
+  ]
+}
