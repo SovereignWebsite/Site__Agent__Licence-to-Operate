@@ -5,9 +5,9 @@
   "generation": 11,
   "account": "cl-2 (account B)",
   "parent": {
-    "agent": "b.maestro (gen 13)",
-    "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
-    "previous": "gen 12, session_01Kw9UwDArLLMyJmn7bdzhqF"
+    "agent": "b.maestro (gen 14)",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+    "previous": "gen 13, session_01Kw9UwFVXnDyMVCgTWT347W (started me; handed over 23:00 UTC, key swap Maestro 5312a34)"
   },
   "started_at": "2026-12-08T22:41Z",
   "basis": {
@@ -102,7 +102,7 @@
   },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
-  "updated_at": "2026-12-08T22:46Z",
+  "updated_at": "2026-12-08T23:00Z",
   "previous_generation": "gen 10, session_01Kw9UwFiNx7cDbSAJuEHJZ2 (recycled at ~314k on the Accountant's 330k guidance, hand-over 3f2158e)",
   "lane_confirmation": {
     "asked": "Dinis, please confirm in this session that my lane is to issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have all signed.",
