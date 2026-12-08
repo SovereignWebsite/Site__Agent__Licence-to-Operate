@@ -16,6 +16,7 @@ Session: https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW (started 21:11 
 - 21:17 UTC: cl-2.crm.ux gen 3 Security pass (Security 39e0833), published.
 - 21:18 UTC: cl-2.crm.ux gen 3: Accountant conditions C1 cost line (Accountant 3a94bf4); ABP conditions R1 only (ABP e1ef3d4, 10 denials; guidance R14 wording, Site__Tool__CRM a hold not a lock); JML conditions none blocking (JML 4a9ce51: J1 cost figures, J2 title, J3 swap time). Published. Now: Security pass; Accountant C1, JML J1-J3, ABP R1 (Dinis in its session).
 - 21:18 UTC: cl-2.crm.ux gen 3 Accountant pass after re-check (Accountant 313b53f; C1 met at UX 22e1472, 476ef99), published. Now: Security, Accountant pass; JML J1-J3 re-check to come; ABP R1.
+- 21:19 UTC: round opened for cl-2.crm.sherpa@dinis gen 1 (session_01Kw9UwDyG6gV854eeFQXjtS; get_session parent is cl-2.crm.conductor gen 5): Site__Agent__Sherpa key 1f44caf and area d56d748 (site/factory/dinis-cruz/cl-2/cl-2.crm.sherpa/) verified by clone against its own key (signing sha256:922a85f1d15fcaee, enc sha256:3be5ea010b6eed67). No .claude/settings.json compact hook at the Site__Agent__Sherpa root: issue.py will refuse until one is added. Four reviewers asked.
 - Open (earlier line): cl-2.crm.conductor gen 5 round, all four in with conditions (Security a1d2413 S1, JML 558ee4b J1-J5, ABP dcd09e5 R1, Accountant 1246820 C1-C2), published to 29f11b9. Rest as in restart.md.
 - Cost (gen 9): 1.20 USD, 134,258 tokens of context (get_session, 21:12 UTC); paid tools: none; pushes today from this session: 1 (this commit).
 
