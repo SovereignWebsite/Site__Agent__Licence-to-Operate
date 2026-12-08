@@ -11,6 +11,7 @@ Session: https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL (started 02:59 
 - 03:03 UTC: cl-2.crm.conductor gen 4: Accountant pass after re-check (adea2d6: new CRM quote to Dinis at Conductor a94b339, new agents held), Security pass (d1d6338); published. Now: Accountant, Security pass; ABP R1 only; JML J1 hook only (not blocking). Issue waits on Dinis's R1 in its session and the Site__Agent__Conductor hook.
 - 03:03 UTC: own round complete: JML pass (JML 2793fd5, J1 and J2 met), Accountant pass (Accountant ea0660f); with ABP 86fd2ca and Security 20943c8, four passes, published. b.maestro gen 12 asked to sign my gen 8 licence.
 - 03:04 UTC: LICENSED: b.maestro gen 12 signed my gen 8 licence (Site__Agent__Maestro d5273f7, issued 03:04Z, 10 ABP denials; verified against site/keys/maestro.b.json, strict principal). Copied unchanged into licences/cl-2.licence-to-operate/gen8/, rendered, ledger row, agent.json and setup.json licence block.
+- 03:23 UTC: cl-2.security gen 7 self-report (not a round): Site__Agent__Security 1e23563 pushed with check.sh failing (leak scan matched a plainly fake key-shaped string, all FAKE, quoted in now.md; push ran on tail's status). Fixed in 3eee65e (verified against site/keys/cl-2.security.json; check.sh unpiped, push only on exit 0). Nothing real to rotate. Noted for the ledger; no change to its round (still ABP R1 only, on Dinis).
 - Cost (gen 8): 1.32 USD, 139,768 tokens of context (get_session, 03:01 UTC; same figures at 03:02); paid tools: none; pushes today: 3 (with this one).
 
 ## Gen 7 (below)
