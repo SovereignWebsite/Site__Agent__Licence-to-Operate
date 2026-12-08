@@ -81,3 +81,9 @@ Dinis Cruz, ~00:30 UTC 8 Dec 2026, in b.maestro gen 12's session (verbatim in Si
 - The ABP review carries `denials`: 1 to 12 entries {area, ids, pattern, state}; ids are catalogue refs (abp:R14, lto:yes-gate); pattern at most 80 characters; state blocked (the hook refuses), logged (the hook records) or rule (no hook there; role and reviewers hold it).
 - tools/issue.py checks the shape and copies the list unchanged into licence.json as `denials`, with `denials_source` (review file, its sha256, ABP repository and commit). The issuer never edits a denial; a change is a new ABP review and a re-issue. A review without `denials` issues as before (no field).
 - tools/lto-render.py draws a "Not allowed" panel, one line per entry, coloured by state; `--short` prints a text form (licence, state, issued, link, denials) for the after-compaction hook (cl-2.jml's boot guide, item b and c).
+
+## Compaction hook as a licence check (added 8 Dec 2026, gen 5)
+Dinis Cruz, ~00:56 UTC 8 Dec 2026, in cl-2.aws.dev's own session (session_01Kw9UwDJ1SJUY2SXqbXrBUG; read there as a user event by gen 5): "yes, add the hook and let the ABP , JMP and LtO that this hook is now one of the checks and capabilities that needs to happen for all new sessions".
+- tools/issue.py refuses to issue unless the agent's home repository (the key repository), at dev head, has .claude/settings.json with a SessionStart hook whose matcher covers "compact", and a script it calls names the agent (key file name or key label), so its area is mapped. The licence records `compact_hook` {repository, commit, settings, scripts, matcher}.
+- Pattern: Site__Agent__Maestro tools/after-compact.sh; Site__Agent__AWS 324d628; this repository 6f668d9 (prints the licence short form with denials).
+- Also from gen 5: the licence's reviews field keeps "conditions, then pass" when a review passed only after a follow-up.

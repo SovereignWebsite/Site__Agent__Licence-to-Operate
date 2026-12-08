@@ -16,6 +16,24 @@ if not re.fullmatch(r'[0-9a-f]{40}',kfull): sys.exit(f'key commit not a full sha
 kj=json.loads(subprocess.check_output(['git','-C',K,'show',f'{kfull}:{kpath}']))
 if kj.get('session','').rsplit('/',1)[-1]!=sess: sys.exit(f"key file names another session: {kj.get('session')!r}")
 if kj.get('agent')!=aid: sys.exit(f"key file names another agent: {kj.get('agent')!r} (expected {aid!r})")
+# Compaction hook (Dinis Cruz, ~00:56 UTC 8 Dec 2026, in cl-2.aws.dev's session: "add the hook and let the ABP , JMP and LtO that this hook
+# is now one of the checks and capabilities that needs to happen for all new sessions"): the agent's home repository, at dev head, runs a
+# SessionStart hook whose matcher covers "compact", and the script it calls names this agent (its key file or key label), so its area is mapped.
+hc=subprocess.check_output(['git','-C',K,'rev-parse','origin/dev']).decode().strip()
+try: st=json.loads(subprocess.check_output(['git','-C',K,'show',f'{hc}:.claude/settings.json'],stderr=subprocess.DEVNULL))
+except Exception: sys.exit(f'compact hook: {krepo} has no .claude/settings.json at dev {hc[:7]}')
+cmds=[h.get('command','') for e in st.get('hooks',{}).get('SessionStart',[]) if 'compact' in str(e.get('matcher','')) for h in e.get('hooks',[])]
+if not cmds: sys.exit(f'compact hook: {krepo} .claude/settings.json has no SessionStart hook matching "compact"')
+scripts=sorted({m for c in cmds for m in re.findall(r'(?:\$CLAUDE_PROJECT_DIR/|\./)?((?:tools|\.claude)/[\w./-]+\.(?:sh|mjs|js|py))',c)})
+names={kpath.rsplit('/',1)[-1][:-5],str(kj.get('bundle',{}).get('label','')),aid.split('@')[0]}-{''}
+mapped=[]
+for s_ in scripts:
+    try: body=subprocess.check_output(['git','-C',K,'show',f'{hc}:{s_}'],stderr=subprocess.DEVNULL).decode('utf-8','replace')
+    except Exception: continue
+    if any(n.split('-sovereignwebsite')[0] in body for n in names): mapped.append(s_)
+if not mapped: sys.exit(f'compact hook: none of {scripts} in {krepo} at {hc[:7]} names {sorted(names)} (area not mapped)')
+compact_hook={"repository":krepo,"commit":hc,"settings":".claude/settings.json","scripts":mapped,"matcher":"compact"}
+if os.environ.get('LTO_CHECK_ONLY'): print('compact hook ok', compact_hook); sys.exit(0)
 agent_key={"repository":krepo,"file":kpath,"commit":kfull,"signing_fingerprint":kj['signing_fingerprint'],"encryption_fingerprint":kj.get('fingerprint')}
 S=os.environ.get('LTO_SCRATCH','/tmp/lto')+'/src-Site__Agent__Security'
 if not os.path.isdir(S): subprocess.run(['git','clone','-q','--depth','50','-b','dev','https://github.com/SovereignWebsite/Site__Agent__Security',S],check=True)
@@ -32,6 +50,10 @@ revs={}
 for r in ["jml","abp","security","accountant"]:
     f=[x for x in m['files'] if x['path']==f'reviews/{r}.json'][0]; d=json.load(open(f'{out}/reviews/{r}.json'))
     revs[r]={"file":f'reviews/{r}.json',"sha256":f['sha256'],"source_commit":f['source_commit'],"result":(d.get('generations',{}).get(gen,{}).get('result') if d.get('generations',{}).get(gen) else None) or d.get('result_after_follow_up') or d.get('result')}  # a per-generation result wins over the top-level one (gen 3, 7 Dec)
+for r,v in revs.items():  # keep both steps when a review passed only after a follow-up (cl-2.security gen 5, L3)
+    d=json.load(open(f'{out}/reviews/{r}.json')); g=d.get('generations',{}).get(gen) or {}
+    first=str(g.get('result') or d.get('result') or ''); fu=g.get('result_after_follow_up') or d.get('result_after_follow_up')
+    v['shown']=f"conditions, then {fu}" if (fu and 'condition' in first.lower()) else ('conditions, then pass' if v['result']=='pass after follow-up' else v['result'])
 PASS={'pass','pass after follow-up'}  # the second literal: cl-2.security gen 5's form (8 Dec), same meaning as result_after_follow_up=pass
 assert all(v['result'] in PASS for v in revs.values()),revs
 # ABP denials (Dinis ~00:30 UTC 8 Dec, via b.maestro gen 12; shape by cl-2.abp gen 3, Site__Agent__ABP c0669ed, agreed by gen 5):
@@ -49,8 +71,8 @@ dec={"agent":aid,"generation":g,"session":f"https://claude.ai/code/{sess}","deci
      "basis":"all four reviewers signed pass"}
 json.dump(dec,open(out+'/decision.json','w'),indent=2,ensure_ascii=False)
 lic={"agent":aid,"session":f"https://claude.ai/code/{sess}","generation":g,"account":"cl-2 (account B)","parent":parent,
-     "agent_key":agent_key,"issued_by":me,"issued_at":T,"valid_until":f"end of this session (gen {g})","state":"issued","result":"licensed",
-     "reviews":{r:f"{v['source_commit'][:7]} ({v['result']})" for r,v in revs.items()},
+     "agent_key":agent_key,"compact_hook":compact_hook,"issued_by":me,"issued_at":T,"valid_until":f"end of this session (gen {g})","state":"issued","result":"licensed",
+     "reviews":{r:f"{v['source_commit'][:7]} ({v['shown']})" for r,v in revs.items()},
      "conditions":["Standing environment note (Security): no new credentials on account B's shared environment until b.maestro and Dinis narrow it; its setup.json declares the environment credentials it does not use.",
                    "Yes-gates in role.md hold: no outreach, paid run, new repository, new session beyond its mandate, or publishing beyond its own repositories without Dinis's yes in its own session; a quote first for anything paid.",
                    "Standing condition 8.1: no private repositories.",
