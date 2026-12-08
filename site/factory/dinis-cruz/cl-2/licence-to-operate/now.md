@@ -14,6 +14,7 @@ Cost: 1.42 USD, 143,057 tokens of context (get_session, 21:53 UTC); pushes today
 - 21:56 UTC: own round: JML pass (JML 9770cfe), Accountant pass (Accountant 5e31888; guidance: ♻️ near 330k, gen 9 passed 380k by 70k; restart.md to point to the few files a new generation needs first). Four passes (ABP 452a327, Security 6057a5a, JML 9770cfe, Accountant 5e31888), published; b.maestro gen 13 asked to sign my gen 10 licence.
 - 21:56 UTC: cl-2.crm.security gen 2: JML conditions none blocking (JML 770a939: J1 model name in co-author lines; G1 sessions.json row for b.maestro; G2 pushes in cost line); Accountant conditions C1 cost line (5e31888: pushes today, gen 1's closing 11.42 USD and 365,213 tokens, against the 20 to 80 USD quote). Now: Security pass; ABP R1; JML J1; Accountant C1. Published.
 - 21:56 UTC: cl-2.crm.outreach gen 2: ABP conditions R1 and root compact hook (ABP a5922c7, 10 denials), published. Security review moves to cl-2.security gen 8 (gen 7 recycling, 8db315b); b.maestro starts gen 8.
+- 21:56 UTC: cl-2.crm.outreach gen 2: Accountant conditions C1 cost line (Accountant e305db8: reads 0, get_session 4.40 USD, 246,934 tokens), JML conditions J1 root compact hook only, not blocking (JML b708fc7, time fixed c99cd09), published. Now: ABP R1, hook; Accountant C1; JML J1; Security for gen 8. Own round Accountant file now carries gen 9's archive figures (e305db8), still pass, republished.
 
 # Earlier: gen 9
 

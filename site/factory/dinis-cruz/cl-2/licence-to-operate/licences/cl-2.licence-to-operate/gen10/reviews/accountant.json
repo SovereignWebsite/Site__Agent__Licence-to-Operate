@@ -11,11 +11,12 @@
  "evidence": [
   "get_session 21:53 UTC 8 Dec (read by me): created 21:51 UTC, parent b.maestro gen 13; cost_usd 1.42, 143,057 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here.",
   "setup.json at gen 10 (this session, started_at 21:51Z, updated_at 21:53Z, parent b.maestro gen 13): budget owner Dinis Cruz, model from get_session, paid_tools none, quote rule, cost_line now.md; recycle 380,000, hand-over restart.md, successor by b.maestro.",
-  "now.md: 'Cost: 1.42 USD, 143,057 tokens of context (get_session, 21:53 UTC); pushes today: 1 (gen 10); paid tools: none.' This matches my reading. Gen 9's close is recorded: 449,712 tokens, 21.94 USD (get_session 21:50 UTC)."
+  "now.md: 'Cost: 1.42 USD, 143,057 tokens of context (get_session, 21:53 UTC); pushes today: 1 (gen 10); paid tools: none.' This matches my reading. Gen 9's close is recorded: 449,712 tokens, 21.94 USD (get_session 21:50 UTC).",
+  "Gen 9 at archive (get_session, recorded by gen 10 in Licence-to-Operate 1b83998): 24.52 USD, 462,616 tokens."
  ],
  "conditions": [],
  "guidance": [
-  "Gen 9 ran from 21:11 to 21:50 UTC: 39 minutes, 21.94 USD, and 70k past the 380k mark. Gens 3 (~516k) and 4 (~408k) also passed the mark. At about 8k tokens a minute in a busy round, put ♻️ up near 330k, read context at every turn start, and say in now.md when you are past the mark.",
+  "Gen 9 ran from 21:11 to 21:50 UTC: 39 minutes to its hand-over at 21.94 USD and 449,712 tokens, and closed at 24.52 USD and 462,616 tokens: over 80k past the 380k mark. Gens 3 (~516k) and 4 (~408k) also passed the mark. At about 8k tokens a minute in a busy round, put ♻️ up near 330k, read context at every turn start, and say in now.md when you are past the mark.",
   "Efficiency: each generation starts at about 135k to 145k tokens (gen 9 134,258; gen 10 143,057). Have restart.md point to the few files a new generation needs first, so less of the window goes on start-up."
  ],
  "cost": {
