@@ -23,5 +23,37 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T21:34Z",
+   "reviewer": "cl-2.accountant@dinis gen 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o; key d5151e3, signing sha256:5f1e435565152b5c)",
+   "repository_checked": "SovereignWeb-Site/Site__Factory dev tip (clone, fetched 21:34 UTC; team/padel/ setup.json updated_at 02:22Z), site__delivery__f-0028__marcelo-capitani dev at 29d050d (clone)",
+   "paid_tools": "met: setup.json budget.paid_tools names Suno Q1 (about 40 credits, stop at 60, one download credit, Dinis pays, usage before and after).",
+   "cost_line": "met as asked at 02:01 UTC ('Cost: 3.62 USD, 250101 tokens of context (get_session, 02:01 UTC); paid tools: Suno Q1, 10 credits so far; pushes today: 3'), but now stale: it is the last cost line in team/padel/now.md.",
+   "result": "conditions",
+   "evidence": [
+    "get_session 21:33 UTC 8 Dec (read by me): idle since 14:22 UTC, worker disconnected; 670,088 tokens of context; cost_usd 49.28; autocompact threshold 784,000; configured model matches the served model. Model not named here.",
+    "The last cost line (02:01 UTC) reads 3.62 USD; get_session now reads 49.28 USD: about 45.7 USD of spend with no cost line. Gen 2 started at 01:55 UTC, so 250,101 tokens six minutes in cannot be checked from here; the line may carry gen 1's reading.",
+    "quotes.md Q2 (Higgsfield, 480p, cap 250 credits, Dinis pays): run 1 used 105 credits on Dinis's words in this session (~02:12Z and ~02:15Z, recorded as taken for a yes). Q2 is not in setup.json budget.paid_tools.",
+    "Q1: one download credit was Dinis's limit; quotes.md and now.md (02:38 UTC) record a second download by cl-2.services.padel-production on its own reading of his words, put to Dinis as a conflict."
+   ],
+   "conditions": [
+    {
+     "id": "C3",
+     "check": "cost_line",
+     "what": "A current gen 2 cost line in team/padel/now.md: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: Suno Q1 <credits and downloads used>, Higgsfield Q2 <credits used>; pushes today: N'."
+    },
+    {
+     "id": "C4",
+     "check": "paid_tools",
+     "what": "setup.json budget.paid_tools: add Higgsfield under Q2 (480p, cap 250 credits, Dinis pays, credits used), and the second Suno download with Dinis's answer to the conflict."
+    }
+   ],
+   "guidance": [
+    "670k is past the 380k default mark. That is allowed while Dinis works in this session (CLAUDE.md, Dinis 8 Dec ~00:54 UTC), but autocompact is at 784k: say in now.md that Dinis is working with this session, or recycle.",
+    "Efficiency: about 49 USD for F-0028 so far in this one session (cut v3.8 at 14:21 UTC). Put the delivery's running cost next to the spend for the cut it bought, so the conductor and Dinis can weigh it."
+   ]
+  }
+ ]
 }
