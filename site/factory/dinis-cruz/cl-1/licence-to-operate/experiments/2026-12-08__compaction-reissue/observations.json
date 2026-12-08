@@ -28,6 +28,25 @@
       "threshold": 784000,
       "after_boundary": null,
       "unpushed_work": false
+    },
+    {
+      "at": "2026-12-08T20:26Z",
+      "agent": "cl-1.ios.sgit gen 2",
+      "used_tokens": 618464,
+      "threshold": 784000,
+      "after_boundary": null,
+      "unpushed_work": false,
+      "compacted": false
+    },
+    {
+      "at": "2026-12-08T20:26Z",
+      "agent": "cl-1.jml gen 2",
+      "used_tokens": 213666,
+      "threshold": 784000,
+      "after_boundary": null,
+      "unpushed_work": false,
+      "compacted": false,
+      "note": "session idle, connection_status disconnected"
     }
   ],
   "compactions": [],
