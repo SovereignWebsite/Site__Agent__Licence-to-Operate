@@ -16,6 +16,7 @@ Session: https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L (started 01:27 
 - 01:36 UTC: told b.maestro (licence copied; the tool flaw and audit) and the twins' owner path via b.maestro (cl-1, cl-3 use the same shared tool idea).
 - 01:36 UTC: cl-2.aws.sign gen 1: Site__Agent__AWS hook fixed (4ccbcc1, cl-2.aws.dev); issue.py LTO_CHECK_ONLY: compact hook ok at e95cf8f. ABP now R1 only (3d38875), published. JML and Accountant pass.
 - 01:37 UTC: correction to the line above: cl-2.aws.sign Security is still conditions (1dd9751: S1 times in its own commits; S2 hook, now met by 4ccbcc1). Security asked to re-check; cl-2.aws.sign told about S1.
+- 01:37 UTC: second correction: my 01:37 line was wrong. cl-2.aws.sign Security is pass after follow-up (1dd9751: result_after_follow_up pass, S1 met by AWS c7fb07a, 28f4d46; S2 by e2bf016); I read only the top-level result. Latest copy 38865b7 (hook guidance taken) published. cl-2.aws.sign now: JML, Accountant, Security pass; ABP R1 only. Waits only on Dinis's R1 in its session. Lesson: read results as issue.py does (result_after_follow_up).
 - Cost line: 01:29 UTC (get_session): 135,377 context tokens, cost_usd 1.23. Gen 6 closing: ~361k tokens, 16.01 USD (its hand-over).
 
 ## Gen 6, 8 Dec 2026
