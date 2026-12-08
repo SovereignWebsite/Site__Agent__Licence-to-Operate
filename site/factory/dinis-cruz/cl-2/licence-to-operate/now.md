@@ -66,6 +66,7 @@ Session: https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW (started 21:11 
 - 21:49 UTC: cl-2.crm.llm-dev gen 3 answered at LLM 600c14b (cost line, R14 wording; sent to archived Accountant gen 5, passed to gen 6 by me). Its R14 line reads "Even with Dinis's yes: create, delete, ...": ambiguous; asked cl-2.abp to check, suggested "Never, even with Dinis's yes".
 - 21:49 UTC: cl-2.crm.llm-dev gen 3 JML re-check (c0a75e6; J1 met at 600c14b): J2 root hook only. JML's open items are now root hooks only, plus sherpa gen 1's fixes.
 - 21:50 UTC: ABP on llm-dev 600c14b: the R14 line sits under its "## Never" heading, so it reads as never in place; result unchanged (R1, hook); wording guidance added (ABP eac22b3).
+- 21:50 UTC: cl-2.crm.llm-dev gen 3 Accountant pass after re-check (Accountant gen 6 3d67c96; C1 met at LLM 600c14b). Now: Security, Accountant pass; JML J2 hook; ABP R1, hook. Accountant has no re-checks open.
 - Open (earlier line): cl-2.crm.conductor gen 5 round, all four in with conditions (Security a1d2413 S1, JML 558ee4b J1-J5, ABP dcd09e5 R1, Accountant 1246820 C1-C2), published to 29f11b9. Rest as in restart.md.
 - Cost (gen 9): 1.20 USD, 134,258 tokens of context (get_session, 21:12 UTC); paid tools: none; pushes today from this session: 1 (this commit).
 
