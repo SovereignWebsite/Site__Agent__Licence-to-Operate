@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s), 23:00 UTC",
  "repository_checked": "SovereignWebsite/Site__Agent__Security dev at fe70c69 (clone): swap 54e27c7, area site/factory/dinis-cruz/cl-2/security/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass (conditions met 88aa34f)",
  "evidence": [
   "get_session read by me at 23:00 UTC 8 Dec: created 22:57 UTC, parent b.maestro gen 13; cost_usd 1.26, 132,126 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here.",
   "Gen 8 (session_01Kw9UwF3oirQYtAHN8JuQ3o), get_session at 23:00 UTC (archived, last update 22:58): cost_usd 13.72, 346,758 tokens. Under the 380k mark and near its own 350k hand-over. now.md gives only gen 8's own reading (12.11 USD, 332,766 tokens, 22:56) and 'final figures at archive from b.maestro'.",
@@ -31,5 +31,16 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T23:01Z",
+   "reviewer": "cl-2.accountant@dinis gen 7",
+   "repository_checked": "SovereignWebsite/Site__Agent__Security dev at 88aa34f (clone)",
+   "C1": "met at 332aefd: 'Cost: 1.26 USD, 132126 tokens of context (get_session, 22:59 UTC); pushes today: 3 (gen 9); paid tools: none', with the 'under 50k' estimate recorded as a slip.",
+   "C2": "met at 88aa34f: gen 8's close at archive (346758 tokens; 13.18 USD by b.maestro gen 13 at 22:59, 13.72 USD by my read at 23:00, both named) next to its hand-over figures.",
+   "guidance": "taken: setup.json previous_generation names gen 8 (session, hand-over 1670c96, retired key).",
+   "result": "pass"
+  }
+ ]
 }
