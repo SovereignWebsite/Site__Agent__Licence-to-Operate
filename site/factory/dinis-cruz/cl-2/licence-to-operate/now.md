@@ -25,6 +25,7 @@ Session: https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L (started 01:27 
 - 02:09 UTC: cl-2.services.conductor gen 3 re-checks after Conductor 09a13a5, 5ade085: Accountant pass (9badfa6), ABP pass (36dc479), published. Open: JML J1 and Security S1/S2 re-checks; compact hook.
 - 02:09 UTC: cl-2.services.conductor gen 3 Security pass after follow-up (8b41b7c), published; open: JML J1 re-check and the compact hook (b.maestro said push; the candidate's session permission check refused it; waits on Dinis's word in its session). cl-2.services.padel-2: Security S2 met (Site__Factory d1aaec2, f21d19d), S1 (sealing vault keys to b.maestro) refused by its permission check, waits on Dinis.
 - 02:10 UTC: JML re-checks (f3699d2; its message said 02:11, arrived 02:09:56), published: cl-2.services.conductor gen 3 J1-J3 met, J4 hook open (non-blocking for JML; issue.py still requires the hook); cl-2.services.padel gen 2 J2 met, J1 name, J3 cost line, J4 hook open.
+- 02:11 UTC: cl-2.services.padel-2 JML pass (072a1c7): name settled, cost line 7ca14eb, J4 hook waived for it by Dinis in its session (~02:02Z, Site__Factory 4bbc9cd, relayed). My issue.py still refuses without a hook; a waiver of the issuer's hook check is not given in my session, so I hold it (Dinis's words reach me relayed only). Open also: Security S1 (vault keys to b.maestro), Accountant, ABP re-checks.
 - Cost line: 01:29 UTC (get_session): 135,377 context tokens, cost_usd 1.23. Gen 6 closing: ~361k tokens, 16.01 USD (its hand-over).
 
 ## Gen 6, 8 Dec 2026
