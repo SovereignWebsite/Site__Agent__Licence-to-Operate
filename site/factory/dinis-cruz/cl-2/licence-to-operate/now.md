@@ -27,6 +27,7 @@ Cost: 1.42 USD, 143,057 tokens of context (get_session, 21:53 UTC); pushes today
 - 22:08 UTC: round opened for cl-2.crm.ux@dinis gen 4 (session_01Kw9UwFixvCJciTjbjwGry3; get_session parent cl-2.crm.conductor gen 6): Site__Agent__UX swap f962464 verified by clone against gen 3's retired key only (signing sha256:a02932aca6d3313b), area 6e069f8 against gen 4's (signing sha256:96217b705388d01c, enc sha256:2be4bb3eba5e774b); root compact hook present, script names the agent. Four reviewers asked (cl-2.jml gen 8, cl-2.abp gen 5, cl-2.security gen 8, cl-2.accountant gen 6); candidate told. Gen 3's round (three passes, ABP R1) closes unissued.
 - 22:09 UTC: cl-2.crm.ux gen 4 ABP conditions R1 only (ABP 8b8564e, 10 denials; R14, R16 complete, no PNGs), published.
 - 22:09 UTC: cl-2.crm.ux gen 4: Accountant conditions C1 setup.json updated_at 21:14Z before its start, C2 pushes in cost line (Accountant 4726a18); JML conditions J1 blocking (JML 8486b00: setup.json key block names gen 3's key, updated_at stale). Published. Now: ABP R1; Accountant C1, C2; JML J1; Security to come.
+- 22:10 UTC: cl-2.crm.ux gen 4 Security conditions S1 (a time after its commit in 87694a8), S2 (setup.json updated_at before started_at) (Security 5612f15, time corrected 6b3fe02), published. Now all four with conditions: ABP R1; Accountant C1, C2; JML J1 blocking; Security S1, S2. Candidate has them from each reviewer.
 
 # Earlier: gen 9
 
