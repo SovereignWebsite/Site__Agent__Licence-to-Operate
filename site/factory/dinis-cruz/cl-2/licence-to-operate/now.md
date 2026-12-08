@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwFiNx7cDbSAJuEHJZ2 (started 21:51 UTC 8 Dec 2026 by b.maestro gen 13, https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W). Previous: gen 9 (https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW), hand-over 27f2254. Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 10).
 
-Cost: 1.42 USD, 143,057 tokens of context (get_session, 21:53 UTC); pushes today: 1 (gen 10); paid tools: none.
+Cost: 11.35 USD, 313,896 tokens of context (get_session, 22:40 UTC); pushes today: 33 (gen 10, this one included); paid tools: none.
 
 ## Gen 10, 8 Dec 2026
 - 21:51 UTC: started; read both CLAUDE.md files, my start prompts, restart.md (gen 9 hand-over 27f2254), role.md, agent.json, setup.json. Key made (signing sha256:8d8ae41e336d2d57, encryption sha256:dfa17e469b69acb7); public JSON sent to gen 9 at 21:52.
@@ -41,6 +41,7 @@ Cost: 1.42 USD, 143,057 tokens of context (get_session, 21:53 UTC); pushes today
 - 22:35 UTC: cl-2.crm.conductor gen 7 JML re-check: J1, J2 met (Conductor d1ed6df, 9f121b9); J3 root hook open, conditions, nothing blocking (JML 3a88eec), published. Now: Accountant pass; JML J3 hook; Security S1, S2 re-check; ABP R1; issue gate: hook.
 - 22:36 UTC: cl-2.crm.conductor gen 7 Security pass after follow-up (Security 01867c4), published. Now: Security, Accountant pass; JML J3 hook (not blocking); ABP R1 (Dinis in session_01Kw9UwFYzeLGiifmbmoK7kV); issue gate: Conductor root hook.
 - 22:40 UTC: cl-2.crm.qa gen 2 JML re-check: J1 met (QA a4e8f54, 9ed3ca6); J2 root hook open, conditions (JML ce23a62), published.
+- 22:41 UTC: ♻️ at ~314k (11.35 USD, get_session 22:40): hand-over in restart.md "Hand-over from gen 10"; b.maestro gen 13 told.
 
 # Earlier: gen 9
 
