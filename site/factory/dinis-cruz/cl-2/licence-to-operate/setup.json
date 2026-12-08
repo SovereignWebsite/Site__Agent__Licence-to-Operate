@@ -78,9 +78,9 @@
     "basis": "Dinis Cruz ~15:16 UTC 7 Dec 2026 in b.maestro gen 11's session, relayed by b.maestro gen 11 (parent) 15:18 UTC; Site__Agent__Maestro CLAUDE.md ce8cae0"
   },
   "licence": {
-    "file": "licences/cl-2.licence-to-operate/gen11/licence.json (to come)",
-    "commit": null,
-    "state": "round to open: four reviews, then b.maestro gen 13 signs (issuer's bootstrap); gen 10's licence Site__Agent__Maestro fece014 expires when gen 10 is archived"
+    "file": "licences/cl-2.licence-to-operate/gen11/licence.json",
+    "commit": "Site__Agent__Maestro 7a86ca3",
+    "state": "issued 2026-12-08T22:46Z by b.maestro gen 13, 10 ABP denials"
   },
   "credentials_used": {
     "used": [
@@ -102,7 +102,7 @@
   },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
-  "updated_at": "2026-12-08T22:43Z",
+  "updated_at": "2026-12-08T22:46Z",
   "previous_generation": "gen 10, session_01Kw9UwFiNx7cDbSAJuEHJZ2 (recycled at ~314k on the Accountant's 330k guidance, hand-over 3f2158e)",
   "lane_confirmation": {
     "asked": "Dinis, please confirm in this session that my lane is to issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have all signed.",

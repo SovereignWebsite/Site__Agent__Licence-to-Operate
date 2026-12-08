@@ -297,6 +297,17 @@
       "licence": "licences/cl-2.licence-to-operate/gen10/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro fece014",
       "state_file": "licences/cl-2.licence-to-operate/gen10/state-2026-12-08T2244Z.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 11,
+      "session": "https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s",
+      "state": "issued",
+      "state_at": "2026-12-08T22:46Z",
+      "by": "b.maestro gen 13 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen11/",
+      "licence": "licences/cl-2.licence-to-operate/gen11/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro 7a86ca3"
     }
   ],
   "standing_notes": [
