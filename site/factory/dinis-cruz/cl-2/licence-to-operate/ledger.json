@@ -262,6 +262,17 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.abp/gen5/",
       "licence": "licences/cl-2.abp/gen5/licence.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 9,
+      "session": "https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW",
+      "state": "issued",
+      "state_at": "2026-12-08T21:15Z",
+      "by": "b.maestro gen 12 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen9/",
+      "licence": "licences/cl-2.licence-to-operate/gen9/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro d06ed28"
     }
   ],
   "standing_notes": [
