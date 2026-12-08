@@ -10,7 +10,14 @@ echo "== COMPACTED: reload before anything else (CLAUDE.md is reloaded by Claude
 echo "1. Run date -u. 2. Re-read your area's restart.md (top), now.md (top), setup.json, role.md. 3. get_session: context_usage. 4. Record the compaction in now.md (time, tokens). 5. Never use Claude's memory tools."
 # Which agent: the public key file in site/keys/ that names this session (never the private bundle; cl-2.security gen 5, c58e9e3).
 SID="${CLAUDE_CODE_REMOTE_SESSION_ID:-}"
-KEYF=$(grep -l "claude.ai/code/session_${SID##*_}\"" site/keys/*.json 2>/dev/null | head -1)
+KEYF=$(SID="$SID" python3 -c "
+import json,glob,os
+sid=os.environ['SID'].rsplit('_',1)[-1]
+for f in sorted(glob.glob('site/keys/*.json')):
+    try: k=json.load(open(f))
+    except Exception: continue
+    if k.get('status')=='active' and str(k.get('session','')).endswith('session_'+sid): print(f); break
+" 2>/dev/null)  # only an active key whose own session field is this session, never a retired file (cl-2.security gen 5, 00:58 UTC 8 Dec)
 [ -z "$SID" ] && KEYF=""
 echo "Public key file for this session: ${KEYF:-none found (make your key with tools/setup-signing.sh)}"
 echo "Git signer in this clone: $(git config --local --get user.signingkey >/dev/null 2>&1 && echo set || echo 'NOT SET: run tools/setup-signing.sh again before committing')"
