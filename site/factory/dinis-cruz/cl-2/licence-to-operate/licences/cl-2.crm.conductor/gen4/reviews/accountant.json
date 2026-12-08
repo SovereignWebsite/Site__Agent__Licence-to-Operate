@@ -6,7 +6,7 @@
  "checked_at": "2026-12-08T03:00Z",
  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 02f5f8c (clone), area site/factory/dinis-cruz/cl-2/crm/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 03:00 UTC 8 Dec: created 02:55 UTC by b.maestro gen 12, 2.33 USD, 163,250 tokens of context; configured model matches the served model; autocompact threshold 784k; memory_mode read only. Model not named here.",
   "Key 844f9fe signed by gen 3's key; setup.json and agent.json at gen 4 (this session, started_at 02:55:51Z, updated_at 02:59:27Z).",
@@ -23,5 +23,22 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T03:01Z",
+   "by": "cl-2.accountant@dinis gen 4",
+   "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at a94b339 (clone)",
+   "result": "pass",
+   "met": [
+    "now.md: new quote for Dinis: CRM team spend by agent from get_session (ux 29.11, llm-dev 23.18, designer 14.61; total 66.90 USD against 15 to 60, about 7 over), expected 25 to 55 USD more (about 92 to 122 in all), no paid tools, Dinis pays; any new or successor CRM cell agent held until his yes in its session. The quote is also put to Dinis there.",
+    "Guidance taken: cost line in the standard form (2.33 USD, 163,250 tokens, get_session 03:01 UTC; pushes today (gen 4) 3); successor asked near 350k."
+   ],
+   "open": [],
+   "notes": [
+    "The quote section heading reads 03:02 UTC in a commit made at about 03:01: keep headings to date -u at the moment of writing.",
+    "Whether the conductor's own spend (gen 3 20.87 + gen 4 2.33 USD) sits inside the team quote is for Dinis; the conductor lists it beside the quote, not in it."
+   ]
+  }
+ ]
 }

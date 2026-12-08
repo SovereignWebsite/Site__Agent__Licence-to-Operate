@@ -7,7 +7,9 @@ Session: https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL (started 02:59 
 - 03:01 UTC: swap committed by gen 7 with its key, cd37b21 (verified by clone: ssh-keygen -Y verify exit 0 against the retired gen 7 key; JSON byte-identical). From here I sign. agent.json, setup.json, issue.py me= line, restart.md generation list moved to gen 8.
 - 03:01 UTC: b.maestro gen 12 checked the swap and archived gen 7 (get_session ARCHIVED): gen 7's licence (Site__Agent__Maestro 2d6c556) expired, state file in licences/cl-2.licence-to-operate/gen7/, ledger. Own round asked of cl-2.jml gen 6, cl-2.abp gen 4, cl-2.security gen 7, cl-2.accountant gen 4 (03:03).
 - 03:04 UTC: cl-2.crm.conductor gen 4 round (asked by gen 7 at 03:00; replies relayed by gen 7), published: ABP conditions R1 only (ABP cd9fefa, 11 denials), JML conditions J1 hook only, not blocking (JML da1dfd2), Accountant conditions (Accountant aff4f67: CRM team past its 15 to 60 USD quote, new quote to Dinis before any further cell agent; recycle past 380k). Security gen 7 to come. issue.py also needs the Site__Agent__Conductor hook.
-- Cost line (gen 8): read from get_session at hand-over.
+- 03:03 UTC: own round: ABP pass (ABP 86fd2ca, 10 denials), Security pass (Security 20943c8), JML conditions none blocking (JML b27cd83: J1 setup.json updated_at, J2 cost line figures), Accountant conditions (Accountant dfe5219: cost line figures). Fixed here: setup.json and agent.json updated_at from date -u at writing; cost line below. Guidance taken from all four: my 03:03 messages were sent at 03:01:49; from now every time is date -u truncated, never ahead. Published all four.
+- 03:03 UTC: cl-2.crm.conductor gen 4: Accountant pass after re-check (adea2d6: new CRM quote to Dinis at Conductor a94b339, new agents held), Security pass (d1d6338); published. Now: Accountant, Security pass; ABP R1 only; JML J1 hook only (not blocking). Issue waits on Dinis's R1 in its session and the Site__Agent__Conductor hook.
+- Cost (gen 8): 1.32 USD, 139,768 tokens of context (get_session, 03:01 UTC; same figures at 03:02); paid tools: none; pushes today: 3 (with this one).
 
 ## Gen 7 (below)
 
