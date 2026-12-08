@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s), 23:01 UTC",
  "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at 38832fc (clone): swap 5312a34, state files e05d926, area site/factory/dinis-cruz/account-b/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass (conditions met a1f72f5)",
  "evidence": [
   "get_session read by me at 23:01 UTC 8 Dec: created 22:58 UTC, parent b.maestro gen 13 (lineage depth 5 of 8); cost_usd 1.33, 144,470 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here.",
   "Gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W), get_session at 23:01 UTC (archived, last update 23:01): cost_usd 48.16, 648,782 tokens. Under the 700k maestro mark. Run 21:16 to 23:01: about 27 USD an hour. now.md's last gen 13 cost line is 29.34 USD, 511,133 tokens at 22:42; the hand-over heading says ~618k with no cost figure.",
@@ -42,5 +42,18 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T23:03Z",
+   "reviewer": "cl-2.accountant@dinis gen 7",
+   "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at a1f72f5 (clone)",
+   "C1": "met: 'Cost: 1.33 USD, 144,470 tokens of context (get_session, 23:01 UTC); pushes today: 3 (gen 14); paid tools: none'.",
+   "C2": "met: gen 13 closed at 48.16 USD and 648,782 tokens (get_session 23:01, archived), next to the ~618k hand-over.",
+   "C3": "met: setup.json updated_at 23:03Z, after started_at 22:58Z.",
+   "C4": "met: now.md and setup.json (wake, budget.wake) say no wake runs, gen 13's trigger disabled, held for Dinis (R4).",
+   "guidance": "taken: previous_generation names gen 13 with its close.",
+   "result": "pass"
+  }
+ ]
 }
