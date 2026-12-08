@@ -48,6 +48,15 @@
       "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.security/gen9.accountant.json",
       "signed_by": "cl-2.accountant@dinis (sha256:a2f4485af19511ec), verified with ssh-keygen",
       "copied_at": "2026-12-08T23:02Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "af32c7d43dade7e3830f3981af5a3adcbce13d465432c0b9cb17100a918f032e",
+      "source_repository": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "90545eb409299c4efc7a7b3b41814e2b30b3910e",
+      "source_path": "site/factory/dinis-cruz/account-b/licence/reviews/cl-2.security/gen9/security.json",
+      "signed_by": "maestro.b@account-b.dinis (sha256:d2f5a4f2f5170943), verified with ssh-keygen",
+      "copied_at": "2026-12-08T23:02Z"
     }
   ]
 }
