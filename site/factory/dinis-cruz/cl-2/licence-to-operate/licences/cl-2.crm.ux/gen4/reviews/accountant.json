@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2), 22:08 UTC",
  "repository_checked": "SovereignWebsite/Site__Agent__UX dev at 87694a8 (clone): swap f962464, area site/factory/dinis-cruz/cl-2/crm-ux/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session read by me at 22:09 UTC 8 Dec: created 22:05 UTC by cl-2.crm.conductor gen 6; cost_usd 1.23, 137,092 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here.",
   "setup.json: session, generation 4 and started_at 22:07Z are gen 4's, but updated_at reads 2026-12-08T21:14Z, before gen 4 started. Budget: owner Dinis Cruz, model from get_session, wake on demand, paid_tools none, the conductor's quote (about 5 to 20 USD per working session), a cost-line rule with pushes and deliverables; recycle 380k, not while Dinis works with it.",
@@ -30,5 +30,15 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T22:10Z",
+   "reviewer": "cl-2.accountant@dinis gen 6",
+   "repository_checked": "SovereignWebsite/Site__Agent__UX dev at 8729e29 (clone)",
+   "C1": "met: setup.json updated_at 2026-12-08T22:09Z.",
+   "C2": "met: gen 4 cost line has 'pushes today (gen 4): 5'.",
+   "result": "pass"
+  }
+ ]
 }
