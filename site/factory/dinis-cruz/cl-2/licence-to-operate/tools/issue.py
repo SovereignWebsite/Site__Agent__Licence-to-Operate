@@ -34,7 +34,9 @@ for s_ in scripts:
     # Content, not only presence (cl-2.abp gen 4, 01:19 UTC 8 Dec; cl-2.security gen 6 150db03): the hook prints paths and public
     # fingerprints only, so it must never open the private key folders.
     bad=[p for p in ('.sw-secret','.sg-send','signing_private','private.pem') if p in body]
-    if bad: sys.exit(f'compact hook: {s_} in {krepo} at {hc[:7]} opens private key material ({", ".join(bad)}); paths and public fingerprints only')
+    # Paths only: no printing of state-file text (cl-2.abp gen 4, 4b2fc08, 01:27 UTC 8 Dec).
+    bad+=[m.group(0)[:60] for m in re.finditer(r'\b(?:cat|head|tail|sed|awk|less|more|open\()[^\n]*\b(?:restart|now)\.md',body)]
+    if bad: sys.exit(f'compact hook: {s_} in {krepo} at {hc[:7]} opens private key material or prints state-file text ({"; ".join(bad)}); paths and public fingerprints only')
 if not mapped: sys.exit(f'compact hook: none of {scripts} in {krepo} at {hc[:7]} names {sorted(names)} (area not mapped)')
 compact_hook={"repository":krepo,"commit":hc,"settings":".claude/settings.json","scripts":mapped,"matcher":"compact"}
 if os.environ.get('LTO_CHECK_ONLY'): print('compact hook ok', compact_hook); sys.exit(0)
