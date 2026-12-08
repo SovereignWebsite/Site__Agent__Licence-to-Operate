@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "46d8532e9d2df7922f833ee490efffbc36b00d111bee028fc21a649fc18379f0",
+      "sha256": "665d42fd7667f91fe4d02e4e79cfc30b6d27f16bff0412153ca72ac4e5326e49",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "447dd3afb7033aaf11fc6e33009b9e3d25bbb7a1",
+      "source_commit": "273d02b568ce7f6a21f26ccb822de22343c6c8cc",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.event-aide.blackhat-eu/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json, signing sha256:f7d2c5510ac9ba49)",
-      "copied_at": "2026-12-08T18:43Z",
-      "supersedes": "conditions at 45fdf38 (here b4ed753) and 8735140 (here c2e9a71); re-check at Site__Agent__Event-Aide cdeec56: E1 to E3 met, result pass; open, not blocking: E4, E7, E8"
+      "copied_at": "2026-12-08T18:44Z",
+      "supersedes": "pass at 447dd3a (here 72b404f), conditions at 45fdf38 and 8735140; second re-check at Site__Agent__Event-Aide 3166f23: E4 met, E7 partly; pass stands"
     }
   ],
-  "updated_at": "2026-12-08T18:43Z"
+  "updated_at": "2026-12-08T18:44Z"
 }
