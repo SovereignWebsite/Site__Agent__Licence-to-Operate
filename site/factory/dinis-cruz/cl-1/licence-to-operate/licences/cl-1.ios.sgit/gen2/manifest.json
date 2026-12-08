@@ -1,0 +1,17 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.ios.sgit",
+  "generation": 2,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "16446496803afd6c0298e03e85ec44f2f913a88b03189e1bd40d878ec650d649",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "4ed5afe36cfd1103acab27ba90faa7eb75cc4f8f",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.ios.sgit/gen2/jml.json",
+      "source_signed_by": "cl-1.jml@dinis gen 2 (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at dev, published 24833ff)",
+      "copied_at": "2026-12-08T11:17Z"
+    }
+  ],
+  "updated_at": "2026-12-08T11:17Z"
+}

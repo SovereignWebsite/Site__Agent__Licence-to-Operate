@@ -38,6 +38,7 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 | cl-1.jml gen 1 | to cl-3.jml by reference (7c01221) | waits | waits | cl-1.maestro |
 | cl-1.maestro gen 2 | pass, folder gen2 (conditions M1 and on, not blocking) | waits | waits | me (Dinis, ~14:20) |
 | cl-1.infra gen 1 | pass after 653d773 (Site__Agent__JML 7138822), folder gen1 | waits | waits | cl-1.maestro |
+| cl-1.ios.sgit gen 2 | fail (cl-1.jml gen 2, Site__Agent__JML 4ed5afe; blocking IS1 to IS4), folder gen2 | not asked | not asked | cl-1.maestro |
 | cl-1.services.conductor gen 1 | pass after 81f6d37 (1cdccd7), folder gen1 | waits | waits | cl-1.maestro |
 - Account C: no reply yet to 7c01221 (checked ~13:58 UTC: Site__Agent__Maestro, Site__Agent__ABP dev; nothing on cl-1 candidates). No decision.json until ABP and security-accountant are in.
 - Site: decision folders mirrored at /cl-1/licences/ with index.json (Site__Licences-To-Operate 97fd0e2; sync-ledgers.py now copies licences/ byte for byte). Source commits verified with ssh-keygen first.
