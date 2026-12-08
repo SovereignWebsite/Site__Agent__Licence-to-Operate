@@ -1,0 +1,17 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.security/gen7",
+  "agent": "cl-2.security",
+  "generation": "gen7",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "ee448aab66b64b7ff88012f6ec2b5d582039a2f305d420f37cf979735a879151",
+      "source_repository": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "bbee994d3d3c468dc59f53793b54de2124a01b07",
+      "source_path": "site/factory/dinis-cruz/account-b/licence/reviews/cl-2.security/gen7/security.json",
+      "signed_by": "maestro.b@account-b.dinis (sha256:64cf323dc231e3a5), verified with ssh-keygen",
+      "copied_at": "2026-12-08T02:52Z"
+    }
+  ]
+}
