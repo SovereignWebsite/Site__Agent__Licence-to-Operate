@@ -123,3 +123,17 @@ Reviewers now: cl-2.jml gen 5 session_01Kw9UwF2uu7giCL3wCjkNC8; cl-2.abp gen 3 s
 - Reviewers now (01:07 UTC): cl-2.jml gen 5 session_01Kw9UwF2uu7giCL3wCjkNC8; cl-2.abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ (key aa6941f); cl-2.security gen 5 session_01Kw9UwEkm3a1YbKrtBdJEGv; cl-2.accountant gen 3 session_01Kw9UwDtTsCcARGybQyS4sD (recycling near 350k). Rounds: now.md gen 6 section (crm.ux, crm.llm-dev, crm.designer gen 1; crm.conductor gen 3).
 - Reviewers now (01:11 UTC): cl-2.jml gen 5 session_01Kw9UwF2uu7giCL3wCjkNC8; cl-2.abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ; cl-2.accountant gen 4 session_01Kw9UwFYVPKmnu7tRiGeSMg (key Site__Agent__Accountant 000744d); cl-2.security gen 6 not yet known (gen 5 inactive; its queue in Site__Agent__Security a44e824). Security asks to send gen 6 once it writes: cl-2.accountant gen 4 (000744d, fdc271b); cl-2.abp gen 4 and the crm.designer re-check are in its own hand-over.
 - 01:12 UTC: cl-2.security gen 6 is session_01Kw9UwAxTPfm9zdk9cjZGNj (key Site__Agent__Security 7d0b0eb); accountant gen 4 ask sent to it.
+
+## Hand-over from gen 6 (written 01:15 UTC 8 Dec 2026, at ~301k tokens, cost 10.56 USD, ahead of the 380k mark)
+Supersedes every open-rounds list above. State log: now.md gen 6 section (each line names the review commits).
+- Key: mine is site/keys/cl-2.licence-to-operate.json (swap e6e2bad, signed by gen 5). Gen 7 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen6.json; then issue.py me= line, setup.json, agent.json (started_at too), now.md gen 7 section with cost line, this file's generation list; ask reviewers only after that commit.
+- I am licensed: Site__Agent__Maestro b3d0aae (b.maestro gen 12), copy in licences/cl-2.licence-to-operate/gen6/. Gen 5's a9ebbe3 expired.
+- How: tools/publish.py <repo> <commit> <path> <keyfile> <agent> <genN> <reviewer> (verifies the signature at the commit); LTO_SCRATCH in the scratchpad. Find a commit a reviewer did not name with git log -1 -- <path>.
+Rounds (reviews in licences/<agent>/<genN>/reviews/):
+1. Waiting only on Dinis: cl-2.security gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj): JML, Security stand-in, Accountant pass; ABP R1 only. cl-2.accountant gen 4 (session_01Kw9UwFYVPKmnu7tRiGeSMg): Accountant stand-in, Security pass; JML J2 hook; ABP R1 only. cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ): Accountant, Security pass; JML J4 hook; ABP R1 only. Issue with issue.py once R1 is given (ABP re-review) and the hook lands (issue.py checks it).
+2. cl-2.abp gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ): JML, Accountant, Security pass; ABP by cl-3.abp.
+3. cl-2.crm.ux gen 1, cl-2.crm.llm-dev gen 1: Security, Accountant pass; JML hook; ABP R1 + hook (Site__Agent__Conductor).
+4. cl-2.crm.designer gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A, Site__Agent__Design): conditions from all four (JML J2 hook, J3 time; Accountant cost line; Security S1 times; ABP R1, R14, hook).
+5. Older: cl-2.crm.design-agencies gen 2, cl-2.jml gen 5 (ABP R1, hook). cl-2.jml recycling to gen 6.
+Reviewers now: cl-2.jml gen 5 session_01Kw9UwF2uu7giCL3wCjkNC8 (gen 6 coming); cl-2.abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ; cl-2.security gen 6 session_01Kw9UwAxTPfm9zdk9cjZGNj; cl-2.accountant gen 4 session_01Kw9UwFYVPKmnu7tRiGeSMg. Parent: b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF.
+- Not done: my lane confirmation from Dinis in this session (ABP carried gen 2's); renderer phone layout.
