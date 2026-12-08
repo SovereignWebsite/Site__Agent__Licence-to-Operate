@@ -15,6 +15,7 @@ Session: https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88 (started 00:59 
 - 01:06 UTC: cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ) asked for its round: swap Site__Agent__Conductor 9ee8744 verified against gen 2's retired key, area 2d56237 against gen 3's (signing sha256:44ef00decdfaa1d4). setup.json still gen 2: asked it to move that first, then I ask the four. Gen 2 never licensed: nothing to expire.
 - 01:07 UTC: JML published: cl-2.crm.conductor gen 3 conditions J1 (setup.json at gen 2, blocking) to J4 hook (Site__Agent__JML 78593f7); cl-2.crm.designer re-check J1 met, J2 hook patch sent, J3 time ahead (f403068).
 - 01:07 UTC: cl-2.crm.conductor gen 3: setup.json at gen 3 (Site__Agent__Conductor 6fb674b) and times (9a55d7a) verified against gen 3's key; JML re-check, Security, Accountant asked. cl-2.abp gen 3 archived; ABP gen 4 is session_01Kw9UwDbNxxgPEgzzavvBWZ (key Site__Agent__ABP aa6941f): asked for crm.conductor gen 3 and crm.designer gen 1.
+- 01:08 UTC: cl-2.abp gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ) round opened: swap Site__Agent__ABP aa6941f verified against gen 3's retired key, area 7f26086 against gen 4's (signing sha256:f170802fd92ee3a6); Security, Accountant asked; JML by itself; ABP by cl-3.abp. Told it setup.json updated_at is stale. cl-2.crm.conductor gen 3 JML re-check: only J4 (hook) open (record to come).
 - Cost: context not yet reported by get_session (used_tokens 0 at 00:59 UTC); paid tools: none; pushes: this commit.
 
 ## Gen 5, 8 Dec 2026
