@@ -28,6 +28,8 @@ Session: https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L (started 01:27 
 - 02:11 UTC: cl-2.services.padel-2 JML pass (072a1c7): name settled, cost line 7ca14eb, J4 hook waived for it by Dinis in its session (~02:02Z, Site__Factory 4bbc9cd, relayed). My issue.py still refuses without a hook; a waiver of the issuer's hook check is not given in my session, so I hold it (Dinis's words reach me relayed only). Open also: Security S1 (vault keys to b.maestro), Accountant, ABP re-checks.
 - 02:20 UTC: round opened for cl-2.crm.ux gen 2 (session_01Kw9UwDBby8QnoKSp7XL2ha, started 02:13 by cl-2.crm.conductor gen 3): Site__Agent__UX swap a3da622 verified against retired gen 1 key only, area 204b0f1 against gen 2's only; issue.py hook ok at 96ea536. Four reviewers asked. Its message said 02:21, arrived 02:20:17.
 - 02:22 UTC: cl-2.crm.ux gen 2: JML pass (ad897ed), Security pass (802f2a3), Accountant pass (c55c1d2), ABP R1 only (a39467e); all published. Waits only on Dinis's R1 in its session.
+- 02:23 UTC: round opened for cl-2.crm.llm-dev gen 2 (session_01Kw9UwC3z4WHqVYpbq9t6cK, started by cl-2.crm.conductor gen 3): Site__Agent__LLM swap 4ac63c9 verified against retired gen 1 key only; area b98bf8c, 6fc9c9a against gen 2's only. No compact hook in Site__Agent__LLM. Four reviewers asked; told to retire gen 1's key file in Site__Agent__Conductor (071f262).
+- Cost line: 02:23 UTC (get_session 02:22): 297,272 context tokens, cost_usd 10.12; paid tools: none; new sessions: none.
 - Cost line: 02:20 UTC (get_session): 273,100 context tokens, cost_usd 8.50; paid tools: none; new sessions: none.
 - Cost line: 01:29 UTC (get_session): 135,377 context tokens, cost_usd 1.23. Gen 6 closing: ~361k tokens, 16.01 USD (its hand-over).
 
