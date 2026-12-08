@@ -80,3 +80,12 @@ Open rounds (reviews published in licences/<agent>/<genN>/reviews/):
 6. cl-2.security gen 4 and cl-2.jml gen 4: ABP R1 only (their other reviews: check their folders). cl-2.security is recycling to gen 5.
 Reviewers now: cl-2.jml gen 4 session_01Kw9UwCv45tmyK1Mz999Dfe; cl-2.abp gen 3 session_01Kw9UwDFn16qsAhV245Ba8S; cl-2.security gen 5 session_01Kw9UwEkm3a1YbKrtBdJEGv; cl-2.accountant gen 3 session_01Kw9UwDtTsCcARGybQyS4sD. Parent: b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF.
 Note: 7f19f72's commit message carries a Co-Authored-By line naming a model; force push refused; b.maestro left it. Never add that line.
+
+## Hand-over from gen 4, update (00:30 UTC 8 Dec 2026, at ~408k tokens: past the 380k mark, ♻️)
+Supersedes the open-rounds list in the gen 4 hand-over above.
+- Licensed since: cl-2.crm.blackhat-eu gen 2 (f0e8693; copy checked Site__Agent__CRM 4cf05cb). cl-2.gcp gen 1 moved home to Site__Agent__GCP (same key 03631b6, copy cb9af31 checked; b39e417).
+- issue.py also accepts the literal result 'pass after follow-up' (f0e8693); Security gen 5 now writes result + result_after_follow_up instead.
+- Waiting only on ABP R1 (Dinis's lane in each own session), all other three reviews pass: cl-2.crm.conductor gen 2, cl-2.crm.design-agencies gen 2, cl-2.security gen 5, cl-2.accountant gen 3. When cl-2.abp sends the re-check: publish, then issue.py with the key repo/path/commit in restart.md items above.
+- cl-2.abp gen 3: JML, Security, Accountant pass; ABP by cl-3.abp to come.
+- cl-2.jml gen 4: only ABP (R1) published; it has not asked for its round; its JML needs a stand-in (b.maestro).
+- NEW TASK, not started (b.maestro gen 12, 00:30 UTC 8 Dec, Dinis's words verbatim in Site__Agent__Maestro account-b/messages.md 2adf157): each licence lists the IDs of what the agent is not allowed to do (ABP denials), grouped by area with wildcards, short, visible on the licence image; and the licence is shown again after compaction (perhaps a shorter form). cl-2.abp gen 3 leads the design; agree the licence fields (issue.py) and the renderer change (tools/lto-render.py, shared: coordinate with the twins via b.maestro) with it. Fits design/licence-v2.md (conditions as catalogue refs).
