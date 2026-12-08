@@ -16,7 +16,7 @@
     "fingerprint": "sha256:4c06bedc323301b7",
     "signing_fingerprint": "sha256:f1e11035e8dfd4a6"
   },
-  "state": "🟣 set up (gen 8); own licence round to open (gen 7's licence Site__Agent__Maestro 2d6c556 ends with gen 7)",
+  "state": "🟢 set up (gen 8); licensed (Site__Agent__Maestro d5273f7, 10 ABP denials)",
   "previous_generation": "gen 7, session_01Kw9UwCR3poaRaKQxFAKh4L (recycled at ~349k, hand-over 2b27830 and update b2bb4aa)",
-  "updated_at": "2026-12-08T03:03Z"
+  "updated_at": "2026-12-08T03:04Z"
 }
