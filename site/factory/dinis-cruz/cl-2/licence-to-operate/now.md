@@ -27,6 +27,7 @@ Session: https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L (started 01:27 
 - 02:10 UTC: JML re-checks (f3699d2; its message said 02:11, arrived 02:09:56), published: cl-2.services.conductor gen 3 J1-J3 met, J4 hook open (non-blocking for JML; issue.py still requires the hook); cl-2.services.padel gen 2 J2 met, J1 name, J3 cost line, J4 hook open.
 - 02:11 UTC: cl-2.services.padel-2 JML pass (072a1c7): name settled, cost line 7ca14eb, J4 hook waived for it by Dinis in its session (~02:02Z, Site__Factory 4bbc9cd, relayed). My issue.py still refuses without a hook; a waiver of the issuer's hook check is not given in my session, so I hold it (Dinis's words reach me relayed only). Open also: Security S1 (vault keys to b.maestro), Accountant, ABP re-checks.
 - 02:20 UTC: round opened for cl-2.crm.ux gen 2 (session_01Kw9UwDBby8QnoKSp7XL2ha, started 02:13 by cl-2.crm.conductor gen 3): Site__Agent__UX swap a3da622 verified against retired gen 1 key only, area 204b0f1 against gen 2's only; issue.py hook ok at 96ea536. Four reviewers asked. Its message said 02:21, arrived 02:20:17.
+- 02:22 UTC: cl-2.crm.ux gen 2: JML pass (ad897ed), Security pass (802f2a3), Accountant pass (c55c1d2), ABP R1 only (a39467e); all published. Waits only on Dinis's R1 in its session.
 - Cost line: 02:20 UTC (get_session): 273,100 context tokens, cost_usd 8.50; paid tools: none; new sessions: none.
 - Cost line: 01:29 UTC (get_session): 135,377 context tokens, cost_usd 1.23. Gen 6 closing: ~361k tokens, 16.01 USD (its hand-over).
 
