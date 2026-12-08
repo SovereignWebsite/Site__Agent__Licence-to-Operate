@@ -49,6 +49,9 @@ env=subprocess.check_output(['git','-C',S,'show',f'{envc}:site/factory/dinis-cru
 D='site/factory/dinis-cruz/cl-2/licence-to-operate'
 me='cl-2.licence-to-operate@dinis (gen 9, key site/keys/cl-2.licence-to-operate.json d49ea37, signing sha256:d5da27c4e3ed72d1)'
 out=f'{D}/licences/{a}/{gen}'; m=json.load(open(out+'/manifest.json'))
+# ABP R13 (Site__Agent__ABP 2c625db, 8 Dec 2026): at most 500 KB per file in Git; a larger file in the folder stops the issue (vault it, R12).
+big=[f'{r}/{n}' for r,_,fs in os.walk(out) for n in fs if os.path.getsize(f'{r}/{n}')>500*1024]
+if big: sys.exit(f'R13: files over 500 KB in {out}: {big}')
 os.makedirs(out+'/evidence',exist_ok=True); open(out+'/evidence/security-environment.json','wb').write(env)
 m['files']=[x for x in m['files'] if x['path']!='evidence/security-environment.json']
 m['files'].append({"path":"evidence/security-environment.json","sha256":hashlib.sha256(env).hexdigest(),"source_repository":"SovereignWebsite/Site__Agent__Security","source_commit":envc,"source_path":"site/factory/dinis-cruz/cl-2/security/licence/environment.json","signed_by":"cl-2.security@dinis","copied_at":T})

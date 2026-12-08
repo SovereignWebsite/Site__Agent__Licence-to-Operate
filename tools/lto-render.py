@@ -196,4 +196,12 @@ if png:
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({deviceScaleFactor:2});"
           f"await p.goto({json.dumps('file://' + os.path.abspath(out))});const s=await p.$('svg');await s.screenshot({{path:{json.dumps(os.path.abspath(png))}}});await b.close();}})();")
     r = subprocess.run(['node', '-e', js], capture_output=True, text=True)
-    print('png', png) if r.returncode == 0 else print('png failed (SVG still written):', r.stderr[-300:])
+    if r.returncode != 0: print('png failed (SVG still written):', r.stderr[-300:]); sys.exit(0)
+    # ABP R13 (cl-2.abp gen 5, Site__Agent__ABP 2c625db, 8 Dec 2026): at most 500 KB per file in Git. A larger PNG is reduced
+    # to a 256-colour palette (same size in pixels); if it is still over, it is removed and the run fails: vault it instead (R12).
+    LIMIT = 500 * 1024
+    if os.path.getsize(png) > LIMIT:
+        from PIL import Image
+        Image.open(png).convert('RGB').quantize(colors=256, method=Image.Quantize.MEDIANCUT).save(png, optimize=True)
+    if os.path.getsize(png) > LIMIT: os.remove(png); sys.exit(f'png over 500 KB even after palette reduction: removed; vault it (R12, R13)')
+    print('png', png, os.path.getsize(png), 'bytes')
