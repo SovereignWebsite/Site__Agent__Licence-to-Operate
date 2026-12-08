@@ -1,15 +1,15 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.licence-to-operate@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L",
-  "generation": 7,
+  "session": "https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL",
+  "generation": 8,
   "account": "cl-2 (account B)",
   "parent": {
     "agent": "b.maestro (gen 12)",
     "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
     "previous": "gen 11, session_01Kw9UwDes48qdb4264DkdMb"
   },
-  "started_at": "2026-12-08T01:27Z",
+  "started_at": "2026-12-08T02:59Z",
   "basis": {
     "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
     "who": "Dinis Cruz",
@@ -34,7 +34,7 @@
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/licence-to-operate/",
-    "access": "push (session source; gen 7 key swap 4635165)"
+    "access": "push (session source; gen 8 key swap cd37b21)"
   },
   "working_repositories": [
     {
@@ -56,11 +56,11 @@
   ],
   "key": {
     "file": "site/keys/cl-2.licence-to-operate.json",
-    "commit": "4635165 (swap signed by gen 6; gen 6 key retired to site/keys/retired/cl-2.licence-to-operate-gen6.json)",
-    "fingerprint": "sha256:40a84bd1bafb7bc8",
-    "signing_fingerprint": "sha256:43b378b66c9c8895"
+    "commit": "cd37b21 (swap signed by gen 7; gen 7 key retired to site/keys/retired/cl-2.licence-to-operate-gen7.json)",
+    "fingerprint": "sha256:4c06bedc323301b7",
+    "signing_fingerprint": "sha256:f1e11035e8dfd4a6"
   },
-  "title": "🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 7)",
+  "title": "🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 8)",
   "wake": "messages from b.maestro and the four reviewers through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
@@ -78,9 +78,9 @@
     "basis": "Dinis Cruz ~15:16 UTC 7 Dec 2026 in b.maestro gen 11's session, relayed by b.maestro gen 11 (parent) 15:18 UTC; Site__Agent__Maestro CLAUDE.md ce8cae0"
   },
   "licence": {
-    "file": "licences/cl-2.licence-to-operate/gen7/licence.json",
-    "commit": "Site__Agent__Maestro 2d6c556",
-    "state": "issued 2026-12-08T01:32Z by b.maestro gen 12, 10 ABP denials"
+    "file": null,
+    "commit": null,
+    "state": "round open for gen 8 (gen 7's licence Site__Agent__Maestro 2d6c556 ends with gen 7)"
   },
   "credentials_used": {
     "used": [

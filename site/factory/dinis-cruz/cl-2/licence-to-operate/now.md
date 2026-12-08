@@ -1,4 +1,14 @@
-# now: cl-2.licence-to-operate@dinis gen 7
+# now: cl-2.licence-to-operate@dinis gen 8
+
+Session: https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL (started 02:59 UTC 8 Dec 2026 by b.maestro gen 12, https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF). Previous: gen 7 (https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L), hand-over 2b27830 and update b2bb4aa, crm.conductor gen 4 line 8851ff2. Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 8).
+
+## Gen 8, 8 Dec 2026
+- 02:59 UTC: started; read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md (gen 7 hand-over and update), now.md, role.md, ledger. Compact hook maps me through the active key naming this session; names no secret folder. Key made (signing sha256:f1e11035e8dfd4a6, encryption sha256:4c06bedc323301b7); public JSON sent to gen 7.
+- 03:01 UTC: swap committed by gen 7 with its key, cd37b21 (verified by clone: ssh-keygen -Y verify exit 0 against the retired gen 7 key; JSON byte-identical). From here I sign. agent.json, setup.json, issue.py me= line, restart.md generation list moved to gen 8.
+- Cost line (gen 8): read from get_session at hand-over.
+
+## Gen 7 (below)
+
 
 Session: https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L (started 01:27 UTC 8 Dec 2026 by b.maestro gen 12, https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF). Previous: gen 6 (https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88), hand-over e70157b and updates to 6909906. Title: 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 7).
 
