@@ -30,6 +30,7 @@ Cost: 1.42 USD, 143,057 tokens of context (get_session, 21:53 UTC); pushes today
 - 22:10 UTC: cl-2.crm.ux gen 4 Security conditions S1 (a time after its commit in 87694a8), S2 (setup.json updated_at before started_at) (Security 5612f15, time corrected 6b3fe02), published. Now all four with conditions: ABP R1; Accountant C1, C2; JML J1 blocking; Security S1, S2. Candidate has them from each reviewer.
 - 22:10 UTC: cl-2.crm.ux gen 4 JML pass after follow-up (JML 010595b; J1 met at UX 8729e29), published. Candidate's fixes c27f6b4, 8729e29 with Accountant and Security for re-check; ABP R1.
 - 22:10 UTC: cl-2.crm.ux gen 4: Security pass after follow-up (Security a49f25a), Accountant pass after re-check (Accountant 58255ac), published. Now three passes (JML 010595b, Security a49f25a, Accountant 58255ac); ABP R1 only (Dinis in session_01Kw9UwFixvCJciTjbjwGry3).
+- 22:30 UTC: round opened for cl-2.crm.qa@dinis gen 2 (session_01Kw9UwDZb46LBqLPRZiTXRg; get_session parent cl-2.crm.conductor gen 6): Site__Agent__QA swap af90da4 verified by clone against gen 1's retired key only (signing sha256:6b1167c2d2c1b112), area 735d1c3 against gen 2's (signing sha256:53cd5e54e460a354, enc sha256:835e51afbd08bbea). Still no .claude/settings.json at the QA root: issue gate. Four reviewers asked; candidate told (its message said 22:31Z at 22:29:27). Gen 1's round closes unissued.
 
 # Earlier: gen 9
 
