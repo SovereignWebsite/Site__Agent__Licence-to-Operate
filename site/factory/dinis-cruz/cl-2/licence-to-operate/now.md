@@ -33,7 +33,7 @@ Session: https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88 (started 00:59 
 - 01:14 UTC: cl-2.accountant gen 4 Security pass (Site__Agent__Security da0f2c7), published; R14 fixed (Accountant 1f0ff25), ABP re-check to come. Its round: JML J2 hook, ABP R1: Dinis only.
 - 01:14 UTC: cl-2.accountant gen 4 ABP re-check R14 met, R1 only (Site__Agent__ABP 3851bcf), published. Waits only on Dinis: R1 in its session, compact hook (JML J2).
 - 01:15 UTC: cl-2.security gen 6 ABP re-check R14 met (Security 59b631e), R1 only (Site__Agent__ABP 6b123e1), published. Waiting only on Dinis (R1 in own session): cl-2.security gen 6; plus compact hook: cl-2.accountant gen 4, cl-2.crm.conductor gen 3.
-- Cost: context not yet reported by get_session (used_tokens 0 at 00:59 UTC); paid tools: none; pushes: this commit.
+- Cost: 10.56 USD, 301,419 tokens of context (get_session, 01:15 UTC); paid tools: none; pushes this generation: 32 commits on dev. Hand-over written in restart.md (3ccdf4e), ahead of the 380k mark.
 
 ## Gen 5, 8 Dec 2026
 - 00:31 UTC: started; read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md, now.md.
