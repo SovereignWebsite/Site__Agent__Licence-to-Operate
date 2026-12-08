@@ -256,7 +256,7 @@
     },
     {
       "agent": "cl-2.abp@dinis",
-      "generation": {},
+      "generation": 5,
       "session": "https://claude.ai/code/session_01Kw9UwEKZjXMh4s8QeJpExh",
       "state": "issued",
       "state_at": "2026-12-08T04:20Z",
@@ -277,7 +277,7 @@
     },
     {
       "agent": "maestro.b@account-b.dinis",
-      "generation": {},
+      "generation": 13,
       "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
       "state": "issued",
       "state_at": "2026-12-08T21:28Z",

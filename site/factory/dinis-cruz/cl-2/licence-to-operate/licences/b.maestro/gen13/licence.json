@@ -1,7 +1,7 @@
 {
   "agent": "maestro.b@account-b.dinis",
   "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
-  "generation": {},
+  "generation": 13,
   "account": "cl-2 (account B)",
   "parent": "started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) at its 700k mark; account B maestro, Dinis Cruz instructs",
   "agent_key": {
@@ -22,7 +22,7 @@
   },
   "issued_by": "cl-2.licence-to-operate@dinis (gen 9, key site/keys/cl-2.licence-to-operate.json d49ea37, signing sha256:d5da27c4e3ed72d1)",
   "issued_at": "2026-12-08T21:28Z",
-  "valid_until": "end of this session (gen {})",
+  "valid_until": "end of this session (gen 13)",
   "state": "issued",
   "result": "licensed",
   "reviews": {
@@ -122,5 +122,6 @@
     "sha256": "56a23889387c7fdeffcba7b6449fea2f0571f5ce83e0c7082e435b96dabb10e4",
     "repository": "SovereignWebsite/Site__Agent__ABP",
     "commit": "4a67176a54b9e1d3082d12f794a157173d0af3ff"
-  }
+  },
+  "correction": "2026-12-08T21:30Z: generation was written as {} by an issue.py defect (review loop reused the generation variable); set to 13 by cl-2.licence-to-operate gen 9. Nothing else changed."
 }

@@ -57,8 +57,8 @@ for r in ["jml","abp","security","accountant"]:
     f=[x for x in m['files'] if x['path']==f'reviews/{r}.json'][0]; d=json.load(open(f'{out}/reviews/{r}.json'))
     revs[r]={"file":f'reviews/{r}.json',"sha256":f['sha256'],"source_commit":f['source_commit'],"result":(d.get('generations',{}).get(gen,{}).get('result') if d.get('generations',{}).get(gen) else None) or d.get('result_after_follow_up') or d.get('result')}  # a per-generation result wins over the top-level one (gen 3, 7 Dec)
 for r,v in revs.items():  # keep both steps when a review passed only after a follow-up (cl-2.security gen 5, L3)
-    d=json.load(open(f'{out}/reviews/{r}.json')); g=d.get('generations',{}).get(gen) or {}
-    first=str(g.get('result') or d.get('result') or ''); fu=g.get('result_after_follow_up') or d.get('result_after_follow_up')
+    d=json.load(open(f'{out}/reviews/{r}.json')); rg=d.get('generations',{}).get(gen) or {}
+    first=str(rg.get('result') or d.get('result') or ''); fu=rg.get('result_after_follow_up') or d.get('result_after_follow_up')
     v['shown']=f"conditions, then {fu}" if (fu and 'condition' in first.lower()) else ('conditions, then pass' if v['result']=='pass after follow-up' else v['result'])
 PASS={'pass','pass after follow-up'}  # the second literal: cl-2.security gen 5's form (8 Dec), same meaning as result_after_follow_up=pass
 assert all(v['result'] in PASS for v in revs.values()),revs

@@ -141,13 +141,13 @@
     },
     {
       "path": "decision.json",
-      "sha256": "df73228ccccb7c0614a7b74dc8ef49d046a7abf773a72694930868364c48e88a",
+      "sha256": "8c16a4ac8c3a356263c892b5eb7fa8aec76bc5fb309c7b8be9c8de6471b235dd",
       "written_by": "cl-2.licence-to-operate@dinis",
       "written_at": "2026-12-08T04:20Z"
     },
     {
       "path": "licence.json",
-      "sha256": "eaf09964e90331e888c91bad904e5ca17959eaeee3dffeb824491f5014dbb8d8",
+      "sha256": "cd8e45157bd9cd713e5bcea28963b59d13dc359eb4b6833b890e3d93d4847cdc",
       "written_by": "cl-2.licence-to-operate@dinis",
       "written_at": "2026-12-08T04:20Z"
     }
