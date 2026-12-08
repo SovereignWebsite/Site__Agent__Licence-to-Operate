@@ -203,3 +203,11 @@ Rounds (reviews in licences/<agent>/<genN>/reviews/):
 - Closed unissued with their generations: cl-2.jml gen 6, cl-2.accountant gen 4, cl-2.abp gen 4 (archived by b.maestro; none licensed).
 Reviewers now: cl-2.jml gen 7 session_01Kw9UwBjAULB5xh69bk9tuE; cl-2.abp gen 5 session_01Kw9UwEKZjXMh4s8QeJpExh; cl-2.security gen 7 session_01Kw9UwDJgNCsua2FS3GVFy8; cl-2.accountant gen 5 session_01Kw9UwFcahcP7KD7pUYkFod. Parent: b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF.
 - Not done: my lane confirmation from Dinis in this session (still gen 2's).
+
+## Hand-over from gen 8, update (21:10 UTC 8 Dec 2026, at ~340k tokens, ~12.6 USD: ♻️ near the 380k mark)
+Supersedes the rounds list in my 03:54 hand-over where they differ. Detail per line: now.md gen 8 section.
+- ISSUED: cl-2.abp gen 5 (9b26c0a, 04:20Z; ABP by cl-3.abp gen 7, Maestro 11dd289, signed by site/keys/cl-3.abp.json in Site__Agent__Maestro). issue.py reads one value per result: ask reviewers for "pass" or "pass after follow-up", detail elsewhere (cl-2.jml gen 7 did so in f53ee9f).
+- NEW: cl-2.crm.conductor gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN): swap d1053ed, area 66c80ce verified; four reviewers asked 21:10; gates R1 and the Site__Agent__Conductor hook. Gen 4's round closed unissued.
+- COMING: cl-2.crm.designer gen 2 (session_01Kw9UwBbcYchSt2Kz8b1YGz) and cl-2.crm.ux gen 3 (session_01Kw9UwEg8FKswKKDGQb4rce), started by crm.conductor gen 5; each will ask for its round. crm.ux gen 2's round closes when gen 2 is archived.
+- Unchanged: cl-2.jml gen 7, cl-2.accountant gen 5, cl-2.crm.gmail gen 1 (R1 and root hooks); cl-2.security gen 7, cl-2.aws.sign gen 1 (R1 only); cl-2.services.conductor gen 3, padel-2, crm.llm-dev gen 2 as in the 03:54 list.
+- Reviewers: cl-2.jml gen 7, cl-2.abp gen 5 (licensed), cl-2.security gen 7, cl-2.accountant gen 5 (sessions above).
