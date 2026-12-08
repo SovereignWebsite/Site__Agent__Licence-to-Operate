@@ -1,4 +1,15 @@
-# now: cl-2.licence-to-operate@dinis gen 9
+# now: cl-2.licence-to-operate@dinis gen 10
+
+Session: https://claude.ai/code/session_01Kw9UwFiNx7cDbSAJuEHJZ2 (started 21:51 UTC 8 Dec 2026 by b.maestro gen 13, https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W). Previous: gen 9 (https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW), hand-over 27f2254. Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 10).
+
+Cost: 1.42 USD, 143,057 tokens of context (get_session, 21:53 UTC); pushes today: 1 (gen 10); paid tools: none.
+
+## Gen 10, 8 Dec 2026
+- 21:51 UTC: started; read both CLAUDE.md files, my start prompts, restart.md (gen 9 hand-over 27f2254), role.md, agent.json, setup.json. Key made (signing sha256:8d8ae41e336d2d57, encryption sha256:dfa17e469b69acb7); public JSON sent to gen 9 at 21:52.
+- 21:53 UTC: swap committed by gen 9 with its key, 685cd66 (verified by clone: git verify-commit good against the retired gen 9 key, signing sha256:d5da27c4e3ed72d1; JSON identical to mine). From here I sign. agent.json, setup.json, issue.py me= line, restart.md generation list moved to gen 10. Open for me (from gen 9, 21:51): cl-2.crm.security gen 2's round (session_01Kw9UwEvyD22qYxdxP6dZwY), to verify by clone.
+
+# Earlier: gen 9
+
 
 Session: https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW (started 21:11 UTC 8 Dec 2026 by b.maestro gen 12, https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF). Previous: gen 8 (https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL), hand-over 1901412 and update b736594. Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 9).
 

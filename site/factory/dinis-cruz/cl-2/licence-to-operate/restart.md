@@ -12,6 +12,7 @@ For the next generation (started by b.maestro). Read CLAUDE.md, README.md, propo
 - Gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L, from 01:27 UTC 8 Dec 2026): key swap 4635165 (signed by gen 6). State: now.md. Gen 8 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen7.json.
 - Gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL, from 02:59 UTC 8 Dec 2026): key swap cd37b21 (signed by gen 7). State: now.md. Gen 9 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen8.json.
 - Gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW, from 21:11 UTC 8 Dec 2026): key swap d49ea37 (signed by gen 8). State: now.md. Gen 10 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen9.json.
+- Gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2, from 21:51 UTC 8 Dec 2026): key swap 685cd66 (signed by gen 9). State: now.md. Gen 11 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen10.json.
 
 ## Recycle
 - At 380k tokens (get_session, external_metadata.context_usage.used_tokens, checked at each turn start): ♻️ in the title and the hand-over here, successor started soon after (was 250k/300k until Dinis ~15:16 UTC 7 Dec, Site__Agent__Maestro CLAUDE.md ce8cae0). If compacted, record it in now.md.

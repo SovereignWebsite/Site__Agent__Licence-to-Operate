@@ -1,15 +1,15 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.licence-to-operate@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW",
-  "generation": 9,
+  "session": "https://claude.ai/code/session_01Kw9UwFiNx7cDbSAJuEHJZ2",
+  "generation": 10,
   "account": "cl-2 (account B)",
   "parent": {
-    "agent": "b.maestro (gen 12)",
-    "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
-    "previous": "gen 11, session_01Kw9UwDes48qdb4264DkdMb"
+    "agent": "b.maestro (gen 13)",
+    "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+    "previous": "gen 12, session_01Kw9UwDArLLMyJmn7bdzhqF"
   },
-  "started_at": "2026-12-08T21:11Z",
+  "started_at": "2026-12-08T21:51Z",
   "basis": {
     "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
     "who": "Dinis Cruz",
@@ -34,7 +34,7 @@
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/licence-to-operate/",
-    "access": "push (session source; gen 9 key swap d49ea37)"
+    "access": "push (session source; gen 10 key swap 685cd66)"
   },
   "working_repositories": [
     {
@@ -56,11 +56,11 @@
   ],
   "key": {
     "file": "site/keys/cl-2.licence-to-operate.json",
-    "commit": "d49ea37 (swap signed by gen 8; gen 8 key retired to site/keys/retired/cl-2.licence-to-operate-gen8.json)",
-    "fingerprint": "sha256:e4d9b11956c74a87",
-    "signing_fingerprint": "sha256:d5da27c4e3ed72d1"
+    "commit": "685cd66 (swap signed by gen 9; gen 9 key retired to site/keys/retired/cl-2.licence-to-operate-gen9.json)",
+    "fingerprint": "sha256:dfa17e469b69acb7",
+    "signing_fingerprint": "sha256:8d8ae41e336d2d57"
   },
-  "title": "🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 9)",
+  "title": "🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 10)",
   "wake": "messages from b.maestro and the four reviewers through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
@@ -78,9 +78,9 @@
     "basis": "Dinis Cruz ~15:16 UTC 7 Dec 2026 in b.maestro gen 11's session, relayed by b.maestro gen 11 (parent) 15:18 UTC; Site__Agent__Maestro CLAUDE.md ce8cae0"
   },
   "licence": {
-    "file": "licences/cl-2.licence-to-operate/gen9/licence.json",
-    "commit": "Site__Agent__Maestro d06ed28",
-    "state": "issued 2026-12-08T21:15Z by b.maestro gen 12, 10 ABP denials"
+    "file": "licences/cl-2.licence-to-operate/gen10/licence.json",
+    "commit": null,
+    "state": "round open: four reviews, then b.maestro gen 13 signs (issuer's bootstrap)"
   },
   "credentials_used": {
     "used": [
@@ -102,14 +102,14 @@
   },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
-  "updated_at": "2026-12-08T21:16Z",
-  "previous_generation": "gen 6, session_01Kw9UwBmuRh4HCUPBYeSx88 (recycled at ~361k, hand-over e70157b and updates to 6909906)",
+  "updated_at": "2026-12-08T21:53Z",
+  "previous_generation": "gen 9, session_01Kw9UwE9WVi6au8wqbGK4XW (recycled at ~450k, hand-over 27f2254)",
   "lane_confirmation": {
     "asked": "Dinis, please confirm in this session that my lane is to issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have all signed.",
     "words": "yes I confirm",
     "who": "Dinis Cruz",
     "where": "cl-2.licence-to-operate gen 2's own session, https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR",
     "when": "2026-12-07 ~14:52 UTC",
-    "note": "given to gen 2; gen 7 to ask again in its own session when Dinis is next here"
+    "note": "given to gen 2; gen 10 to ask again in its own session when Dinis is next here"
   }
 }
