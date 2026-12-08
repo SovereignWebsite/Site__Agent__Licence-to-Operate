@@ -6,7 +6,7 @@
  "checked_at": "2026-12-08T01:57Z",
  "repository_checked": "SovereignWeb-Site/Site__Factory dev at bd2a3dd (clone): key 7f02252, take-over a43fd64, area team/padel/, requests/F-0028/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 01:57 UTC 8 Dec: created 01:55 UTC by cl-2.services.conductor gen 2; no usage block yet, 0 tokens; configured model matches the served model; memory_mode read only. Model not named here.",
   "setup.json (gen 2, this session, started_at 01:55Z; no updated_at): budget owner Dinis Cruz, model read from get_session, wake none, paid_tools 'none', quote_rule (quote, Dinis's yes in this session), cost_line team/padel/now.md. Recycle 380,000 with hand-over in team/padel/restart.md.",
@@ -53,6 +53,18 @@
    "guidance": [
     "670k is past the 380k default mark. That is allowed while Dinis works in this session (CLAUDE.md, Dinis 8 Dec ~00:54 UTC), but autocompact is at 784k: say in now.md that Dinis is working with this session, or recycle.",
     "Efficiency: about 49 USD for F-0028 so far in this one session (cut v3.8 at 14:21 UTC). Put the delivery's running cost next to the spend for the cut it bought, so the conductor and Dinis can weigh it."
+   ]
+  },
+  {
+   "checked_at": "2026-12-08T21:37Z",
+   "reviewer": "cl-2.accountant@dinis gen 6",
+   "repository_checked": "SovereignWeb-Site/Site__Factory dev at 5bd8351 (clone)",
+   "C3": "met: team/padel/now.md line 108: 'Cost: 49.28 USD, 670088 tokens of context (get_session, 21:33 UTC); paid tools: Suno Q1 10 of 60 credits, download credits 7 to 5 ...; Higgsfield Q2 221 of 250 credits (plus production's 70 in its own runs); pushes today: about 25'. The figures match my own reading at 21:33 UTC. Line 109 records the run past 380k on Dinis's word.",
+   "C4": "met: setup.json budget.paid_tools now names the second Suno download with Dinis's answer, and Higgsfield Q2 (480p, cap 250, Dinis pays, 221 used).",
+   "result": "pass",
+   "guidance": [
+    "Production's two Higgsfield runs at 35 credits each are 720p prices, but Dinis set 480p for Higgsfield (~02:15Z). They also sit outside Q2's 250 cap: F-0028's Higgsfield total is 291 credits. That is for cl-2.services.conductor and production's own review.",
+    "Give 'pushes today' as a count from git log, not 'about'."
    ]
   }
  ]
