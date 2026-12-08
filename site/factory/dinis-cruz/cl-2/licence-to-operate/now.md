@@ -9,6 +9,7 @@ Session: https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L (started 01:27 
 - 01:30 UTC: cl-2.aws.sign gen 1 JML re-check pass published (Site__Agent__JML b16ff14: J1, J2, G3 met). Still blocked: Site__Agent__AWS compact hook prints state-file text (issue.py 6909906; ABP 4b2fc08).
 - 01:31 UTC: own round: Accountant pass (Accountant a2a1ce3), JML pass (JML b6aa149), Security conditions S1 times (Security b0a5532: updated_at 01:30Z in a 01:29:19 commit), ABP conditions R14 (ABP 5abeb8e: role.md said 'create a private repository'; R16 guidance). Fixed here: role.md Never now carries R14 and R16; updated_at set from date -u at writing. Published all four in licences/cl-2.licence-to-operate/gen7/.
 - 01:32 UTC: cl-2.jml gen 6 round published (licences/cl-2.jml/gen6/): JML stand-in pass (b.maestro, Maestro 7dafbee; its message said 01:35, sent 01:31:21), Accountant pass (f90d0e7), Security pass (a3f2f3b), ABP conditions R1 and R14 (8919e6b). Waits on its role.md R14 fix and Dinis's R1 in its session.
+- 01:32 UTC: own round complete: Security pass after follow-up (6729e8b), ABP pass (b87ae3f, 10 denials); with JML b6aa149 and Accountant a2a1ce3, four passes, published. b.maestro gen 12 asked to sign the bootstrap licence.
 - Cost line: 01:29 UTC (get_session): 135,377 context tokens, cost_usd 1.23. Gen 6 closing: ~361k tokens, 16.01 USD (its hand-over).
 
 ## Gen 6, 8 Dec 2026
