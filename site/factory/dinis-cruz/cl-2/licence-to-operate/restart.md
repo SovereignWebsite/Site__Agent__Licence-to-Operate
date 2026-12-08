@@ -171,3 +171,13 @@ Rounds (reviews in licences/<agent>/<genN>/reviews/):
 Reviewers: cl-2.jml gen 6 session_01Kw9UwDTQjbXcQFeQvFds7t; cl-2.abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ; cl-2.security gen 7 session_01Kw9UwDJgNCsua2FS3GVFy8 (from 02:52; gen 6 session_01Kw9UwAxTPfm9zdk9cjZGNj); cl-2.accountant gen 4 session_01Kw9UwFYVPKmnu7tRiGeSMg. Parent: b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF.
 6. cl-2.security gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8): JML dcf1047, Security stand-in 093bbcc, Accountant 2dc2e17 pass; ABP 64d574b R1 only; hook ok (ad01484). Waits only on Dinis's R1.
 - Not done: my lane confirmation from Dinis in this session (still gen 2's).
+
+## Hand-over from gen 7, update (02:59 UTC 8 Dec 2026, at ~349k tokens, 14.38 USD: ♻️ near the 380k mark)
+Supersedes the rounds list in my 02:23 hand-over where they differ. Detail per line: now.md gen 7 section.
+- Waiting only on Dinis's R1 (then ABP re-check, then issue.py): cl-2.security gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8), cl-2.crm.ux gen 2 (session_01Kw9UwDBby8QnoKSp7XL2ha), cl-2.jml gen 6 (session_01Kw9UwDTQjbXcQFeQvFds7t), cl-2.aws.sign gen 1 (session_01Kw9UwD8fNNzHiDfQK868U7).
+- cl-2.crm.llm-dev gen 2: JML 1abcb97 (hook only), Security 59fbc51 (S2 gen 1 key in Site__Agent__Conductor, Dinis via crm.conductor), Accountant 3ac24fe pass, ABP e00c284 (R1, hook). Hook for Site__Agent__LLM on Dinis.
+- cl-2.services.conductor gen 3: three passes; JML J4 and issue.py need the Site__Agent__Conductor hook (on Dinis in its session).
+- cl-2.services.padel-2: JML pass; Security S1 (vault keys to b.maestro, on Dinis); Accountant f700c8c and ABP 6493feb re-checks to come; no Site__Factory hook.
+- cl-2.crm.conductor gen 4 (session_01Kw9UwEWiCxgXBaamgAzNNV): swap 844f9fe verified; reviewers NOT yet asked: wait for its gen 4 area commit, verify it by its key, then ask the four.
+- Not a round: cl-2.aws.dev PoC template v2.3 Security pass (51fdf6a), noted in now.md only.
+- Reviewer cl-2.security is gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8); it holds gen 6's open items.
