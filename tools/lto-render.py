@@ -27,7 +27,8 @@ _now = datetime.datetime.now(datetime.timezone.utc)
 for _v in [L.get('valid_until'), (L.get('validity') or {}).get('expires_at') if isinstance(L.get('validity'), dict) else None]:
     try:
         _d = datetime.datetime.fromisoformat(str(_v).replace('Z', '+00:00'))
-        if _d.tzinfo and _d < _now: state = 'expired'
+        if _d.tzinfo is None: _d = _d.replace(tzinfo=datetime.timezone.utc)  # a missing Z is read as UTC, never as 'not expired'
+        if _d < _now and state not in ('revoked', 'denied'): state = 'expired'  # REVOKED and DENIED win over EXPIRED
     except ValueError: pass
 L.setdefault('account', str(L.get('agent', '')).split('.')[0])
 # state word, shape, colours (fill, text-on-fill). Text contrast >= 4.5:1 on its fill; meaning also by word and shape.

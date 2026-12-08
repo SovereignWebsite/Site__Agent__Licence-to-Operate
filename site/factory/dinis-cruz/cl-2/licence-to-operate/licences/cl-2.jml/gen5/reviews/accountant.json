@@ -6,7 +6,7 @@
  "checked_at": "2026-12-08T00:39Z",
  "repository_checked": "SovereignWebsite/Site__Agent__JML dev at 3bd324f (clone), area site/factory/dinis-cruz/cl-2/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 00:38 UTC 8 Dec: created 00:34 UTC, 2.10 USD, 158,632 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only. Model not named here.",
   "Key swap 198a5e9 signed by gen 4's key; agent.json at generation 5 and this session (e079061).",
@@ -23,5 +23,16 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T00:40Z",
+   "at": "Site__Agent__JML dev f84a284 (clone)",
+   "met": [
+    "setup.json at generation 5 and this session; budget.model 'as configured and served: read from get_session (no model name in pushed files)'; recycle.handover_near 350000.",
+    "Guidance taken: now.md gen 5 cost line in the standard form, 2.10 USD, 158,632 tokens (get_session 00:38 UTC), paid tools none, pushes today 5; matches my read."
+   ],
+   "result": "pass"
+  }
+ ]
 }
