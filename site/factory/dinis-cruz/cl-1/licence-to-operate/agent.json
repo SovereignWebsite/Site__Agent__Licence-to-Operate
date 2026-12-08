@@ -13,6 +13,6 @@
     "commit": "8fbd945 (published in place by gen 2, signed by gen 2's key; verified with ssh-keygen)",
     "signing_fingerprint": "sha256:411d7020d747c728"
   },
-  "state": "🟣 gen 3 onboarding; key swap by gen 2 pending",
-  "updated": "2026-12-08T11:25Z"
+  "state": "🟢 gen 3 set up (178d586); carrying on gen 2's round (now.md)",
+  "updated": "2026-12-08T11:35Z"
 }

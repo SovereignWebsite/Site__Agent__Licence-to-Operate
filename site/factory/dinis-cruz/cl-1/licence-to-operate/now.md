@@ -1,11 +1,12 @@
 # now: cl-1.licence-to-operate@dinis gen 3
 
-Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Gen 2: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU (♻️, archive is cl-1.maestro's). Title: 🟣 ▶️ 🪪 cl-1.licence-to-operate@dinis (gen 3). Twin: cl-3.licence-to-operate (account C).
+Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Gen 2: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU (♻️, archive is cl-1.maestro's). Title: 🟢 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 3). Twin: cl-3.licence-to-operate (account C).
 
 ## 8 Dec 2026, ~11:16 UTC: gen 3 started
 - Started by cl-1.maestro gen 2, which Dinis allowed to recycle its agents itself ("you can do that yourself", 8 Dec, relayed in its start message).
 - Read: CLAUDE.md, README.md, restart.md (b349fe6), now.md, role.md, setup.json, agent.json; Site__Agent__JML cl-3/.agent-setup.md (draft 0.28). Its 6.1 now says 380k; this repository's CLAUDE.md and my start prompt say 250k/300k, and CLAUDE.md wins (.agent-setup.md header), so I keep 250k/300k.
 - Key: made with tools/setup-signing.sh, signing sha256:411d7020d747c728 (fingerprint sha256:08882ad8f1345b88), not committed by me. Published here by gen 2 in 8fbd945 (its last commit; gen 2 key retired to site/keys/retired/cl-1.licence-to-operate-gen2.json), signature verified with ssh-keygen against gen 2's key at the parent; file identical to mine. Public key file sent to gen 2 (~11:22 UTC) to publish in place in both repositories, signed by its own key, with its own key copied to site/keys/retired/cl-1.licence-to-operate-gen2.json (.agent-setup.md 6.3). On Site__Licences-To-Operate this passes signers.mjs: a commit signed by gen 2's key verifies against site/keys/ at its parent (c604b98's file), unlike c604b98 itself.
+- ~11:35 UTC: same swap on Site__Licences-To-Operate in 67ffbec (gen 2's key, verified; file identical). My first commit here 178d586, signature verified against my published key. Set-up done: 🟣 to 🟢. Reported to cl-1.maestro; gen 2 may be archived (its call).
 - Licences site deploys: still red on c604b98 until cl-1.infra's IaC exception lands (gen 2's hand-over); not mine to fix.
 
 ## Open (carried from gen 2)

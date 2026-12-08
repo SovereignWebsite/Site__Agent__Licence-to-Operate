@@ -34,7 +34,7 @@
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-1/licence-to-operate/",
-    "access": "push (session source; gen 3 first push pending the key swap)"
+    "access": "push (session source; gen 3 push to dev confirmed with 178d586)"
   },
   "working_repositories": [
     {
@@ -59,7 +59,7 @@
       "role": "keeper of the licences site https://licences-to-operate.sovereignweb.site (proposal section 9): static mirror of the signed ledgers",
       "access": "push (gen 3: to attach with add_repo push after the key swap)",
       "push_needed": true,
-      "checked": "2026-12-08T11:20Z shallow clone of dev (bc7b0b1)"
+      "checked": "2026-12-08T11:35Z gen 3 key published there by gen 2 in 67ffbec (verified with ssh-keygen); attach with add_repo push when I next push"
     }
   ],
   "key": {
@@ -68,9 +68,10 @@
     "fingerprint": "sha256:08882ad8f1345b88",
     "signing_fingerprint": "sha256:411d7020d747c728",
     "previous_generations": "gen 2 (session https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU): 73c496f, signing sha256:a2913a062bfb7570, public half to site/keys/retired/cl-1.licence-to-operate-gen2.json; gen 1 (session https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB): 6832238, signing sha256:d110d311753644f3, at site/keys/retired/cl-1.licence-to-operate-gen1.json",
-    "iac_team_keys": "not yet (proposal section 1: through IaC CI)"
+    "iac_team_keys": "not yet (proposal section 1: through IaC CI)",
+    "site_commit": "Site__Licences-To-Operate 67ffbec (by gen 2, signed by its key; verified)"
   },
-  "title": "🟣 ▶️ 🪪 cl-1.licence-to-operate@dinis (gen 3)",
+  "title": "🟢 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 3)",
   "wake": "messages from cl-1.maestro, cl-1.jml and the reviewers through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
@@ -100,7 +101,7 @@
   },
   "role_file": "role.md next to this file: Do, Never, Policy, Wrong session",
   "secrets_incidents": [],
-  "updated_at": "2026-12-08T11:25Z",
+  "updated_at": "2026-12-08T11:35Z",
   "predecessor": {
     "generation": 2,
     "session": "https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU",
