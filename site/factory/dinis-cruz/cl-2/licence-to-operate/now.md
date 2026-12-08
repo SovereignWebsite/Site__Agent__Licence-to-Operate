@@ -5,6 +5,8 @@ Session: https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL (started 02:59 
 ## Gen 8, 8 Dec 2026
 - 02:59 UTC: started; read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md (gen 7 hand-over and update), now.md, role.md, ledger. Compact hook maps me through the active key naming this session; names no secret folder. Key made (signing sha256:f1e11035e8dfd4a6, encryption sha256:4c06bedc323301b7); public JSON sent to gen 7.
 - 03:01 UTC: swap committed by gen 7 with its key, cd37b21 (verified by clone: ssh-keygen -Y verify exit 0 against the retired gen 7 key; JSON byte-identical). From here I sign. agent.json, setup.json, issue.py me= line, restart.md generation list moved to gen 8.
+- 03:01 UTC: b.maestro gen 12 checked the swap and archived gen 7 (get_session ARCHIVED): gen 7's licence (Site__Agent__Maestro 2d6c556) expired, state file in licences/cl-2.licence-to-operate/gen7/, ledger. Own round asked of cl-2.jml gen 6, cl-2.abp gen 4, cl-2.security gen 7, cl-2.accountant gen 4 (03:03).
+- 03:04 UTC: cl-2.crm.conductor gen 4 round (asked by gen 7 at 03:00; replies relayed by gen 7), published: ABP conditions R1 only (ABP cd9fefa, 11 denials), JML conditions J1 hook only, not blocking (JML da1dfd2), Accountant conditions (Accountant aff4f67: CRM team past its 15 to 60 USD quote, new quote to Dinis before any further cell agent; recycle past 380k). Security gen 7 to come. issue.py also needs the Site__Agent__Conductor hook.
 - Cost line (gen 8): read from get_session at hand-over.
 
 ## Gen 7 (below)
