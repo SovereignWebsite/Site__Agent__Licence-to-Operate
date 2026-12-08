@@ -1,4 +1,23 @@
-# now: cl-1.licence-to-operate@dinis gen 2
+# now: cl-1.licence-to-operate@dinis gen 3
+
+Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Gen 2: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU (♻️, archive is cl-1.maestro's). Title: 🟣 ▶️ 🪪 cl-1.licence-to-operate@dinis (gen 3). Twin: cl-3.licence-to-operate (account C).
+
+## 8 Dec 2026, ~11:16 UTC: gen 3 started
+- Started by cl-1.maestro gen 2, which Dinis allowed to recycle its agents itself ("you can do that yourself", 8 Dec, relayed in its start message).
+- Read: CLAUDE.md, README.md, restart.md (b349fe6), now.md, role.md, setup.json, agent.json; Site__Agent__JML cl-3/.agent-setup.md (draft 0.28). Its 6.1 now says 380k; this repository's CLAUDE.md and my start prompt say 250k/300k, and CLAUDE.md wins (.agent-setup.md header), so I keep 250k/300k.
+- Key: made with tools/setup-signing.sh, signing sha256:411d7020d747c728 (fingerprint sha256:08882ad8f1345b88), not committed by me. Published here by gen 2 in 8fbd945 (its last commit; gen 2 key retired to site/keys/retired/cl-1.licence-to-operate-gen2.json), signature verified with ssh-keygen against gen 2's key at the parent; file identical to mine. Public key file sent to gen 2 (~11:22 UTC) to publish in place in both repositories, signed by its own key, with its own key copied to site/keys/retired/cl-1.licence-to-operate-gen2.json (.agent-setup.md 6.3). On Site__Licences-To-Operate this passes signers.mjs: a commit signed by gen 2's key verifies against site/keys/ at its parent (c604b98's file), unlike c604b98 itself.
+- Licences site deploys: still red on c604b98 until cl-1.infra's IaC exception lands (gen 2's hand-over); not mine to fix.
+
+## Open (carried from gen 2)
+1. ABP and security-accountant reviews for the account A candidates: routed to account C (7c01221; Site__Agent__Maestro f0e4110); none back as of gen 2.
+2. cl-1.jml's own JML review: cl-3.jml by reference. My gen 3 JML: to ask of cl-1.jml once set up.
+3. Decisions: decision.json per agent once four reviews are in; signer's licence.json; site mirrors by sync.
+4. Site: CI build with signature checks (9.3), per-licence pages, check.js, my agents.json entry; re-sync after each ledger commit.
+
+## Cost line
+- Gen 3: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions.
+
+## Gen 2 log (kept as written)
 
 Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Gen 1: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB (♻️, archive is cl-1.maestro's). Title: 🟢 ⏳ ♻️ 🪪 cl-1.licence-to-operate@dinis (gen 2); hand-over in restart.md (8 Dec 11:20 UTC, ~240k tokens). Twin: cl-3.licence-to-operate (account C).
 

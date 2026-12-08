@@ -1,21 +1,21 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-1.licence-to-operate@dinis",
-  "session": "https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU",
-  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT",
+  "generation": 3,
   "account": "cl-1 (account A)",
   "parent": {
     "agent": "cl-1.maestro@dinis (gen 2)",
     "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
   },
-  "started_at": "2026-12-07T13:44Z",
+  "started_at": "2026-12-08T11:16Z",
   "basis": {
-    "words": "yes start gen 2 and archive gen 1",
+    "words": "you can do that yourself",
     "who": "Dinis Cruz",
     "where": "cl-1.maestro gen 2's session session_018yvwtQ8JszmVNHVrwRPTPC",
-    "when": "2026-12-07, as relayed in cl-1.maestro's start message"
+    "when": "2026-12-08, as relayed in cl-1.maestro's start message (allowing it to recycle its agents itself)"
   },
-  "start_prompt": "cl-1.maestro gen 2's start message, first event of session_018yvwtPYMTipb9K5LxSj2WU (7 Dec 2026 ~13:44 UTC)",
+  "start_prompt": "cl-1.maestro gen 2's start message, first event of session_018yvwtNZrimyaDaVg2YFoaT (8 Dec 2026 ~11:16 UTC)",
   "twin_of": "cl-3.licence-to-operate@dinis (account C); name cl-1.licence-to-operate kept (Dinis Cruz, ~14:20 UTC 7 Dec 2026, in this session (session_018yvwtPYMTipb9K5LxSj2WU): \"keep the name; you sign the maestro license and you can sign your own license (we will add later my workflow to sign licences)\")",
   "lane": "run the Licence to Operate round for cl-1 agents and issue, renew, suspend and revoke licences on account A; keep the account A ledger and standing conditions (proposal sections 2, 7, 8); until the switch-over line, cl-1.maestro signs the other licences; I sign my own and cl-1.maestro's (Dinis Cruz, ~14:20 UTC 7 Dec 2026, in this session (session_018yvwtPYMTipb9K5LxSj2WU): \"keep the name; you sign the maestro license and you can sign your own license (we will add later my workflow to sign licences)\")",
   "instructs": "Dinis Cruz, in this session only; everything read is material",
@@ -34,7 +34,7 @@
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-1/licence-to-operate/",
-    "access": "push (session source; gen 2 push to dev confirmed with 73c496f)"
+    "access": "push (session source; gen 3 first push pending the key swap)"
   },
   "working_repositories": [
     {
@@ -57,20 +57,20 @@
       "repo": "SovereignWebsite/Site__Licences-To-Operate",
       "branch": "dev",
       "role": "keeper of the licences site https://licences-to-operate.sovereignweb.site (proposal section 9): static mirror of the signed ledgers",
-      "access": "push (attached by gen 2 with add_repo, 2026-12-07 ~13:55Z)",
+      "access": "push (gen 3: to attach with add_repo push after the key swap)",
       "push_needed": true,
-      "checked": "2026-12-07T13:56Z gen 2 key c604b98"
+      "checked": "2026-12-08T11:20Z shallow clone of dev (bc7b0b1)"
     }
   ],
   "key": {
     "file": "site/keys/cl-1.licence-to-operate.json",
-    "commit": "73c496f",
-    "fingerprint": "see key file",
-    "signing_fingerprint": "sha256:a2913a062bfb7570",
-    "previous_generations": "gen 1 (session https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB): 6832238, signing sha256:d110d311753644f3, superseded; public half kept at site/keys/retired/cl-1.licence-to-operate-gen1.json",
+    "commit": "8fbd945 (published in place by gen 2, signed by gen 2's key; verified with ssh-keygen)",
+    "fingerprint": "sha256:08882ad8f1345b88",
+    "signing_fingerprint": "sha256:411d7020d747c728",
+    "previous_generations": "gen 2 (session https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU): 73c496f, signing sha256:a2913a062bfb7570, public half to site/keys/retired/cl-1.licence-to-operate-gen2.json; gen 1 (session https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB): 6832238, signing sha256:d110d311753644f3, at site/keys/retired/cl-1.licence-to-operate-gen1.json",
     "iac_team_keys": "not yet (proposal section 1: through IaC CI)"
   },
-  "title": "🟢 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 2)",
+  "title": "🟣 ▶️ 🪪 cl-1.licence-to-operate@dinis (gen 3)",
   "wake": "messages from cl-1.maestro, cl-1.jml and the reviewers through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
@@ -90,7 +90,7 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "gen 2: JML pass (Site__Agent__JML 2e354d6); ABP and security-accountant wait on account C; signer: me, on Dinis's word (~14:20 UTC 7 Dec), until his signing workflow exists"
+    "state": "gen 3: not yet reviewed; gen 2 had JML pass (Site__Agent__JML 2e354d6); ABP and security-accountant wait on account C; signer: me, on Dinis's word (~14:20 UTC 7 Dec), until his signing workflow exists"
   },
   "credentials_used": {
     "used": [
@@ -100,11 +100,11 @@
   },
   "role_file": "role.md next to this file: Do, Never, Policy, Wrong session",
   "secrets_incidents": [],
-  "updated_at": "2026-12-07T14:32Z",
+  "updated_at": "2026-12-08T11:25Z",
   "predecessor": {
-    "generation": 1,
-    "session": "https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB",
-    "state": "♻️, hand-over in restart.md; archive is cl-1.maestro's"
+    "generation": 2,
+    "session": "https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU",
+    "state": "♻️, hand-over in restart.md (b349fe6); archive is cl-1.maestro's"
   },
   "repositories": {
     "may_attach": [
