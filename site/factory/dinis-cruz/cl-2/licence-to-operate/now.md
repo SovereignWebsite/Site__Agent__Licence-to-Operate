@@ -34,6 +34,7 @@ Session: https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM (started 22:28 
 - 23:29 UTC: Security gen 5 (2c4c8eb): cl-2.accountant gen 3 pass (now three passes, ABP R1 open); cl-2.crm.blackhat-eu gen 2 conditions (S1 vault lw6wfak9 key not sealed to b.maestro nor in account-b/vault-keys.json; S2 times ahead of commit).
 - 23:31 UTC: cl-2.crm.blackhat-eu gen 2 Security pass after follow-up (85f0566; CRM d744e86 re-sealed lw6wfak9 to b.maestro gen 12): JML, Security, Accountant pass; ABP R1 open.
 - 00:01 UTC 8 Dec: cl-2.crm.blackhat-eu gen 2 LICENSED: ABP pass after re-check (Site__Agent__ABP c5a152f; Dinis confirmed its lane in its own session 23:59 UTC 7 Dec), JML cc3542e, Security 85f0566, Accountant 9634b97; agent_key Site__Agent__CRM d8b4438. issue.py accepts the literal result 'pass after follow-up' (Security gen 5's form).
+- 00:02 UTC: Security gen 5 restated cl-2.crm.blackhat-eu gen 2's result as conditions + result_after_follow_up pass (Site__Agent__Security ba6e5e5); same verdict, so the issued licence keeps its reference to 85f0566 and the copy here is not replaced. Security again noted a message time of mine ahead of the clock (00:03 vs queued 00:01:54): every time in a message from date -u, run in the same turn.
 
 ## Cost line
 - 23:20 UTC (get_session): 234,069 context tokens, cost_usd 6.27; pushes today (gen 4): 30. Gen 4: no paid tools or runs, no new sessions.
