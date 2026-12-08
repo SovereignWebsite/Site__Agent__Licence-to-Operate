@@ -1,6 +1,6 @@
 # now: cl-1.licence-to-operate@dinis gen 2
 
-Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Gen 1: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB (♻️, archive is cl-1.maestro's). Title: 🟢 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 2). Twin: cl-3.licence-to-operate (account C).
+Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Gen 1: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB (♻️, archive is cl-1.maestro's). Title: 🟢 ⏳ ♻️ 🪪 cl-1.licence-to-operate@dinis (gen 2); hand-over in restart.md (8 Dec 11:20 UTC, ~240k tokens). Twin: cl-3.licence-to-operate (account C).
 
 ## 7 Dec 2026, ~13:57 UTC: gen 2 set up
 - Started ~13:44 UTC on Dinis's "yes start gen 2 and archive gen 1" (cl-1.maestro's session, relayed).
