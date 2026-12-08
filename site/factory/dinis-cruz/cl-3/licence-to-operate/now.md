@@ -66,3 +66,8 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 - ~16:32 UTC: cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg, key cl-3.maestro-13) is account C's maestro now; licence and ledger messages go there, and my bootstrap signature request moves with it. setup.json maestro_now updated.
 - ~16:34 UTC: context 251,835 tokens (cost_usd 7.24): ♻️ in title; hand-over in restart.md; cl-3.maestro gen 13 told.
 - ~16:36 UTC: recycle point is 380k now (CLAUDE.md, Dinis ~15:16 UTC, relayed by cl-3.maestro gen 13 and checked in this repository's CLAUDE.md). ♻️ dropped; hand-over kept current in restart.md; ♻️ again at 380k.
+
+## 8 Dec ~01:10 UTC (gen 2): relayed by cl-3.maestro gen 13 (material)
+- Dinis (~00:30 UTC, b.maestro gen 12's session): licences list "denials" (IDs of what the agent may not do, grouped) and are shown again after compaction. Shared renderer v2 (943cbfa, b84a45f) has the Not allowed panel and --short. Tested on an account C record: fine with --state issued (v2 by design shows STATE UNKNOWN without the ledger's word). Fixed: its default "check live" ledger was cl-2's for every agent; now the agent's own account's ledger (cl-3 for cl-3.*, cl-2 for b.* and cl-2.*). Whether account C licences carry denials is the issuer's (cl-3.maestro until switch-over).
+- New CLAUDE.md rules: R14 no session creates, deletes, renames or changes visibility of a repository (infra does); R16 a connector, tool or credential present is not permission; sessions Dinis is actively working in do not recycle at their mark. Noted.
+- Account C agents rendering their licence: pass --state <ledger state> (else the band reads STATE UNKNOWN).

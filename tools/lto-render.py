@@ -123,7 +123,9 @@ label(32, y, 'Valid until'); y += 20; y = wrap(32, y, L.get('valid_until', ''), 
 text(32, y, 'valid for this session only', 13, fill='#57606a'); y += 28
 label(32, y, 'Check live before acting'); y += 20
 ck = L.get('check')
-ledger = (ck.get('ledger') if isinstance(ck, dict) else None) or 'Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json (dev)'
+# default ledger: the licensed agent's own account (cl-N prefix), not one twin's; b.* agents are account B (cl-2)
+_acc = str(L.get('agent', '')).split('.')[0]; _acc = 'cl-2' if _acc in ('b', 'maestro') or not _acc.startswith('cl-') else _acc
+ledger = (ck.get('ledger') if isinstance(ck, dict) else None) or f'Site__Agent__Licence-to-Operate site/factory/dinis-cruz/{_acc}/licence-to-operate/ledger.json (dev)'
 y = wrap(32, y, ledger if isinstance(ledger, str) else json.dumps(ledger), 52, 12, '#0550ae', 17, 3, True)
 text(32, y, 'This image says nothing about now.', 12, fill='#57606a'); y += 18
 yl = y
