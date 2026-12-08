@@ -47,7 +47,7 @@ subprocess.run(['git','-C',S,'fetch','-q','origin','dev'])
 envc=subprocess.check_output(['git','-C',S,'log','-1','--format=%H','origin/dev','--','site/factory/dinis-cruz/cl-2/security/licence/environment.json']).decode().strip()
 env=subprocess.check_output(['git','-C',S,'show',f'{envc}:site/factory/dinis-cruz/cl-2/security/licence/environment.json'])
 D='site/factory/dinis-cruz/cl-2/licence-to-operate'
-me='cl-2.licence-to-operate@dinis (gen 10, key site/keys/cl-2.licence-to-operate.json 685cd66, signing sha256:8d8ae41e336d2d57)'
+me='cl-2.licence-to-operate@dinis (gen 11, key site/keys/cl-2.licence-to-operate.json 78c4d10, signing sha256:0a491bccc03ee311)'
 out=f'{D}/licences/{a}/{gen}'; m=json.load(open(out+'/manifest.json'))
 # ABP R13 (Site__Agent__ABP 2c625db, 8 Dec 2026): at most 500 KB per file in Git; a larger file in the folder stops the issue (vault it, R12).
 big=[f'{r}/{n}' for r,_,fs in os.walk(out) for n in fs if os.path.getsize(f'{r}/{n}')>500*1024]
