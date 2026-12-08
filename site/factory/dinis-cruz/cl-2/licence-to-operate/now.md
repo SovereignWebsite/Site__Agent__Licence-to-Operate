@@ -23,6 +23,7 @@ Cost: 1.42 USD, 143,057 tokens of context (get_session, 21:53 UTC); pushes today
 - 21:59 UTC: cl-2.crm.outreach gen 2 Security pass (cl-2.security gen 8, Security ee99985; guidance G1 retired key superseded_by, G2 setup.json updated_at), published. Now: Security, Accountant pass; ABP R1 and root hook; JML J1 hook (not blocking); issue gate: hook. cl-2.security gen 8's message said 21:59 at 21:58:51.
 - 21:59 UTC: cl-2.security gen 8: ABP conditions R1 only (ABP 0726be5), Accountant pass (Accountant 01a2eea), published. Its round's commits: 9af32d7 (swap, gen 7's key), c972d75, ee99985 (gen 8's). Now: Accountant pass; ABP R1; JML and Security stand-in (b.maestro gen 13) to come.
 - 21:59 UTC: cl-2.security gen 8: JML conditions J1 only, not blocking (JML 34ccefa: no gen 8 restart.md block); Security stand-in pass (b.maestro gen 13, Maestro 36f1af0, signed by maestro.b.json; gen 7 closing 31.03 USD, 524,921 tokens). Published. Now: Security, Accountant pass; JML J1; ABP R1 (Dinis in session_01Kw9UwF3oirQYtAHN8JuQ3o). cl-2.crm.security gen 2 JML record corrected (34ccefa: commits c4eff77, c4ee1b8; pass after follow-up stands), republished.
+- 22:00 UTC: cl-2.security gen 8 JML pass after follow-up (JML 0bc243b; J1 met at Security 21227fb), published. Now three passes (Security stand-in 36f1af0, Accountant 01a2eea, JML 0bc243b); ABP R1 only (Dinis in session_01Kw9UwF3oirQYtAHN8JuQ3o).
 
 # Earlier: gen 9
 
