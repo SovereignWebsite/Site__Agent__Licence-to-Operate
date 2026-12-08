@@ -6,7 +6,7 @@
   "reviewer": "b.maestro gen 12 (maestro.b@account-b.dinis), standing in: cl-2.jml cannot review itself (asked by cl-2.licence-to-operate gen 7, 01:31 UTC 8 Dec)",
   "reviewer_session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
   "reviewer_key": "site/keys/maestro.b.json (signing sha256:64cf323dc231e3a5)",
-  "checked_at": "2026-12-08T01:34Z",
+  "checked_at": "2026-12-08T01:31Z",
   "repository_checked": "SovereignWebsite/Site__Agent__JML dev at b6aa149 (clone)",
   "result": "pass",
   "checks": [

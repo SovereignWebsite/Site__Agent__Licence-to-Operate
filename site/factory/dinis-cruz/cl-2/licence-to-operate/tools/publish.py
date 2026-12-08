@@ -9,9 +9,11 @@ if not os.path.isdir(d): subprocess.run(['git','clone','-q','--depth','1','-b','
 subprocess.run(['git','-C',d,'fetch','-q','origin','dev'],check=True)
 subprocess.run(['git','-C',d,'fetch','-q','--depth','50','origin','dev'],check=False)
 k=json.loads(subprocess.check_output(['git','-C',d,'show',f'{commit}:{keyf}']))
-al=f'{S}/allowed-{rev}'; open(al,'w').write(f"{k['agent']} {k['ssh']}\n")
+al=f'{S}/allowed-{rev}'; open(al,'w').write(f"reviewer {k['ssh']}\n")  # fixed principal: some agent names hold spaces
 v=subprocess.run(['git','-C',d,'-c','gpg.ssh.program=ssh-keygen','-c',f'gpg.ssh.allowedSignersFile={al}','verify-commit',commit],capture_output=True,text=True)
-if 'Good' not in v.stderr: sys.exit('SIGNATURE FAIL: '+v.stderr)
+# Pass only when git exits 0 AND ssh-keygen names the expected principal: a commit signed by any other key also prints
+# 'Good "git" signature with ... key' followed by 'No principal matched' (found by gen 7, 01:34 UTC 8 Dec 2026).
+if v.returncode!=0 or 'Good "git" signature for reviewer ' not in v.stderr or 'No principal matched' in v.stderr: sys.exit('SIGNATURE FAIL: '+v.stderr)
 body=subprocess.check_output(['git','-C',d,'show',f'{commit}:{src}'])
 full=subprocess.check_output(['git','-C',d,'rev-parse',commit]).decode().strip()
 area='site/factory/dinis-cruz/cl-2/licence-to-operate'
