@@ -178,6 +178,7 @@ Supersedes the rounds list in my 02:23 hand-over where they differ. Detail per l
 - cl-2.crm.llm-dev gen 2: JML 1abcb97 (hook only), Security 59fbc51 (S2 gen 1 key in Site__Agent__Conductor, Dinis via crm.conductor), Accountant 3ac24fe pass, ABP e00c284 (R1, hook). Hook for Site__Agent__LLM on Dinis.
 - cl-2.services.conductor gen 3: three passes; JML J4 and issue.py need the Site__Agent__Conductor hook (on Dinis in its session).
 - cl-2.services.padel-2: JML pass; Security S1 (vault keys to b.maestro, on Dinis); Accountant f700c8c and ABP 6493feb re-checks to come; no Site__Factory hook.
-- cl-2.crm.conductor gen 4 (session_01Kw9UwEWiCxgXBaamgAzNNV): swap 844f9fe verified; reviewers NOT yet asked: wait for its gen 4 area commit, verify it by its key, then ask the four.
+- cl-2.crm.conductor gen 4 (session_01Kw9UwEWiCxgXBaamgAzNNV): swap 844f9fe verified; area 7f8ce5d, 02f5f8c verified by its key; the four asked at 03:00 (results to gen 7 or gen 8). Open on Dinis: R1, Site__Agent__Conductor hook, llm-dev gen 1 key 071f262.
+- Gen 8: session_01Kw9UwBpfNWfhovy1YKvKyL (started 02:59 by b.maestro gen 12).
 - Not a round: cl-2.aws.dev PoC template v2.3 Security pass (51fdf6a), noted in now.md only.
 - Reviewer cl-2.security is gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8); it holds gen 6's open items.
