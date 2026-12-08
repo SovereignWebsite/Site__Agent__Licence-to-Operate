@@ -31,6 +31,10 @@ for s_ in scripts:
     try: body=subprocess.check_output(['git','-C',K,'show',f'{hc}:{s_}'],stderr=subprocess.DEVNULL).decode('utf-8','replace')
     except Exception: continue
     if any(n.split('-sovereignwebsite')[0] in body for n in names): mapped.append(s_)
+    # Content, not only presence (cl-2.abp gen 4, 01:19 UTC 8 Dec; cl-2.security gen 6 150db03): the hook prints paths and public
+    # fingerprints only, so it must never open the private key folders.
+    bad=[p for p in ('.sw-secret','.sg-send','signing_private','private.pem') if p in body]
+    if bad: sys.exit(f'compact hook: {s_} in {krepo} at {hc[:7]} opens private key material ({", ".join(bad)}); paths and public fingerprints only')
 if not mapped: sys.exit(f'compact hook: none of {scripts} in {krepo} at {hc[:7]} names {sorted(names)} (area not mapped)')
 compact_hook={"repository":krepo,"commit":hc,"settings":".claude/settings.json","scripts":mapped,"matcher":"compact"}
 if os.environ.get('LTO_CHECK_ONLY'): print('compact hook ok', compact_hook); sys.exit(0)
