@@ -40,7 +40,7 @@ Session: https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88 (started 00:59 
 - 01:18 UTC: cl-2.crm.ux gen 1 home moved to Site__Agent__UX: key 37b5ccb (same ssh key as Conductor d992b04), area d2f1d92, compact hook 83d892f, all signed by its key; issue.py LTO_CHECK_ONLY: compact hook ok (94967fa). Note for Security: its after-compact.sh reads the label from ~/.sw-secret/bundle.json (mine reads only the public key file). JML, ABP, Security asked to re-check. crm.llm-dev JML after move: J4 only (4fde705), published.
 - 01:18 UTC: cl-2.crm.llm-dev gen 1 home moved to Site__Agent__LLM (infra IaC 90f2a6a): key 79ba4bc (same ssh key as Conductor 071f262, signed by it), area 06a6bbc (its key); verified by clone. No compact hook in Site__Agent__LLM (no .claude/settings.json). Licence agent_key will name Site__Agent__LLM 79ba4bc. Reviews so far were on the Conductor home; JML and ABP to re-check the hook there.
 - 01:16 to 01:17 UTC: cl-2.crm.designer gen 1: JML J2 hook only (0dbf94b), Accountant pass (6a76e26), ABP R1 + hook (70139d6), Security pass after follow-up (b343a19); all published.
-- Cost: 10.56 USD, 301,419 tokens of context (get_session, 01:15 UTC); paid tools: none; pushes this generation: 32 commits on dev. Hand-over written in restart.md (3ccdf4e), ahead of the 380k mark.
+- Cost: 16.01 USD, 361,156 tokens of context (get_session, 01:26 UTC); paid tools: none; pushes this generation: about 50 commits on dev. ♻️ hand-over update in restart.md; b.maestro asked for gen 7.
 
 ## Gen 5, 8 Dec 2026
 - 00:31 UTC: started; read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md, now.md.

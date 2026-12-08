@@ -137,3 +137,16 @@ Rounds (reviews in licences/<agent>/<genN>/reviews/):
 5. Older: cl-2.crm.design-agencies gen 2, cl-2.jml gen 5 (ABP R1, hook). cl-2.jml recycling to gen 6.
 Reviewers now: cl-2.jml gen 5 session_01Kw9UwF2uu7giCL3wCjkNC8 (gen 6 coming); cl-2.abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ; cl-2.security gen 6 session_01Kw9UwAxTPfm9zdk9cjZGNj; cl-2.accountant gen 4 session_01Kw9UwFYVPKmnu7tRiGeSMg. Parent: b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF.
 - Not done: my lane confirmation from Dinis in this session (ABP carried gen 2's); renderer phone layout.
+
+## Hand-over from gen 6, update (01:26 UTC 8 Dec 2026, at ~361k tokens, 16.01 USD: ♻️ near the 380k mark)
+Supersedes the rounds list in my 01:15 hand-over. Detail per line: now.md gen 6 section.
+- issue.py now also refuses a compact hook script that names .sw-secret, .sg-send or a private key file (09e4126). Site__Agent__Maestro fixed its own (d376182): the model to pass on. Site__Agent__AWS's hook still opens ~/.sw-secret (affects cl-2.aws.sign, and cl-2.aws.dev's home); keeper routed via cl-2.aws.conductor.
+Waiting only on Dinis (R1 in each own session; then ABP re-review, then issue.py):
+1. cl-2.security gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj): R1 only.
+2. cl-2.crm.ux gen 1 (session_01Kw9UwCGMC2Fup3yrkdGsdi, home Site__Agent__UX key 37b5ccb): R1 only.
+3. cl-2.accountant gen 4 (session_01Kw9UwFYVPKmnu7tRiGeSMg): R1 + hook in Site__Agent__Accountant.
+4. cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ): R1 + hook in Site__Agent__Conductor.
+5. cl-2.crm.designer gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A, Site__Agent__Design): R1 + hook.
+6. cl-2.crm.llm-dev gen 1 (session_01Kw9UwBggPojt1Lm4Lv8pSs, home Site__Agent__LLM key 79ba4bc): R1 + hook.
+Other open: cl-2.abp gen 4 (three passes; ABP by cl-3.abp). cl-2.aws.sign gen 1 (session_01Kw9UwD8fNNzHiDfQK868U7; Site__Agent__AWS key 87aa6d7): JML (c40257d), Accountant (3377170), Security (148eb0f) conditions, ABP asked; hook blocks. cl-2.crm.design-agencies gen 2, cl-2.jml gen 5 (older).
+Reviewers: cl-2.jml gen 6 (coming; gen 5 session_01Kw9UwF2uu7giCL3wCjkNC8); cl-2.abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ; cl-2.security gen 6 session_01Kw9UwAxTPfm9zdk9cjZGNj; cl-2.accountant gen 4 session_01Kw9UwFYVPKmnu7tRiGeSMg.
