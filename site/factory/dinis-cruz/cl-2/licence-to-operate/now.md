@@ -42,6 +42,7 @@ Cost: 11.35 USD, 313,896 tokens of context (get_session, 22:40 UTC); pushes toda
 - 22:36 UTC: cl-2.crm.conductor gen 7 Security pass after follow-up (Security 01867c4), published. Now: Security, Accountant pass; JML J3 hook (not blocking); ABP R1 (Dinis in session_01Kw9UwFYzeLGiifmbmoK7kV); issue gate: Conductor root hook.
 - 22:40 UTC: cl-2.crm.qa gen 2 JML re-check: J1 met (QA a4e8f54, 9ed3ca6); J2 root hook open, conditions (JML ce23a62), published.
 - 22:41 UTC: ♻️ at ~314k (11.35 USD, get_session 22:40): hand-over in restart.md "Hand-over from gen 10"; b.maestro gen 13 told.
+- 22:41 UTC: cl-2.crm.qa gen 2 Accountant pass after re-check (Accountant c040d68; C1 met at QA 9ed3ca6), published. Now: Security, Accountant pass; JML J2 hook; ABP R1, hook.
 
 # Earlier: gen 9
 
