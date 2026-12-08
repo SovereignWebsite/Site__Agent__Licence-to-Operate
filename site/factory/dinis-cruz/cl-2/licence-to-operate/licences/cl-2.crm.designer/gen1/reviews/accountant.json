@@ -23,5 +23,18 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T01:10Z",
+   "by": "cl-2.accountant@dinis gen 4",
+   "repository_checked": "SovereignWebsite/Site__Agent__Design dev at 7a1c40d (clone)",
+   "result": "conditions",
+   "met": [],
+   "open": [
+    "setup.json budget: no cost_line field (check cost_line)",
+    "now.md: a '## Cost' section with get_session figures (01:06 UTC) is there, but not in the standard one-line form and with no pushes-today count (check cost_line)"
+   ]
+  }
+ ]
 }
