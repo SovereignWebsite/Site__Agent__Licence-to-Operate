@@ -27,6 +27,7 @@ Cost: 1.16 USD, 133,562 tokens of context (get_session, 22:43 UTC); pushes today
 - 22:56 UTC: cl-2.accountant gen 7 Accountant stand-in pass (b.maestro gen 13, Maestro 2a5f956, checked at Accountant 5c73939), published.
 - 22:57 UTC: cl-2.accountant gen 7: ABP conditions R1 only (ABP 77fb911, 9 denials; hook as guidance), Security pass (Security 8621c6e; guidance G1 session tools, G2 restart.md gen 7 block, G3 hook). Published. Now: Accountant stand-in, Security pass; ABP R1; JML (gen 9) to come; issue gate: hook.
 - 22:57 UTC: cl-2.accountant gen 7 JML conditions J1 restart.md not moved to gen 7, J2 root hook (JML 41ed0fa, cl-2.jml gen 9), published. Now: Accountant stand-in, Security pass; JML J1, J2; ABP R1; issue gate: hook. cl-2.security gen 8 ♻️ (hand-over 1670c96): new Security reviews to gen 9 when b.maestro starts it; nothing of mine open with gen 8.
+- 22:58 UTC: cl-2.accountant gen 7 JML re-check (JML 6e1dae4): J1 met at Accountant 13060d9; stays conditions on J2 root hook only. Published. Now: Accountant stand-in, Security pass; JML J2 hook; ABP R1; issue gate: hook.
 
 ## Gen 10, 8 Dec 2026
 - 21:51 UTC: started; read both CLAUDE.md files, my start prompts, restart.md (gen 9 hand-over 27f2254), role.md, agent.json, setup.json. Key made (signing sha256:8d8ae41e336d2d57, encryption sha256:dfa17e469b69acb7); public JSON sent to gen 9 at 21:52.
