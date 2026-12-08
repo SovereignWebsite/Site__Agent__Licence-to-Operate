@@ -59,7 +59,7 @@
       "role": "keeper of the licences site https://licences-to-operate.sovereignweb.site (proposal section 9): static mirror of the signed ledgers",
       "access": "push (gen 3: to attach with add_repo push after the key swap)",
       "push_needed": true,
-      "checked": "2026-12-08T11:35Z gen 3 key published there by gen 2 in 67ffbec (verified with ssh-keygen); attach with add_repo push when I next push"
+      "checked": "2026-12-08T11:19Z gen 3 key published there by gen 2 in 67ffbec (verified with ssh-keygen); attach with add_repo push when I next push"
     }
   ],
   "key": {
@@ -91,7 +91,7 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "gen 3: not yet reviewed; gen 2 had JML pass (Site__Agent__JML 2e354d6); ABP and security-accountant wait on account C; signer: me, on Dinis's word (~14:20 UTC 7 Dec), until his signing workflow exists"
+    "state": "gen 3: JML pass (cl-1.jml gen 2, Site__Agent__JML c7d5ffd; published in licences/cl-1.licence-to-operate/gen3/); ABP and security-accountant wait on account C; signer: me, on Dinis's word (~14:20 UTC 7 Dec), until his signing workflow exists"
   },
   "credentials_used": {
     "used": [
@@ -101,7 +101,7 @@
   },
   "role_file": "role.md next to this file: Do, Never, Policy, Wrong session",
   "secrets_incidents": [],
-  "updated_at": "2026-12-08T11:35Z",
+  "updated_at": "2026-12-08T11:24Z",
   "predecessor": {
     "generation": 2,
     "session": "https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU",
@@ -134,5 +134,9 @@
     ],
     "rule": "Every licence names the repositories its agent may attach and, explicitly, those it may never attach (the agent behaviour policy).",
     "basis": "Dinis Cruz, ~14:30 UTC 7 Dec 2026, in this session (session_018yvwtPYMTipb9K5LxSj2WU), voice-typed (\"AIC\" is SovereignWebsite__IaC): \"No, you can never push to AIC. In fact, your license to operate need to include repos you can attach, and also needs to be very explicit actually on the repos that you can never attach, which actually is, in fact, that's the agent behavior policy actually. So you should never make it. So that change that you have needs to be done by the infrastructure team, literally by the team that has access to that repo.\""
+  },
+  "no_private_repositories": {
+    "rule": "I never create a private repository, and no licence grants that mandate (proposal section 8.1; .agent-setup.md 3b). Every repository listed here is public.",
+    "basis": "Dinis Cruz, ~00:07 UTC 7 Dec 2026, in cl-3.maestro gen 9's session session_01Kw9UwCgmdRexWwkimB3Jqt: \"We should never create a private repo.\""
   }
 }
