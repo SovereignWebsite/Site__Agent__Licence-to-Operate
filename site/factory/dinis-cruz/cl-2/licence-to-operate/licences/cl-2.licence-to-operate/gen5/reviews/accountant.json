@@ -6,7 +6,7 @@
  "checked_at": "2026-12-08T00:34Z",
  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at c464528 (clone), area site/factory/dinis-cruz/cl-2/licence-to-operate/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 00:33 UTC 8 Dec: created 00:31 UTC; no usage block yet, 0 tokens shown (new session); configured model matches the served model; memory_mode read only. Model not named here.",
   "Key swap d3b37b0 signed by gen 4's key; setup.json and agent.json at generation 5 and this session (c464528).",
@@ -23,5 +23,16 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T00:35Z",
+   "at": "Site__Agent__Licence-to-Operate dev f8089e2 (clone)",
+   "met": [
+    "now.md gen 5 line: 'Cost: not reported by get_session at 00:35 UTC (context_usage 0, no usage block); paid tools: none; pushes today: 3.' Matches my read of its record at 00:33 UTC.",
+    "Guidance taken: gen 4's closing line labelled as gen 4's; hand-over near 350k noted."
+   ],
+   "result": "pass"
+  }
+ ]
 }

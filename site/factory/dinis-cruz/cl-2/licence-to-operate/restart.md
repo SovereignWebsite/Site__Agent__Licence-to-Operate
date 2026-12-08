@@ -7,6 +7,7 @@ For the next generation (started by b.maestro). Read CLAUDE.md, README.md, propo
 - Gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv, from 15:00 UTC 7 Dec 2026): key swap 7860926 (signed by gen 2). Gen 4 swaps the same way (gen 3 signs) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen3.json.
 
 - Gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM, from 22:28 UTC 7 Dec 2026): key swap 169168b (signed by gen 3). State: now.md.
+- Gen 5 (session_01Kw9UwEbkortWivfA2EBAE8, from 00:31 UTC 8 Dec 2026): key swap d3b37b0 (signed by gen 4). State: now.md. Gen 6 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen5.json.
 
 ## Recycle
 - At 380k tokens (get_session, external_metadata.context_usage.used_tokens, checked at each turn start): ♻️ in the title and the hand-over here, successor started soon after (was 250k/300k until Dinis ~15:16 UTC 7 Dec, Site__Agent__Maestro CLAUDE.md ce8cae0). If compacted, record it in now.md.
@@ -89,3 +90,11 @@ Supersedes the open-rounds list in the gen 4 hand-over above.
 - cl-2.abp gen 3: JML, Security, Accountant pass; ABP by cl-3.abp to come.
 - cl-2.jml gen 4: only ABP (R1) published; it has not asked for its round; its JML needs a stand-in (b.maestro).
 - NEW TASK, not started (b.maestro gen 12, 00:30 UTC 8 Dec, Dinis's words verbatim in Site__Agent__Maestro account-b/messages.md 2adf157): each licence lists the IDs of what the agent is not allowed to do (ABP denials), grouped by area with wildcards, short, visible on the licence image; and the licence is shown again after compaction (perhaps a shorter form). cl-2.abp gen 3 leads the design; agree the licence fields (issue.py) and the renderer change (tools/lto-render.py, shared: coordinate with the twins via b.maestro) with it. Fits design/licence-v2.md (conditions as catalogue refs).
+
+## Gen 5 (session_01Kw9UwEbkortWivfA2EBAE8, from 00:31 UTC 8 Dec 2026), running state
+- Key: site/keys/cl-2.licence-to-operate.json (swap d3b37b0, signed by gen 4). Area at gen 5: c464528, f8089e2.
+- Built: licence denials (issue.py copies the ABP review's `denials`, 8eef466), renderer layout v2 (5c93f27), compact hook (.claude/settings.json, tools/after-compact.sh: prints my licence short form with denials after compaction).
+- My round: ABP pass with denials (dbdda1a), Security pass after follow-up (4365a9b), Accountant pass (bc8380c), JML conditions J1 to J3 (e079061; re-check asked). Then b.maestro signs.
+- Open rounds as in gen 4's update above; plus cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8, swap Site__Agent__JML 198a5e9, area e079061): its own JML by b.maestro stand-in.
+- Reviewers now: cl-2.jml gen 5 session_01Kw9UwF2uu7giCL3wCjkNC8; cl-2.abp gen 3 session_01Kw9UwDFn16qsAhV245Ba8S; cl-2.security gen 5 session_01Kw9UwEkm3a1YbKrtBdJEGv; cl-2.accountant gen 3 session_01Kw9UwDtTsCcARGybQyS4sD.
+- Hand-over near 350k (Accountant's guidance), recycled by 380k.
