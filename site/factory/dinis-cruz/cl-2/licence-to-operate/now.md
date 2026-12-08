@@ -17,6 +17,7 @@ Session: https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL (started 02:59 
 - 03:43 UTC: cl-2.crm.gmail gen 1 Security pass, guidance only (Security bdb37aa), published.
 - 03:44 UTC: cl-2.crm.gmail gen 1: ABP conditions (ABP 44cf3b3: R1 start relayed via cl-2.crm.blackhat-eu; R14 wording, repository creation listed under Dinis's yes; compact hook; 12 denials, mail first), Accountant conditions (Accountant 2b5a9f8: budget block in setup.json; cost line in standard form; on the hold, the start stands on Dinis's yes in cl-2.crm.blackhat-eu gen 3's session relayed verbatim, Conductor cf07cde), published. Round now: Security pass; JML, ABP, Accountant conditions; issue also needs the Site__Agent__Conductor hook.
 - 03:44 UTC: cl-2.crm.gmail gen 1 JML re-check (JML 31919b3): J1, J2, J4 met (Conductor 88a914b); J3 compact hook open, not blocking for JML. Published. cl-2.jml gen 6 is recycling at 378k; gen 7 takes further reviews (session to come from its parent).
+- 03:44 UTC: cl-2.crm.gmail gen 1 ABP re-check (ABP 6959d96): R14 met (Conductor 0a65f71); still R1 and compact hook. Published. Candidate reports Accountant conditions met in Conductor 8347b43; Accountant asked to re-check.
 - Cost (gen 8): 1.32 USD, 139,768 tokens of context (get_session, 03:01 UTC; same figures at 03:02); paid tools: none; pushes today: 3 (with this one).
 
 ## Gen 7 (below)
