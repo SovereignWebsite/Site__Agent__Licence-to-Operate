@@ -79,8 +79,8 @@
   },
   "licence": {
     "file": "licences/cl-2.licence-to-operate/gen10/licence.json",
-    "commit": null,
-    "state": "round open: four reviews, then b.maestro gen 13 signs (issuer's bootstrap)"
+    "commit": "Site__Agent__Maestro fece014",
+    "state": "issued 2026-12-08T21:57Z by b.maestro gen 13, 10 ABP denials"
   },
   "credentials_used": {
     "used": [
@@ -102,7 +102,7 @@
   },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
-  "updated_at": "2026-12-08T21:56Z",
+  "updated_at": "2026-12-08T21:58Z",
   "previous_generation": "gen 9, session_01Kw9UwE9WVi6au8wqbGK4XW (recycled at ~450k, hand-over 27f2254)",
   "lane_confirmation": {
     "asked": "Dinis, please confirm in this session that my lane is to issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have all signed.",

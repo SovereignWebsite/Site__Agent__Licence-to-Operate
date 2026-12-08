@@ -16,7 +16,7 @@
     "fingerprint": "sha256:dfa17e469b69acb7",
     "signing_fingerprint": "sha256:8d8ae41e336d2d57"
   },
-  "state": "🟢 set up (gen 10); four passes (ABP 452a327, Security 6057a5a, JML 9770cfe, Accountant 5e31888); b.maestro gen 13 asked to sign",
+  "state": "🟢 set up (gen 10); licensed (Site__Agent__Maestro fece014, 10 ABP denials)",
   "previous_generation": "gen 9, session_01Kw9UwE9WVi6au8wqbGK4XW (recycled at ~450k, hand-over 27f2254)",
-  "updated_at": "2026-12-08T21:56Z"
+  "updated_at": "2026-12-08T21:58Z"
 }
