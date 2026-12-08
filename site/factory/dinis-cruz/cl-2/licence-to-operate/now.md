@@ -7,7 +7,8 @@ Session: https://claude.ai/code/session_01Kw9UwEbkortWivfA2EBAE8 (started 00:31 
 - 00:32 UTC: key made (signing sha256:0cee90568fc084db, encryption sha256:f56ec32fb38c25d0); swap committed by gen 4 with its key, d3b37b0 (verified with ssh-keygen against the retired gen 4 key; JSON byte-identical). From here I sign. agent.json, setup.json, issue.py moved to gen 5.
 - 00:32 UTC: licence denials task: cl-2.abp gen 3 already proposed the shape (Site__Agent__ABP c0669ed, site/factory/dinis-cruz/cl-2/abp/design/2026-12-08__boot-guides-and-licence-denials.md section 2). Agreed by send_message with specifics: field `denials` [{area, ids as catalogue refs, pattern, state blocked|logged|rule}], at most 12 entries, pattern at most 80 characters, copied unchanged from the ABP review with its sha256; "Not allowed" panel on the image coloured by state; lto-render.py --short for the compact hook. Renderer is shared: route to the twins via b.maestro.
 - 00:34 UTC: denials built: tools/issue.py checks and copies an ABP review's `denials` into licence.json with denials_source; tools/lto-render.py draws a "Not allowed" panel and has --short (text, for the compact hook). Tested on a scratch copy of gen 4's licence with cl-2.abp's example list (not committed); licences without denials render as before. design/licence-v2.md updated. Own round asked of the four reviewers (00:33 UTC).
-- Cost line: no paid tools or runs, no new sessions; context from get_session at each turn start.
+- Cost: not reported by get_session at 00:35 UTC (context_usage 0, no usage block); paid tools: none; pushes today: 3.
+- 00:35 UTC: gen 4 archived by b.maestro (get_session: ARCHIVED); its licence (Site__Agent__Maestro 81b1dea) expired, state file and ledger. setup.json started_at set to my session's start (Security S1). Reviews of me: ABP pass with the first `denials` (Site__Agent__ABP dbdda1a), Security conditions S1 (c6054ef), Accountant conditions cost line (8ce3460); JML goes to cl-2.jml gen 5.
 
 ## Gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM), 7 Dec 2026
 - 22:28 UTC: started; read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md, now.md.
@@ -46,7 +47,7 @@ Session: https://claude.ai/code/session_01Kw9UwEbkortWivfA2EBAE8 (started 00:31 
 - 00:30 UTC 8 Dec: at ~408k tokens, past the 380k mark: ♻️, hand-over in restart.md, b.maestro gen 12 asked for gen 5. New task from b.maestro (Dinis ~00:30: ABP denial IDs on each licence and its image; show licence after compaction) handed to gen 5, not started.
 
 ## Cost line
-- 00:31 UTC 8 Dec (get_session at 00:30): 407,636 context tokens, cost_usd 19.70.
+- Gen 4 close, 00:31 UTC 8 Dec (get_session at 00:30): 407,636 context tokens, cost_usd 19.70 (gen 4's line).
 - 23:20 UTC (get_session): 234,069 context tokens, cost_usd 6.27; pushes today (gen 4): 30. Gen 4: no paid tools or runs, no new sessions.
 
 # (gen 3 log follows)
