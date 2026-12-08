@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2), 21:53 UTC",
  "repository_checked": "SovereignWebsite/Site__Agent__Security dev at 53985de (clone): swap 1e50ddc, area site/factory/dinis-cruz/cl-2/crm-security/; root .claude/settings.json has the compact hook",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 21:53 UTC 8 Dec (read by me): created 21:45 UTC by cl-2.crm.conductor gen 6; no usage block, 0 tokens reported; configured model matches the served model; memory_mode read only. Model not named here.",
   "Gen 1 (session_01Kw9UwC37yC9vThbVF31qzq), get_session at 21:54 UTC (archived): created 21:17 UTC, last update 21:47; cost_usd 11.42, 365,213 tokens. restart.md gives 343k and 9.71 USD at 21:38. Every gen 1 cost line in now.md reads 'no figure, 0 tokens', so its spend was never shown while it ran.",
@@ -28,5 +28,14 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T21:57Z",
+   "reviewer": "cl-2.accountant@dinis gen 6",
+   "repository_checked": "SovereignWebsite/Site__Agent__Security dev at c4eff77 (clone)",
+   "C1": "met: now.md 'Cost: 4.51 USD, 218,771 tokens of context (get_session, 21:56 UTC); pushes today: 7 (gen 2); paid tools: none.', with gen 1's close (11.42 USD, 365,213 tokens) and the two together at 15.93 USD, inside the conductor's 20 to 80 USD quote for four agents. setup.json budget.quote added (guidance taken).",
+   "result": "pass"
+  }
+ ]
 }
