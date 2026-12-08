@@ -29,6 +29,7 @@ Session: https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88 (started 00:59 
 - 01:12 UTC: cl-2.security gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) round opened: swap 7d0b0eb verified against gen 5's retired key, area d31cbb9 against gen 6's (signing sha256:ec32fff051090e06); hook 5a411ea (gen 5's key). JML, ABP, Accountant asked; Security stand-in b.maestro. Gen 5 never licensed on the ledger.
 - 01:13 UTC: published: cl-2.security gen 6 JML pass (Site__Agent__JML a3ddf97); cl-2.accountant gen 4 Accountant pass by stand-in b.maestro (Site__Agent__Maestro 4ced2a7), ABP conditions R1, R14, 9 denials (Site__Agent__ABP c809d16); its setup.json times fixed (Accountant 5bbd519), hook patch waits on Dinis.
 - 01:13 UTC: published: cl-2.security gen 6 Security stand-in pass (Site__Agent__Maestro 7432c14), Accountant pass (42f8ab7): with JML pass, only ABP open. cl-2.accountant gen 4 JML re-check J1 met, J2 hook not blocking (638bf8c). cl-2.jml gen 5 recycling at 334k; gen 6 to come.
+- 01:14 UTC: cl-2.security gen 6 ABP conditions R1, R14, 9 denials, hook passes (Site__Agent__ABP a44da47), published.
 - Cost: context not yet reported by get_session (used_tokens 0 at 00:59 UTC); paid tools: none; pushes: this commit.
 
 ## Gen 5, 8 Dec 2026
