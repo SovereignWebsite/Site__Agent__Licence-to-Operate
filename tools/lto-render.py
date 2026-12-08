@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 # Render a Licence to Operate (licence.json) as an image, built only from the licence's own fields.
 # usage: python3 tools/lto-render.py <licence.json> <out.svg> [--png out.png] [--link <url of licence.json at its commit>] [--state <state from the ledger>]
+#        python3 tools/lto-render.py <licence.json> --short [--link <url>] [--state <state>]   (text, for the after-compaction hook)
+# 'denials' (ABP: what the agent can reach but must not use, by area; Dinis Cruz ~00:30 UTC 8 Dec 2026) show as a 'Not allowed' panel.
 # SVG needs nothing but Python. --png uses the container's Chromium through Playwright (node), when present.
 # Shared tool: any cl-*.licence-to-operate twin may maintain it (Dinis Cruz, 7 Dec 2026 ~14:54 UTC).
 import json, sys, html, hashlib, subprocess, os, textwrap
 a = sys.argv[1:]
-src, out = a[0], a[1]
+src, out = a[0], (a[1] if len(a) > 1 else '--short')
 png = a[a.index('--png') + 1] if '--png' in a else None
 link = a[a.index('--link') + 1] if '--link' in a else ''
 raw = open(src, 'rb').read(); L = json.loads(raw)
@@ -15,6 +17,15 @@ e = lambda s: html.escape(str(s))
 state = a[a.index('--state') + 1] if '--state' in a else str(L.get('state') or ('issued' if str(L.get('result', '')).startswith('licensed') else '?'))
 ok = state == 'issued'
 L.setdefault('account', str(L.get('agent', '')).split('.')[0])
+DEN = {'blocked': ('#ffebe9', '#cf222e', 'BLOCKED'), 'logged': ('#fff8c5', '#bf8700', 'LOGGED'), 'rule': ('#f6f8fa', '#6e7781', 'RULE')}
+if out == '--short':
+    print(f"LICENCE TO OPERATE: {L.get('agent', '?')} gen {L.get('generation', '?')}  {state.upper()}  ({L.get('result', '')})")
+    print(f"issued {L.get('issued_at', '')} by {str(L.get('issued_by', '')).split(' (')[0]}; valid until {L.get('valid_until', '')}")
+    if link: print(f"licence: {link}")
+    print('NOT ALLOWED:' if L.get('denials') else 'NOT ALLOWED: none listed on this licence (issued before denials); ABP rules still apply')
+    for d in L.get('denials', []): print(f"  [{d.get('state', '?')}] {d.get('area', '')}: {d.get('pattern', '')}  ({', '.join(d.get('ids', []))})")
+    print('Check the ledger before a critical action; act only if issued and halt is null.')
+    sys.exit(0)
 colour = {'issued': '#1a7f37', 'expired': '#6e7781', 'revoked': '#cf222e', 'suspended': '#bf8700'}.get(state, '#6e7781')
 W = 900; y = 0; parts = []
 def text(x, yy, s, size=16, weight='normal', fill='#1f2328', anchor='start'):
@@ -48,6 +59,15 @@ for i, r in enumerate(['jml', 'abp', 'security', 'accountant']):
     text(x + tw / 2, y + 28, r.upper(), 16, 'bold', '#1f2328', 'middle')
     text(x + tw / 2, y + 52, v, 13, 'normal', '#57606a', 'middle')
 y += 100
+if L.get('denials'):
+    text(32, y, 'Not allowed (ABP: reachable, not permitted)', 14, 'bold', '#57606a'); y += 12
+    for d in L['denials']:
+        bg, fg, lab = DEN.get(d.get('state'), DEN['rule'])
+        parts.append(f'<rect x="32" y="{y}" width="{W - 64}" height="26" rx="4" fill="{bg}" stroke="{fg}"/>')
+        text(40, y + 18, lab, 11, 'bold', fg)
+        text(112, y + 18, f"{d.get('area', '')}: {d.get('pattern', '')}", 13)
+        text(W - 40, y + 18, ' '.join(d.get('ids', [])), 12, 'bold', '#57606a', 'end'); y += 30
+    y += 24
 text(32, y, 'Conditions', 14, 'bold', '#57606a'); y += 22
 for c in L.get('conditions', []):
     for i, line in enumerate(textwrap.wrap('• ' + str(c), 110)):

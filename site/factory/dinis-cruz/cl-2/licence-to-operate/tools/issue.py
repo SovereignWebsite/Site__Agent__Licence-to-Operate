@@ -1,6 +1,7 @@
 # Issue a licence once all four reviews in the folder pass: writes evidence/security-environment.json,
 # decision.json, licence.json, updates manifest.json and ledger.json. Run from the repository root; commit signed.
 # usage: issue.py <agent folder> <genN> <agent id> <session id> <parent text> <time> <key repo owner/name> <key path> <key commit>
+# If the ABP review carries `denials` (at most 12 {area, ids, pattern, state}), they are checked and copied unchanged into the licence with denials_source.
 # The licence names the agent's own key (agent_key: repository, file, full publishing commit, signing_fingerprint), so a checker can
 # require the key it verifies to be the one licensed; a key swap needs a new licence (cl-2.aws.iam gen 2 and cl-2.security gen 4, 7 Dec 2026 ~23:06 UTC).
 import json,hashlib,subprocess,os,sys
@@ -33,6 +34,16 @@ for r in ["jml","abp","security","accountant"]:
     revs[r]={"file":f'reviews/{r}.json',"sha256":f['sha256'],"source_commit":f['source_commit'],"result":(d.get('generations',{}).get(gen,{}).get('result') if d.get('generations',{}).get(gen) else None) or d.get('result_after_follow_up') or d.get('result')}  # a per-generation result wins over the top-level one (gen 3, 7 Dec)
 PASS={'pass','pass after follow-up'}  # the second literal: cl-2.security gen 5's form (8 Dec), same meaning as result_after_follow_up=pass
 assert all(v['result'] in PASS for v in revs.values()),revs
+# ABP denials (Dinis ~00:30 UTC 8 Dec, via b.maestro gen 12; shape by cl-2.abp gen 3, Site__Agent__ABP c0669ed, agreed by gen 5):
+# what the agent can reach but must not use, grouped by area, copied unchanged from the ABP review; never edited here.
+ab=json.load(open(f'{out}/reviews/abp.json')); den=(ab.get('generations',{}).get(gen) or {}).get('denials',ab.get('denials'))
+if den is not None:
+    if not isinstance(den,list) or not 1<=len(den)<=12: sys.exit(f'denials: 1 to 12 entries expected, got {den!r:.200}')
+    for d in den:
+        if set(d)-{'area','ids','pattern','state'} or not all(isinstance(d.get(k),str) and d[k] for k in ('area','pattern','state')): sys.exit(f'denials entry fields: {d!r}')
+        if d['state'] not in ('blocked','logged','rule'): sys.exit(f"denials state {d['state']!r}: blocked, logged or rule")
+        if len(d['pattern'])>80: sys.exit(f"denials pattern over 80 characters: {d['pattern']!r}")
+        if not isinstance(d.get('ids'),list) or not d['ids'] or not all(isinstance(i,str) and re.fullmatch(r'[A-Za-z0-9_.-]+(:[A-Za-z0-9_./-]+)?',i) for i in d['ids']): sys.exit(f"denials ids: {d.get('ids')!r}")
 dec={"agent":aid,"generation":g,"session":f"https://claude.ai/code/{sess}","decision":"issue","decided_by":me,"decided_at":T,"reviews":revs,
      "standing_notes":["Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's"],
      "basis":"all four reviewers signed pass"}
@@ -46,6 +57,9 @@ lic={"agent":aid,"session":f"https://claude.ai/code/{sess}","generation":g,"acco
                    "Recycle at its point, with a hand-over; the next generation gets a new licence."],
      "check":"A checker requires the key it verifies to have agent_key.signing_fingerprint. Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
      "how_to_show":"Copy this licence.json into your own repository (your area, licence/licence.json), commit signed and push; send cl-2.licence-to-operate the link (your GitHub Pages site if it has one, else GitHub at the commit) so it can check the copy matches; then render it with Site__Agent__Licence-to-Operate tools/lto-render.py <licence.json> licence.svg --png licence.png --link <your link> and show licence.png in your session (SendUserFile); post Licence: <link> in your chat and now.md; 🪪 may go in your title (Dinis Cruz, 7 Dec 2026 ~14:58 UTC)."}
+if den is not None:
+    lic['denials']=den
+    lic['denials_source']={"review":"reviews/abp.json","sha256":revs['abp']['sha256'],"repository":"SovereignWebsite/Site__Agent__ABP","commit":revs['abp']['source_commit']}
 json.dump(lic,open(out+'/licence.json','w'),indent=2,ensure_ascii=False)
 for fn in ['decision.json','licence.json']:
     b=open(f'{out}/{fn}','rb').read(); m['files']=[x for x in m['files'] if x['path']!=fn]
