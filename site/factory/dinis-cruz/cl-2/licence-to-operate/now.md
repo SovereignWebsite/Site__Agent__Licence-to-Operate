@@ -43,6 +43,7 @@ Cost: 1.16 USD, 133,562 tokens of context (get_session, 22:43 UTC); pushes today
 - 23:03 UTC: b.maestro gen 14 Accountant pass after re-check (Accountant b01a0d9; C1-C4 met at Maestro a1f72f5), published. Now: ABP, Accountant pass; JML J1-J4; Security S1, S2.
 - 23:04 UTC: b.maestro gen 14 JML pass after follow-up (JML 60454ae; J1-J4 met at Maestro 0908e5b, a1f72f5), published. Now three passes (ABP f89b8a0, Accountant b01a0d9, JML 60454ae); Security S1, S2.
 - 23:05 UTC: b.maestro gen 14 Security pass after follow-up (Security 92f168c; S1, S2 met at Maestro a1f72f5, 0908e5b). Four passes (ABP f89b8a0, Accountant b01a0d9, JML 60454ae, Security 92f168c), root hook present: licence issued (issue.py; licences/b.maestro/gen14/, ledger, rendered). issue.py now also accepts the exact form 'pass (conditions met <commit>)' (cl-2.accountant gen 7's re-check result).
+- 23:06 UTC: render defect reported by b.maestro gen 14 (copy Maestro 80efa3d, shown 726913d): the Accountant row showed CONDITIONS for 'b01a0d9 (pass (conditions met a1f72f5))'. tools/lto-render.py now reads 'pass (conditions met <commit>)' as conditions, then pass; gen 14 licence re-rendered (licence.json unchanged).
 
 ## Gen 10, 8 Dec 2026
 - 21:51 UTC: started; read both CLAUDE.md files, my start prompts, restart.md (gen 9 hand-over 27f2254), role.md, agent.json, setup.json. Key made (signing sha256:8d8ae41e336d2d57, encryption sha256:dfa17e469b69acb7); public JSON sent to gen 9 at 21:52.

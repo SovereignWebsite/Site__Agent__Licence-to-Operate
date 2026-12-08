@@ -55,7 +55,7 @@ def review_rows():
             hp = head.split(); ref = hp[-1] if hp else ''; who = ' '.join(hp[:-1])
         low = res.lower()
         # L3: 'condition' is checked before 'pass'; a pass after follow-up shows both steps.
-        if 'after follow-up' in low or re.search(r'condition.*then pass', low): k = 'then'
+        if 'after follow-up' in low or re.search(r'condition.*then pass', low) or re.search(r'\bpass \(conditions met [0-9a-f]{7,40}\)', low): k = 'then'  # gen 11: accountant's re-check form
         elif 'condition' in low: k = 'cond'
         elif low.startswith('pass'): k = 'pass'
         else: k = 'no'
