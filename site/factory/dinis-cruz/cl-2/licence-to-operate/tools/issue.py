@@ -31,7 +31,8 @@ revs={}
 for r in ["jml","abp","security","accountant"]:
     f=[x for x in m['files'] if x['path']==f'reviews/{r}.json'][0]; d=json.load(open(f'{out}/reviews/{r}.json'))
     revs[r]={"file":f'reviews/{r}.json',"sha256":f['sha256'],"source_commit":f['source_commit'],"result":(d.get('generations',{}).get(gen,{}).get('result') if d.get('generations',{}).get(gen) else None) or d.get('result_after_follow_up') or d.get('result')}  # a per-generation result wins over the top-level one (gen 3, 7 Dec)
-assert all(v['result']=='pass' for v in revs.values()),revs
+PASS={'pass','pass after follow-up'}  # the second literal: cl-2.security gen 5's form (8 Dec), same meaning as result_after_follow_up=pass
+assert all(v['result'] in PASS for v in revs.values()),revs
 dec={"agent":aid,"generation":g,"session":f"https://claude.ai/code/{sess}","decision":"issue","decided_by":me,"decided_at":T,"reviews":revs,
      "standing_notes":["Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's"],
      "basis":"all four reviewers signed pass"}

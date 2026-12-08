@@ -182,6 +182,16 @@
       "folder": "licences/cl-2.licence-to-operate/gen4/",
       "licence": "licences/cl-2.licence-to-operate/gen4/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro 81b1dea"
+    },
+    {
+      "agent": "cl-2.crm.blackhat-eu@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH",
+      "state": "issued",
+      "state_at": "2026-12-08T00:01Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.crm.blackhat-eu/gen2/",
+      "licence": "licences/cl-2.crm.blackhat-eu/gen2/licence.json"
     }
   ],
   "standing_notes": [
