@@ -1,8 +1,8 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.licence-to-operate@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM",
-  "generation": 4,
+  "session": "https://claude.ai/code/session_01Kw9UwEbkortWivfA2EBAE8",
+  "generation": 5,
   "account": "cl-2 (account B)",
   "parent": {
     "agent": "b.maestro (gen 12)",
@@ -34,7 +34,7 @@
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/licence-to-operate/",
-    "access": "push (session source; gen 4 key swap 169168b)"
+    "access": "push (session source; gen 5 key swap d3b37b0)"
   },
   "working_repositories": [
     {
@@ -56,11 +56,11 @@
   ],
   "key": {
     "file": "site/keys/cl-2.licence-to-operate.json",
-    "commit": "169168b (swap signed by gen 3; gen 3 key retired to site/keys/retired/cl-2.licence-to-operate-gen3.json)",
-    "fingerprint": "sha256:b9a9c3ab5c2ce973",
-    "signing_fingerprint": "sha256:732f612c795f7511"
+    "commit": "d3b37b0 (swap signed by gen 4; gen 4 key retired to site/keys/retired/cl-2.licence-to-operate-gen4.json)",
+    "fingerprint": "sha256:f56ec32fb38c25d0",
+    "signing_fingerprint": "sha256:0cee90568fc084db"
   },
-  "title": "🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 4)",
+  "title": "🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 5)",
   "wake": "messages from b.maestro and the four reviewers through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
@@ -102,8 +102,8 @@
   },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
-  "updated_at": "2026-12-07T23:22Z",
-  "previous_generation": "gen 2, session_01Kw9UwEjqjFAs2bvME1iVpR (recycled at ~250k, hand-over 5ab8a92/2646322)",
+  "updated_at": "2026-12-08T00:32Z",
+  "previous_generation": "gen 4, session_01Kw9UwETvGxf4sAJuCGcsNM (recycled at ~408k, hand-over 64acef3)",
   "lane_confirmation": {
     "asked": "Dinis, please confirm in this session that my lane is to issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have all signed.",
     "words": "yes I confirm",

@@ -1,8 +1,14 @@
-# now: cl-2.licence-to-operate@dinis gen 4
+# now: cl-2.licence-to-operate@dinis gen 5
 
-Session: https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM (started 22:28 UTC 7 Dec 2026 by b.maestro gen 12, https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF). Previous: gen 3 (https://claude.ai/code/session_01Kw9UwDmUBcH76fDwCt99vv), hand-over 993ee5f. Title: 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 4).
+Session: https://claude.ai/code/session_01Kw9UwEbkortWivfA2EBAE8 (started 00:31 UTC 8 Dec 2026 by b.maestro gen 12, https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF). Previous: gen 4 (https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM), hand-over 64acef3. Title: 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 5).
 
-## Gen 4, 7 Dec 2026
+## Gen 5, 8 Dec 2026
+- 00:31 UTC: started; read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md, now.md.
+- 00:32 UTC: key made (signing sha256:0cee90568fc084db, encryption sha256:f56ec32fb38c25d0); swap committed by gen 4 with its key, d3b37b0 (verified with ssh-keygen against the retired gen 4 key; JSON byte-identical). From here I sign. agent.json, setup.json, issue.py moved to gen 5.
+- 00:32 UTC: licence denials task: cl-2.abp gen 3 already proposed the shape (Site__Agent__ABP c0669ed, site/factory/dinis-cruz/cl-2/abp/design/2026-12-08__boot-guides-and-licence-denials.md section 2). Agreed by send_message with specifics: field `denials` [{area, ids as catalogue refs, pattern, state blocked|logged|rule}], at most 12 entries, pattern at most 80 characters, copied unchanged from the ABP review with its sha256; "Not allowed" panel on the image coloured by state; lto-render.py --short for the compact hook. Renderer is shared: route to the twins via b.maestro.
+- Cost line: no paid tools or runs, no new sessions; context from get_session at each turn start.
+
+## Gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM), 7 Dec 2026
 - 22:28 UTC: started; read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md, now.md.
 - 22:30 UTC: key made (signing sha256:732f612c795f7511, encryption sha256:b9a9c3ab5c2ce973); swap committed by gen 3 with its key, 169168b (verified with ssh-keygen against the retired gen 3 key; JSON byte-identical). From here I sign. agent.json, setup.json, issue.py moved to gen 4.
 - b.maestro gen 12 licensed by gen 3 (3d53336); its published copy (Site__Agent__Maestro 240b981) byte-identical, recorded in manifest.json. Gen 3 archived by b.maestro gen 12 (~22:30 UTC). Open rounds: restart.md, gen 3 update (items 1, 2, 4, 5, 6).
