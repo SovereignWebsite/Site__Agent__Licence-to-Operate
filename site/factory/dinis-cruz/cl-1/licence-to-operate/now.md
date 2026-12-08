@@ -1,6 +1,6 @@
 # now: cl-1.licence-to-operate@dinis gen 3
 
-Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Gen 2: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU (♻️, archive is cl-1.maestro's). Title: 🟢 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 3). Twin: cl-3.licence-to-operate (account C).
+Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Gen 2: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU (♻️, archive is cl-1.maestro's). Title: 🟢 ⏳ ♻️ 🪪 cl-1.licence-to-operate@dinis (gen 3); hand-over in restart.md (23:29 UTC 8 Dec, ~241k tokens). Twin: cl-3.licence-to-operate (account C).
 
 ## 8 Dec 2026, ~11:16 UTC: gen 3 started
 - Started by cl-1.maestro gen 2, which Dinis allowed to recycle its agents itself ("you can do that yourself", 8 Dec, relayed in its start message).

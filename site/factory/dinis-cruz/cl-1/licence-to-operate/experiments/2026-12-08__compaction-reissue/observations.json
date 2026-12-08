@@ -67,6 +67,26 @@
       "unpushed_work": false,
       "compacted": false,
       "note": "idle, disconnected, unchanged since 18:44"
+    },
+    {
+      "at": "2026-12-08T23:28Z",
+      "agent": "cl-1.ios.sgit gen 2",
+      "used_tokens": 750500,
+      "threshold": 784000,
+      "after_boundary": null,
+      "unpushed_work": false,
+      "compacted": false,
+      "note": "idle since 23:14, status completed (build on TestFlight); may sit under threshold until Dinis next writes"
+    },
+    {
+      "at": "2026-12-08T23:28Z",
+      "agent": "cl-1.jml gen 2",
+      "used_tokens": 213666,
+      "threshold": 784000,
+      "after_boundary": null,
+      "unpushed_work": false,
+      "compacted": false,
+      "note": "unchanged since 18:44"
     }
   ],
   "compactions": [],
