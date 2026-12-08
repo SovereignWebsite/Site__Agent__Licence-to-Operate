@@ -2,83 +2,170 @@
 # Render a Licence to Operate (licence.json) as an image, built only from the licence's own fields.
 # usage: python3 tools/lto-render.py <licence.json> <out.svg> [--png out.png] [--link <url of licence.json at its commit>] [--state <state from the ledger>]
 #        python3 tools/lto-render.py <licence.json> --short [--link <url>] [--state <state>]   (text, for the after-compaction hook)
-# 'denials' (ABP: what the agent can reach but must not use, by area; Dinis Cruz ~00:30 UTC 8 Dec 2026) show as a 'Not allowed' panel.
+# Layout (v2, 8 Dec 2026): brief by cl-2.abp gen 3 (Site__Agent__ABP, design/2026-12-08__licence-image-brief.md) on Dinis Cruz's ~00:32 UTC ask
+# in b.maestro gen 12's session ("we can make it so much better ... color code ... layout and the space"), with cl-2.security gen 5's
+# usability rules: state as a word and a shape, never colour alone; every field escaped and truncated; no secrets, fingerprints only.
+# 'denials' (ABP: what the agent can reach but must not use, by area; Dinis ~00:30 UTC 8 Dec) show as the 'Not allowed' block.
 # SVG needs nothing but Python. --png uses the container's Chromium through Playwright (node), when present.
 # Shared tool: any cl-*.licence-to-operate twin may maintain it (Dinis Cruz, 7 Dec 2026 ~14:54 UTC).
-import json, sys, html, hashlib, subprocess, os, textwrap
+import json, sys, html, hashlib, subprocess, os, re, textwrap
 a = sys.argv[1:]
 src, out = a[0], (a[1] if len(a) > 1 else '--short')
 png = a[a.index('--png') + 1] if '--png' in a else None
 link = a[a.index('--link') + 1] if '--link' in a else ''
 raw = open(src, 'rb').read(); L = json.loads(raw)
+def t(s, n=120):
+    s = re.sub(r'\s+', ' ', str(s if s is not None else '')).strip()
+    return s if len(s) <= n else s[:n - 1] + '…'
 e = lambda s: html.escape(str(s))
-# Account C records (Site__Agent__Maestro account-c/licence/*/license.json) carry no 'state' or 'account':
-# take state from --state (the ledger's word), else from 'result' ('licensed...' means issued); account from the agent prefix.
+# Account C records carry no 'state' or 'account': state from --state (the ledger's word), else from 'result'; account from the agent prefix.
 state = a[a.index('--state') + 1] if '--state' in a else str(L.get('state') or ('issued' if str(L.get('result', '')).startswith('licensed') else '?'))
-ok = state == 'issued'
 L.setdefault('account', str(L.get('agent', '')).split('.')[0])
-DEN = {'blocked': ('#ffebe9', '#cf222e', 'BLOCKED'), 'logged': ('#fff8c5', '#bf8700', 'LOGGED'), 'rule': ('#f6f8fa', '#6e7781', 'RULE')}
+# state word, shape, colours (fill, text-on-fill). Text contrast >= 4.5:1 on its fill; meaning also by word and shape.
+ST = {'issued': ('LICENSED', 'tick', '#116329'), 'conditions': ('CONDITIONS', 'triangle', '#7d4e00'),
+      'denied': ('DENIED', 'cross', '#a40e26'), 'expired': ('EXPIRED', 'clock', '#424a53'),
+      'revoked': ('REVOKED', 'slash', '#a40e26'), 'suspended': ('SUSPENDED', 'triangle', '#7d4e00')}
+word, shape, colour = ST.get(state, (state.upper() or '?', 'triangle', '#424a53'))
+DEN = {'blocked': ('BLOCKED', 'cross', '#ffebe9', '#a40e26'), 'logged': ('LOGGED', 'triangle', '#fff8c5', '#7d4e00'),
+       'rule': ('RULE', 'dash', '#f6f8fa', '#424a53')}
+den = list(L.get('denials') or [])
+UNDO = {'no': 0, 'with-effort': 1, 'yes': 2}
+den.sort(key=lambda d: UNDO.get(d.get('undo'), 1))  # irreversible first when the review says so; stable otherwise
+def review_rows():
+    rv = L.get('reviews', {}) or {}
+    rows = []
+    for r in ['jml', 'abp', 'security', 'accountant']:
+        v = rv.get(r)
+        if isinstance(v, dict):
+            res = str(v.get('result', '')); who = v.get('reviewer_id') or v.get('reviewer') or ''; ref = (v.get('source') or {}).get('commit') or v.get('source_commit') or ''
+        else:
+            v = str(v or 'missing'); m = re.match(r'^(.*?)\s*\(([^()]*)\)\s*$', v)  # '<commit> (pass)' or '<repo> <commit> (pass)'
+            head, res = (m.group(1), m.group(2)) if m else ('', v)
+            hp = head.split(); ref = hp[-1] if hp else ''; who = ' '.join(hp[:-1])
+        low = res.lower()
+        k = 'pass' if low.startswith('pass') else ('cond' if 'condition' in low else 'no')
+        rows.append((r, k, res, who, ref[:12], 'stand-in' in low or 'stand-in' in str(who)))
+    return rows
 if out == '--short':
-    print(f"LICENCE TO OPERATE: {L.get('agent', '?')} gen {L.get('generation', '?')}  {state.upper()}  ({L.get('result', '')})")
-    print(f"issued {L.get('issued_at', '')} by {str(L.get('issued_by', '')).split(' (')[0]}; valid until {L.get('valid_until', '')}")
+    print(f"LICENCE TO OPERATE: {t(L.get('agent', '?'), 80)} gen {L.get('generation', '?')}  {word}")
+    print(f"issued {t(L.get('issued_at', ''), 40)} by {t(str(L.get('issued_by', '')).split(' (')[0], 60)}; valid until {t(L.get('valid_until', ''), 60)}")
     if link: print(f"licence: {link}")
-    print('NOT ALLOWED:' if L.get('denials') else 'NOT ALLOWED: none listed on this licence (issued before denials); ABP rules still apply')
-    for d in L.get('denials', []): print(f"  [{d.get('state', '?')}] {d.get('area', '')}: {d.get('pattern', '')}  ({', '.join(d.get('ids', []))})")
+    print('NOT ALLOWED:' if den else 'NOT ALLOWED: none listed on this licence (issued before denials); ABP rules still apply')
+    for d in den: print(f"  [{d.get('state', '?')}] {t(d.get('area', ''), 40)}: {t(d.get('pattern', ''), 80)}  ({', '.join(map(str, d.get('ids', [])))})")
     print('Check the ledger before a critical action; act only if issued and halt is null.')
     sys.exit(0)
-colour = {'issued': '#1a7f37', 'expired': '#6e7781', 'revoked': '#cf222e', 'suspended': '#bf8700'}.get(state, '#6e7781')
-W = 900; y = 0; parts = []
-def text(x, yy, s, size=16, weight='normal', fill='#1f2328', anchor='start'):
-    parts.append(f'<text x="{x}" y="{yy}" font-size="{size}" font-weight="{weight}" fill="{fill}" text-anchor="{anchor}">{e(s)}</text>')
-# header band
-parts.append(f'<rect x="0" y="0" width="{W}" height="96" fill="{colour}"/>')
-text(32, 42, 'LICENCE TO OPERATE', 26, 'bold', '#ffffff')
-text(32, 74, f"{L.get('account', '')}", 16, 'normal', '#ffffff')
-text(W - 32, 42, state.upper(), 26, 'bold', '#ffffff', 'end')
-text(W - 32, 74, str(L.get('result', '')), 16, 'normal', '#ffffff', 'end')
-y = 140
-text(32, y, L.get('agent', '?'), 30, 'bold'); y += 34
-text(32, y, f"generation {L.get('generation', '?')}  ·  {L.get('session', '')}", 15, 'normal', '#57606a'); y += 40
-rows = [('Parent', L.get('parent', '')), ('Issued by', L.get('issued_by', '')), ('Issued at', L.get('issued_at', '')), ('Valid until', L.get('valid_until', ''))]
-for k, v in rows:
-    text(32, y, k, 14, 'bold', '#57606a')
-    for i, line in enumerate(textwrap.wrap(str(v), 88) or ['']):
-        text(170, y + i * 20, line, 14);
-    y += 20 * max(1, len(textwrap.wrap(str(v), 88))) + 8
-# the four reviews as tiles
-y += 12; text(32, y, 'Reviews', 14, 'bold', '#57606a'); y += 14
-rv = L.get('reviews', {}); tw = (W - 64 - 3 * 16) / 4
-for i, r in enumerate(['jml', 'abp', 'security', 'accountant']):
-    v = str(rv.get(r, 'missing')); low = v.lower()
-    # verdict: pass (green), conditions (amber), else missing or fail (red); accepts '(pass)', '(pass; ...)', '(pass after ...)', '(conditions: ...)'
-    k = 'pass' if '(pass' in low else ('cond' if '(conditions' in low or 'conditions met' in low else 'no')
-    fill, stroke = {'pass': ('#dafbe1', '#1a7f37'), 'cond': ('#fff8c5', '#bf8700'), 'no': ('#ffebe9', '#cf222e')}[k]
-    v = (v.split(' ')[0] + ' ' + {'pass': 'pass', 'cond': 'conditions', 'no': ''}[k]).strip() if len(v) > 30 else v
-    x = 32 + i * (tw + 16)
-    parts.append(f'<rect x="{x}" y="{y}" width="{tw}" height="70" rx="8" fill="{fill}" stroke="{stroke}"/>')
-    text(x + tw / 2, y + 28, r.upper(), 16, 'bold', '#1f2328', 'middle')
-    text(x + tw / 2, y + 52, v, 13, 'normal', '#57606a', 'middle')
-y += 100
-if L.get('denials'):
-    text(32, y, 'Not allowed (ABP: reachable, not permitted)', 14, 'bold', '#57606a'); y += 12
-    for d in L['denials']:
-        bg, fg, lab = DEN.get(d.get('state'), DEN['rule'])
-        parts.append(f'<rect x="32" y="{y}" width="{W - 64}" height="26" rx="4" fill="{bg}" stroke="{fg}"/>')
-        text(40, y + 18, lab, 11, 'bold', fg)
-        text(112, y + 18, f"{d.get('area', '')}: {d.get('pattern', '')}", 13)
-        text(W - 40, y + 18, ' '.join(d.get('ids', [])), 12, 'bold', '#57606a', 'end'); y += 30
-    y += 24
-text(32, y, 'Conditions', 14, 'bold', '#57606a'); y += 22
-for c in L.get('conditions', []):
-    for i, line in enumerate(textwrap.wrap('• ' + str(c), 110)):
-        text(40 if i else 32, y, line, 13); y += 18
-    y += 4
+
+W = 1200; LW = 430; RX = LW + 40; RW = W - RX - 32
+parts = []
+def text(x, y, s, size=15, weight='normal', fill='#1f2328', anchor='start', mono=False):
+    ff = ' font-family="SFMono-Regular, Menlo, Consolas, monospace"' if mono else ''
+    parts.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{fill}" text-anchor="{anchor}"{ff}>{e(s)}</text>')
+def icon(kind, cx, cy, r, col, bg='none'):
+    s = f'stroke="{col}" stroke-width="{max(2, r / 4):.1f}" stroke-linecap="round" stroke-linejoin="round"'
+    if kind == 'tick': parts.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{bg}" {s}/><path fill="none" d="M{cx - r * .45},{cy} L{cx - r * .1},{cy + r * .4} L{cx + r * .5},{cy - r * .35}" {s}/>')
+    elif kind == 'cross': parts.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{bg}" {s}/><path fill="none" d="M{cx - r * .4},{cy - r * .4} L{cx + r * .4},{cy + r * .4} M{cx + r * .4},{cy - r * .4} L{cx - r * .4},{cy + r * .4}" {s}/>')
+    elif kind == 'triangle': parts.append(f'<path fill="none" d="M{cx},{cy - r} L{cx + r},{cy + r * .8} L{cx - r},{cy + r * .8} Z" {s}/><path fill="none" d="M{cx},{cy - r * .35} L{cx},{cy + r * .2} M{cx},{cy + r * .5} L{cx},{cy + r * .52}" {s}/>')
+    elif kind == 'clock': parts.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{bg}" {s}/><path fill="none" d="M{cx},{cy - r * .55} L{cx},{cy} L{cx + r * .4},{cy + r * .25}" {s}/>')
+    elif kind == 'slash': parts.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{bg}" {s}/><path fill="none" d="M{cx - r * .7},{cy + r * .7} L{cx + r * .7},{cy - r * .7}" {s}/>')
+    else: parts.append(f'<path fill="none" d="M{cx - r * .6},{cy} L{cx + r * .6},{cy}" {s}/>')
+def wrap(x, y, s, width, size=14, fill='#1f2328', lh=19, maxl=4, mono=False):
+    lines = textwrap.wrap(t(s, 600), width) or ['']
+    if len(lines) > maxl: lines = lines[:maxl - 1] + [t(' '.join(lines[maxl - 1:]), width)]
+    for i, ln in enumerate(lines): text(x, y + i * lh, ln, size, 'normal', fill, mono=mono)
+    return y + lh * len(lines)
+def label(x, y, s): text(x, y, s.upper(), 12, 'bold', '#57606a')
+
+# ---- state band: fixed position and height, nothing can push it
+parts.append(f'<rect x="0" y="0" width="{W}" height="110" fill="{colour}"/>')
+icon(shape, 70, 55, 30, '#ffffff')
+text(118, 66, word, 40, 'bold', '#ffffff')
+text(W - 32, 46, 'LICENCE TO OPERATE', 18, 'bold', '#ffffff', 'end')
+text(W - 32, 76, t(L.get('account', ''), 40), 15, 'normal', '#ffffff', 'end')
+
+# ---- left column: who, validity
+y = 160
+gen = L.get('generation', '?')
+text(32, y, t(L.get('agent', '?'), 34), 26, 'bold'); y += 44
+parts.append(f'<rect x="32" y="{y - 30}" width="120" height="40" rx="8" fill="#1f2328"/>')
+text(92, y - 3, f'gen {gen}', 22, 'bold', '#ffffff', 'middle'); y += 34
+sess = str(L.get('session', '')).rsplit('/', 1)[-1]
+label(32, y, 'Session'); y += 20; text(32, y, t(sess, 44), 13, mono=True); y += 28
+k = L.get('agent_key') or {}
+label(32, y, 'Agent key'); y += 20
+if k:
+    text(32, y, f"signing {t(k.get('signing_fingerprint', ''), 30)}", 13, mono=True); y += 19
+    y = wrap(32, y, f"{k.get('repository', '')}@{str(k.get('commit', ''))[:12]}", 46, 13, '#424a53', 18, 2, True)
+    y = wrap(32, y, str(k.get('file', '')), 46, 13, '#424a53', 18, 2, True)
+else:
+    text(32, y, 'not named (licence issued before key binding)', 13, fill='#7d4e00'); y += 19
 y += 16
+label(32, y, 'Parent'); y += 20; y = wrap(32, y, L.get('parent', ''), 52, 13, lh=18, maxl=3) + 10
+label(32, y, 'Issued by'); y += 20; y = wrap(32, y, L.get('issued_by', ''), 52, 13, lh=18, maxl=3) + 10
+label(32, y, 'Issued'); y += 20; text(32, y, t(L.get('issued_at', ''), 40), 15, 'bold'); y += 28
+label(32, y, 'Valid until'); y += 20; y = wrap(32, y, L.get('valid_until', ''), 52, 15, lh=20, maxl=2)
+text(32, y, 'valid for this session only', 13, fill='#57606a'); y += 28
+label(32, y, 'Check live before acting'); y += 20
+ck = L.get('check')
+ledger = (ck.get('ledger') if isinstance(ck, dict) else None) or 'Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json (dev)'
+y = wrap(32, y, ledger if isinstance(ledger, str) else json.dumps(ledger), 52, 12, '#0550ae', 17, 3, True)
+text(32, y, 'This image says nothing about now.', 12, fill='#57606a'); y += 18
+yl = y
+
+# ---- right column: reviews, conditions, not allowed, protection
+y = 150
+parts.append(f'<line x1="{LW + 12}" y1="140" x2="{LW + 12}" y2="{max(yl, 600)}" stroke="#d0d7de" stroke-width="1"/>')
+label(RX, y, 'Reviews'); y += 12
+RS = {'pass': ('PASS', 'tick', '#116329', '#dafbe1'), 'cond': ('CONDITIONS', 'triangle', '#7d4e00', '#fff8c5'), 'no': ('MISSING / FAIL', 'cross', '#a40e26', '#ffebe9')}
+for r, kk, res, who, ref, standin in review_rows():
+    w_, ic, fg, bg = RS[kk]
+    parts.append(f'<rect x="{RX}" y="{y}" width="{RW}" height="34" rx="6" fill="{bg}" stroke="{fg}" stroke-opacity=".5"/>')
+    icon(ic, RX + 20, y + 17, 9, fg)
+    text(RX + 40, y + 22, r.upper(), 14, 'bold')
+    text(RX + 170, y + 22, w_, 13, 'bold', fg)
+    text(RX + 300, y + 22, t((who + ' ' if who else '') + ('stand-in ' if standin else '') + (res if kk != 'pass' or len(res) > 4 else ''), 44), 13, fill='#424a53')
+    text(RX + RW - 12, y + 22, ref, 13, 'normal', '#424a53', 'end', mono=True)
+    y += 40
+y += 16
+cond = L.get('conditions') or []
+label(RX, y, f'Conditions ({len(cond)})'); y += 22
+for c in cond:
+    c = c.get('ref', json.dumps(c)) if isinstance(c, dict) else c
+    text(RX, y, '•', 14); y = wrap(RX + 16, y, c, 96, 13, lh=18, maxl=3) + 6
+y += 12
+label(RX, y, 'Not allowed: reachable, not permitted (ABP)'); y += 12
+if den:
+    for d in den[:12]:
+        lab, ic, bg, fg = DEN.get(d.get('state'), DEN['rule'])
+        parts.append(f'<rect x="{RX}" y="{y}" width="{RW}" height="48" rx="5" fill="{bg}" stroke="{fg}" stroke-opacity=".6"/>')
+        icon(ic, RX + 18, y + 16, 8, fg)
+        text(RX + 34, y + 21, lab, 11, 'bold', fg)
+        text(RX + 104, y + 21, t(d.get('area', ''), 40), 14, 'bold')
+        text(RX + RW - 10, y + 21, t(' '.join(map(str, d.get('ids', []))), 40), 12, 'bold', '#424a53', 'end')
+        text(RX + 104, y + 40, t(d.get('pattern', ''), 84), 13)  # issue.py caps a pattern at 80 characters, so it shows in full
+        y += 54
+    hope = sum(1 for d in den if d.get('state') == 'rule')
+    text(RX, y + 14, f'{hope} of {len(den)} rest on rule alone (no hook stops them in this repository).', 12, fill='#57606a'); y += 30
+else:
+    y += 18; text(RX, y, 'None listed on this licence (issued before denials); the ABP rules still apply.', 13, fill='#7d4e00'); y += 24
+pr = L.get('protection')
+if isinstance(pr, dict) and pr.get('reach'):
+    y += 12; label(RX, y, 'Protection (ABP review)'); y += 14
+    reach = max(1, int(pr.get('reach', 1))); bw = RW
+    def bar(n, col, yy, h=16): parts.append(f'<rect x="{RX}" y="{yy}" width="{bw * min(1, int(n) / reach):.1f}" height="{h}" fill="{col}"/>')
+    bar(reach, '#eaeef2', y); bar(pr.get('mandate', 0), '#8c959f', y); bar(pr.get('used', 0), '#24292f', y + 4, 8)
+    y += 32
+    text(RX, y, f"reach {pr.get('reach')}  ·  mandate {pr.get('mandate')}  ·  used {pr.get('used')}  ·  excess {pr.get('excess', '?')}  ·  stopped {pr.get('excess_stopped', pr.get('stopped', '?'))}", 13, fill='#424a53'); y += 24
+yr = y
+
+# ---- proof line
+y = max(yl, yr) + 24
+parts.append(f'<line x1="32" y1="{y - 12}" x2="{W - 32}" y2="{y - 12}" stroke="#d0d7de"/>')
 sha = hashlib.sha256(raw).hexdigest()
-text(32, y, f'licence.json sha256 {sha[:32]}…', 12, 'normal', '#57606a'); y += 18
+issuer_fp = re.search(r'sha256:[0-9a-f]{16}', str(L.get('issued_by', '')))
+text(32, y + 8, f"licence.json sha256 {sha[:16]}" + (f"   ·   issuer signing {issuer_fp.group(0)}" if issuer_fp else ''), 12, 'normal', '#424a53', mono=True); y += 26
 if link:
-    for line in textwrap.wrap(link, 120): text(32, y, line, 12, 'normal', '#0969da'); y += 16
-text(32, y + 4, 'Rendered from licence.json by tools/lto-render.py; the licence file and the ledger are the record, not this image.', 12, 'normal', '#57606a'); y += 30
+    for ln in textwrap.wrap(link, 130)[:3]: text(32, y, ln, 12, 'normal', '#0550ae', mono=True); y += 17
+text(32, y + 4, 'Rendered from licence.json by tools/lto-render.py. The picture is not the proof: the signed licence.json and the ledger are.', 12, 'normal', '#57606a'); y += 30
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{y}" viewBox="0 0 {W} {y}" font-family="Helvetica, Arial, sans-serif">'
        f'<rect width="{W}" height="{y}" fill="#ffffff" stroke="{colour}" stroke-width="4"/>' + ''.join(parts) + '</svg>\n')
 open(out, 'w').write(svg); print('svg', out)
