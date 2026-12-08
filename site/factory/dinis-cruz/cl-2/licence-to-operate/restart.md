@@ -169,5 +169,5 @@ Rounds (reviews in licences/<agent>/<genN>/reviews/):
 4. cl-2.crm.llm-dev gen 2 (session_01Kw9UwC3z4WHqVYpbq9t6cK): opened 02:23, four asked; no hook in Site__Agent__LLM.
 5. From gen 6's list, still on Dinis (R1 and/or hook): cl-2.security gen 6, cl-2.accountant gen 4, cl-2.crm.conductor gen 3, cl-2.crm.designer gen 1; cl-2.abp gen 4 (ABP by cl-3.abp).
 Reviewers: cl-2.jml gen 6 session_01Kw9UwDTQjbXcQFeQvFds7t; cl-2.abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ; cl-2.security gen 7 session_01Kw9UwDJgNCsua2FS3GVFy8 (from 02:52; gen 6 session_01Kw9UwAxTPfm9zdk9cjZGNj); cl-2.accountant gen 4 session_01Kw9UwFYVPKmnu7tRiGeSMg. Parent: b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF.
-6. cl-2.security gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8): opened 02:52 (key 388e8b9, area 7756411); Security stand-in b.maestro; hook comment names the secret folder (reword asked).
+6. cl-2.security gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8): JML dcf1047, Security stand-in 093bbcc, Accountant 2dc2e17 pass; ABP 64d574b R1 only; hook ok (ad01484). Waits only on Dinis's R1.
 - Not done: my lane confirmation from Dinis in this session (still gen 2's).
