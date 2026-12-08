@@ -33,6 +33,7 @@
   "compactions": [],
   "notes": [
     "18:25 UTC 8 Dec, cl-1.maestro gen 2: after_boundary is real; it saw external_metadata.context_usage.after_boundary set (a uuid) in get_session for compacted sessions cl-1.maestro gen 1 and cl-1.ios.sgit gen 1. Not yet seen first-hand by me.",
-    "18:25 UTC: cl-1.maestro asked cl-1.ios.sgit to self-report after a compaction."
+    "18:25 UTC: cl-1.maestro asked cl-1.ios.sgit to self-report after a compaction.",
+    "18:26 UTC: cl-1.jml gen 2 confirmed: will not recycle at 380k; self-reports after each compaction (Site__Agent__JML e638a50). No compaction yet."
   ]
 }
