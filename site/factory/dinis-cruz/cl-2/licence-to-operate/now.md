@@ -16,6 +16,7 @@ Session: https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88 (started 00:59 
 - 01:07 UTC: JML published: cl-2.crm.conductor gen 3 conditions J1 (setup.json at gen 2, blocking) to J4 hook (Site__Agent__JML 78593f7); cl-2.crm.designer re-check J1 met, J2 hook patch sent, J3 time ahead (f403068).
 - 01:07 UTC: cl-2.crm.conductor gen 3: setup.json at gen 3 (Site__Agent__Conductor 6fb674b) and times (9a55d7a) verified against gen 3's key; JML re-check, Security, Accountant asked. cl-2.abp gen 3 archived; ABP gen 4 is session_01Kw9UwDbNxxgPEgzzavvBWZ (key Site__Agent__ABP aa6941f): asked for crm.conductor gen 3 and crm.designer gen 1.
 - 01:08 UTC: cl-2.abp gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ) round opened: swap Site__Agent__ABP aa6941f verified against gen 3's retired key, area 7f26086 against gen 4's (signing sha256:f170802fd92ee3a6); Security, Accountant asked; JML by itself; ABP by cl-3.abp. Told it setup.json updated_at is stale. cl-2.crm.conductor gen 3 JML re-check: only J4 (hook) open (record to come).
+- 01:08 UTC: cl-2.crm.conductor gen 3: Accountant pass (5e74686), Security conditions S1 vault not sealed to b.maestro nor in vault-keys.json, S2 credentials_used omits two vault keys (446d284), JML J4 hook only (510ee2e); published. cl-2.abp gen 4: JML conditions J1 to J3, none blocking (7462489), published. cl-2.accountant gen 3 recycling (325k); gen 4 takes the designer re-check and new rounds.
 - Cost: context not yet reported by get_session (used_tokens 0 at 00:59 UTC); paid tools: none; pushes: this commit.
 
 ## Gen 5, 8 Dec 2026
