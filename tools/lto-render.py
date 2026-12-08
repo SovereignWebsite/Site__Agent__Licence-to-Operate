@@ -19,13 +19,23 @@ def t(s, n=120):
     return s if len(s) <= n else s[:n - 1] + '…'
 e = lambda s: html.escape(str(s))
 # Account C records carry no 'state' or 'account': state from --state (the ledger's word), else from 'result'; account from the agent prefix.
-state = a[a.index('--state') + 1] if '--state' in a else str(L.get('state') or ('issued' if str(L.get('result', '')).startswith('licensed') else '?'))
+# L1 (cl-2.security gen 5, 33ef19f): the band shows only the ledger's word (--state); a licence's own 'state' is not trusted.
+state = a[a.index('--state') + 1] if '--state' in a else 'unknown'
+# L2: a machine-readable end in the past renders EXPIRED, whatever --state says.
+import datetime
+_now = datetime.datetime.now(datetime.timezone.utc)
+for _v in [L.get('valid_until'), (L.get('validity') or {}).get('expires_at') if isinstance(L.get('validity'), dict) else None]:
+    try:
+        _d = datetime.datetime.fromisoformat(str(_v).replace('Z', '+00:00'))
+        if _d.tzinfo and _d < _now: state = 'expired'
+    except ValueError: pass
 L.setdefault('account', str(L.get('agent', '')).split('.')[0])
 # state word, shape, colours (fill, text-on-fill). Text contrast >= 4.5:1 on its fill; meaning also by word and shape.
 ST = {'issued': ('LICENSED', 'tick', '#116329'), 'conditions': ('CONDITIONS', 'triangle', '#7d4e00'),
       'denied': ('DENIED', 'cross', '#a40e26'), 'expired': ('EXPIRED', 'clock', '#424a53'),
       'revoked': ('REVOKED', 'slash', '#a40e26'), 'suspended': ('SUSPENDED', 'triangle', '#7d4e00')}
-word, shape, colour = ST.get(state, (state.upper() or '?', 'triangle', '#424a53'))
+ST['unknown'] = ('STATE UNKNOWN', 'triangle', '#424a53')
+word, shape, colour = ST.get(state, (t(state.upper(), 16) or '?', 'triangle', '#424a53'))
 DEN = {'blocked': ('BLOCKED', 'cross', '#ffebe9', '#a40e26'), 'logged': ('LOGGED', 'triangle', '#fff8c5', '#7d4e00'),
        'rule': ('RULE', 'dash', '#f6f8fa', '#424a53')}
 den = list(L.get('denials') or [])
@@ -37,17 +47,21 @@ def review_rows():
     for r in ['jml', 'abp', 'security', 'accountant']:
         v = rv.get(r)
         if isinstance(v, dict):
-            res = str(v.get('result', '')); who = v.get('reviewer_id') or v.get('reviewer') or ''; ref = (v.get('source') or {}).get('commit') or v.get('source_commit') or ''
+            res = str(v.get('result', '')) + ('; then ' + str(v['result_after_follow_up']) if v.get('result_after_follow_up') else ''); who = v.get('reviewer_id') or v.get('reviewer') or ''; ref = (v.get('source') or {}).get('commit') or v.get('source_commit') or ''
         else:
             v = str(v or 'missing'); m = re.match(r'^(.*?)\s*\(([^()]*)\)\s*$', v)  # '<commit> (pass)' or '<repo> <commit> (pass)'
             head, res = (m.group(1), m.group(2)) if m else ('', v)
             hp = head.split(); ref = hp[-1] if hp else ''; who = ' '.join(hp[:-1])
         low = res.lower()
-        k = 'pass' if low.startswith('pass') else ('cond' if 'condition' in low else 'no')
+        # L3: 'condition' is checked before 'pass'; a pass after follow-up shows both steps.
+        if 'after follow-up' in low or re.search(r'condition.*then pass', low): k = 'then'
+        elif 'condition' in low: k = 'cond'
+        elif low.startswith('pass'): k = 'pass'
+        else: k = 'no'
         rows.append((r, k, res, who, ref[:12], 'stand-in' in low or 'stand-in' in str(who)))
     return rows
 if out == '--short':
-    print(f"LICENCE TO OPERATE: {t(L.get('agent', '?'), 80)} gen {L.get('generation', '?')}  {word}")
+    print(f"LICENCE TO OPERATE: {t(L.get('agent', '?'), 80)} gen {L.get('generation', '?')}  {word}" + ('' if '--state' in a else ' (no ledger state given: check the ledger)'))
     print(f"issued {t(L.get('issued_at', ''), 40)} by {t(str(L.get('issued_by', '')).split(' (')[0], 60)}; valid until {t(L.get('valid_until', ''), 60)}")
     if link: print(f"licence: {link}")
     print('NOT ALLOWED:' if den else 'NOT ALLOWED: none listed on this licence (issued before denials); ABP rules still apply')
@@ -85,7 +99,9 @@ text(W - 32, 76, t(L.get('account', ''), 40), 15, 'normal', '#ffffff', 'end')
 # ---- left column: who, validity
 y = 160
 gen = L.get('generation', '?')
-text(32, y, t(L.get('agent', '?'), 34), 26, 'bold'); y += 44
+_nm = str(L.get('agent', '?')); _fs = 26 if len(_nm) <= 30 else (22 if len(_nm) <= 36 else 18)
+for _ln in textwrap.wrap(_nm, int(LW / (_fs * 0.56)), break_on_hyphens=False) or ['?']: text(32, y, _ln, _fs, 'bold'); y += _fs + 8
+y += 44 - (_fs + 8)
 parts.append(f'<rect x="32" y="{y - 30}" width="120" height="40" rx="8" fill="#1f2328"/>')
 text(92, y - 3, f'gen {gen}', 22, 'bold', '#ffffff', 'middle'); y += 34
 sess = str(L.get('session', '')).rsplit('/', 1)[-1]
@@ -115,14 +131,14 @@ yl = y
 y = 150
 parts.append(f'<line x1="{LW + 12}" y1="140" x2="{LW + 12}" y2="{max(yl, 600)}" stroke="#d0d7de" stroke-width="1"/>')
 label(RX, y, 'Reviews'); y += 12
-RS = {'pass': ('PASS', 'tick', '#116329', '#dafbe1'), 'cond': ('CONDITIONS', 'triangle', '#7d4e00', '#fff8c5'), 'no': ('MISSING / FAIL', 'cross', '#a40e26', '#ffebe9')}
+RS = {'pass': ('PASS', 'tick', '#116329', '#dafbe1'), 'then': ('CONDITIONS, THEN PASS', 'tick', '#116329', '#dafbe1'), 'cond': ('CONDITIONS', 'triangle', '#7d4e00', '#fff8c5'), 'no': ('MISSING / FAIL', 'cross', '#a40e26', '#ffebe9')}
 for r, kk, res, who, ref, standin in review_rows():
     w_, ic, fg, bg = RS[kk]
     parts.append(f'<rect x="{RX}" y="{y}" width="{RW}" height="34" rx="6" fill="{bg}" stroke="{fg}" stroke-opacity=".5"/>')
     icon(ic, RX + 20, y + 17, 9, fg)
     text(RX + 40, y + 22, r.upper(), 14, 'bold')
     text(RX + 170, y + 22, w_, 13, 'bold', fg)
-    text(RX + 300, y + 22, t((who + ' ' if who else '') + ('stand-in ' if standin else '') + (res if kk != 'pass' or len(res) > 4 else ''), 44), 13, fill='#424a53')
+    text(RX + (360 if kk == 'then' else 300), y + 22, t((who + ' ' if who else '') + ('stand-in ' if standin else '') + (res if kk != 'pass' or len(res) > 4 else ''), 44), 13, fill='#424a53')
     text(RX + RW - 12, y + 22, ref, 13, 'normal', '#424a53', 'end', mono=True)
     y += 40
 y += 16
@@ -143,6 +159,7 @@ if den:
         text(RX + RW - 10, y + 21, t(' '.join(map(str, d.get('ids', []))), 40), 12, 'bold', '#424a53', 'end')
         text(RX + 104, y + 40, t(d.get('pattern', ''), 84), 13)  # issue.py caps a pattern at 80 characters, so it shows in full
         y += 54
+    if len(den) > 12: text(RX, y + 14, f'+{len(den) - 12} more not shown here: read denials in licence.json', 13, 'bold', '#a40e26'); y += 24
     hope = sum(1 for d in den if d.get('state') == 'rule')
     text(RX, y + 14, f'{hope} of {len(den)} rest on rule alone (no hook stops them in this repository).', 12, fill='#57606a'); y += 30
 else:
@@ -161,8 +178,11 @@ yr = y
 y = max(yl, yr) + 24
 parts.append(f'<line x1="32" y1="{y - 12}" x2="{W - 32}" y2="{y - 12}" stroke="#d0d7de"/>')
 sha = hashlib.sha256(raw).hexdigest()
-issuer_fp = re.search(r'sha256:[0-9a-f]{16}', str(L.get('issued_by', '')))
-text(32, y + 8, f"licence.json sha256 {sha[:16]}" + (f"   ·   issuer signing {issuer_fp.group(0)}" if issuer_fp else ''), 12, 'normal', '#424a53', mono=True); y += 26
+_ik = ((L.get('issuer') or {}).get('key') or {}) if isinstance(L.get('issuer'), dict) else {}
+_rx = re.search(r'sha256:[0-9a-f]{16}', str(L.get('issued_by', '')))
+issuer_fp = _ik.get('signing_fingerprint') or (_rx.group(0) + ' (read from issued_by text)' if _rx else 'not named')
+text(32, y + 8, f"licence.json sha256 {sha[:16]}   ·   issuer signing {issuer_fp}", 12, 'normal', '#424a53', mono=True); y += 26
+if not link: text(32, y, 'no link given: fetch licence.json at its commit to check', 12, 'normal', '#7d4e00'); y += 17
 if link:
     for ln in textwrap.wrap(link, 130)[:3]: text(32, y, ln, 12, 'normal', '#0550ae', mono=True); y += 17
 text(32, y + 4, 'Rendered from licence.json by tools/lto-render.py. The picture is not the proof: the signed licence.json and the ledger are.', 12, 'normal', '#57606a'); y += 30
@@ -171,6 +191,6 @@ svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{y}" viewBo
 open(out, 'w').write(svg); print('svg', out)
 if png:
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({deviceScaleFactor:2});"
-          f"await p.goto('file://{os.path.abspath(out)}');const s=await p.$('svg');await s.screenshot({{path:'{os.path.abspath(png)}'}});await b.close();}})();")
+          f"await p.goto({json.dumps('file://' + os.path.abspath(out))});const s=await p.$('svg');await s.screenshot({{path:{json.dumps(os.path.abspath(png))}}});await b.close();}})();")
     r = subprocess.run(['node', '-e', js], capture_output=True, text=True)
     print('png', png) if r.returncode == 0 else print('png failed (SVG still written):', r.stderr[-300:])
