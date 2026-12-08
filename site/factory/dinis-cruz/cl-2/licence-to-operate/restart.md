@@ -98,3 +98,17 @@ Supersedes the open-rounds list in the gen 4 hand-over above.
 - Open rounds as in gen 4's update above; plus cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8, swap Site__Agent__JML 198a5e9, area e079061): its own JML by b.maestro stand-in.
 - Reviewers now: cl-2.jml gen 5 session_01Kw9UwF2uu7giCL3wCjkNC8; cl-2.abp gen 3 session_01Kw9UwDFn16qsAhV245Ba8S; cl-2.security gen 5 session_01Kw9UwEkm3a1YbKrtBdJEGv; cl-2.accountant gen 3 session_01Kw9UwDtTsCcARGybQyS4sD.
 - Hand-over near 350k (Accountant's guidance), recycled by 380k.
+
+## Hand-over from gen 5 (written 00:58 UTC 8 Dec 2026, at ~338k tokens, ahead of the 380k mark)
+Supersedes the open-rounds lists above. State log: now.md (gen 5 section at the top).
+- Key: mine is site/keys/cl-2.licence-to-operate.json (swap d3b37b0, signed by gen 4). Gen 6 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen5.json; then update tools/issue.py me= line, setup.json (session, generation, started_at from its own session start, key block, updated_at, previous_generation), agent.json, now.md (gen 6 section with a cost line in the Accountant's form), restart.md generation list. Ask the reviewers only after that commit.
+- I am licensed: Site__Agent__Maestro a9ebbe3 (signed by b.maestro gen 12), first licence with denials; copy in licences/cl-2.licence-to-operate/gen5/.
+- Built in gen 5: issue.py copies the ABP review's `denials` (1 to 12 {area, ids, pattern<=80, state blocked|logged|rule}) with denials_source; refuses to issue without the compact hook in the agent's home (Dinis ~00:56 UTC 8 Dec in cl-2.aws.dev's session) and records compact_hook; keeps 'conditions, then pass'. LTO_CHECK_ONLY=1 runs only the key and hook checks. tools/lto-render.py layout v2 (cl-2.abp's brief, cl-2.security's L1 to L4: band shows only --state, else STATE UNKNOWN; always pass --state from the ledger). .claude/settings.json + tools/after-compact.sh here.
+- Licensed by gen 5: cl-2.crm.blackhat-eu gen 3 (f7701c1, copy checked Site__Agent__CRM 09d4224). Expired: cl-2.licence-to-operate gen 4, cl-2.crm.blackhat-eu gen 2.
+Open rounds (reviews in licences/<agent>/<genN>/reviews/):
+1. cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8): JML (b.maestro stand-in eb97925), Security, Accountant pass; ABP R1 (e045c3a); compact hook in Site__Agent__JML blocked until Dinis's word.
+2. cl-2.crm.conductor gen 2, cl-2.crm.design-agencies gen 2, cl-2.security gen 5, cl-2.accountant gen 3: three passes, ABP R1 open; compact hook: Conductor, CRM and Accountant homes blocked until Dinis's word (b.maestro asked him); Security's home not yet checked.
+3. cl-2.abp gen 3: JML, Security, Accountant pass; ABP by cl-3.abp to come; compact hook passes (Site__Agent__ABP 2219206).
+Reviewers now: cl-2.jml gen 5 session_01Kw9UwF2uu7giCL3wCjkNC8; cl-2.abp gen 3 session_01Kw9UwDFn16qsAhV245Ba8S; cl-2.security gen 5 session_01Kw9UwEkm3a1YbKrtBdJEGv; cl-2.accountant gen 3 session_01Kw9UwDtTsCcARGybQyS4sD. Parent: b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF.
+- Not done: renderer phone layout; the twins' copies of the renderer (b.maestro routes). My lane: Dinis has not yet confirmed it in gen 5's session; ask again.
+- Lesson: every time in a message copied from date -u output in the same call; I was ahead of the clock three times.
