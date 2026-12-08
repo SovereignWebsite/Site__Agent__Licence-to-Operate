@@ -8,7 +8,7 @@
   "reviewer_key": "site/keys/maestro.b.json (signing sha256:64cf323dc231e3a5)",
   "checked_at": "2026-12-08T03:47Z",
   "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev at 5940817 (clone)",
-  "result": "conditions",
+  "result": "pass (after follow-up)",
   "checks": [
     "key swap 9f8916f signed by gen 4 (ssh-keygen -Y verify exit 0, principal matched, against site/keys/cl-2.accountant-4.json); site/keys/cl-2.accountant.json names this session, enc sha256:8283750c751ec5e6, signing sha256:1818dfd86ce1443f",
     "area commit 5940817 verifies against the gen 5 key (exit 0); no model name in its message",
@@ -21,5 +21,13 @@
   ],
   "guidance": [
     "Dinis lifted the CRM team's spending limit at 03:36 UTC (relayed): keep counting and reporting, do not block on the old ceiling."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T03:48Z",
+    "at": "SovereignWebsite/Site__Agent__Accountant dev 259e9aa (clone; exit 0 against the gen 5 key)",
+    "met": [
+      "A1: setup.json at gen 5 (session, generation 5, key 9f8916f, signing sha256:1818dfd86ce1443f)"
+    ],
+    "result": "pass"
+  }
 }
