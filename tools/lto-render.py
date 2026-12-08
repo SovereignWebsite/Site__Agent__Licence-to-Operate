@@ -116,8 +116,8 @@ if k:
 else:
     text(32, y, 'not named (licence issued before key binding)', 13, fill='#7d4e00'); y += 19
 y += 16
-label(32, y, 'Parent'); y += 20; y = wrap(32, y, L.get('parent', ''), 52, 13, lh=18, maxl=3) + 10
-label(32, y, 'Issued by'); y += 20; y = wrap(32, y, L.get('issued_by', ''), 52, 13, lh=18, maxl=3) + 10
+label(32, y, 'Parent'); y += 20; y = wrap(32, y, L.get('parent', ''), 52, 13, lh=18, maxl=8) + 10
+label(32, y, 'Issued by'); y += 20; y = wrap(32, y, L.get('issued_by', ''), 52, 13, lh=18, maxl=8) + 10
 label(32, y, 'Issued'); y += 20; text(32, y, t(L.get('issued_at', ''), 40), 15, 'bold'); y += 28
 label(32, y, 'Valid until'); y += 20; y = wrap(32, y, L.get('valid_until', ''), 52, 15, lh=20, maxl=2)
 text(32, y, 'valid for this session only', 13, fill='#57606a'); y += 28

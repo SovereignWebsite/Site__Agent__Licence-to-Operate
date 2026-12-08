@@ -15,7 +15,7 @@
     "fingerprint": "sha256:f56ec32fb38c25d0",
     "signing_fingerprint": "sha256:0cee90568fc084db"
   },
-  "state": "🟣 set up (gen 5); licence round to come (signed by b.maestro, never by me)",
+  "state": "🟢 set up (gen 5); licensed (Site__Agent__Maestro a9ebbe3, signed by b.maestro gen 12; first licence with denials)",
   "previous_generation": "gen 4, session_01Kw9UwETvGxf4sAJuCGcsNM (recycled at ~408k, hand-over 64acef3)",
   "updated_at": "2026-12-08T00:32Z"
 }
