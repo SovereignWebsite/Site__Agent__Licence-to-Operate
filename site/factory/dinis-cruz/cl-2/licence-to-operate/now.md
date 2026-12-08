@@ -33,6 +33,8 @@ Session: https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88 (started 00:59 
 - 01:14 UTC: cl-2.accountant gen 4 Security pass (Site__Agent__Security da0f2c7), published; R14 fixed (Accountant 1f0ff25), ABP re-check to come. Its round: JML J2 hook, ABP R1: Dinis only.
 - 01:14 UTC: cl-2.accountant gen 4 ABP re-check R14 met, R1 only (Site__Agent__ABP 3851bcf), published. Waits only on Dinis: R1 in its session, compact hook (JML J2).
 - 01:15 UTC: cl-2.security gen 6 ABP re-check R14 met (Security 59b631e), R1 only (Site__Agent__ABP 6b123e1), published. Waiting only on Dinis (R1 in own session): cl-2.security gen 6; plus compact hook: cl-2.accountant gen 4, cl-2.crm.conductor gen 3.
+- 01:18 UTC: cl-2.crm.llm-dev gen 1 home moved to Site__Agent__LLM (infra IaC 90f2a6a): key 79ba4bc (same ssh key as Conductor 071f262, signed by it), area 06a6bbc (its key); verified by clone. No compact hook in Site__Agent__LLM (no .claude/settings.json). Licence agent_key will name Site__Agent__LLM 79ba4bc. Reviews so far were on the Conductor home; JML and ABP to re-check the hook there.
+- 01:16 to 01:17 UTC: cl-2.crm.designer gen 1: JML J2 hook only (0dbf94b), Accountant pass (6a76e26), ABP R1 + hook (70139d6), Security pass after follow-up (b343a19); all published.
 - Cost: 10.56 USD, 301,419 tokens of context (get_session, 01:15 UTC); paid tools: none; pushes this generation: 32 commits on dev. Hand-over written in restart.md (3ccdf4e), ahead of the 380k mark.
 
 ## Gen 5, 8 Dec 2026
