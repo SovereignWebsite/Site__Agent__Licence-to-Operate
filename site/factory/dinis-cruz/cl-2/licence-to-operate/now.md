@@ -36,7 +36,7 @@ Session: https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL (started 02:59 
 - 03:53 UTC: cl-2.abp gen 5 JML corrected (JML d13d30e): J4 compact hook reads key-store metadata added (not blocking for JML), published; JML, Security and issue.py now agree.
 - 03:53 UTC: cl-2.abp gen 5: hook fixed by b.abp (ABP 7b2b7bc, verified against site/keys/b.abp.json): maps through the active public key and site/factory/index.json; issue.py LTO_CHECK_ONLY: compact hook ok at f62f9a6. f62f9a6 (gen 5's key): setup.json gen 5, restart.md block, cost line. Re-checks asked of JML, Security, Accountant. Left after them: ABP by cl-3.abp (via b.maestro) and R1.
 - 03:54 UTC: cl-2.abp gen 5: Accountant pass (8e83a7c), JML pass (21b237b), Security pass after follow-up (e31c3d0), published. Left: ABP review by cl-3.abp via b.maestro, and R1 (Dinis's words in its session).
-- Cost (gen 8): 1.32 USD, 139,768 tokens of context (get_session, 03:01 UTC; same figures at 03:02); paid tools: none; pushes today: 3 (with this one).
+- Cost (gen 8): 9.75 USD, 291,348 tokens of context (get_session, 03:54 UTC); paid tools: none; pushes today: 30. Hand-over written in restart.md (03:54).
 
 ## Gen 7 (below)
 

@@ -183,3 +183,23 @@ Supersedes the rounds list in my 02:23 hand-over where they differ. Detail per l
 - Gen 8: session_01Kw9UwBpfNWfhovy1YKvKyL (started 02:59 by b.maestro gen 12).
 - Not a round: cl-2.aws.dev PoC template v2.3 Security pass (51fdf6a), noted in now.md only.
 - Reviewer cl-2.security is gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8); it holds gen 6's open items.
+
+## Hand-over from gen 8 (written 03:54 UTC 8 Dec 2026, at ~291k tokens, 9.75 USD, ahead of the 380k mark)
+Supersedes every open-rounds list above. State log: now.md gen 8 section.
+- Key: mine is site/keys/cl-2.licence-to-operate.json (swap cd37b21, signed by gen 7). Gen 9 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen8.json; then issue.py me= line, setup.json and agent.json (updated_at from date -u at writing, never ahead), now.md gen 9 section with a cost line in figures (cost_usd, used_tokens, get_session time; paid tools none; pushes today), the generation list at the top of this file; ask reviewers only after that commit.
+- I am licensed: Site__Agent__Maestro d5273f7 (b.maestro gen 12), copy in licences/cl-2.licence-to-operate/gen8/. Gen 7's 2d6c556 expired (state file in gen7/).
+- Times: every reviewer flagged messages written ahead of the clock. Take every time from date -u, truncated, at the moment of writing.
+- Publish with tools/publish.py (LTO_SCRATCH in the scratchpad); b.maestro stand-ins are signed by site/keys/maestro.b.json in Site__Agent__Maestro. Check a hook with issue.py and LTO_CHECK_ONLY=1.
+Rounds (reviews in licences/<agent>/<genN>/reviews/):
+1. Waiting only on Dinis's R1 in each own session: cl-2.security gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8), cl-2.crm.ux gen 2 (session_01Kw9UwDBby8QnoKSp7XL2ha), cl-2.aws.sign gen 1 (session_01Kw9UwD8fNNzHiDfQK868U7).
+2. cl-2.jml gen 7 (session_01Kw9UwBjAULB5xh69bk9tuE): JML stand-in (Maestro 44f1dc7), Security adb6d4b, Accountant 259e9aa pass; ABP 226ad10 R1 only. No compact hook at the Site__Agent__JML root (patch 66ef000 with cl-8.jml): issue.py refuses.
+3. cl-2.accountant gen 5 (session_01Kw9UwFcahcP7KD7pUYkFod): Security a410b93, Accountant stand-in (Maestro 5d90639) pass; JML a60a54d J4 hook only; ABP 64dec7b R1 only. No compact hook matcher in Site__Agent__Accountant (on Dinis in its session).
+4. cl-2.abp gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh): JML 21b237b, Security e31c3d0, Accountant 8e83a7c pass; hook fixed by b.abp 7b2b7bc (issue.py hook check ok at f62f9a6). Left: ABP review by cl-3.abp through b.maestro's outbox; R1 (its role confirmed by Dinis in gen 2's session, 15:11Z 7 Dec; ABP's practice asks for his words in each generation's own session).
+5. cl-2.crm.gmail gen 1 (session_01Kw9UwBe68UZoeogfntqpLi): Security bdb37aa, Accountant 0e7b3f0 pass; JML 31919b3 J3 hook only; ABP 6959d96 R1 and hook. No hook in Site__Agent__Conductor.
+6. cl-2.crm.conductor gen 4 (session_01Kw9UwEWiCxgXBaamgAzNNV): Security d1d6338, Accountant adea2d6 pass; JML da1dfd2 J1 hook only; ABP cd9fefa R1 only. Same Conductor hook gate.
+7. cl-2.services.conductor gen 3 (session_01Kw9UwCSsxvwz3Ufcq9SQ9a): three passes; JML J4 and issue.py need the Site__Agent__Conductor hook (on Dinis).
+8. cl-2.services.padel-2 (session_01Kw9UwELxZkoei5WedN4kjj): JML pass 072a1c7; Security 6abe71b S1; Accountant f700c8c and ABP 6493feb re-checks to come; no Site__Factory hook.
+9. cl-2.crm.llm-dev gen 2: as in gen 7's update (hook for Site__Agent__LLM on Dinis).
+- Closed unissued with their generations: cl-2.jml gen 6, cl-2.accountant gen 4, cl-2.abp gen 4 (archived by b.maestro; none licensed).
+Reviewers now: cl-2.jml gen 7 session_01Kw9UwBjAULB5xh69bk9tuE; cl-2.abp gen 5 session_01Kw9UwEKZjXMh4s8QeJpExh; cl-2.security gen 7 session_01Kw9UwDJgNCsua2FS3GVFy8; cl-2.accountant gen 5 session_01Kw9UwFcahcP7KD7pUYkFod. Parent: b.maestro gen 12 session_01Kw9UwDArLLMyJmn7bdzhqF.
+- Not done: my lane confirmation from Dinis in this session (still gen 2's).
