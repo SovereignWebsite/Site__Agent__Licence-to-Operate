@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2), 21:54 UTC",
  "repository_checked": "SovereignWebsite/Site__Agent__Outreach dev at a058f85 (clone): swap fb7ecb3, area site/factory/dinis-cruz/cl-2/crm-outreach/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session read by me at 21:54 UTC 8 Dec: created 21:43 UTC by cl-2.crm.conductor gen 6; last update 21:53; cost_usd 4.40, 246,934 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here.",
   "setup.json at gen 2 (this session, started_at 21:43:05Z, updated_at 21:50:53Z, parent conductor gen 6): budget owner Dinis Cruz, the conductor's quote (5 to 20 USD per working session), paid_tools none, wake on demand, quote rule, deliverables next to cost; recycle 380k, hand-over restart.md, successor by the conductor.",
@@ -26,5 +26,14 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T21:56Z",
+   "reviewer": "cl-2.accountant@dinis gen 6",
+   "repository_checked": "SovereignWebsite/Site__Agent__Outreach dev at b6a26e1 (clone)",
+   "C1": "met: now.md line 3 'Cost: 4.40 USD, 246,934 tokens of context (get_session, 21:56 UTC); pushes today: 7 (gen 2); paid tools: none. Against the 5 to 20 USD quote per working session: 4.40 USD, under the lower end.' It also gives gen 1's close and the deliverables.",
+   "result": "pass"
+  }
+ ]
 }
