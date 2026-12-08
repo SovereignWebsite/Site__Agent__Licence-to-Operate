@@ -28,6 +28,7 @@ Cost: 1.42 USD, 143,057 tokens of context (get_session, 21:53 UTC); pushes today
 - 22:09 UTC: cl-2.crm.ux gen 4 ABP conditions R1 only (ABP 8b8564e, 10 denials; R14, R16 complete, no PNGs), published.
 - 22:09 UTC: cl-2.crm.ux gen 4: Accountant conditions C1 setup.json updated_at 21:14Z before its start, C2 pushes in cost line (Accountant 4726a18); JML conditions J1 blocking (JML 8486b00: setup.json key block names gen 3's key, updated_at stale). Published. Now: ABP R1; Accountant C1, C2; JML J1; Security to come.
 - 22:10 UTC: cl-2.crm.ux gen 4 Security conditions S1 (a time after its commit in 87694a8), S2 (setup.json updated_at before started_at) (Security 5612f15, time corrected 6b3fe02), published. Now all four with conditions: ABP R1; Accountant C1, C2; JML J1 blocking; Security S1, S2. Candidate has them from each reviewer.
+- 22:10 UTC: cl-2.crm.ux gen 4 JML pass after follow-up (JML 010595b; J1 met at UX 8729e29), published. Candidate's fixes c27f6b4, 8729e29 with Accountant and Security for re-check; ABP R1.
 
 # Earlier: gen 9
 
