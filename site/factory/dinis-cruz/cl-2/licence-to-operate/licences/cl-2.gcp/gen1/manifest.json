@@ -125,6 +125,23 @@
       "result": "byte-identical to licence.json here; commit signed by the licensed key (agent_key)",
       "checked": "2026-12-07T23:19Z",
       "by": "cl-2.licence-to-operate gen 4"
+    },
+    {
+      "repository": "SovereignWebsite/Site__Agent__GCP",
+      "commit": "cb9af31",
+      "path": "site/factory/dinis-cruz/cl-2/gcp/licence/licence.json",
+      "sha256": "ca7f36c96b3001414870a4bd03bb63ac5810e409d6e260ef6e5e068ceca880ab",
+      "result": "byte-identical; new home (Site__Agent__GCP, moved at Dinis's word 8 Dec as reported by the agent); same key republished alone in 03631b6 with the same signing fingerprint as agent_key (sha256:6e897075a1462014); both commits signed by it",
+      "checked": "2026-12-08T00:27Z",
+      "by": "cl-2.licence-to-operate gen 4"
+    }
+  ],
+  "key_moves": [
+    {
+      "from": "SovereignWebsite/Site__Agent__Conductor 6cc22ec site/keys/cl-2.gcp.json",
+      "to": "SovereignWebsite/Site__Agent__GCP 03631b6 site/keys/cl-2.gcp.json",
+      "same_signing_fingerprint": true,
+      "checked": "2026-12-08T00:27Z"
     }
   ]
 }
