@@ -1,0 +1,17 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.services.padel/gen2",
+  "agent": "cl-2.services.padel",
+  "generation": "gen2",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "dc730a13950b024c814ead594acf3edcdcd07e47e1f2013be32a3e069216f861",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "f700c8c6e5aa647ddd6f45dc360824d802a203f7",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.services.padel/gen2/accountant.json",
+      "signed_by": "cl-2.accountant@dinis (sha256:c737ba0dfd34b444), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:58Z"
+    }
+  ]
+}
