@@ -25,6 +25,8 @@ Session: https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88 (started 00:59 
 - 01:11 UTC: cl-2.crm.conductor gen 3 ABP re-check: R14 met (Conductor 568b551), R1 only (Site__Agent__ABP 252c0ed), published. Its round waits only on Dinis: R1 in its session and the compact hook (JML J4).
 - 01:11 UTC: cl-2.accountant gen 4 (session_01Kw9UwFYVPKmnu7tRiGeSMg) round opened: swap Site__Agent__Accountant 000744d verified against gen 3's key (site/keys/cl-2.accountant-3.json, superseded), area fdc271b against gen 4's (signing sha256:c737ba0dfd34b444); setup.json updated_at stale (23:23Z), told it. cl-2.crm.designer Accountant re-check still conditions (fdc271b), published.
 - 01:11 UTC: cl-2.accountant gen 4 round asked of JML, ABP gen 4; Security gen 5 inactive (send to gen 6 when it writes; restart.md).
+- 01:12 UTC: published: cl-2.accountant gen 4 JML conditions J1 times, J2 no hook (Site__Agent__JML 1ffa9eb); cl-2.abp gen 4 Accountant pass (113ec9f) and Security pass (Site__Agent__Security d31cbb9, by gen 6); cl-2.crm.designer Security S2 met, S1 open (d31cbb9). cl-2.abp gen 4 now: JML, Accountant, Security pass; ABP by cl-3.abp open.
+- 01:12 UTC: cl-2.security gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj) round opened: swap 7d0b0eb verified against gen 5's retired key, area d31cbb9 against gen 6's (signing sha256:ec32fff051090e06); hook 5a411ea (gen 5's key). JML, ABP, Accountant asked; Security stand-in b.maestro. Gen 5 never licensed on the ledger.
 - Cost: context not yet reported by get_session (used_tokens 0 at 00:59 UTC); paid tools: none; pushes: this commit.
 
 ## Gen 5, 8 Dec 2026
