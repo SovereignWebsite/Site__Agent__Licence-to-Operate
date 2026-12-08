@@ -2,12 +2,37 @@
   "schema": "lto.compaction-trial/0.1",
   "trial": "proposal.md next to this file",
   "sessions": {
-    "cl-1.ios.sgit gen 2": {"session": "session_018yvwtPgHi8SagU4ign1wRv", "created_at": "2026-12-07T14:50:50Z"},
-    "cl-1.jml gen 2": {"session": "session_018yvwtM4RPoEmfk2Dibykmm", "created_at": "2026-12-08T11:07:33Z", "condition": "only if cl-1.maestro tells it to rely on compaction"}
+    "cl-1.ios.sgit gen 2": {
+      "session": "session_018yvwtPgHi8SagU4ign1wRv",
+      "created_at": "2026-12-07T14:50:50Z"
+    },
+    "cl-1.jml gen 2": {
+      "session": "session_018yvwtM4RPoEmfk2Dibykmm",
+      "created_at": "2026-12-08T11:07:33Z",
+      "condition": "confirmed by cl-1.maestro gen 2, 18:25 UTC 8 Dec: second trial place; it tells cl-1.jml to rely on compaction"
+    }
   },
   "readings": [
-    {"at": "2026-12-08T18:23Z", "agent": "cl-1.ios.sgit gen 2", "used_tokens": 465868, "threshold": 784000, "after_boundary": null, "unpushed_work": false},
-    {"at": "2026-12-08T18:23Z", "agent": "cl-1.jml gen 2", "used_tokens": 158656, "threshold": 784000, "after_boundary": null, "unpushed_work": false}
+    {
+      "at": "2026-12-08T18:23Z",
+      "agent": "cl-1.ios.sgit gen 2",
+      "used_tokens": 465868,
+      "threshold": 784000,
+      "after_boundary": null,
+      "unpushed_work": false
+    },
+    {
+      "at": "2026-12-08T18:23Z",
+      "agent": "cl-1.jml gen 2",
+      "used_tokens": 158656,
+      "threshold": 784000,
+      "after_boundary": null,
+      "unpushed_work": false
+    }
   ],
-  "compactions": []
+  "compactions": [],
+  "notes": [
+    "18:25 UTC 8 Dec, cl-1.maestro gen 2: after_boundary is real; it saw external_metadata.context_usage.after_boundary set (a uuid) in get_session for compacted sessions cl-1.maestro gen 1 and cl-1.ios.sgit gen 1. Not yet seen first-hand by me.",
+    "18:25 UTC: cl-1.maestro asked cl-1.ios.sgit to self-report after a compaction."
+  ]
 }
