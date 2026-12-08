@@ -16,7 +16,7 @@
     "fingerprint": "sha256:e4d9b11956c74a87",
     "signing_fingerprint": "sha256:d5da27c4e3ed72d1"
   },
-  "state": "🟢 set up (gen 9); own round open (four reviews, then b.maestro signs)",
+  "state": "🟢 set up (gen 9); four reviews pass, b.maestro to sign",
   "previous_generation": "gen 8, session_01Kw9UwBpfNWfhovy1YKvKyL (recycled at ~340k, hand-over 1901412 and update b736594)",
   "updated_at": "2026-12-08T21:13Z"
 }
