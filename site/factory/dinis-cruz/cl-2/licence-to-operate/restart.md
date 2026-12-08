@@ -150,3 +150,4 @@ Waiting only on Dinis (R1 in each own session; then ABP re-review, then issue.py
 6. cl-2.crm.llm-dev gen 1 (session_01Kw9UwBggPojt1Lm4Lv8pSs, home Site__Agent__LLM key 79ba4bc): R1 + hook.
 Other open: cl-2.abp gen 4 (three passes; ABP by cl-3.abp). cl-2.aws.sign gen 1 (session_01Kw9UwD8fNNzHiDfQK868U7; Site__Agent__AWS key 87aa6d7): JML (c40257d), Accountant (3377170), Security (148eb0f) conditions, ABP asked; hook blocks. cl-2.crm.design-agencies gen 2, cl-2.jml gen 5 (older).
 Reviewers: cl-2.jml gen 6 (coming; gen 5 session_01Kw9UwF2uu7giCL3wCjkNC8); cl-2.abp gen 4 session_01Kw9UwDbNxxgPEgzzavvBWZ; cl-2.security gen 6 session_01Kw9UwAxTPfm9zdk9cjZGNj; cl-2.accountant gen 4 session_01Kw9UwFYVPKmnu7tRiGeSMg.
+- 01:26 UTC: cl-2.aws.sign ABP conditions R1, R14/R16 wording, shared hook (Site__Agent__ABP 90a669c), 12 denials, published. Site__Agent__AWS hook fixed by cl-2.aws.dev (e2bf016, relayed by cl-2.aws.conductor): see issue.py LTO_CHECK_ONLY result in now.md.
