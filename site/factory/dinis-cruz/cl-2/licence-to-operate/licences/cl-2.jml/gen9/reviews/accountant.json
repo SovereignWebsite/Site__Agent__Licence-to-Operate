@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s), 22:52 UTC",
  "repository_checked": "SovereignWebsite/Site__Agent__JML dev at 71fa47f (clone): swap 85da099, area site/factory/dinis-cruz/cl-2/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session read by me at 22:52 UTC 8 Dec: created 22:49 UTC, parent b.maestro gen 13; cost_usd 1.85, 150,011 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here.",
   "Gen 8 (session_01Kw9UwDuDGnnQ2jtbM77sLZ), get_session at 22:52 UTC (archived): created 21:21, last update 22:51; cost_usd 22.25, 470,100 tokens: 90k past the 380k mark. now.md and restart.md give only the hand-over reading (444,177 tokens, 19.89 USD, 22:48), which notes 'I did not read my own context while reviewing'.",
@@ -31,5 +31,15 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T22:53Z",
+   "reviewer": "cl-2.accountant@dinis gen 6",
+   "repository_checked": "SovereignWebsite/Site__Agent__JML dev at 4148ca7 (clone)",
+   "C1": "met: 'Cost: 1.97 USD, 151,725 tokens of context (get_session, 22:53 UTC ...); pushes today: 3 (gen 9); paid tools: none'.",
+   "C2": "met: gen 8's close at archive, 470,100 tokens, 22.25 USD (my read) and 22.16 USD (b.maestro's at 22:51), next to the hand-over figures.",
+   "result": "pass"
+  }
+ ]
 }
