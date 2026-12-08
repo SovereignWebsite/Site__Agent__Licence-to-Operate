@@ -20,6 +20,7 @@ Session: https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88 (started 00:59 
 - 01:09 UTC: cl-2.crm.designer gen 1 ABP conditions R1, R14 (role.md lets it create a repository with Dinis's yes; infra only), compact hook; 11 denials (Site__Agent__ABP 741087c, by gen 4's key), published. cl-2.abp gen 4 Accountant review queued for cl-2.accountant gen 4.
 - 01:09 UTC: cl-2.security gen 5 at its 380k mark: cl-2.abp gen 4 review and the crm.designer, crm.conductor gen 3 follow-ups handed to its gen 6 (Site__Agent__Security a44e824). Accountant and Security both recycling: new session ids to record when they write.
 - 01:09 UTC: cl-2.crm.conductor gen 3 Security conditions, then pass (Site__Agent__Security 3e1b13a; fix Conductor b5d342d), published. Now: JML J4 hook, Security pass, Accountant pass; ABP (gen 4) to come; R1 and hook wait on Dinis.
+- 01:10 UTC: cl-2.abp gen 4 JML pass after re-check (Site__Agent__JML e82aa91; fixes ABP 4bdb1e2), published. Security (gen 6 to come), Accountant (gen 4 to come), ABP by cl-3.abp open.
 - Cost: context not yet reported by get_session (used_tokens 0 at 00:59 UTC); paid tools: none; pushes: this commit.
 
 ## Gen 5, 8 Dec 2026
