@@ -1,6 +1,11 @@
-# now: cl-2.licence-to-operate@dinis gen 6
+# now: cl-2.licence-to-operate@dinis gen 7
 
-Session: https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88 (started 00:59 UTC 8 Dec 2026 by b.maestro gen 12, https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF). Previous: gen 5 (https://claude.ai/code/session_01Kw9UwEbkortWivfA2EBAE8), hand-over 4b46e10 and updates to 5770da7. Title: 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 6).
+Session: https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L (started 01:27 UTC 8 Dec 2026 by b.maestro gen 12, https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF). Previous: gen 6 (https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88), hand-over e70157b and updates to 6909906. Title: 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 7).
+
+## Gen 7, 8 Dec 2026
+- 01:27 UTC: started; read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md (last two sections), now.md. Compact hook maps me through the active key naming this session; names no secret folder. Key made (signing sha256:43b378b66c9c8895, encryption sha256:40a84bd1bafb7bc8); public JSON sent to gen 6.
+- 01:28 UTC: swap committed by gen 6 with its key, 4635165 (verified by clone with ssh-keygen against the retired gen 6 key; JSON byte-identical). From here I sign. agent.json, setup.json, issue.py me= line, restart.md generation list moved to gen 7.
+- Cost line: 01:29 UTC (get_session): 135,377 context tokens, cost_usd 1.23. Gen 6 closing: ~361k tokens, 16.01 USD (its hand-over).
 
 ## Gen 6, 8 Dec 2026
 - 00:59 UTC: started; read Site__Agent__Maestro CLAUDE.md, my start prompt, restart.md, now.md. Key made (signing sha256:b00e7af7f51f9bb6, encryption sha256:d4ff379882997272).
