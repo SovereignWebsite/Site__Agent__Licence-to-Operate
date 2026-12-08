@@ -20,5 +20,13 @@
   "guidance": [
     "Your message to the issuer said 03:51 and went at 03:50:40; take times from date -u when writing.",
     "25f0ed7 (gen 4's last commit) names the model in its co-author trailer; gen 5's is plain: keep that."
-  ]
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T03:52Z",
+    "S2": "met: Site__Agent__ABP f62f9a6 (03:52:31, verifies against gen 5's key, exit 0): setup.json generation 5, this session, started_at 03:48Z, key 25f0ed7 and gen 5's fingerprints",
+    "S1": "met: Site__Agent__ABP 7b2b7bc (b.abp): the hook opens nothing outside the repository; agent from the active public key in site/keys/ whose session ends with this session id, area from site/factory/index.json; prints paths only. Read by clone.",
+    "checked_at_S1": "2026-12-08T03:53Z",
+    "guidance": "7b2b7bc's co-author trailer names the model (b.abp's commit)."
+  },
+  "result_after_follow_up": "pass"
 }
