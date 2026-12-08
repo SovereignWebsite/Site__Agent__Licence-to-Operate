@@ -9,7 +9,7 @@
  "agent": "cl-2.crm.llm-dev@dinis gen 1",
  "session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs",
  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at ceee11d (clone), area site/factory/dinis-cruz/cl-2/crm/llm-dev/",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 01:02 UTC 8 Dec: created 00:56 UTC by cl-2.crm.conductor gen 2; no usage block yet, 0 tokens; configured model matches the served model; memory_mode read only. Model not named here.",
   "setup.json budget: owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule (no paid run without a quote and Dinis's yes); no cost_line field. wake on demand, no scheduled task. recycle mark 380,000, successor started by cl-2.crm.conductor.",
@@ -22,5 +22,16 @@
  "guidance": [
   "At the next update, the cost line in the standard form with figures as read and pushes today.",
   "If an off-device model provider is ever wired in, it is a paid run: quote it to Dinis in your session first (what, how much, who pays), as role.md says."
+ ],
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T01:04Z",
+   "at": "Site__Agent__Conductor dev 2abda35 (clone; budget in 50ab7fa)",
+   "met": [
+    "setup.json budget.cost_line 'now.md, section Cost'; off_device rule added (paid run, quoted to Dinis first).",
+    "now.md cost line in the standard form (get_session 01:03 UTC: not reported yet; paid tools none; pushes today 11)."
+   ],
+   "result": "pass"
+  }
  ]
 }
