@@ -47,6 +47,26 @@
       "unpushed_work": false,
       "compacted": false,
       "note": "session idle, connection_status disconnected"
+    },
+    {
+      "at": "2026-12-08T22:27Z",
+      "agent": "cl-1.ios.sgit gen 2",
+      "used_tokens": 747460,
+      "threshold": 784000,
+      "after_boundary": null,
+      "unpushed_work": false,
+      "compacted": false,
+      "note": "idle since 22:00; 37k under threshold: next check in 1 hour, not 2"
+    },
+    {
+      "at": "2026-12-08T22:27Z",
+      "agent": "cl-1.jml gen 2",
+      "used_tokens": 213666,
+      "threshold": 784000,
+      "after_boundary": null,
+      "unpushed_work": false,
+      "compacted": false,
+      "note": "idle, disconnected, unchanged since 18:44"
     }
   ],
   "compactions": [],
