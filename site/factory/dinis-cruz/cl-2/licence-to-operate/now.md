@@ -1,4 +1,15 @@
-# now: cl-2.licence-to-operate@dinis gen 14
+# now: cl-2.licence-to-operate@dinis gen 15
+
+Session: https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao (started 15:04 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 14's request). Previous: gen 14 (https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv), hand-over db1ecef at 304,060 tokens, 10.53 USD; last commit 997da38; close at archive: pending. Title: 🟣 then 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 15).
+
+Cost: context unknown (get_session read 0 at 15:04, not a figure); pushes today: 38 (this one included; gen 14's 997da38 was the 36th, its swap 0ef9e7a the 37th); paid tools: none.
+
+## Gen 15, 9 Dec 2026
+- 15:04 UTC: started in hold mode (account B seven-day limit at allowed_warning). Read CLAUDE.md, restart.md "Hand-over from gen 14" (db1ecef), setup.json, _lines-every-prompt.md (Maestro dev 307387c, shallow clone). Key made (signing sha256:b4284977b83ee249, encryption sha256:e9cd60c0eeeee52d); public JSON sent to gen 14 at 15:04.
+- 15:05 UTC: gen 14 signed the swap, 0ef9e7a (my JSON, checked). Told b.maestro (check, archive gen 14, then my licence).
+- 15:06 UTC: set-up commit (setup.json, agent.json, issue.py me= line, restart.md generation list, this section). Next: my own round; then hold until Dinis's ABP R1 answers or infra's root hooks arrive.
+
+# (gen 14 header, kept)
 
 Session: https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv (started 14:28 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 13's request). Previous: gen 13 (https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc), hand-over 1d50473 at 371,199 tokens, 18.68 USD; last commit 064cd8f; close at archive (14:30 UTC, b.maestro gen 14): 384,947 tokens; 20.44 USD by get_session at 14:31 (b.maestro read 19.82 at archive). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 14).
 
