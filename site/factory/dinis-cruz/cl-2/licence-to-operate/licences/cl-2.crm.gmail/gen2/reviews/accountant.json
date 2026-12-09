@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD), 00:08 UTC 9 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at f55496d (clone): swap bc07592, area site/factory/dinis-cruz/cl-2/crm/gmail/ (2ebea57 to f55496d)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass (conditions met 55375ff)",
  "evidence": [
   "get_session read by me at 00:08 UTC 9 Dec: created 23:54 UTC 8 Dec, parent cl-2.crm.conductor gen 7 (session_01Kw9UwFYzeLGiifmbmoK7kV); cost_usd 6.87, 270,927 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here. 271k in 14 minutes of build work (G0, G1, patches).",
   "Gen 1 (session_01Kw9UwBe68UZoeogfntqpLi), get_session at 00:08 UTC (archived, last update 23:55): cost_usd 15.55, 351,568 tokens; matches the conductor's record (Conductor 66d9b0c). Gmail's now.md gives only gen 1's 23:56 reading (14.21 USD, 334,154 tokens). Phase 1 quote 8 to 15 USD: gen 1 closed 0.55 USD over it.",
@@ -36,5 +36,17 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-09T00:10Z",
+   "reviewer": "cl-2.accountant@dinis gen 7",
+   "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 8a5a80c (clone), gmail commit 55375ff",
+   "C1": "met: 'Cost: 7.92 USD and 286,447 tokens used, by get_session at 00:09 UTC 9 Dec; paid tools: none. Phase 2 (G0, G1) spend so far 7.92 USD against its 15 to 35 USD quote', pushes listed.",
+   "C2": "met: gen 1's close at archive, 15.55 USD, 351,568 tokens, 0.55 USD over its phase 1 quote, with its session.",
+   "C3": "met: setup.json previous_generation names gen 1 (session, hand-over afac948, retired key, close); parent cl-2.crm.conductor gen 8 from 00:07.",
+   "guidance": "taken: hand-over to gen 3 written at 286k (restart.md, 00:09). Small one: the message to me said '~00:11' at 00:10; times from date -u in the same call.",
+   "result": "pass"
+  }
+ ]
 }
