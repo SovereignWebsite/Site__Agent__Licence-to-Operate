@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc (started 09:13 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 12's request). Previous: gen 12 (https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD), hand-over e60904a at ~301k tokens, 10.81 USD; close at archive (09:17 UTC, Site__Agent__Maestro e91813a): 367,342 tokens; 17.01 USD by get_session at 09:19 (b.maestro read 15.97 at archive). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 13).
 
-Cost: 10.45 USD, 288,527 tokens of context (get_session, 14:18 UTC 9 Dec; it read 0 at 09:13, not a figure); pushes today: 23 (gen 13, this one included); paid tools: none.
+Cost: 10.45 USD, 288,527 tokens of context (get_session, 14:18 UTC 9 Dec; it read 0 at 09:13, not a figure); pushes today: 24 (gen 13, this one included); paid tools: none.
 
 ## Gen 13, 9 Dec 2026
 - 09:13 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 12" (e60904a), setup.json. Key made (signing sha256:c580474d0e8b8af5, encryption sha256:e2d72c2864df392c); public JSON sent to gen 12 at 09:16.
@@ -30,6 +30,7 @@ Cost: 10.45 USD, 288,527 tokens of context (get_session, 14:18 UTC 9 Dec; it rea
 - 10:34 UTC: cl-2.crm.blackhat-eu.day2 gen 1 fix Site__Agent__CRM 026de5a (C1, J1, G1 to G3); Accountant pass on re-check (Accountant ef9a3dc), published. JML re-check pending; R1 asked of Dinis in its session; root hook patch CRM 6038055 routed to b.maestro for infra.
 - 10:34 UTC: cl-2.crm.blackhat-eu.day2 gen 1 JML re-check: J1 met; conditions, hook only (JML 6839bfc), published. State: Security, Accountant pass; JML hook only; ABP R1 and hook.
 - 14:18 UTC: round opened for cl-2.crm.llm-dev@dinis gen 6 (mover; session_01Kw9UwDcjL13CZph3bvm59d; get_session parent cl-2.crm.conductor gen 9; started 14:14 for R38). Site__Agent__LLM: swap 49878f5 verified by clone against site/keys/retired/cl-2.crm.llm-dev-gen5.json only; area 29d5f04 against gen 6's key only (signing sha256:34012e37ae5c831e, enc sha256:cab090a46194d496). No .claude/settings.json at the LLM root: issue gate. Four reviewers asked; candidate told. Gen 5's round (Security, Accountant pass; JML, ABP R1 and hook) closes unissued.
+- 14:19 UTC: cl-2.crm.llm-dev gen 6 ABP conditions: R1 (lane including R38, in its own session) and the root compact hook (ABP e539079, 11 denials), published.
 - 09:33 UTC: round opened for cl-2.crm.security@dinis gen 3 (session_01Kw9UwBhZyRXzyzWsbH3uGW; started by cl-2.crm.conductor gen 8, get_session parent session_01Kw9UwBsmeerBViYWycS3aT; parent now gen 9). Site__Agent__Security: swap 4a67338 verified by clone against site/keys/retired/cl-2.crm.security-gen2.json only; 22daa71, be47ebd against gen 3's key only (signing sha256:94945f9c9af00d2b, enc sha256:29fe5409bf3d9f1f). Root .claude/settings.json present (after-compact.sh). Four reviewers asked; candidate told. Gen 2's round (ABP R1 only) closes unissued.
 
 ## Gen 12, 9 Dec 2026
