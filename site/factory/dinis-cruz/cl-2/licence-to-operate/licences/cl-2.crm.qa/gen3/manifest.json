@@ -30,6 +30,15 @@
       "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.crm.qa/gen3/security.json",
       "signed_by": "cl-2.security@dinis (sha256:c8a36a14f1361d73), verified with ssh-keygen",
       "copied_at": "2026-12-09T14:50Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "e84f29f9fe7ce3dad1f58edf772846a0c2459954aa3360d3a95a46e643d32f46",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "014ef7ce74d2766bea582f7899d9a1fbe20cb366",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.crm.qa/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:4ab4bd9c2e6cb2f0), verified with ssh-keygen",
+      "copied_at": "2026-12-09T14:50Z"
     }
   ]
 }
