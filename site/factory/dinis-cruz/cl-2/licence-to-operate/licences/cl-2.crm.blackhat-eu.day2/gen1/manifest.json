@@ -1,0 +1,17 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.crm.blackhat-eu.day2/gen1",
+  "agent": "cl-2.crm.blackhat-eu.day2",
+  "generation": "gen1",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/abp.json",
+      "sha256": "a2c06c7064e8f1989b89b0e3e3d3a9eeea53f20652de9c98b470c2c35cd8d950",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "254f24b8918be729f38b1ac33deb6d218b0ee0e4",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.blackhat-eu.day2/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:1178186a88750a24), verified with ssh-keygen",
+      "copied_at": "2026-12-09T10:32Z"
+    }
+  ]
+}
