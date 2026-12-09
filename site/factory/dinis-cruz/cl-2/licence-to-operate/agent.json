@@ -16,7 +16,7 @@
     "fingerprint": "sha256:f8a4e0a806881768",
     "signing_fingerprint": "sha256:8ed81f10dae0f415"
   },
-  "state": "🟣 set up (gen 16); own round pending; no recycling",
+  "state": "🟢 set up (gen 16); own round: Accountant, ABP, Security pass; JML J1 fixed; R1 open; no recycling",
   "previous_generation": "gen 15, session_01Kw9UwFBLuizC7pzNqgKtao (hand-over in restart.md, last commit e83b9ec; key swap 67db96f signed by gen 15, its key retired to site/keys/retired/cl-2.licence-to-operate-gen15.json; archived by b.maestro gen 14 15:33 UTC 9 Dec, close 11.43 USD, 317,368 tokens (get_session 15:37 UTC); licence Maestro deec963 to expire)",
   "updated_at": "2026-12-09T15:34Z",
   "updated": "2026-12-09T15:34Z",
