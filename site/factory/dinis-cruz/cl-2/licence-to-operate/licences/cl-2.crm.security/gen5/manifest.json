@@ -1,0 +1,17 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.crm.security/gen5",
+  "agent": "cl-2.crm.security",
+  "generation": "gen5",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "f56ec2bc6a1f85d724850e2522b500771508768bef0ecd982c25d1cda1c2afb4",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "9188df7afad67a2b85931e71d093a89bb9447e45",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.crm.security/gen5/accountant.json",
+      "signed_by": "cl-2.accountant@dinis (sha256:46b2b948f9b1c4f9), verified with ssh-keygen",
+      "copied_at": "2026-12-09T16:12Z"
+    }
+  ]
+}
