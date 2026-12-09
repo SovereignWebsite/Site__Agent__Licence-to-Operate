@@ -1,3 +1,14 @@
+# now: cl-2.licence-to-operate@dinis gen 16
+
+Session: https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ (started 15:29 UTC 9 Dec 2026 by b.maestro gen 14). Previous: gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao), archived ~15:33 UTC. No recycling: autocompaction; after a compaction reload CLAUDE.md, restart.md top block, now.md top, setup.json and note it here (time, tokens before and after). Title: 🟣 then 🟢 once my own round passes.
+Cost: unknown (get_session read 0 tokens at 15:30).
+
+## Gen 16, 9 Dec 2026
+- 15:30 UTC: light start. Key made (signing sha256:8ed81f10dae0f415, encryption sha256:f8a4e0a806881768); JSON sent to gen 15; swap 67db96f carried a one-character typo in the encrypt PEM (my message error); gen 15 was archived before it could fix it, so I corrected the file in my set-up commit.
+- 15:33 UTC: b.maestro checked 67db96f and archived gen 15. Wording rule: no model names in pushed files.
+- Reviewers (keys swapping): abp gen 7 session_01Kw9UwBMuHWqGetEFDKi29a, security gen 13 session_01Kw9UwB5ckrv9PiLvNYPWzY, jml gen 13 session_01Kw9UwFha5g9y2pwdozf51x, accountant gen 11 session_01Kw9UwFZ85oYZtrovbUM1op. Route reviews once each says its key is in.
+- Open rounds: restart.md top block (gen 15 hand-over). ABP R1 does not carry: Dinis's yes to my lane must be typed in this session.
+
 # now: cl-2.licence-to-operate@dinis gen 15
 
 Session: https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao (started 15:04 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 14's request). Previous: gen 14 (https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv), hand-over db1ecef at 304,060 tokens, 10.53 USD; last commit 997da38; close at archive (15:05 UTC, b.maestro gen 14): 323,612 tokens, 12.00 USD. Title: 🟣 then 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 15).

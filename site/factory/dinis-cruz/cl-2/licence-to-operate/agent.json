@@ -1,8 +1,8 @@
 {
   "agent": "cl-2.licence-to-operate@dinis",
-  "generation": 15,
-  "session": "https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao",
-  "started_at": "2026-12-09T15:04Z",
+  "generation": 16,
+  "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
+  "started_at": "2026-12-09T15:29Z",
   "account": "cl-2 (account B)",
   "parent": {
     "agent": "b.maestro (gen 14)",
@@ -12,17 +12,17 @@
   "role": "Licence to Operate issuer on account B: collect the four reviews, issue, renew, suspend and revoke licences; keep the account B ledger",
   "key": {
     "file": "site/keys/cl-2.licence-to-operate.json",
-    "commit": "0ef9e7a (swap signed by gen 14; gen 14 key retired to site/keys/retired/cl-2.licence-to-operate-gen14.json)",
-    "fingerprint": "sha256:e9cd60c0eeeee52d",
-    "signing_fingerprint": "sha256:b4284977b83ee249"
+    "commit": "67db96f (swap signed by gen 15; encrypt line corrected in the gen 16 set-up commit)",
+    "fingerprint": "sha256:f8a4e0a806881768",
+    "signing_fingerprint": "sha256:8ed81f10dae0f415"
   },
-  "state": "🟢 set up (gen 15); licensed (Site__Agent__Maestro deec963, 10 ABP denials); hold mode",
-  "previous_generation": "gen 14, session_01Kw9UwDhjCicGvuPrtJZrSv (♻️ at 304,060 tokens, 10.53 USD, hand-over db1ecef, last commit 997da38; key retired at 0ef9e7a to site/keys/retired/cl-2.licence-to-operate-gen14.json; archived 15:05 UTC 9 Dec by b.maestro gen 14, 323,612 tokens, 12.00 USD; licence Maestro 28a06f2 expired 15:07)",
-  "updated_at": "2026-12-09T15:10Z",
-  "updated": "2026-12-09T15:10Z",
+  "state": "🟣 set up (gen 16); own round pending; no recycling",
+  "previous_generation": "gen 15, session_01Kw9UwFBLuizC7pzNqgKtao (hand-over in restart.md, last commit e83b9ec; key swap 67db96f signed by gen 15, its key retired to site/keys/retired/cl-2.licence-to-operate-gen15.json; archived by b.maestro gen 14 ~15:33 UTC 9 Dec; licence Maestro deec963 to expire)",
+  "updated_at": "2026-12-09T15:34Z",
+  "updated": "2026-12-09T15:34Z",
   "licence": {
-    "file": "licences/cl-2.licence-to-operate/gen15/licence.json",
-    "commit": "Site__Agent__Maestro deec963",
-    "state": "issued 2026-12-09T15:09Z by b.maestro gen 14, 10 ABP denials"
+    "file": null,
+    "commit": null,
+    "note": "gen 16 licence pending"
   }
 }

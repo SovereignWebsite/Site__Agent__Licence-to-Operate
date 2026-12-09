@@ -1,15 +1,15 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.licence-to-operate@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao",
-  "generation": 15,
+  "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
+  "generation": 16,
   "account": "cl-2 (account B)",
   "parent": {
     "agent": "b.maestro (gen 14)",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
     "previous": "b.maestro gen 13, session_01Kw9UwFVXnDyMVCgTWT347W (handed over 23:00 UTC 8 Dec, key swap Maestro 5312a34); b.maestro gen 14 started me at gen 14's request"
   },
-  "started_at": "2026-12-09T15:04Z",
+  "started_at": "2026-12-09T15:29Z",
   "basis": {
     "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
     "who": "Dinis Cruz",
@@ -60,27 +60,26 @@
     "fingerprint": "sha256:e9cd60c0eeeee52d",
     "signing_fingerprint": "sha256:b4284977b83ee249"
   },
-  "title": "🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 15)",
+  "title": "🟣 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 16)",
   "wake": "messages from b.maestro and the four reviewers through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
-    "model": "read from get_session",
+    "model": "the model Dinis named on 9 Dec 2026, 15:27 UTC, in b.maestro gen 14's session; read from get_session",
     "plan": "Dinis's account B plan",
     "paid_tools": "none",
     "quote_rule": "quote in my session before any paid run; Dinis's yes first",
     "cost_line": "now.md"
   },
   "recycle": {
-    "mark": 380000,
-    "recycle_by": 380000,
+    "mark": null,
+    "rule": "no recycling: Claude's autocompaction does the work; after a compaction reload CLAUDE.md, restart.md top block, now.md top, setup.json (after-compact hook) and note it in now.md",
     "handover_file": "restart.md",
-    "successor_started_by": "b.maestro",
-    "basis": "Dinis Cruz ~15:16 UTC 7 Dec 2026 in b.maestro gen 11's session, relayed by b.maestro gen 11 (parent) 15:18 UTC; Site__Agent__Maestro CLAUDE.md ce8cae0"
+    "basis": "Dinis Cruz 9 Dec 2026 15:27 UTC in b.maestro gen 14's session: 'change the license process ... to use sonnet agents and let Claude do the compression'; 'I don't want to stop the license process and workflow, just make it more efficient and effective (in terms of token consumption)'"
   },
   "licence": {
-    "file": "licences/cl-2.licence-to-operate/gen15/licence.json",
-    "commit": "Site__Agent__Maestro deec963",
-    "state": "issued 2026-12-09T15:09Z by b.maestro gen 14, 10 ABP denials"
+    "file": null,
+    "commit": null,
+    "note": "gen 16 licence pending: own round, then b.maestro signs"
   },
   "credentials_used": {
     "used": [
@@ -102,8 +101,8 @@
   },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
-  "updated_at": "2026-12-09T15:10Z",
-  "previous_generation": "gen 14, session_01Kw9UwDhjCicGvuPrtJZrSv (♻️ at 304,060 tokens, 10.53 USD, hand-over db1ecef, last commit 997da38; key retired at 0ef9e7a to site/keys/retired/cl-2.licence-to-operate-gen14.json; archived 15:05 UTC 9 Dec by b.maestro gen 14, 323,612 tokens, 12.00 USD; licence Maestro 28a06f2 expired 15:07)",
+  "updated_at": "2026-12-09T15:34Z",
+  "previous_generation": "gen 15, session_01Kw9UwFBLuizC7pzNqgKtao (hand-over in restart.md, last commit e83b9ec; key swap 67db96f signed by gen 15, its key retired to site/keys/retired/cl-2.licence-to-operate-gen15.json; archived by b.maestro gen 14 ~15:33 UTC 9 Dec; licence Maestro deec963 to expire)",
   "lane_confirmation": {
     "asked": "Dinis, please confirm in this session that my lane is to issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have all signed.",
     "words": "yes I confirm",

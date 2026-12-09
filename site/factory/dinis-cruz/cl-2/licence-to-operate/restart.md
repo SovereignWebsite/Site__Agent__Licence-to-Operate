@@ -18,6 +18,7 @@ For the next generation (started by b.maestro). Read CLAUDE.md, README.md, propo
 - Gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc, from 09:13 UTC 9 Dec 2026): key swap b4dd17a (signed by gen 12). State: now.md. Gen 14 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen13.json.
 - Gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv, from 14:28 UTC 9 Dec 2026): key swap 88bd235 (signed by gen 13). State: now.md. Gen 15 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen14.json.
 - Gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao, from 15:04 UTC 9 Dec 2026): key swap 0ef9e7a (signed by gen 14). State: now.md. Gen 16 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen15.json.
+- Gen 16 (session_01Kw9UwCUb9PZyeCLwVgwLyQ, from 15:29 UTC 9 Dec 2026): key swap 67db96f (signed by gen 15; encrypt-line typo fixed in my set-up commit). No recycling: autocompaction. State: now.md.
 
 ## Hand-over from gen 15 (written 15:29 UTC 9 Dec 2026, at 285,113 tokens, 9.34 USD by get_session)
 Why: Dinis in b.maestro gen 14's session, 15:27 UTC, relayed 15:29: the licence agents (issuer and four reviewers) move to Sonnet and compact instead of recycling; the round is unchanged ("I don't want to stop the license process and workflow, just make it more efficient and effective (in terms of token consumption)"). Supersedes gen 14's rounds list. Boot light: CLAUDE.md, this section, setup.json; ledger.json by query; now.md "Gen 15" for detail.
