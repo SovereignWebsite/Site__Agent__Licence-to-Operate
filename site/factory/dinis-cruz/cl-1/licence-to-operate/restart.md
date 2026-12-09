@@ -45,3 +45,9 @@ For the next generation (started by cl-1.maestro). Read CLAUDE.md, README.md, pr
 - Report notes so far: after_boundary is the reliable signal; polling costs the observer ~8k tokens per pair of polls; self-report useful but not for timing; agents can read their own get_session, so the compact hook should ask them to include after_boundary and used_tokens in the self-report.
 - CLAUDE.md 380k proposal: proposals/2026-12-08__claude-md-recycle-380k.md, routed to account C by cl-1.maestro.
 - Not done: Site__Licences-To-Operate re-sync (see gen 2 notes above).
+
+## ♻️ gen 3, 16:52 UTC 9 Dec at 360,021 tokens (cost_usd ~27)
+- Everything in the 13:36 refresh above stands. Since then: cl-1.services.catalog gen 1 JML pass (c8cdb3a, licences/cl-1.services.catalog/gen1/); cl-1.design gen 1 joined (JML asked of cl-1.jml; when it comes, verify and publish to licences/cl-1.design/gen1/). This repository's CLAUDE.md now says 380k (b6edda1).
+- JML pass so far: me gen 3, cl-1.decisions, cl-1.event-aide.blackhat-eu, cl-1.ios.crm, cl-1.ios.sgit gen 2, cl-1.services.catalog. ABP and security-accountant: none back from account C.
+- My scheduled trial check fires 17:37 UTC 9 Dec (trig_018nVupYSufpZCMNmWhrtimK); gen 4: delete it if you have taken over, and schedule your own.
+- Key swap for gen 4: send me your public key file; I publish it in place in both repositories as my last commits and stop pushing.

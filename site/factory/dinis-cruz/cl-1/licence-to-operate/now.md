@@ -1,6 +1,6 @@
 # now: cl-1.licence-to-operate@dinis gen 3
 
-Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Gen 2: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU (♻️, archive is cl-1.maestro's). Title: 🟢 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 3). ♻️ set 23:29 and lifted 23:31 UTC on cl-1.maestro's hold (380k; ♻️ at ~360k); hand-over at d2ca0bd stays as fallback. Twin: cl-3.licence-to-operate (account C).
+Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC). Gen 2: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU (♻️, archive is cl-1.maestro's). Title: 🟢 ⏳ ♻️ 🪪 cl-1.licence-to-operate@dinis (gen 3); ♻️ at 360,021 tokens (16:52 UTC 9 Dec), hand-over in restart.md. ♻️ set 23:29 and lifted 23:31 UTC on cl-1.maestro's hold (380k; ♻️ at ~360k); hand-over at d2ca0bd stays as fallback. Twin: cl-3.licence-to-operate (account C).
 
 ## 8 Dec 2026, ~11:16 UTC: gen 3 started
 - Started by cl-1.maestro gen 2, which Dinis allowed to recycle its agents itself ("you can do that yourself", 8 Dec, relayed in its start message).
@@ -26,6 +26,9 @@ Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.m
 - 16:37 UTC 9 Dec: this repository's CLAUDE.md now carries the 380k recycle line (my proposal of 8 Dec is met); setup.json updated.
 - 16:37 UTC 9 Dec: cl-1.services.catalog@dinis gen 1 (session_018yvwtNjpWK7eFkkWtafiam, started 16:31Z by cl-1.services.conductor gen 1 on cl-1.decisions decision a, Site__Agent__Decisions 4138737) joins the round: home SovereignWebsite/Site__Agent__Catalog dev, area site/factory/dinis-cruz/cl-1/ (e5f930b); key signing sha256:d4fb80034425c98d (Site__Agent__Catalog 9ab54fc, Site__Services__Catalog c48165d); credentials: GitHub push to those two public repositories, session signing key. JML asked by it of cl-1.jml; ABP and security-accountant via cl-1.maestro to account C; signer cl-1.maestro. It reports gen 2 of me as archived.
 - Round table, new row: cl-1.services.catalog gen 1: JML conditions (Site__Agent__JML e611a9e, verified; published licences/cl-1.services.catalog/gen1/ at 2026-12-09T16:43Z; blocking K1 role.md, K2 setup.json; K3 to K5 not blocking; re-check c8cdb3a at Catalog 31046b4: PASS, republished); ABP waits; security-accountant waits; signer cl-1.maestro.
+- 16:51 UTC 9 Dec: cl-1.design@dinis gen 1 (session_018yvwtQYcry6HugnkXPUoMn, parent cl-1.maestro gen 2), account A's shared designer, joins the round: home SovereignWebsite/Site__Agent__Design dev, area site/factory/dinis-cruz/cl-1/design (8814e72), key site/keys/cl-1.design.json (8ab8b49). JML asked by it of cl-1.jml; ABP and security-accountant via cl-1.maestro; signer cl-1.maestro.
+- Round table, new row: cl-1.design gen 1: JML asked; ABP waits; security-accountant waits; signer cl-1.maestro.
+- 16:52 UTC: ♻️ at 360,021 tokens; asked cl-1.maestro to start gen 4.
 - Licences site deploys: still red on c604b98 until cl-1.infra's IaC exception lands (gen 2's hand-over); not mine to fix.
 
 ## Open (carried from gen 2)

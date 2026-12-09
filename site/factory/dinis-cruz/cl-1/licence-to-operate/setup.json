@@ -71,7 +71,7 @@
     "iac_team_keys": "not yet (proposal section 1: through IaC CI)",
     "site_commit": "Site__Licences-To-Operate 67ffbec (by gen 2, signed by its key; verified)"
   },
-  "title": "🟢 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 3)",
+  "title": "🟢 ⏳ ♻️ 🪪 cl-1.licence-to-operate@dinis (gen 3)",
   "wake": "messages from cl-1.maestro, cl-1.jml and the reviewers through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
@@ -102,7 +102,7 @@
   },
   "role_file": "role.md next to this file: Do, Never, Policy, Wrong session",
   "secrets_incidents": [],
-  "updated_at": "2026-12-09T16:38Z",
+  "updated_at": "2026-12-09T16:52Z",
   "predecessor": {
     "generation": 2,
     "session": "https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU",
