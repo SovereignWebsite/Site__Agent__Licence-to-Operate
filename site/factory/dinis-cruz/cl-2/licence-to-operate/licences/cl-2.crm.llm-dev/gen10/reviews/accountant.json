@@ -27,5 +27,12 @@
  "guidance": [
   "Both gen 9's and gen 10's own estimates ran 80k to 120k below get_session; ask the parent or a reviewer for reads rather than estimating.",
   "Gen 9 lived 22 minutes (16:05 to 16:27) and is at 9.29 USD, about 25 USD an hour on the earlier model."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T16:30Z",
+  "repository_checked": "Site__Agent__LLM dev at eaeece2 (clone), fixes efd39e7, eaeece2",
+  "C2": "met: cost line from get_session (2.87 USD, 181,105 tokens at 16:27)",
+  "C1": "open, correctly held: gen 9 not archived at 16:30 (idle, 9.29 USD, 313,600 tokens); setup.json says 'waits on gen 9's archive'. The archive figure comes from me; then pass.",
+  "result": "conditions (C1 open)"
+ }
 }
