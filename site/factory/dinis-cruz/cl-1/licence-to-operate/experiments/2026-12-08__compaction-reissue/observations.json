@@ -143,6 +143,13 @@
       "after_boundary": "ea133fd5-d141-4422-9927-b5605ef2415e",
       "compacted": true,
       "note": "first poll showing the boundary"
+    },
+    {
+      "at": "2026-12-09T09:58Z",
+      "agent": "cl-1.ios.sgit gen 2",
+      "used_tokens": 294447,
+      "threshold": 784000,
+      "source": "self-reported from its own get_session"
     }
   ],
   "compactions": [
@@ -158,7 +165,8 @@
         "No licence to suspend (JML fail), so only the record.",
         "The agent cannot see its own compaction time or tokens from inside the session (only get_session can, if it shows them).",
         "After the ask, it wrote the now.md line within 10 minutes (80d264e, signed) but without trailers: light check iv fails.",
-        "after_boundary verified first-hand: absent before, a uuid after, with used_tokens falling 782,433 to 227,887."
+        "after_boundary verified first-hand: absent before, a uuid after, with used_tokens falling 782,433 to 227,887.",
+        "The agent can read its own context_usage with get_session (294,447 at ~09:58), so a self-report can carry after_boundary and tokens if the instructions ask for them: worth adding to the compact hook text."
       ],
       "record": "licences/cl-1.ios.sgit/gen2/compaction-2026-12-09T0907Z.json",
       "estimated_compaction_at": "~2026-12-09T08:55-09:00Z (agent's estimate)",
