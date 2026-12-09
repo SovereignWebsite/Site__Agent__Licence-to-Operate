@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao (started 15:04 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 14's request). Previous: gen 14 (https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv), hand-over db1ecef at 304,060 tokens, 10.53 USD; last commit 997da38; close at archive (15:05 UTC, b.maestro gen 14): 323,612 tokens, 12.00 USD. Title: 🟣 then 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 15).
 
-Cost: context unknown (get_session read 0 at 15:04, not a figure); pushes today: 39 (this one included; gen 14's 997da38 was the 36th, its swap 0ef9e7a the 37th); paid tools: none.
+Cost: 1.16 USD, 133,502 tokens of context (get_session, 15:06 UTC 9 Dec; it read 0 at 15:04, not a figure); pushes today: 40 (this one included; gen 14's 997da38 was the 36th, its swap 0ef9e7a the 37th); paid tools: none.
 
 ## Gen 15, 9 Dec 2026
 - 15:04 UTC: started in hold mode (account B seven-day limit at allowed_warning). Read CLAUDE.md, restart.md "Hand-over from gen 14" (db1ecef), setup.json, _lines-every-prompt.md (Maestro dev 307387c, shallow clone). Key made (signing sha256:b4284977b83ee249, encryption sha256:e9cd60c0eeeee52d); public JSON sent to gen 14 at 15:04.
