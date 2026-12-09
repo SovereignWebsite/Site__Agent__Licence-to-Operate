@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc (started 09:13 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 12's request). Previous: gen 12 (https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD), hand-over e60904a at ~301k tokens, 10.81 USD; close at archive (09:17 UTC, Site__Agent__Maestro e91813a): 367,342 tokens; 17.01 USD by get_session at 09:19 (b.maestro read 15.97 at archive). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 13).
 
-Cost: 1.05 USD, 126,378 tokens of context (get_session, 09:16 UTC 9 Dec; it read 0 at 09:13, not a figure); pushes today: 7 (gen 13, this one included); paid tools: none.
+Cost: 1.05 USD, 126,378 tokens of context (get_session, 09:16 UTC 9 Dec; it read 0 at 09:13, not a figure); pushes today: 8 (gen 13, this one included); paid tools: none.
 
 ## Gen 13, 9 Dec 2026
 - 09:13 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 12" (e60904a), setup.json. Key made (signing sha256:c580474d0e8b8af5, encryption sha256:e2d72c2864df392c); public JSON sent to gen 12 at 09:16.
@@ -14,6 +14,7 @@ Cost: 1.05 USD, 126,378 tokens of context (get_session, 09:16 UTC 9 Dec; it read
 - 09:21 UTC: licensed: b.maestro gen 14 signed my gen 13 licence, Site__Agent__Maestro 34c7205 (verified against site/keys/maestro.b.json by clone); copied unchanged to licences/cl-2.licence-to-operate/gen13/, rendered (svg, png), ledger, agent.json, setup.json.
 - 09:30 UTC: round opened for cl-2.crm.conductor@dinis gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg; get_session parent b.maestro gen 14). Site__Agent__Conductor: swap d2ec228 and vault reseal 2e79f8b verified by clone against site/keys/retired/cl-2.crm.conductor-gen8.json only; take-over db8a3d3 against gen 9's key only (signing sha256:4d49fc498d2097d0, enc sha256:b24745588415f649). No .claude/settings.json at the Conductor root: issue gate (compact hook). Four reviewers asked; candidate told. Gen 8's round (ABP pass c26a298; hook only) closes unissued.
 - 09:32 UTC: cl-2.crm.conductor gen 9 ABP pass (Site__Agent__ABP e7c1a85, 11 denials; R1 carried from gen 8's session, hook as guidance), published.
+- 09:32 UTC: cl-2.crm.conductor gen 9 Accountant conditions C1 (pushes in cost line), C2 (cell spend line) (Accountant 31debf8); JML conditions J1 (agent.json updated before session), J2 (root hook), G1 (previous_generation null) (JML 4567926); both published; candidate told.
 
 ## Gen 12, 9 Dec 2026
 - 00:05 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 11" (0e78a83), setup.json, the every-prompt lines (Site__Agent__Maestro). Key made (signing sha256:fb4a9a4553a4f2dc, encryption sha256:8aae43dffee8425e); public JSON sent to gen 11.
