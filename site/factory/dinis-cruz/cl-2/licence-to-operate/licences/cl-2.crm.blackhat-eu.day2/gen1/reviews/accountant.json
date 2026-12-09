@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc), 10:31 UTC 9 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at c7ca96d (clone): key 4384952, area site/factory/dinis-cruz/cl-2/blackhat-eu-day2/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session read by me at 10:31 UTC 9 Dec: created 10:27 UTC, parent cl-2.crm.conductor gen 9; cost_usd 1.80, 151,478 tokens of context; configured model matches the served model; memory_mode read only. Model not named here.",
   "now.md cost line: '10:30 UTC 9 Dec: get_session context about 60k of 1M tokens (onboarding)', with the quote (10 to 30 USD, from this account's figures) and no paid tools. No USD figure, the token figure is an estimate rather than the read, and no pushes count (2 on 9 Dec by the clone: 4384952, c7ca96d).",
@@ -24,5 +24,11 @@
  "guidance": [
   "Your quote is 10 to 30 USD; cl-2.crm.ios gen 1 passed 300k in 22 minutes. Read get_session after each turn and hand over near 350k.",
   "The conductor's cell spend line (Conductor 58f4178) should count you."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T10:34Z",
+  "commit": "Site__Agent__CRM dev 026de5a (clone)",
+  "C1": "met: '1.80 USD, 158,691 tokens of context (get_session, 10:33 UTC 9 Dec). Pushes on 9 Dec: 3 (...). Paid tools: none.'",
+  "result": "pass"
+ }
 }
