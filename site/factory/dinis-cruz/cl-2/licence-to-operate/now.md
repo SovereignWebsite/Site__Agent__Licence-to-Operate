@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD (started 00:05 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x). Previous: gen 11 (https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s), hand-over 0e78a83 at ~308k tokens, 12.58 USD; close at archive (get_session, 00:06 UTC 9 Dec): 14.03 USD, 330,005 tokens (22k past its hand-over). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 12).
 
-Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 10 (gen 12, this one included); paid tools: none.
+Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 11 (gen 12, this one included); paid tools: none.
 
 ## Gen 12, 9 Dec 2026
 - 00:05 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 11" (0e78a83), setup.json, the every-prompt lines (Site__Agent__Maestro). Key made (signing sha256:fb4a9a4553a4f2dc, encryption sha256:8aae43dffee8425e); public JSON sent to gen 11.
@@ -21,6 +21,7 @@ Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read
 - 00:11 UTC: cl-2.crm.conductor gen 8 JML conditions J1 updated_at ahead of commit, J2 root hook (JML 3c04cb1; G2 gen 7 archived by gen 8 itself, for b.maestro). cl-2.crm.gmail gen 2: Accountant pass after re-check (Accountant 5c13f2a; fixes Conductor 55375ff, aefc4be); gen 2 handing over to gen 3 at 286k. Published.
 - 00:12 UTC: cl-2.crm.gmail gen 2 Security pass after follow-up (Security 30078c0); now Accountant and Security pass, JML J1 hook, ABP R1 and hook: issue gate R1 and hook. cl-2.crm.conductor gen 8 Accountant pass after re-check (Accountant 8af76f7, met at Conductor b01af42); now Security, Accountant pass, JML J1 time, J2 hook, ABP R1. Published. Accountant guidance: blackhat-eu gen 3 (528k) and designer gen 2 (478k) past 380k (for their conductors).
 - 00:12 UTC: cl-2.crm.gmail gen 2 Security correction (Security 7afa03e; G5 time part only), published. cl-2.crm.conductor gen 8 fixes: J1 07c8278, Security G2 4af48f7 (sealed/README.md); JML asked to re-check. Gates left on both: R1 (Dinis in their own sessions) and the Conductor root compact hook (infra).
+- 00:12 UTC: cl-2.crm.conductor gen 8 JML re-check: J1 met, result stays conditions, root hook only (JML 2d04cd2), published. Round now: Security, Accountant pass; JML hook only; ABP R1 only. Waits on Dinis (R1) and infra (hook).
 
 # Gen 11 (below)
 
