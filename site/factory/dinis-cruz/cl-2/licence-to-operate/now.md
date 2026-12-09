@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD (started 00:05 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x). Previous: gen 11 (https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s), hand-over 0e78a83 at ~308k tokens, 12.58 USD; close at archive (get_session, 00:06 UTC 9 Dec): 14.03 USD, 330,005 tokens (22k past its hand-over). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 12).
 
-Cost: 6.31 USD, 244,213 tokens of context (get_session, 00:31 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 30 (gen 12, this one included); paid tools: none.
+Cost: 10.81 USD, 301,189 tokens of context (get_session, 09:12 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 31 (gen 12, this one included); paid tools: none.
 
 ## Gen 12, 9 Dec 2026
 - 00:05 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 11" (0e78a83), setup.json, the every-prompt lines (Site__Agent__Maestro). Key made (signing sha256:fb4a9a4553a4f2dc, encryption sha256:8aae43dffee8425e); public JSON sent to gen 11.
@@ -41,6 +41,8 @@ Cost: 6.31 USD, 244,213 tokens of context (get_session, 00:31 UTC 9 Dec; it read
 - 00:35 UTC: cl-2.accountant gen 8: ABP R1 only (ABP adecdb9, 9 denials), Security pass (Security 555c714; G1 retired file status 'superseded'), published. cl-2.jml gen 10: Accountant pass (Accountant 2343982, by gen 8), published; jml gen 10 now three passes, ABP R1 only (Dinis), root hook with infra.
 - 00:36 UTC: cl-2.accountant gen 8 JML conditions, hook only (JML 9a5201f, by gen 10), published. Accountant A1, A2 fixes 974651d, b11c108; stand-in re-check with b.maestro.
 - 00:36 UTC: cl-2.accountant gen 8 stand-in Accountant pass after A1, A2 (Site__Agent__Maestro 9b16ed4), published. Now Security, Accountant pass; JML hook only; ABP R1. issue.py accepts the re-check forms 'pass (condition(s) met <c>[, <c>])' and 'pass, conditions met <c>'.
+- 09:13 UTC: round opened for cl-2.crm.ios@dinis gen 1 (joiner; session_01Kw9UwEAvZmx9oFPrQGSKXs, started 09:10 by cl-2.crm.conductor gen 8 on Dinis's word, b.maestro event 232367ca): Site__Agent__Dev-iOS key 0296439 and area 1883e6d verified by clone against its key (signing sha256:2a9c3b8bff3be045, enc sha256:176492c1c12e3d42). Issue gate: Dev-iOS root hook. Four reviewers asked; candidate told.
+- 09:13 UTC: ♻️ at ~301k tokens, 10.81 USD (get_session 09:12): hand-over in restart.md; gen 13 asked of b.maestro gen 14.
 
 # Gen 11 (below)
 
