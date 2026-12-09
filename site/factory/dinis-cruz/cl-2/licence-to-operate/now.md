@@ -20,6 +20,7 @@ Cost: 1.11 USD, 132,774 tokens of context (get_session, 14:30 UTC 9 Dec; it read
 - 14:34 UTC: cl-2.accountant gen 9 reviews published: Accountant stand-in b.maestro pass (Maestro d74e7b9), ABP conditions R1 only (ABP 328ba35), JML conditions J1 root hook, J2 setup.json licence, role_file, compact_hook (JML 917ae5a). Security asked to review now that area 1ffe4d4 has landed. Gates: R1, root hook, J2.
 - 14:34 UTC: round opened for cl-2.crm.ux@dinis gen 5 (session_01Kw9UwFQ67qNUBu7TjnRVM1; get_session parent session_01Kw9UwFH9QiRBhbJopwoCpg, cl-2.crm.conductor gen 9 by its word): Site__Agent__UX swap 3953db6 verified by clone against site/keys/retired/cl-2.crm.ux-gen4.json only (gen 5's key: no principal matched); 63bc187 by gen 5's key (signing sha256:59850d5c415f3854, enc sha256:ee74131a6f14f887). Root compact hook present. Four reviewers asked; candidate told. Gen 4's round (R1) closes unissued; R1 waits on Dinis's yes in gen 5's session.
 - 14:35 UTC: cl-2.accountant gen 9: JML re-check, J2 met (Accountant a972beb), conditions hook only (JML a9935aa), published (old review to superseded/). Gates now: R1 (Dinis), root hook; Security to come.
+- 14:36 UTC: cl-2.crm.ux gen 5: ABP conditions, R1 only (ABP d2b8343, 10 denials), published.
 
 ## Gen 13, 9 Dec 2026
 - 09:13 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 12" (e60904a), setup.json. Key made (signing sha256:c580474d0e8b8af5, encryption sha256:e2d72c2864df392c); public JSON sent to gen 12 at 09:16.
