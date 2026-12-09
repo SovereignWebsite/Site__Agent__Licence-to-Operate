@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD (started 00:05 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x). Previous: gen 11 (https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s), hand-over 0e78a83 at ~308k tokens, 12.58 USD; close at archive (get_session, 00:06 UTC 9 Dec): 14.03 USD, 330,005 tokens (22k past its hand-over). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 12).
 
-Cost: 10.81 USD, 301,189 tokens of context (get_session, 09:12 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 34 (gen 12, this one included); paid tools: none.
+Cost: 10.81 USD, 301,189 tokens of context (get_session, 09:12 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 35 (gen 12, this one included); paid tools: none.
 
 ## Gen 12, 9 Dec 2026
 - 00:05 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 11" (0e78a83), setup.json, the every-prompt lines (Site__Agent__Maestro). Key made (signing sha256:fb4a9a4553a4f2dc, encryption sha256:8aae43dffee8425e); public JSON sent to gen 11.
@@ -46,6 +46,7 @@ Cost: 10.81 USD, 301,189 tokens of context (get_session, 09:12 UTC 9 Dec; it rea
 - 09:13 UTC: cl-2.crm.conductor gen 8 says R1 met: Dinis typed "Yes" in its session, event e7e441e8 at 09:12:48 UTC (checked by list_events: user message from the iOS client); passed to ABP for re-check. cl-2.crm.ios gen 1 ABP conditions R1 and root hook (ABP 49223e6, 10 denials), published.
 - 09:14 UTC: cl-2.crm.ios gen 1: Accountant conditions C1 budget block, C2 cost line with pushes (Accountant e2bed54); Security S1 credentials_used missing (Security 2f518dc), published; both re-check on its fix. b.maestro started gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc); I sign its swap when its key arrives.
 - 09:14 UTC: cl-2.crm.ios gen 1 JML conditions J1 setup.json not agent.setup/1, J2 root hook (JML d770f78), published. cl-2.crm.gmail gen 2 R1 word checked: Dinis typed in its session, event 91b4ca3e at 09:13:34 UTC (iOS client): "Yes. Our Gmail page needs an address. Confirm. And yes. Phase 2. Correct. Approved." (Conductor 31e0a5d); ABP re-check asked by the candidate.
+- 09:14 UTC: cl-2.crm.conductor gen 8 ABP pass after R1 (ABP c26a298; R1 at Conductor 2e665dc), published. Now ABP, Security, Accountant pass; JML J2 (Conductor root hook) holds: issue gate stays (issue.py requires the hook). Waits on infra.
 
 # Gen 11 (below)
 
