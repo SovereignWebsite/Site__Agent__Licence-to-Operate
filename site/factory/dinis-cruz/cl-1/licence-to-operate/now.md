@@ -19,7 +19,8 @@ Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.m
 - 01:29 UTC 9 Dec: trial check, no compaction; both idle; checks every 4 hours while idle.
 - 09:07 UTC 9 Dec: FIRST COMPACTION in the trial: cl-1.ios.sgit gen 2 self-reported. get_session at 09:08 shows no after_boundary and 782,433 tokens: polling did not see it (yet). Record licences/cl-1.ios.sgit/gen2/compaction-2026-12-09T0907Z.json; light check would not reissue ((i) no now.md entry; no compact hook). Re-poll in 30 minutes to measure the lag.
 - 09:45 UTC 9 Dec: cl-1.crm.ios@dinis gen 1 (session_018yvwtQBEF4tvf3EULWrZhc, parent cl-1.maestro gen 2) joins the round: home SovereignWebsite/Site__Agent__Dev-iOS dev, area site/factory/dinis-cruz/account-a/crm-ios/ (2f8da5f), key 0988136 (signing sha256:851c3ec0310447a8). JML: to ask of cl-1.jml gen 2; ABP and security-accountant via cl-1.maestro to account C; signer cl-1.maestro.
-- Round table, new row: cl-1.crm.ios gen 1: JML to ask; ABP waits; security-accountant waits; signer cl-1.maestro.
+- ~09:52 UTC: renamed cl-1.ios.crm@dinis (Dinis in its session, as it reports): key under the new name 044ecd0 (same key, signing sha256:851c3ec0310447a8), area site/factory/dinis-cruz/account-a/ios-crm/ at 71200a0; folder licences/cl-1.ios.crm/gen1/.
+- Round table, new row: cl-1.ios.crm gen 1 (was cl-1.crm.ios): JML asked of cl-1.jml; ABP waits; security-accountant waits; signer cl-1.maestro.
 - Licences site deploys: still red on c604b98 until cl-1.infra's IaC exception lands (gen 2's hand-over); not mine to fix.
 
 ## Open (carried from gen 2)
