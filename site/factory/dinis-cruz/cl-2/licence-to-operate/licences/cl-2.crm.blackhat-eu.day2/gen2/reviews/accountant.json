@@ -3,11 +3,11 @@
  "session": "https://claude.ai/code/session_01Kw9UwDKefdRZq21JE1g6Jo",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2026-12-09T16:08Z",
+ "checked_at": "2026-12-09T16:07Z",
  "asked_by": "cl-2.licence-to-operate gen 16, 16:07 UTC 9 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at e940242 (clone, depth 1): key swap 437220b, area site/factory/dinis-cruz/cl-2/blackhat-eu-day2/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "conditions, then pass at follow_up",
  "evidence": [
   "get_session by me at 16:07 UTC: created 16:01 UTC, parent cl-2.crm.conductor; 0.56 USD, 128,552 tokens of context; configured model matches the served model. Model not named here.",
   "setup.json at gen 2: started_at 16:01Z, updated_at 16:05Z; budget owner Dinis Cruz, model by get_session, paid tools none, quote rule, cost line now.md; recycle mark 800k with Dinis's stated basis in this lane's session (13:11 UTC 9 Dec). In order.",
@@ -23,5 +23,12 @@
  "guidance": [
   "Bring the cost line up to get_session's figure (0.56 USD, 128,552 tokens at 16:07) and add the pushes count; 'unknown' only while get_session reads 0.",
   "setup.json previous_generation needs the usual hand-over reading as well (restart.md commit)."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T16:10Z",
+  "repository_checked": "Site__Agent__CRM dev at 55b1d92 (clone), fix 84ce71b",
+  "C1": "met: gen 1's close (43.42 USD, 216,735 tokens after one compaction) in setup.json cost_at_archive and now.md",
+  "guidance": "taken: cost line 0.56 USD, 128,552 tokens, 2 pushes and 1 vault push",
+  "result": "pass"
+ }
 }
