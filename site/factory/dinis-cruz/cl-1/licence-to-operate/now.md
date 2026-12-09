@@ -25,7 +25,7 @@ Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.m
 - 09:58 UTC: cl-1.ios.sgit gen 2 JML re-check 2: PASS (Site__Agent__JML 4046951 at Dev-iOS 7ff3f28; IS3, IS4, IS9 met), republished. Its compaction record (light check) stands for the decision.
 - 16:37 UTC 9 Dec: this repository's CLAUDE.md now carries the 380k recycle line (my proposal of 8 Dec is met); setup.json updated.
 - 16:37 UTC 9 Dec: cl-1.services.catalog@dinis gen 1 (session_018yvwtNjpWK7eFkkWtafiam, started 16:31Z by cl-1.services.conductor gen 1 on cl-1.decisions decision a, Site__Agent__Decisions 4138737) joins the round: home SovereignWebsite/Site__Agent__Catalog dev, area site/factory/dinis-cruz/cl-1/ (e5f930b); key signing sha256:d4fb80034425c98d (Site__Agent__Catalog 9ab54fc, Site__Services__Catalog c48165d); credentials: GitHub push to those two public repositories, session signing key. JML asked by it of cl-1.jml; ABP and security-accountant via cl-1.maestro to account C; signer cl-1.maestro. It reports gen 2 of me as archived.
-- Round table, new row: cl-1.services.catalog gen 1: JML asked; ABP waits; security-accountant waits; signer cl-1.maestro.
+- Round table, new row: cl-1.services.catalog gen 1: JML conditions (Site__Agent__JML e611a9e, verified; published licences/cl-1.services.catalog/gen1/ at 2026-12-09T16:43Z; blocking K1 role.md, K2 setup.json; K3 to K5 not blocking); ABP waits; security-accountant waits; signer cl-1.maestro.
 - Licences site deploys: still red on c604b98 until cl-1.infra's IaC exception lands (gen 2's hand-over); not mine to fix.
 
 ## Open (carried from gen 2)
