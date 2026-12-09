@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD (started 00:05 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x). Previous: gen 11 (https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s), hand-over 0e78a83 at ~308k tokens, 12.58 USD; close at archive (get_session, 00:06 UTC 9 Dec): 14.03 USD, 330,005 tokens (22k past its hand-over). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 12).
 
-Cost: 6.31 USD, 244,213 tokens of context (get_session, 00:31 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 27 (gen 12, this one included); paid tools: none.
+Cost: 6.31 USD, 244,213 tokens of context (get_session, 00:31 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 28 (gen 12, this one included); paid tools: none.
 
 ## Gen 12, 9 Dec 2026
 - 00:05 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 11" (0e78a83), setup.json, the every-prompt lines (Site__Agent__Maestro). Key made (signing sha256:fb4a9a4553a4f2dc, encryption sha256:8aae43dffee8425e); public JSON sent to gen 11.
@@ -38,6 +38,7 @@ Cost: 6.31 USD, 244,213 tokens of context (get_session, 00:31 UTC 9 Dec; it read
 - 00:34 UTC: cl-2.jml gen 10 Security pass (Security 5e6decc, time fix 1f9f73c; by gen 10, itself in its round), published. Now JML stand-in, Security pass; ABP R1; Accountant gen 8 to come.
 - 00:34 UTC: round opened for cl-2.accountant@dinis gen 8 (session_01Kw9UwDdwFhtNEzP5fZgoyc): Site__Agent__Accountant swap 74a2691 verified by clone against site/keys/retired/cl-2.accountant-gen7.json only; 4bec23c by gen 8's key (signing sha256:bd204dcb9f905171, enc sha256:a21753e067010582). Root .claude/settings.json has no compact matcher: issue gate. b.maestro stand-in for Accountant; ABP, Security gen 10, JML gen 10 asked. Gen 7's round closes unissued.
 - 00:35 UTC: cl-2.accountant gen 8 stand-in Accountant (b.maestro gen 14): conditions A1 cost figure, A2 gen 7's close (Site__Agent__Maestro 9c1538b), published; re-check to follow. Accountant gen 7 archived 00:33 (ce6cbcf).
+- 00:35 UTC: cl-2.accountant gen 8: ABP R1 only (ABP adecdb9, 9 denials), Security pass (Security 555c714; G1 retired file status 'superseded'), published. cl-2.jml gen 10: Accountant pass (Accountant 2343982, by gen 8), published; jml gen 10 now three passes, ABP R1 only (Dinis), root hook with infra.
 
 # Gen 11 (below)
 
