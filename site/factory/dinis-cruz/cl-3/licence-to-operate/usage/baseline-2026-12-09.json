@@ -1,0 +1,96 @@
+{
+  "title": "Account C licence group usage baseline before the Licence to Operate change (the earlier model, recycle at 380k)",
+  "captured_at": "2026-12-09T15:40Z",
+  "captured_by": "cl-3.licence-to-operate@dinis gen 2 (session_01Kw9UwE9NZMbE2AfuiAhzYz), as issuer-to-be on account C",
+  "asked_by": "cl-3.maestro gen 13 relaying the rule in Site__Agent__Maestro CLAUDE.md 501e19b (Dinis Cruz, 9 Dec 2026 ~15:27 UTC, in b.maestro gen 14's session); same shape as account B's site/factory/dinis-cruz/account-b/usage/baseline-2026-12-09.json",
+  "change_after": "issuer and reviewers on the lighter model Dinis named, letting autocompaction work with the reload hook instead of recycling at 380k; the round unchanged",
+  "source": "get_session reads at 2026-12-09T15:38Z (usage.cost_usd, context_usage.used_tokens); cost_usd is each session's reported cost, not the account's seven-day meter. Closed = handed over and idle; live = still running, figures to date.",
+  "window": "generations active from 7 Dec 2026 00:00 UTC to 9 Dec 15:38 UTC (earlier generations not read)",
+  "group": "issuer cl-3.licence-to-operate and reviewers cl-3.jml, cl-3.abp, cl-3.security-accountant (security and accountant are one agent on account C); cl-3.maestro, which signs until the switch-over, is not included",
+  "summary": {
+    "generations": 9,
+    "usd_total": 117.14,
+    "closed": {
+      "generations": 5,
+      "usd": 63.41,
+      "mean_usd": 12.68,
+      "mean_close_tokens": 316825
+    },
+    "live_usd_to_date": 53.73,
+    "model": "claude-opus-5-5 for every generation listed"
+  },
+  "generations": [
+    {
+      "agent": "cl-3.licence-to-operate@dinis",
+      "generation": 1,
+      "session": "session_01Kw9UwDhV4uv195b7Y4hgkB",
+      "state": "closed",
+      "usd": 13.05,
+      "tokens": 334463
+    },
+    {
+      "agent": "cl-3.licence-to-operate@dinis",
+      "generation": 2,
+      "session": "session_01Kw9UwE9NZMbE2AfuiAhzYz",
+      "state": "live",
+      "usd": 18.06,
+      "tokens": 344780
+    },
+    {
+      "agent": "cl-3.jml@dinis",
+      "generation": 6,
+      "session": "session_01Kw9UwDxMXtp6AgMvsXd76J",
+      "state": "closed",
+      "usd": 19.47,
+      "tokens": 376935
+    },
+    {
+      "agent": "cl-3.jml@dinis",
+      "generation": 7,
+      "session": "session_01Kw9UwEHQWJE8z8wQMe1RbN",
+      "state": "live",
+      "usd": 16.78,
+      "tokens": 337286
+    },
+    {
+      "agent": "cl-3.abp@dinis",
+      "generation": 5,
+      "session": "session_01Kw9UwBHc5UR9eACa9oSQvP",
+      "state": "closed",
+      "usd": 13.29,
+      "tokens": 337817
+    },
+    {
+      "agent": "cl-3.abp@dinis",
+      "generation": 6,
+      "session": "session_01Kw9UwCNgwdpVts8X2ZWPbt",
+      "state": "closed",
+      "usd": 9.4,
+      "tokens": 293126
+    },
+    {
+      "agent": "cl-3.abp@dinis",
+      "generation": 7,
+      "session": "session_01Kw9UwCkkzZRfanTjqAp8Ck",
+      "state": "live",
+      "usd": 8.54,
+      "tokens": 199050
+    },
+    {
+      "agent": "cl-3.security-accountant@dinis",
+      "generation": 4,
+      "session": "session_01Kw9UwBuLQgpZ7MNuvNbYVW",
+      "state": "closed",
+      "usd": 8.2,
+      "tokens": 241786
+    },
+    {
+      "agent": "cl-3.security-accountant@dinis",
+      "generation": 5,
+      "session": "session_01Kw9UwBAFZJPXqnTjrxVb46",
+      "state": "live",
+      "usd": 10.35,
+      "tokens": 221446
+    }
+  ]
+}

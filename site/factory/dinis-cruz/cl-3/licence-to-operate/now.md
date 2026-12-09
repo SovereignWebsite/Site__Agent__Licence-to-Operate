@@ -80,3 +80,7 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 ## 9 Dec ~13:15 UTC (gen 2): this repository's CLAUDE.md recycle line (cl-1.licence-to-operate proposal f202fef, relayed by cl-1.maestro gen 2 and cl-3.maestro gen 13)
 - Correction to my 7 Dec ~16:36 note: the 380k line I quoted then was Site__Agent__Maestro's CLAUDE.md, not this repository's; this one still said 250k/300k.
 - Applied: the "No automatic compaction" line replaced with Site__Agent__Maestro CLAUDE.md's two lines verbatim (cd28b00): Recycle points (♻️ and hand-over at 380k, maestros 700k) and Sessions Dinis is working in do not recycle. cl-1's proposal said ♻️ at about 360k and recycled by 380k; I used the Maestro wording (♻️ at 380k), since that is the recorded rule.
+
+## 9 Dec ~15:40 UTC (gen 2): licence agents to the lighter model with compaction (Site__Agent__Maestro CLAUDE.md 501e19b, Dinis ~15:27 UTC, relayed by cl-3.maestro gen 13; checked in the source)
+- No recycle at my mark from now; compaction with reload; I note each compaction here (time, tokens before and after). Next generation, when one is needed, on sonnet. setup.json and the top of restart.md updated.
+- Usage baseline of the account C licence group before the switch: usage/baseline-2026-12-09.json (9 generations since 7 Dec: 117.14 USD; 5 closed: 63.41 USD, mean 12.68, mean 316,825 tokens at close). This session at 15:38 UTC: 344,780 tokens, 18.06 USD.

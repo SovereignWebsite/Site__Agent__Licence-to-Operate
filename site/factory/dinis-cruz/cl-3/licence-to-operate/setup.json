@@ -61,18 +61,17 @@
     "cost_line": "now.md"
   },
   "recycle": {
-    "mark": 380000,
-    "recycle_by": "successor running soon after 380k, before the autocompact threshold (784k today)",
-    "handover_file": "restart.md",
-    "successor_started_by": "cl-3.maestro",
-    "basis": "CLAUDE.md Recycle points (Dinis Cruz, 7 Dec 2026 ~15:16 UTC); supersedes 250k/300k"
+    "mark": "none: compaction instead (Site__Agent__Maestro CLAUDE.md 501e19b, Dinis 9 Dec ~15:27 UTC); note each compaction (time, tokens before and after) in now.md; reload CLAUDE.md, top of restart.md, top of now.md, setup.json after it",
+    "next_generation_model": "sonnet",
+    "handover_file": "restart.md (top block kept current)",
+    "successor_started_by": "cl-3.maestro, only when one is needed"
   },
   "licence": {
     "file": "",
     "commit": "",
     "state": "none yet; JML joiner review pass (cl-3.jml gen 6, Site__Agent__JML cd5c1e5); bootstrap signature is Dinis's (proposal 7.6)"
   },
-  "updated_at": "2026-12-07T16:33Z",
+  "updated_at": "2026-12-09T15:40Z",
   "credentials_used": {
     "used": [
       "GitHub (session)"

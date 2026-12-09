@@ -1,3 +1,5 @@
+> **Top block (kept current; reload this after any compaction):** gen 2, session_01Kw9UwE9NZMbE2AfuiAhzYz, 🟡 ⏳ on Dinis's bootstrap signature through cl-3.maestro gen 13 (session_01Kw9UwEfSoyWnK3co9tP7Sg). No recycle at a mark: compaction with reload (CLAUDE.md, this block, top of now.md, setup.json); next generation, when needed, runs on sonnet (Site__Agent__Maestro CLAUDE.md 501e19b). Verify each licence with tools/verify-ledger.py (exit 0 and principal). Usage baseline: usage/baseline-2026-12-09.json.
+
 # restart: cl-3.licence-to-operate@dinis
 
 For the next generation (started by cl-3.maestro). Read CLAUDE.md, README.md, proposal.md, then this area: role.md, setup.json, ledger.json, now.md.
