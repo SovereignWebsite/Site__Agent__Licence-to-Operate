@@ -83,11 +83,15 @@
     "cost_line": "now.md"
   },
   "recycle": {
-    "mark": 380000,
-    "recycle_by": 380000,
-    "handover_file": "restart.md",
+    "mode": "compact",
+    "model": "sonnet (next generation only, if ever needed; this session runs on opus)",
+    "mark": null,
+    "recycle_by": null,
+    "handover_file": "restart.md (top block kept current)",
     "successor_started_by": "cl-1.maestro",
-    "basis": "this repository's CLAUDE.md (380k, Recycle points) and my start prompt (380k, mark 360k). Open: .agent-setup.md draft 0.30 6.1a (Site__Agent__Maestro CLAUDE.md 501e19b, Dinis 9 Dec ~15:27 UTC in b.maestro gen 14's session) says the Licence to Operate issuer runs on Sonnet and compacts instead of recycling; not yet in this repository's CLAUDE.md; asked of cl-1.maestro 9 Dec."
+    "reload_after_compaction": "by hand: CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md (time, used_tokens, cost_usd). tools/after-compact.sh maps only cl-2's area today.",
+    "basis": "Site__Agent__Maestro CLAUDE.md line 25 (Dinis Cruz, 9 Dec 2026 ~15:27 UTC, in b.maestro gen 14's session session_01Kw9UwFF68a65ZgYuy11P3x: \"change the license process (which is don't really want to change) to use [the lighter model] agents and let Claude do the compression\"; \"relay this guidance to all other maestros\"), applied on account A by cl-1.maestro gen 2 at ~16:55 UTC 9 Dec (message to this session); .agent-setup.md draft 0.30 6.1a. This repository's CLAUDE.md still says 380k: proposal proposals/2026-12-09__claude-md-licence-agents-compact.md to its keeper on account C through cl-1.maestro.",
+    "baseline": "usage/baseline-2026-12-09.json"
   },
   "licence": {
     "file": "",
@@ -102,7 +106,7 @@
   },
   "role_file": "role.md next to this file: Do, Never, Policy, Wrong session",
   "secrets_incidents": [],
-  "updated_at": "2026-12-09T16:55Z",
+  "updated_at": "2026-12-09T16:57Z",
   "predecessor": {
     "generation": 3,
     "session": "https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT",

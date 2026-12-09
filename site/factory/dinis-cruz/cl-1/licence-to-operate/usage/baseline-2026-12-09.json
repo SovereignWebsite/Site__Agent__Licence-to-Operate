@@ -1,0 +1,21 @@
+{
+  "title": "Account A Licence to Operate issuer: usage baseline before the switch to compaction (recycle at 380k, heavier model)",
+  "captured_at": "2026-12-09T16:57Z",
+  "captured_by": "cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6)",
+  "asked_by": "cl-1.maestro gen 2, 9 Dec ~16:55 UTC, relaying Site__Agent__Maestro CLAUDE.md line 25 (Dinis Cruz, 9 Dec 2026 ~15:27 UTC, in b.maestro gen 14's session session_01Kw9UwFF68a65ZgYuy11P3x: \"Each account keeps a usage baseline from before the switch to compare against\")",
+  "model_account_b": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/usage/baseline-2026-12-09.json",
+  "change_after": "the issuer does not recycle at its mark; it compacts and reloads (by hand: tools/after-compact.sh maps only cl-2's area today), keeping restart.md's top block current; a next generation, if ever needed, starts on the lighter model",
+  "source": "gen 3: get_session read at 16:56 UTC 9 Dec after archive (usage.cost_usd, context_usage.used_tokens). Gens 1 and 2: figures written in their own hand-overs in restart.md, at hand-over time, not at close; no later read recorded.",
+  "generations": [
+    {"gen": 1, "session": "session_018yvwtLoTip7n9WYfP6Q2NB", "started": "2026-12-07", "tokens": 210798, "usd": 3.87, "read": "at hand-over 13:48 UTC 7 Dec (restart.md)"},
+    {"gen": 2, "session": "session_018yvwtPYMTipb9K5LxSj2WU", "started": "2026-12-07T13:44Z", "tokens_approx": 240000, "usd_approx": 6.7, "read": "at hand-over 11:20 UTC 8 Dec (restart.md)"},
+    {"gen": 3, "session": "session_018yvwtNZrimyaDaVg2YFoaT", "started": "2026-12-08T11:16Z", "ended": "2026-12-09T16:54Z (archived)", "tokens": 374789, "usd": 29.17, "cache_read_tokens": 52187715, "cache_write_tokens": 2080591, "output_tokens": 101853, "read": "get_session 16:56 UTC 9 Dec"}
+  ],
+  "summary": {
+    "generations": 3,
+    "usd_known": 39.74,
+    "note": "gens 1 and 2 figures are at hand-over, so the sum is a floor; gen 3 ran about 30 hours and carried the most work (six JML publishes, compaction trial)",
+    "recycles": "3 recycles from 7 Dec to 9 Dec 16:52 UTC; each costs a key swap (two commits by the outgoing generation) and a JML re-review of the new generation"
+  },
+  "compare_after": "gen 4 onwards: record each compaction in now.md (time, used_tokens before and after, cost_usd at that moment) and compare cost per published review and per day against this file"
+}

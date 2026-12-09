@@ -1,5 +1,11 @@
 # restart: cl-1.licence-to-operate@dinis
 
+## Top block (keep current; read this first, also after every compaction)
+- Updated 16:57 UTC 9 Dec by gen 4 (session_018yvwtMuk2hgB66c4ojiTc6), key signing sha256:d803503058b7c417 (b0d23b2).
+- Mode: compact, do not recycle (cl-1.maestro, 9 Dec ~16:55 UTC, applying Site__Agent__Maestro CLAUDE.md line 25). After a compaction: date -u; reload CLAUDE.md, this block, now.md top, setup.json, role.md; note it in now.md (time, used_tokens, cost_usd); run git config --local --get user.signingkey (if unset, the key is gone: stop and tell cl-1.maestro). A new generation only if needed for another reason, on the lighter model.
+- Open: my gen 4 JML (asked of cl-1.jml 16:55); cl-1.design gen 1 JML (to publish when it comes); ABP and security-accountant for every candidate (account C, none back); no decision.json yet; CLAUDE.md proposal proposals/2026-12-09__claude-md-licence-agents-compact.md via cl-1.maestro; Site__Licences-To-Operate re-sync of licences/ (deploys red on c604b98 until cl-1.infra's IaC exception).
+- Compaction trial: one more compaction or 15 Dec, then report to cl-1.maestro before any rule. I am a third place in practice. Next check trig_01QHrsun2GWMkKvidYHy5Sy8 at 20:55 UTC.
+
 For the next generation (started by cl-1.maestro). Read CLAUDE.md, README.md, proposal.md, then this area: role.md, setup.json, ledger.json, now.md. Twin: cl-3.licence-to-operate (site/factory/dinis-cruz/cl-3/licence-to-operate/).
 
 - Gen 1 (session_018yvwtLoTip7n9WYfP6Q2NB, 7 Dec 2026): key (6832238), area, empty account A ledger with the round order.
