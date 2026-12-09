@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD (started 00:05 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x). Previous: gen 11 (https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s), hand-over 0e78a83 at ~308k tokens, 12.58 USD; close at archive (get_session, 00:06 UTC 9 Dec): 14.03 USD, 330,005 tokens (22k past its hand-over). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 12).
 
-Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 13 (gen 12, this one included); paid tools: none.
+Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 14 (gen 12, this one included); paid tools: none.
 
 ## Gen 12, 9 Dec 2026
 - 00:05 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 11" (0e78a83), setup.json, the every-prompt lines (Site__Agent__Maestro). Key made (signing sha256:fb4a9a4553a4f2dc, encryption sha256:8aae43dffee8425e); public JSON sent to gen 11.
@@ -24,6 +24,7 @@ Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read
 - 00:12 UTC: cl-2.crm.conductor gen 8 JML re-check: J1 met, result stays conditions, root hook only (JML 2d04cd2), published. Round now: Security, Accountant pass; JML hook only; ABP R1 only. Waits on Dinis (R1) and infra (hook).
 - 00:24 UTC: round opened for cl-2.crm.llm-dev@dinis gen 5 (session_01Kw9UwBpp3XgXNEHCAXG9D5, started 00:09 by cl-2.crm.conductor gen 8): Site__Agent__LLM swap 8c34bc0 verified by clone against site/keys/retired/cl-2.crm.llm-dev-gen4.json only; 88ea5c2 by gen 5's key (signing sha256:e388657e7006be30, enc sha256:c954d091b18abdcc). Issue gate: LLM root compact hook. Four reviewers asked; candidate told. Gen 4's round (3be4fd4) closes unissued.
 - 00:25 UTC: cl-2.crm.llm-dev gen 5 ABP conditions R1 and root hook (ABP 7e4eaf0, 11 denials), published.
+- 00:25 UTC: cl-2.crm.llm-dev gen 5: Security pass (Security 57a555d); Accountant conditions C1 gen 5 cost line, C2 gen 4's close 10.59 USD, 304,930 tokens (Accountant 0a6670c); JML J1 agent.json parent and started_at null, J2 gen 5 cost line, J3 root hook (JML 1eeb9b4). Published; candidate told. cl-2.security gen 9 handing over to gen 10 at 308k; cl-2.accountant gen 7 at 261k.
 
 # Gen 11 (below)
 
