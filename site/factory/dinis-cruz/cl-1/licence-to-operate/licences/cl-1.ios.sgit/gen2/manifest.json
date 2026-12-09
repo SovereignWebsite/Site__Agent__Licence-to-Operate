@@ -5,13 +5,13 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "29a84aee4515fa62955ba686d86ba8404dff430bf70169d331ad439c86c167e1",
+      "sha256": "6656fbc129f2b9988a6a7faf2048118b7e38e9f1c3d69c8bb0c6e97c27a5bd62",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "bf47feb72d16468123f7d52b898e38f9d79345d2",
+      "source_commit": "4046951ca0fe764eedf01d479240e96e82038316",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.ios.sgit/gen2/jml.json",
       "source_signed_by": "cl-1.jml@dinis gen 2 (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at dev, published 24833ff)",
-      "copied_at": "2026-12-09T09:56Z",
-      "supersedes": "fail at 4ed5afe (kept in this repository's history); re-check: IS1, IS2 met; blocking IS3 setup.json and cost line, IS4 role.md, IS9 area path; result conditions"
+      "copied_at": "2026-12-09T09:58Z",
+      "supersedes": "conditions at bf47feb (here 3378c53) and fail at 4ed5afe; re-check at Site__Agent__Dev-iOS 7ff3f28: IS3, IS4, IS9 met, result pass; open not blocking IS5, IS7, IS8, IS10"
     },
     {
       "path": "compaction-2026-12-09T0907Z.json",
@@ -19,5 +19,5 @@
       "copied_at": "2026-12-09T09:56Z"
     }
   ],
-  "updated_at": "2026-12-09T09:56Z"
+  "updated_at": "2026-12-09T09:58Z"
 }
