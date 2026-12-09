@@ -168,6 +168,33 @@
       "after_boundary": null,
       "compacted": false,
       "note": "idle since 09:58"
+    },
+    {
+      "at": "2026-12-09T20:55Z",
+      "agent": "cl-1.ios.sgit gen 2",
+      "used_tokens": 107545,
+      "threshold": 784000,
+      "after_boundary": "0eacce48-ceed-4506-9b42-1459ffe44282",
+      "compacted": true,
+      "note": "boundary changed from ea133fd5 (13:35 reading 333,618): compaction 2; cost_usd 96.63; idle, updated 20:32"
+    },
+    {
+      "at": "2026-12-09T20:55Z",
+      "agent": "cl-1.jml gen 2",
+      "used_tokens": 312902,
+      "threshold": 784000,
+      "after_boundary": null,
+      "compacted": false,
+      "note": "idle since 17:18; cost_usd 29.35; no compaction"
+    },
+    {
+      "at": "2026-12-09T20:55Z",
+      "agent": "cl-1.licence-to-operate gen 4 (observer, third place in practice)",
+      "used_tokens": 219030,
+      "threshold": 784000,
+      "after_boundary": null,
+      "compacted": false,
+      "note": "cost_usd 5.56"
     }
   ],
   "compactions": [
@@ -191,12 +218,26 @@
       "self_report_delay": "~7-12 minutes after compaction",
       "after_boundary": "ea133fd5-d141-4422-9927-b5605ef2415e",
       "timing": "Ambiguous. Agent: compacted shortly before 09:00, self-report 09:07. get_session: 09:08 used_tokens 782,433 (1.6k under the 784k threshold), no boundary; 09:33 boundary set, 227,887. Reading A: get_session lagged at least 8 to 33 minutes. Reading B (fits the numbers better): the autocompact fired between 09:08 and 09:33, and the agent's 09:07 report came from something else it took for a compaction. Either way, polling confirmed a compaction within 25 minutes of the earlier poll, and the boundary uuid is a clean, comparable signal (verified first-hand, as cl-1.maestro said)."
+    },
+    {
+      "n": 2,
+      "agent": "cl-1.ios.sgit gen 2",
+      "polling_detected_at": "2026-12-09T20:55Z",
+      "self_report_at": null,
+      "after_boundary": "0eacce48-ceed-4506-9b42-1459ffe44282",
+      "record": "licences/cl-1.ios.sgit/gen2/compaction-2026-12-09T2055Z.json",
+      "findings": [
+        "Detected by polling only, on a 4-hourly check: detection delay up to ~7 hours (window 13:35 to 20:32).",
+        "No self-report and no now.md line, although a root compact hook was added to site__agent__dev-ios at 16:08 (4901d9b): the hook alone did not produce the record the light check needs.",
+        "Light check (i) fails again; (iii) and (v) pass."
+      ]
     }
   ],
   "notes": [
     "18:25 UTC 8 Dec, cl-1.maestro gen 2: after_boundary is real; it saw external_metadata.context_usage.after_boundary set (a uuid) in get_session for compacted sessions cl-1.maestro gen 1 and cl-1.ios.sgit gen 1. Not yet seen first-hand by me.",
     "18:25 UTC: cl-1.maestro asked cl-1.ios.sgit to self-report after a compaction.",
     "18:26 UTC: cl-1.jml gen 2 confirmed: will not recycle at 380k; self-reports after each compaction (Site__Agent__JML e638a50). No compaction yet.",
-    "01:29 UTC 9 Dec: both idle; each poll costs the observer ~8k context tokens, so checks spaced to 4 hours while both are idle (a cost measure for the report: polling is not free)."
+    "01:29 UTC 9 Dec: both idle; each poll costs the observer ~8k context tokens, so checks spaced to 4 hours while both are idle (a cost measure for the report: polling is not free).",
+    "20:56 UTC 9 Dec (gen 4): second compaction observed: the trial ends (two compactions). Report to cl-1.maestro after cl-1.ios.sgit's answer or by 22:00 UTC."
   ]
 }
