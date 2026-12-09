@@ -35,5 +35,14 @@
  ],
  "guidance": [
   "Gen 9 put ♻️ at 412k (already 32k past the 380k mark) and closed at 445,953 tokens, 66k past it; gen 8 closed 27k past. Hand over near 350k: the swap, vault reseal and archive cost about 30k tokens and 3 USD."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T14:43Z",
+  "repository_checked": "Site__Agent__Conductor dev at 93bccc1 (clone)",
+  "C1": "partly met: gen 10 cost line 2.06 USD, 151,106 tokens (get_session 14:43 UTC), paid tools none; pushes today (gen 10) still missing",
+  "C2": "met: gen 9's close 23.74 USD, 445,953 tokens in now.md and setup.json previous_generation",
+  "C3": "met: updated_at 14:43:00Z after started_at 14:38:03Z; cost_line names gen 10",
+  "C4": "met: spend line marked stale with the rule to refresh from get_session before starting or recycling any cell agent",
+  "result": "conditions: C1 pushes count only"
+ }
 }
