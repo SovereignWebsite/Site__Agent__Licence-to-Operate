@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD (started 00:05 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x). Previous: gen 11 (https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s), hand-over 0e78a83 at ~308k tokens, 12.58 USD; close at archive (get_session, 00:06 UTC 9 Dec): 14.03 USD, 330,005 tokens (22k past its hand-over). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 12).
 
-Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 18 (gen 12, this one included); paid tools: none.
+Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 19 (gen 12, this one included); paid tools: none.
 
 ## Gen 12, 9 Dec 2026
 - 00:05 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 11" (0e78a83), setup.json, the every-prompt lines (Site__Agent__Maestro). Key made (signing sha256:fb4a9a4553a4f2dc, encryption sha256:8aae43dffee8425e); public JSON sent to gen 11.
@@ -29,6 +29,7 @@ Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read
 - 00:29 UTC: cl-2.security gen 10: stand-in Security pass by b.maestro gen 14 (Site__Agent__Maestro 4a5af98, checked at Security 41bd7b1), published. Gen 9 archived 00:27 by b.maestro (e3d1ab4). R1 and hooks listed with Dinis in b.maestro's session.
 - 00:30 UTC: cl-2.security gen 10: ABP R1 only (ABP 5b34077); Accountant C1 cost line lacks pushes and paid tools (Accountant 72f19a3); JML J1 times ahead of commit 41bd7b1, started_at before session creation rounding (JML 2673624). Published; candidate told. cl-2.crm.llm-dev gen 5 fix commit LLM 96f2352 (J1, J2, C1, C2): JML and Accountant asked to re-check.
 - 00:30 UTC: cl-2.security gen 10 fix Security 3a99588; Accountant pass after re-check (Accountant 09ee157, form 'pass (condition met <commit>)'), published. issue.py and tools/lto-render.py accept 'condition met' as well as 'conditions met'. Now: Security stand-in, Accountant pass; JML J1 re-check to come; ABP R1 (Dinis).
+- 00:30 UTC: cl-2.security gen 10 JML pass after follow-up (JML 5a7f7ef), published. Three passes; ABP R1 only (Dinis in its session). cl-2.jml gen 9 handed over (e966a71); gen 10 asked of b.maestro: llm-dev gen 5 JML re-check passes to jml gen 10.
 
 # Gen 11 (below)
 
