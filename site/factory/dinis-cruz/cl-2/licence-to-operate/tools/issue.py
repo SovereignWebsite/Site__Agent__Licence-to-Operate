@@ -65,7 +65,7 @@ for r,v in revs.items():  # keep both steps when a review passed only after a fo
     v['shown']=f"conditions, then {fu}" if (fu and 'condition' in first.lower()) else ('conditions, then pass' if v['result']=='pass after follow-up' else v['result'])
 PASS={'pass','pass after follow-up'}  # the second literal: cl-2.security gen 5's form (8 Dec), same meaning as result_after_follow_up=pass
 import re  # cl-2.accountant gen 7's re-check form, e.g. 'pass (conditions met a1f72f5)' (gen 11 issuer, 8 Dec)
-assert all(v['result'] in PASS or re.fullmatch(r'pass \(conditions met [0-9a-f]{7,40}\)',v['result']) for v in revs.values()),revs
+assert all(v['result'] in PASS or re.fullmatch(r'pass \(conditions? met [0-9a-f]{7,40}\)',v['result']) for v in revs.values()),revs
 # ABP denials (Dinis ~00:30 UTC 8 Dec, via b.maestro gen 12; shape by cl-2.abp gen 3, Site__Agent__ABP c0669ed, agreed by gen 5):
 # what the agent can reach but must not use, grouped by area, copied unchanged from the ABP review; never edited here.
 ab=json.load(open(f'{out}/reviews/abp.json')); den=(ab.get('generations',{}).get(gen) or {}).get('denials',ab.get('denials'))
