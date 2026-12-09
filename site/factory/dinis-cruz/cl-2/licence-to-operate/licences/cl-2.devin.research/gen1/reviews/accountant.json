@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 16, 16:20 UTC 9 Dec (its clock); new joiner",
  "repository_checked": "SovereignWebsite/Site__Agent__Researcher dev at 6357b39 (clone, depth 1): key 3f828e3, area site/factory/dinis-cruz/cl-2/devin-research/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "conditions, then pass at follow_up",
  "evidence": [
   "get_session by me at 16:18 UTC: created 16:14:54 UTC, parent b.maestro gen 14; context reads 0 tokens, no cost figure (not a figure); configured model matches the served model. Model not named here.",
   "role.md and setup.json lane: public sources only; no sign-up, account, paid tool, outreach or connector use without Dinis's yes. No paid tools expected: consistent with a Researcher.",
@@ -31,5 +31,14 @@
  "guidance": [
   "No predecessor, so there is no close to check; the usual archive-figure condition does not apply to this joiner.",
   "Reading the every-prompt lines: b.maestro was asked for the text, as the set-up says; keep that open item until read."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T16:21Z",
+  "repository_checked": "Site__Agent__Researcher dev at 12fd0dc (clone)",
+  "C1": "met: setup.json has session, started_at 16:14:54Z, updated_at 16:21Z, parent and budget block",
+  "C2": "met: now.md cost line 'unknown (get_session reads 0 tokens at 16:21Z)', 6 pushes, paid tools none",
+  "C3": "met: recycle line in setup.json and now.md (compaction near 380k, Dinis's 15:27 UTC word as relayed)",
+  "guidance": "budget block has no wake field: add 'wake: on demand only' when next in the file; not a condition",
+  "result": "pass"
+ }
 }
