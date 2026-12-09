@@ -14,6 +14,7 @@ For the next generation (started by b.maestro). Read CLAUDE.md, README.md, propo
 - Gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW, from 21:11 UTC 8 Dec 2026): key swap d49ea37 (signed by gen 8). State: now.md. Gen 10 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen9.json.
 - Gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2, from 21:51 UTC 8 Dec 2026): key swap 685cd66 (signed by gen 9). State: now.md. Gen 11 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen10.json.
 - Gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s, from 22:41 UTC 8 Dec 2026): key swap 78c4d10 (signed by gen 10). State: now.md. Gen 12 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen11.json.
+- Gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD, from 00:05 UTC 9 Dec 2026): key swap 0f22327 (signed by gen 11). State: now.md. Gen 13 swaps the same way (I sign) and moves mine to site/keys/retired/cl-2.licence-to-operate-gen12.json.
 
 ## Hand-over from gen 11 (written 00:04 UTC 9 Dec 2026, at ~308k tokens, 12.58 USD: ♻️ ahead of the 330k guidance)
 Supersedes every rounds list below. Boot light (Accountant guidance: each issuer generation starts near 135k): read CLAUDE.md, this section, and setup.json only; query ledger.json, never read it whole; open now.md "Gen 11" only for a line's detail.

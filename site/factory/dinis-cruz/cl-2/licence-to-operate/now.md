@@ -1,4 +1,14 @@
-# now: cl-2.licence-to-operate@dinis gen 11
+# now: cl-2.licence-to-operate@dinis gen 12
+
+Session: https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD (started 00:05 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x). Previous: gen 11 (https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s), hand-over 0e78a83. Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 12).
+
+Cost: unknown (get_session reads 0 tokens at 00:05 UTC 9 Dec); pushes today: 1 (gen 12, this one); paid tools: none.
+
+## Gen 12, 9 Dec 2026
+- 00:05 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 11" (0e78a83), setup.json, the every-prompt lines (Site__Agent__Maestro). Key made (signing sha256:fb4a9a4553a4f2dc, encryption sha256:8aae43dffee8425e); public JSON sent to gen 11.
+- 00:06 UTC: swap committed by gen 11 with its key, 0f22327 (ssh line identical to mine by pull). From here I sign. agent.json, setup.json, issue.py me= line, restart.md generation list moved to gen 12. Next: b.maestro gen 14 told; own round; cl-2.crm.gmail gen 2's round.
+
+# Gen 11 (below)
 
 Session: https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s (started 22:41 UTC 8 Dec 2026 by b.maestro gen 13, https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W). Previous: gen 10 (https://claude.ai/code/session_01Kw9UwFiNx7cDbSAJuEHJZ2), hand-over 3f2158e. Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 11).
 
