@@ -150,6 +150,24 @@
       "used_tokens": 294447,
       "threshold": 784000,
       "source": "self-reported from its own get_session"
+    },
+    {
+      "at": "2026-12-09T13:35Z",
+      "agent": "cl-1.ios.sgit gen 2",
+      "used_tokens": 333618,
+      "threshold": 784000,
+      "after_boundary": "ea133fd5-d141-4422-9927-b5605ef2415e",
+      "compacted": false,
+      "note": "same boundary as 09:33; idle since 11:24"
+    },
+    {
+      "at": "2026-12-09T13:35Z",
+      "agent": "cl-1.jml gen 2",
+      "used_tokens": 256010,
+      "threshold": 784000,
+      "after_boundary": null,
+      "compacted": false,
+      "note": "idle since 09:58"
     }
   ],
   "compactions": [
