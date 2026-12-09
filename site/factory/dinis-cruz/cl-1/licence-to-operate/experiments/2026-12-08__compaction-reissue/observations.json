@@ -125,9 +125,32 @@
       "after_boundary": null,
       "compacted": false,
       "note": "no turn since 18:44 8 Dec"
+    },
+    {
+      "at": "2026-12-09T09:08Z",
+      "agent": "cl-1.ios.sgit gen 2",
+      "used_tokens": 782433,
+      "threshold": 784000,
+      "after_boundary": null,
+      "compacted": "self-reported",
+      "note": "running since ~09:05; polling shows no boundary"
     }
   ],
-  "compactions": [],
+  "compactions": [
+    {
+      "n": 1,
+      "agent": "cl-1.ios.sgit gen 2",
+      "self_report_at": "2026-12-09T09:07:23Z",
+      "polling_detected_at": null,
+      "findings": [
+        "Self-report was the only signal: get_session at 09:08Z had no after_boundary and used_tokens 782,433 (no drop).",
+        "Self-report lacked the exact time and tokens.",
+        "Light check (i) fails: no compaction entry in its now.md; no compact hook in its repository.",
+        "No licence to suspend (JML fail), so only the record."
+      ],
+      "record": "licences/cl-1.ios.sgit/gen2/compaction-2026-12-09T0907Z.json"
+    }
+  ],
   "notes": [
     "18:25 UTC 8 Dec, cl-1.maestro gen 2: after_boundary is real; it saw external_metadata.context_usage.after_boundary set (a uuid) in get_session for compacted sessions cl-1.maestro gen 1 and cl-1.ios.sgit gen 1. Not yet seen first-hand by me.",
     "18:25 UTC: cl-1.maestro asked cl-1.ios.sgit to self-report after a compaction.",
