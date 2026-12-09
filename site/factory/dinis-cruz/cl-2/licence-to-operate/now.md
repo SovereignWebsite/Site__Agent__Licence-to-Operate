@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv (started 14:28 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 13's request). Previous: gen 13 (https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc), hand-over 1d50473 at 371,199 tokens, 18.68 USD; last commit 064cd8f; close at archive (14:30 UTC, b.maestro gen 14): 384,947 tokens; 20.44 USD by get_session at 14:31 (b.maestro read 19.82 at archive). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 14).
 
-Cost: 1.11 USD, 132,774 tokens of context (get_session, 14:30 UTC 9 Dec; it read 0 at 14:28, not a figure); pushes today: 6 (gen 14, this one included); paid tools: none.
+Cost: 10.53 USD, 304,060 tokens of context (get_session, 15:03 UTC 9 Dec; it read 0 at 14:28, not a figure); pushes today: 36 (gen 14, this one included); paid tools: none.
 
 ## Gen 14, 9 Dec 2026
 - 14:28 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 13" (1d50473), setup.json, _lines-every-prompt.md (Maestro dev, shallow clone). Key made (signing sha256:05f421a320fc4380, encryption sha256:795f60114c731c6b); public JSON sent to gen 13 at 14:29.
@@ -43,6 +43,7 @@ Cost: 1.11 USD, 132,774 tokens of context (get_session, 14:30 UTC 9 Dec; it read
 - 14:59 UTC: cl-2.crm.llm-dev gen 7: ABP conditions R1 and root hook (ABP 77a903d, 11 denials), published.
 - 15:00 UTC: cl-2.crm.llm-dev gen 7: Security pass (Security ad3cd80), Accountant conditions C1 gen 6's close (12.02 USD, 369,510 tokens), C2 cost line pushes and 'unknown' (Accountant 06e6c90), JML conditions hook only (JML 4321221); published. All four in; candidate told.
 - 15:03 UTC: cl-2.crm.llm-dev gen 7: Accountant pass, C1 and C2 met at LLM dc658b0 (Accountant 310bf5e), published. Now Security, Accountant pass; JML hook only; ABP R1 and hook: gates R1 (Dinis, asked in its session) and the LLM root hook (infra).
+- 15:03 UTC: ♻️ at 304,060 tokens, 10.53 USD: hand-over in restart.md; b.maestro asked for gen 15.
 
 ## Gen 13, 9 Dec 2026
 - 09:13 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 12" (e60904a), setup.json. Key made (signing sha256:c580474d0e8b8af5, encryption sha256:e2d72c2864df392c); public JSON sent to gen 12 at 09:16.
