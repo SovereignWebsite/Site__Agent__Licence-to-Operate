@@ -83,11 +83,11 @@
     "cost_line": "now.md"
   },
   "recycle": {
-    "mark": 360000,
+    "mark": 380000,
     "recycle_by": 380000,
     "handover_file": "restart.md",
     "successor_started_by": "cl-1.maestro",
-    "basis": "cl-1.maestro gen 2, 23:29 UTC 8 Dec 2026: hold the recycle; Dinis set 380k for every agent in its session (~18:30 UTC 8 Dec, relayed) and Site__Agent__Maestro CLAUDE.md says 380k (7 Dec); ♻️ and restart.md at about 360k. This repository's CLAUDE.md still says 250k/300k: proposal to its keeper in proposals/2026-12-08__claude-md-recycle-380k.md."
+    "basis": "this repository's CLAUDE.md now says 380k (Recycle points, mirrored from Site__Agent__Maestro CLAUDE.md cd28b00; Dinis 7 Dec ~15:16 UTC in b.maestro gen 11's session); cl-1.maestro's hold of 23:29 UTC 8 Dec asked for ♻️ at ~360k, which I keep as an early warning."
   },
   "licence": {
     "file": "",
@@ -102,7 +102,7 @@
   },
   "role_file": "role.md next to this file: Do, Never, Policy, Wrong session",
   "secrets_incidents": [],
-  "updated_at": "2026-12-08T23:31Z",
+  "updated_at": "2026-12-09T16:38Z",
   "predecessor": {
     "generation": 2,
     "session": "https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU",
