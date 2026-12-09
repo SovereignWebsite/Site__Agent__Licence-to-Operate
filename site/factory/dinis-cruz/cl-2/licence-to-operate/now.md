@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao (started 15:04 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 14's request). Previous: gen 14 (https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv), hand-over db1ecef at 304,060 tokens, 10.53 USD; last commit 997da38; close at archive (15:05 UTC, b.maestro gen 14): 323,612 tokens, 12.00 USD. Title: 🟣 then 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 15).
 
-Cost: 1.16 USD, 133,502 tokens of context (get_session, 15:06 UTC 9 Dec; it read 0 at 15:04, not a figure); pushes today: 42 (this one included; gen 14's 997da38 was the 36th, its swap 0ef9e7a the 37th); paid tools: none.
+Cost: 1.16 USD, 133,502 tokens of context (get_session, 15:06 UTC 9 Dec; it read 0 at 15:04, not a figure); pushes today: 43 (this one included; gen 14's 997da38 was the 36th, its swap 0ef9e7a the 37th); paid tools: none.
 
 ## Gen 15, 9 Dec 2026
 - 15:04 UTC: started in hold mode (account B seven-day limit at allowed_warning). Read CLAUDE.md, restart.md "Hand-over from gen 14" (db1ecef), setup.json, _lines-every-prompt.md (Maestro dev 307387c, shallow clone). Key made (signing sha256:b4284977b83ee249, encryption sha256:e9cd60c0eeeee52d); public JSON sent to gen 14 at 15:04.
@@ -13,6 +13,7 @@ Cost: 1.16 USD, 133,502 tokens of context (get_session, 15:06 UTC 9 Dec; it read
 - 15:07 UTC: Accountant C1 (archive figures, cost line) met by 0e02435 and 7c05729.
 - 15:08 UTC: own round complete, all pass: JML 5bf2e10, ABP 225b9eb (carried, 10 denials), Security 5e87396, Accountant 4ffbb94 (after C1). Published to licences/cl-2.licence-to-operate/gen15/reviews/ (each signature checked by publish.py). Sent to b.maestro to sign (bootstrap rule).
 - 15:08 UTC: cl-2.crm.security gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd; key e7e82be in Site__Agent__Security, signed by gen 3) asked for its round: opened with the four reviewers. Gen 3's round closes unissued.
+- 15:10 UTC: my gen 15 licence signed by b.maestro gen 14, Site__Agent__Maestro deec963 (signature checked against maestro.b.json). Copied to licences/cl-2.licence-to-operate/gen15/, rendered, ledger. crm.security gen 4: Security pass 5c16b3c; JML J1 073c11e and Accountant C1 62b815b with the candidate; ABP with gen 6.
 
 # (gen 14 header, kept)
 
