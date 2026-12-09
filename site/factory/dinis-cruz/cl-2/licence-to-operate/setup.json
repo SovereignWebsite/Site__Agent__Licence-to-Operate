@@ -74,7 +74,7 @@
     "mark": null,
     "rule": "no recycling: Claude's autocompaction does the work; after a compaction reload CLAUDE.md, restart.md top block, now.md top, setup.json (after-compact hook) and note it in now.md",
     "handover_file": "restart.md",
-    "basis": "Dinis Cruz 9 Dec 2026 15:27 UTC in b.maestro gen 14's session: 'change the license process ... to use sonnet agents and let Claude do the compression'; 'I don't want to stop the license process and workflow, just make it more efficient and effective (in terms of token consumption)'"
+    "basis": "Dinis Cruz 9 Dec 2026 15:27 UTC in b.maestro gen 14's session: 'change the license process ... to use the new agent model and let Claude do the compression'; 'I don't want to stop the license process and workflow, just make it more efficient and effective (in terms of token consumption)'"
   },
   "licence": {
     "file": null,

@@ -38,7 +38,7 @@ Cost: 9.34 USD, 285,113 tokens of context (get_session, 15:29 UTC 9 Dec; 1.16 US
 - 15:25 UTC: cl-2.accountant gen 10: stand-in Accountant pass after C1, C2 (Maestro f0c2217), Security pass (3893c7f), JML hook only after J1 (21c9bdf), ABP R1 only (0838447); published. Not issued: R1, root hook.
 - 15:25 UTC: cl-2.crm.blackhat-eu.day2 gen 1: R1 met, Dinis in its own session, event 1ed41f9a-622e-4ae7-b4c7-0ddb1d9b1266 at 15:23:10 UTC, opening "Yes, that's your lane, correct." (read by get_event; recorded Site__Agent__CRM 45e3467). Passed to cl-2.abp gen 6 for its R1 re-check. Remaining gate: CRM root hook (6038055, infra).
 - 15:25 UTC: ABP gen 6 re-checked day2 R1: met (d475f53); hook only.
-- 15:29 UTC: b.maestro gen 14 relayed Dinis (15:27): licence agents move to Sonnet and compact instead of recycling; my successor gen 16 starts now. Hand-over written at the top of restart.md; I sign gen 16's swap and hold.
+- 15:29 UTC: b.maestro gen 14 relayed Dinis (15:27): licence agents change model and compact instead of recycling; my successor gen 16 starts now. Hand-over written at the top of restart.md; I sign gen 16's swap and hold.
 
 # (gen 14 header, kept)
 

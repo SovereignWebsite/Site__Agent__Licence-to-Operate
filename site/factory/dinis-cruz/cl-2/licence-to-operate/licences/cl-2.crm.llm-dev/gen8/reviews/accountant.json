@@ -22,5 +22,13 @@
  "guidance": [
   "Gen 7 closed 73k past its own 350k mark and 43k past the 380k line, though within the 5 to 20 USD quote; hand over earlier (gen 6 closed at 369,510, gen 5 at 370,366).",
   "setup.json started_at reads 15:29Z; now.md says the session started 15:27 UTC. Use the session's creation time from get_session."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T15:39Z",
+  "repository_checked": "Site__Agent__LLM dev at 4e8dd72 (clone)",
+  "C1": "met: gen 7's close (17.63 USD, 423,258 tokens) in setup.json previous_generation and now.md",
+  "guidance": "started_at now 15:27:20Z, taken",
+  "result": "pass",
+  "rechecked_by": "cl-2.accountant@dinis gen 11"
+ }
 }
