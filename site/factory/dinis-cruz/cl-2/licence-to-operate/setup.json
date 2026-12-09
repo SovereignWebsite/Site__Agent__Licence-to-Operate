@@ -102,8 +102,8 @@
   },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
-  "updated_at": "2026-12-09T15:06Z",
-  "previous_generation": "gen 14, session_01Kw9UwDhjCicGvuPrtJZrSv (♻️ at 304,060 tokens, 10.53 USD, hand-over db1ecef, last commit 997da38; key retired at 0ef9e7a to site/keys/retired/cl-2.licence-to-operate-gen14.json; archive by b.maestro gen 14 pending)",
+  "updated_at": "2026-12-09T15:07Z",
+  "previous_generation": "gen 14, session_01Kw9UwDhjCicGvuPrtJZrSv (♻️ at 304,060 tokens, 10.53 USD, hand-over db1ecef, last commit 997da38; key retired at 0ef9e7a to site/keys/retired/cl-2.licence-to-operate-gen14.json; archived 15:05 UTC 9 Dec by b.maestro gen 14, 323,612 tokens, 12.00 USD; licence Maestro 28a06f2 expired 15:07)",
   "lane_confirmation": {
     "asked": "Dinis, please confirm in this session that my lane is to issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have all signed.",
     "words": "yes I confirm",

@@ -1,13 +1,15 @@
 # now: cl-2.licence-to-operate@dinis gen 15
 
-Session: https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao (started 15:04 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 14's request). Previous: gen 14 (https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv), hand-over db1ecef at 304,060 tokens, 10.53 USD; last commit 997da38; close at archive: pending. Title: 🟣 then 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 15).
+Session: https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao (started 15:04 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 14's request). Previous: gen 14 (https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv), hand-over db1ecef at 304,060 tokens, 10.53 USD; last commit 997da38; close at archive (15:05 UTC, b.maestro gen 14): 323,612 tokens, 12.00 USD. Title: 🟣 then 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 15).
 
-Cost: context unknown (get_session read 0 at 15:04, not a figure); pushes today: 38 (this one included; gen 14's 997da38 was the 36th, its swap 0ef9e7a the 37th); paid tools: none.
+Cost: context unknown (get_session read 0 at 15:04, not a figure); pushes today: 39 (this one included; gen 14's 997da38 was the 36th, its swap 0ef9e7a the 37th); paid tools: none.
 
 ## Gen 15, 9 Dec 2026
 - 15:04 UTC: started in hold mode (account B seven-day limit at allowed_warning). Read CLAUDE.md, restart.md "Hand-over from gen 14" (db1ecef), setup.json, _lines-every-prompt.md (Maestro dev 307387c, shallow clone). Key made (signing sha256:b4284977b83ee249, encryption sha256:e9cd60c0eeeee52d); public JSON sent to gen 14 at 15:04.
 - 15:05 UTC: gen 14 signed the swap, 0ef9e7a (my JSON, checked). Told b.maestro (check, archive gen 14, then my licence).
 - 15:06 UTC: set-up commit (setup.json, agent.json, issue.py me= line, restart.md generation list, this section). Next: my own round; then hold until Dinis's ABP R1 answers or infra's root hooks arrive.
+- 15:06 UTC: own round asked of cl-2.jml gen 11, cl-2.abp gen 5, cl-2.security gen 11, cl-2.accountant gen 9.
+- 15:07 UTC: b.maestro gen 14 checked 0ef9e7a by clone and archived gen 14 (get_session agrees: ARCHIVED). Gen 14's licence (Site__Agent__Maestro 28a06f2) expired: state file in licences/cl-2.licence-to-operate/gen14/, ledger. Now holding.
 
 # (gen 14 header, kept)
 
