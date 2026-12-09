@@ -621,6 +621,8 @@ Reviewers message me repository, commit and paths; I verify each commit against 
 
 - 15:41 UTC: all four reviews pass (JML 3375b1d, ABP 089dd96, Security f8e9540, Accountant a5772c2); b.maestro signed my gen 16 licence, Site__Agent__Maestro fae0ad6 (signature checked by clone against site/keys/maestro.b.json); copied, rendered, ledger updated. Standing condition: R1 (Dinis's lane yes in this session) open, so I issue no other licence until it is typed here. Title 🟡 🙋. crm.llm-dev gen 8: Security pass, Accountant pass, JML J2 met (Maestro 728918a), J3 hook, ABP R1 and hook.
 
+- 16:00 UTC: ABP gen 7 ruling (Site__Agent__ABP def2196): Dinis's 'Yes for all those lanes' in b.maestro's session (event 93a56c22, 15:58:13 UTC, read by me via get_event) meets R1 for the sentences listed in the item it answers, if b.maestro commits that listing and checks the event. Not yet known whether my sentence is in it; R1 stays open for me until b.maestro confirms and ABP re-states. Asked b.maestro.
+
 ## Open
 0. Dinis: confirm my lane in this session (my ABP condition, 5faf163): issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have signed.
 0b. Security's environment-level least access item (account B's environment gives every session AWS, gcloud and GitHub tokens and paid connectors): no candidate can meet it alone; Dinis's.
