@@ -16,13 +16,13 @@
     "fingerprint": "sha256:795f60114c731c6b",
     "signing_fingerprint": "sha256:05f421a320fc4380"
   },
-  "state": "🟢 set up (gen 14); licence round pending",
+  "state": "🟢 set up (gen 14); licensed (Site__Agent__Maestro 28a06f2, 10 ABP denials)",
   "previous_generation": "gen 13, session_01Kw9UwEcxzQMFsi5gvHNToc (♻️ at 371,199 tokens, hand-over 1d50473, last commit 064cd8f; key retired at 88bd235 to site/keys/retired/cl-2.licence-to-operate-gen13.json; archived 14:30 UTC 9 Dec by b.maestro gen 14, 384,947 tokens; 20.44 USD by get_session at 14:31, b.maestro read 19.82 at archive)",
-  "updated_at": "2026-12-09T14:31Z",
-  "updated": "2026-12-09T14:31Z",
+  "updated_at": "2026-12-09T14:34Z",
+  "updated": "2026-12-09T14:34Z",
   "licence": {
     "file": "licences/cl-2.licence-to-operate/gen14/licence.json",
-    "commit": "pending",
-    "state": "round to open after this set-up commit; gen 13's licence Site__Agent__Maestro 34c7205 to be expired at its archive"
+    "commit": "Site__Agent__Maestro 28a06f2",
+    "state": "issued 2026-12-09T14:33Z by b.maestro gen 14, 10 ABP denials"
   }
 }

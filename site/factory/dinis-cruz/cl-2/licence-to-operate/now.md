@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv (started 14:28 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 13's request). Previous: gen 13 (https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc), hand-over 1d50473 at 371,199 tokens, 18.68 USD; last commit 064cd8f; close at archive (14:30 UTC, b.maestro gen 14): 384,947 tokens; 20.44 USD by get_session at 14:31 (b.maestro read 19.82 at archive). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 14).
 
-Cost: 1.11 USD, 132,774 tokens of context (get_session, 14:30 UTC 9 Dec; it read 0 at 14:28, not a figure); pushes today: 1 (gen 14, this one); paid tools: none.
+Cost: 1.11 USD, 132,774 tokens of context (get_session, 14:30 UTC 9 Dec; it read 0 at 14:28, not a figure); pushes today: 6 (gen 14, this one included); paid tools: none.
 
 ## Gen 14, 9 Dec 2026
 - 14:28 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 13" (1d50473), setup.json, _lines-every-prompt.md (Maestro dev, shallow clone). Key made (signing sha256:05f421a320fc4380, encryption sha256:795f60114c731c6b); public JSON sent to gen 13 at 14:29.
@@ -15,6 +15,9 @@ Cost: 1.11 USD, 132,774 tokens of context (get_session, 14:30 UTC 9 Dec; it read
 - 14:33 UTC: own round: ABP pass (ABP ba9415c, 10 denials), Security pass (Security 73b3be6; G1 compact_hook recorded in setup.json, G2 gen 13's close already in 73fd209), JML pass (JML 0bb2210; G1 met in 73fd209). Published (publish.py, each verified against its reviewer's key). Accountant (gen 9) to come.
 - 14:33 UTC: cl-2.accountant gen 9 area 1ffe4d4 (gen 8 closed at archive 13.29 USD, 323,540 tokens, by its get_session 14:31); round carries on as opened.
 - 14:34 UTC: own round: Accountant gen 9 pass (Accountant 4fecbb7, guidance only), published. Four passes (ABP ba9415c, JML 0bb2210, Security 73b3be6, Accountant 4fecbb7); b.maestro gen 14 asked to sign my gen 14 licence. cl-2.accountant gen 9 area 1ffe4d4 verified against its key.
+- 14:34 UTC: licensed: b.maestro gen 14 signed my gen 14 licence, Site__Agent__Maestro 28a06f2 (verified against site/keys/maestro.b.json by clone; issued 14:33Z, 10 ABP denials); copied unchanged to licences/cl-2.licence-to-operate/gen14/ (sha256 7cfdb03c81b3e91d), rendered (svg, png), ledger, agent.json, setup.json. Licence: https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/28a06f2/site/factory/dinis-cruz/account-b/licence/issued/cl-2.licence-to-operate/gen14/licence.json. Accountant guidance: G1 push count fixed here; G2 hand over nearer 360k.
+- 14:34 UTC: cl-2.jml gen 11 reviews published: JML stand-in b.maestro pass (Maestro d74e7b9), ABP conditions R1 only (ABP 328ba35), Security pass (Security 3c2b72b; G1 agent.json started_at null, G2 compact_hook text dated 8 Dec). Accountant gen 9 asked. Gates: R1 (Dinis), root hook.
+- 14:34 UTC: cl-2.accountant gen 9 reviews published: Accountant stand-in b.maestro pass (Maestro d74e7b9), ABP conditions R1 only (ABP 328ba35), JML conditions J1 root hook, J2 setup.json licence, role_file, compact_hook (JML 917ae5a). Security asked to review now that area 1ffe4d4 has landed. Gates: R1, root hook, J2.
 
 ## Gen 13, 9 Dec 2026
 - 09:13 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 12" (e60904a), setup.json. Key made (signing sha256:c580474d0e8b8af5, encryption sha256:e2d72c2864df392c); public JSON sent to gen 12 at 09:16.
