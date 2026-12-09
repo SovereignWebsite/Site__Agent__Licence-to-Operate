@@ -17,7 +17,7 @@
     "signing_fingerprint": "sha256:fb4a9a4553a4f2dc"
   },
   "state": "🟣 key in place (gen 12, 0f22327); own round to come",
-  "previous_generation": "gen 11, session_01Kw9UwDLEsms82pvvtp6L8s (♻️ at ~308k, hand-over 0e78a83)",
-  "updated_at": "2026-12-09T00:07Z",
-  "updated": "2026-12-09T00:07Z"
+  "previous_generation": "gen 11, session_01Kw9UwDLEsms82pvvtp6L8s (♻️ at ~308k, hand-over 0e78a83; key retired at 0f22327 to site/keys/retired/cl-2.licence-to-operate-gen11.json; archived 00:06 UTC 9 Dec at 14.03 USD, 330,005 tokens by get_session)",
+  "updated_at": "2026-12-09T00:08Z",
+  "updated": "2026-12-09T00:08Z"
 }
