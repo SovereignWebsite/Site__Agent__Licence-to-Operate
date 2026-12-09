@@ -19,7 +19,7 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - 17:06 UTC: cl-1.jml gen 2: cl-1.design gen 1 JML is conditions (Site__Agent__JML 52d3df7, verified against cl-1.jml's key at the parent, both trailers): blocking G1 role.md, G2 setup.json; G3 to G5 not blocking. Published licences/cl-1.design/gen1/; site re-synced in Site__Licences-To-Operate 1c2ee99 (324f20d verified; check.sh passed). Its list of earlier records (c8cdb3a, 4046951, 1fb2343, 273d02b, 1b0568d) matches what I hold.
 - Round table, cl-1.design gen 1 row: JML pass after re-check (c2aa511 at Site__Agent__Design 92d9a28; was conditions 52d3df7); ABP waits; security-accountant waits; signer cl-1.maestro.
 
-- 17:19 UTC: cl-1.design gen 1 JML re-check: pass (Site__Agent__JML c2aa511, verified against cl-1.jml's key at the parent, both trailers; G1 to G3 met at Site__Agent__Design 92d9a28; open not blocking G4 cl-1.maestro's, G5 design.b's). Republished licences/cl-1.design/gen1/ with a supersedes note.
+- 17:19 UTC: cl-1.design gen 1 JML re-check: pass (Site__Agent__JML c2aa511, verified against cl-1.jml's key at the parent, both trailers; G1 to G3 met at Site__Agent__Design 92d9a28; open not blocking G4 cl-1.maestro's, G5 design.b's). Republished licences/cl-1.design/gen1/ with a supersedes note; site re-synced (Site__Licences-To-Operate 972c653).
 
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows.
