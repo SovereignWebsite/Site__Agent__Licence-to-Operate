@@ -1,7 +1,7 @@
 {
   "agent": "cl-1.licence-to-operate@dinis",
-  "generation": 3,
-  "session": "https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6",
   "account": "cl-1 (account A)",
   "parent": {
     "agent": "cl-1.maestro@dinis (gen 2)",
@@ -10,9 +10,9 @@
   "role": "Licence to Operate on account A: run the round, issue, renew, suspend and revoke licences; keep the ledger and the standing conditions (proposal.md sections 2, 7, 8)",
   "key": {
     "file": "site/keys/cl-1.licence-to-operate.json",
-    "commit": "8fbd945 (published in place by gen 2, signed by gen 2's key; verified with ssh-keygen)",
-    "signing_fingerprint": "sha256:411d7020d747c728"
+    "commit": "b0d23b2 (published in place by gen 3, signed by gen 3's key; verified with ssh-keygen)",
+    "signing_fingerprint": "sha256:d803503058b7c417"
   },
-  "state": "🟢 gen 3 set up (178d586); carrying on gen 2's round (now.md)",
-  "updated": "2026-12-08T11:24Z"
+  "state": "🟢 gen 4 set up; carrying on gen 3's round (now.md)",
+  "updated": "2026-12-09T16:58Z"
 }
