@@ -8,7 +8,7 @@
   "reviewer_key": "site/keys/maestro.b.json (signing sha256:d2f5a4f2f5170943)",
   "checked_at": "2026-12-09T16:12Z",
   "repository_checked": "SovereignWebsite/Site__Agent__Security dev at f7dba55 (clone)",
-  "result": "pass with conditions",
+  "result": "pass (conditions met 7a93b99, 7b3ed2b)",
   "checks": [
     "key swap fef9b80 touches only site/keys/cl-2.crm.security.json and site/keys/retired/cl-2.crm.security-gen4.json; verifies against gen 4's retired key (ssh-keygen, exit 0)",
     "site/keys/cl-2.crm.security.json names this session; signing sha256:9b820dfc483a6537, enc sha256:b981b1558831effe",
@@ -16,7 +16,8 @@
     "tools/check.sh exit 0 at f7dba55",
     "root .claude/settings.json has the SessionStart compact matcher",
     "agent.json and setup.json at gen 5",
-    "no private-key, token, AWS access-key or Google-token values in its area"
+    "no private-key, token, AWS access-key or Google-token values in its area",
+    "S1 and S2 met: 0 read now \"unknown\" (7a93b99); cost line 2.35 USD, 160,733 and gen 4 close 9.95 USD, 321,311 in now.md and setup.json (7b3ed2b); both verify against the gen 5 key"
   ],
   "conditions": [
     "S1: now.md writes '0 tokens of context' at 16:07: a 0 read is not a figure, write 'unknown'; b.maestro's get_session read at 16:12 UTC: 2.35 USD, 160,733 tokens; put it in the standard form",
@@ -25,5 +26,6 @@
   "open_not_its_own": [
     "ABP R1: Dinis's yes to its lane sentence (item 7 of the 14 shown, Maestro fc46758)"
   ],
-  "guidance": []
+  "guidance": [],
+  "rechecked_at": "2026-12-09T16:13Z"
 }
