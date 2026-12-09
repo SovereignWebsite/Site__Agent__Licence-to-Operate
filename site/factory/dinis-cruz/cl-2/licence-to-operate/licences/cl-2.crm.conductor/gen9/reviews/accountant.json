@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc), 09:30 UTC 9 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at c48c07a (clone): swap d2ec228, vaults 2e79f8b, take-over db8a3d3, area site/factory/dinis-cruz/cl-2/crm/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session read by me at 09:31 UTC 9 Dec: created 09:26 UTC, parent b.maestro gen 14; cost_usd 2.77, 177,839 tokens of context; configured model matches the served model; memory_mode read only. Model not named here.",
   "now.md cost line: '1.09 USD, 132,453 tokens of context (get_session, 09:30 UTC 9 Dec); paid tools: none.' No pushes count (gen 9 has 4 commits on 9 Dec by the clone: db8a3d3, 8e5bdac, dfcbe74, c48c07a).",
@@ -29,5 +29,15 @@
  "guidance": [
   "Gen 8 closed 27k past the 380k mark (406,869 tokens), and crm.security gen 2 32k past it (411,866): hand over nearer 350k, and read context before each review or child turn.",
   "Gen 8 spent 2.47 USD after its hand-over figure; take the hand-over reading last."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T09:32Z",
+  "commit": "Site__Agent__Conductor dev 58f4178 (clone)",
+  "C1": "met: 'Pushes on 9 Dec by gen 9: 5' with the commits listed",
+  "C2": "met: cell spend re-read from get_session at 09:32 UTC for every running cell agent, 152.00 USD, crm.ios gen 1 counted (8.48 USD, 302k); closes since 00:10 counted (38.43 USD)",
+  "result": "pass",
+  "guidance": [
+   "Three cell agents are past or at 380k by your own line: designer gen 2 (490k), gmail gen 2 (390k), blackhat-eu gen 3 (528k); qa gen 2 is at 360k. crm.ios gen 1 reached 302k in about 22 minutes. Ask each for its hand-over now."
+  ]
+ }
 }
