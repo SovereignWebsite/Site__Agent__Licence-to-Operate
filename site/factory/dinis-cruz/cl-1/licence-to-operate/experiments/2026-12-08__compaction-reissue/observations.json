@@ -87,12 +87,33 @@
       "unpushed_work": false,
       "compacted": false,
       "note": "unchanged since 18:44"
+    },
+    {
+      "at": "2026-12-09T01:29Z",
+      "agent": "cl-1.ios.sgit gen 2",
+      "used_tokens": 750500,
+      "threshold": 784000,
+      "after_boundary": null,
+      "unpushed_work": false,
+      "compacted": false,
+      "note": "idle since 23:14, disconnected"
+    },
+    {
+      "at": "2026-12-09T01:29Z",
+      "agent": "cl-1.jml gen 2",
+      "used_tokens": 213666,
+      "threshold": 784000,
+      "after_boundary": null,
+      "unpushed_work": false,
+      "compacted": false,
+      "note": "idle since 18:44"
     }
   ],
   "compactions": [],
   "notes": [
     "18:25 UTC 8 Dec, cl-1.maestro gen 2: after_boundary is real; it saw external_metadata.context_usage.after_boundary set (a uuid) in get_session for compacted sessions cl-1.maestro gen 1 and cl-1.ios.sgit gen 1. Not yet seen first-hand by me.",
     "18:25 UTC: cl-1.maestro asked cl-1.ios.sgit to self-report after a compaction.",
-    "18:26 UTC: cl-1.jml gen 2 confirmed: will not recycle at 380k; self-reports after each compaction (Site__Agent__JML e638a50). No compaction yet."
+    "18:26 UTC: cl-1.jml gen 2 confirmed: will not recycle at 380k; self-reports after each compaction (Site__Agent__JML e638a50). No compaction yet.",
+    "01:29 UTC 9 Dec: both idle; each poll costs the observer ~8k context tokens, so checks spaced to 4 hours while both are idle (a cost measure for the report: polling is not free)."
   ]
 }
