@@ -134,6 +134,15 @@
       "after_boundary": null,
       "compacted": "self-reported",
       "note": "running since ~09:05; polling shows no boundary"
+    },
+    {
+      "at": "2026-12-09T09:33Z",
+      "agent": "cl-1.ios.sgit gen 2",
+      "used_tokens": 227887,
+      "threshold": 784000,
+      "after_boundary": "ea133fd5-d141-4422-9927-b5605ef2415e",
+      "compacted": true,
+      "note": "first poll showing the boundary"
     }
   ],
   "compactions": [
@@ -141,18 +150,21 @@
       "n": 1,
       "agent": "cl-1.ios.sgit gen 2",
       "self_report_at": "2026-12-09T09:07:23Z",
-      "polling_detected_at": null,
+      "polling_detected_at": "2026-12-09T09:33Z",
       "findings": [
         "Self-report was the only signal: get_session at 09:08Z had no after_boundary and used_tokens 782,433 (no drop).",
         "Self-report lacked the exact time and tokens.",
         "Light check (i) fails: no compaction entry in its now.md; no compact hook in its repository.",
         "No licence to suspend (JML fail), so only the record.",
         "The agent cannot see its own compaction time or tokens from inside the session (only get_session can, if it shows them).",
-        "After the ask, it wrote the now.md line within 10 minutes (80d264e, signed) but without trailers: light check iv fails."
+        "After the ask, it wrote the now.md line within 10 minutes (80d264e, signed) but without trailers: light check iv fails.",
+        "after_boundary verified first-hand: absent before, a uuid after, with used_tokens falling 782,433 to 227,887."
       ],
       "record": "licences/cl-1.ios.sgit/gen2/compaction-2026-12-09T0907Z.json",
       "estimated_compaction_at": "~2026-12-09T08:55-09:00Z (agent's estimate)",
-      "self_report_delay": "~7-12 minutes after compaction"
+      "self_report_delay": "~7-12 minutes after compaction",
+      "after_boundary": "ea133fd5-d141-4422-9927-b5605ef2415e",
+      "timing": "Ambiguous. Agent: compacted shortly before 09:00, self-report 09:07. get_session: 09:08 used_tokens 782,433 (1.6k under the 784k threshold), no boundary; 09:33 boundary set, 227,887. Reading A: get_session lagged at least 8 to 33 minutes. Reading B (fits the numbers better): the autocompact fired between 09:08 and 09:33, and the agent's 09:07 report came from something else it took for a compaction. Either way, polling confirmed a compaction within 25 minutes of the earlier poll, and the boundary uuid is a clean, comparable signal (verified first-hand, as cl-1.maestro said)."
     }
   ],
   "notes": [

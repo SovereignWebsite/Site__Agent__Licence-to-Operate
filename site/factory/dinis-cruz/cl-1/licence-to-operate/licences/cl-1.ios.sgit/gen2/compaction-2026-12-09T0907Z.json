@@ -40,5 +40,11 @@
     "v_unpushed_work": "pass (09:08)",
     "iv_signed_commits_after": "partial: 80d264e is signed by cl-1.ios.sgit@dinis's published key (verified with ssh-keygen) but carries no Agent: or Claude-Session: trailer",
     "result": "would not reissue yet: iv fails on the missing trailers; non-blocking in the trial"
+  },
+  "polling_2": {
+    "at": "2026-12-09T09:33Z",
+    "used_tokens": 227887,
+    "after_boundary": "ea133fd5-d141-4422-9927-b5605ef2415e",
+    "result": "compaction confirmed by polling; timing against the self-report ambiguous (observations.json)"
   }
 }
