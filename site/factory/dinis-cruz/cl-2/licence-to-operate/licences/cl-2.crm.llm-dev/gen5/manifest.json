@@ -1,0 +1,17 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.crm.llm-dev/gen5",
+  "agent": "cl-2.crm.llm-dev",
+  "generation": "gen5",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/abp.json",
+      "sha256": "cbc428358b40625529aacdd44a42e8a004a687026ddfd531c016e1bbcc6b9f0d",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "7e4eaf0efbe9f2c8700b14602943880229cb7803",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.llm-dev/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:1178186a88750a24), verified with ssh-keygen",
+      "copied_at": "2026-12-09T00:25Z"
+    }
+  ]
+}
