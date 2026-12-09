@@ -17,9 +17,9 @@
     "signing_fingerprint": "sha256:c580474d0e8b8af5"
   },
   "state": "🟢 set up (gen 13); licence round to open",
-  "previous_generation": "gen 12, session_01Kw9UwCPHun3eUTBTwSV5bD (♻️ at ~301k, 10.81 USD, hand-over e60904a; key retired at b4dd17a to site/keys/retired/cl-2.licence-to-operate-gen12.json; close at archive)",
-  "updated_at": "2026-12-09T09:17Z",
-  "updated": "2026-12-09T09:17Z",
+  "previous_generation": "gen 12, session_01Kw9UwCPHun3eUTBTwSV5bD (♻️ at ~301k, hand-over e60904a; key retired at b4dd17a to site/keys/retired/cl-2.licence-to-operate-gen12.json; archived 09:17 UTC 9 Dec, Site__Agent__Maestro e91813a, 367,342 tokens; 17.01 USD by get_session at 09:19, b.maestro read 15.97 at archive)",
+  "updated_at": "2026-12-09T09:19Z",
+  "updated": "2026-12-09T09:19Z",
   "licence": {
     "file": "licences/cl-2.licence-to-operate/gen13/licence.json",
     "commit": "not yet",
