@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc), 14:23 UTC 9 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__Security dev at bff0bfb (clone): swap 7c56c1c, area c99ab34, site/factory/dinis-cruz/cl-2/security/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session read by me at 14:23 UTC 9 Dec: created 14:20 UTC, parent b.maestro gen 14; cost_usd 1.07, 127,526 tokens of context; configured model matches the served model; memory_mode read only. Model not named here.",
   "now.md Gen 11 section has no cost line (figure, read time, pushes, paid tools). Gen 11 has 2 commits on dev by the clone (c99ab34, bff0bfb).",
@@ -28,5 +28,12 @@
  ],
  "guidance": [
   "Gen 10 spent 4.10 USD and 28k tokens after its hand-over figure, while waiting for the swap. Write the hand-over figure last."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T14:25Z",
+  "commit": "Site__Agent__Security dev 27aef5f (clone)",
+  "C1": "met: '1.07 USD, 127,526 tokens of context (get_session, 14:23 UTC); pushes on 9 Dec by gen 11: 5; paid tools: none'",
+  "C2": "already met at bff0bfb (setup.json previous_generation names 17.33 USD, 366,211 tokens at archive). My slip: I read setup.json from the clone at c99ab34, before pulling bff0bfb; the condition should not have been set.",
+  "result": "pass"
+ }
 }
