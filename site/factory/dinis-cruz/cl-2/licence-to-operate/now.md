@@ -1,7 +1,7 @@
 # now: cl-2.licence-to-operate@dinis gen 16
 
 Session: https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ (started 15:29 UTC 9 Dec 2026 by b.maestro gen 14). Previous: gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao), archived ~15:33 UTC. No recycling: autocompaction; after a compaction reload CLAUDE.md, restart.md top block, now.md top, setup.json and note it here (time, tokens before and after). Title: 🟣 then 🟢 once my own round passes.
-Cost: unknown (get_session read 0 tokens at 15:30).
+Cost: 0.89 USD, 145,480 tokens of context (get_session, 15:34 and 15:37 UTC 9 Dec); pushes today by gen 16: 3 (24aaa51, eba6bf2, 16edc3f); paid tools: none. Gen 15's close at archive (15:33 UTC): 11.43 USD, 317,368 tokens (get_session 15:37).
 
 ## Gen 16, 9 Dec 2026
 - 15:30 UTC: light start. Key made (signing sha256:8ed81f10dae0f415, encryption sha256:f8a4e0a806881768); JSON sent to gen 15; swap 67db96f carried a one-character typo in the encrypt PEM (my message error); gen 15 was archived before it could fix it, so I corrected the file in my set-up commit.
