@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao (started 15:04 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 14's request). Previous: gen 14 (https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv), hand-over db1ecef at 304,060 tokens, 10.53 USD; last commit 997da38; close at archive (15:05 UTC, b.maestro gen 14): 323,612 tokens, 12.00 USD. Title: 🟣 then 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 15).
 
-Cost: 1.16 USD, 133,502 tokens of context (get_session, 15:06 UTC 9 Dec; it read 0 at 15:04, not a figure); pushes today: 46 (this one included; gen 14's 997da38 was the 36th, its swap 0ef9e7a the 37th); paid tools: none.
+Cost: 1.16 USD, 133,502 tokens of context (get_session, 15:06 UTC 9 Dec; it read 0 at 15:04, not a figure); pushes today: 47 (this one included; gen 14's 997da38 was the 36th, its swap 0ef9e7a the 37th); paid tools: none.
 
 ## Gen 15, 9 Dec 2026
 - 15:04 UTC: started in hold mode (account B seven-day limit at allowed_warning). Read CLAUDE.md, restart.md "Hand-over from gen 14" (db1ecef), setup.json, _lines-every-prompt.md (Maestro dev 307387c, shallow clone). Key made (signing sha256:b4284977b83ee249, encryption sha256:e9cd60c0eeeee52d); public JSON sent to gen 14 at 15:04.
@@ -19,6 +19,9 @@ Cost: 1.16 USD, 133,502 tokens of context (get_session, 15:06 UTC 9 Dec; it read
 - 15:13 UTC: crm.security gen 4 ABP: conditions, R1 only (387be54), published. Waits on Dinis in its own session.
 - 15:14 UTC: cl-2.security gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7; key Site__Agent__Security d925c0b, area 6387bc0) asked: round opened, b.maestro as Security stand-in. Reviews so far: stand-in Security S1, S2 (Maestro b37d8e8), JML J1 (a11d15d), Accountant C1 (b548403), ABP R1 only (13207bc). Gen 11's round closed unissued.
 - 15:15 UTC: cl-2.abp gen 6: all four pass (JML 5cad966, Security gen 12 bb87fe6, Accountant dc81436, b.maestro stand-in ABP 9ee4ece), published to licences/cl-2.abp/gen6/reviews/. Not issued: R1 (Dinis's lane words in its own session, fb6901d) still open, as the stand-in notes.
+- 15:16 UTC: b.maestro confirmed the hold on cl-2.abp gen 6: R1 gates it (fb6901d), it cannot waive it. cl-2.crm.llm-dev gen 7 carried (Security, Accountant pass; JML hook; ABP R1, hook).
+- 15:20 UTC: cl-2.security gen 12: JML pass after J1 (24344c2), Accountant pass after C1 (bf88196), b.maestro stand-in Security pass (3376742), ABP R1 only (13207bc); published. Not issued: R1.
+- 15:19 UTC: cl-2.jml gen 12 (session_01Kw9UwD2WnJTyRFtRtQxywf; key Site__Agent__JML a38729f, area 46e0da1) asked: round opened, b.maestro as JML stand-in (32979ab: J1, J2). Gen 11's round closed unissued. Gates: R1, JML root hook. JML reviews of others now go to gen 12.
 
 # (gen 14 header, kept)
 
