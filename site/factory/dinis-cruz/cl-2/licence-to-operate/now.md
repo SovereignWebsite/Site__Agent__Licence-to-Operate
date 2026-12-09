@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc (started 09:13 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 12's request). Previous: gen 12 (https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD), hand-over e60904a at ~301k tokens, 10.81 USD; close at archive (09:17 UTC, Site__Agent__Maestro e91813a): 367,342 tokens; 17.01 USD by get_session at 09:19 (b.maestro read 15.97 at archive). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 13).
 
-Cost: 1.05 USD, 126,378 tokens of context (get_session, 09:16 UTC 9 Dec; it read 0 at 09:13, not a figure); pushes today: 12 (gen 13, this one included); paid tools: none.
+Cost: 1.05 USD, 126,378 tokens of context (get_session, 09:16 UTC 9 Dec; it read 0 at 09:13, not a figure); pushes today: 13 (gen 13, this one included); paid tools: none.
 
 ## Gen 13, 9 Dec 2026
 - 09:13 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 12" (e60904a), setup.json. Key made (signing sha256:c580474d0e8b8af5, encryption sha256:e2d72c2864df392c); public JSON sent to gen 12 at 09:16.
@@ -19,6 +19,7 @@ Cost: 1.05 USD, 126,378 tokens of context (get_session, 09:16 UTC 9 Dec; it read
 - 09:33 UTC: cl-2.crm.conductor gen 9 Accountant pass on re-check (Accountant 7b2c5ca; fix Conductor 58f4178), published. JML J1, G1 fix 1ab5b4d with cl-2.jml; R1 asked of Dinis in its session; root hook open.
 - 09:33 UTC: cl-2.crm.conductor gen 9 JML re-check: J1 met, G1 taken (Conductor 1ab5b4d); conditions, hook only (JML 6cf6aa8), published (old review to superseded/). State: ABP, Security, Accountant pass; JML hook only; waits on the Conductor root compact hook (infra).
 - 09:34 UTC: cl-2.crm.security gen 3: ABP conditions R1 only (ABP 68a0247, 10 denials); Accountant conditions C1 cost line with figure and pushes, C2 gen 2's close at archive (Accountant d832f92); Security conditions S1 setup.json previous_generation null (Security f218835). All published; candidate told. JML pending.
+- 09:34 UTC: cl-2.crm.security gen 3 JML conditions J1 restart.md not moved to gen 3; guidance G1 previous_generation null, G2 cost '0 tokens', G3 no co-author line, G4 parent gen 9 in files vs gen 8 in get_session and sessions.json (JML adfe44c), published; candidate told.
 - 09:33 UTC: round opened for cl-2.crm.security@dinis gen 3 (session_01Kw9UwBhZyRXzyzWsbH3uGW; started by cl-2.crm.conductor gen 8, get_session parent session_01Kw9UwBsmeerBViYWycS3aT; parent now gen 9). Site__Agent__Security: swap 4a67338 verified by clone against site/keys/retired/cl-2.crm.security-gen2.json only; 22daa71, be47ebd against gen 3's key only (signing sha256:94945f9c9af00d2b, enc sha256:29fe5409bf3d9f1f). Root .claude/settings.json present (after-compact.sh). Four reviewers asked; candidate told. Gen 2's round (ABP R1 only) closes unissued.
 
 ## Gen 12, 9 Dec 2026
