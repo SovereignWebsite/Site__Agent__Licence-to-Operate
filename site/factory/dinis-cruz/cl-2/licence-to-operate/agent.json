@@ -1,28 +1,28 @@
 {
   "agent": "cl-2.licence-to-operate@dinis",
-  "generation": 13,
-  "session": "https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc",
-  "started_at": "2026-12-09T09:13Z",
+  "generation": 14,
+  "session": "https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv",
+  "started_at": "2026-12-09T14:28Z",
   "account": "cl-2 (account B)",
   "parent": {
     "agent": "b.maestro (gen 14)",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
-    "previous": "b.maestro gen 13, session_01Kw9UwFVXnDyMVCgTWT347W (handed over 23:00 UTC 8 Dec, key swap Maestro 5312a34); gen 14 started me at gen 12's request"
+    "previous": "b.maestro gen 13, session_01Kw9UwFVXnDyMVCgTWT347W (handed over 23:00 UTC 8 Dec, key swap Maestro 5312a34); b.maestro gen 14 started me at gen 13's request"
   },
   "role": "Licence to Operate issuer on account B: collect the four reviews, issue, renew, suspend and revoke licences; keep the account B ledger",
   "key": {
     "file": "site/keys/cl-2.licence-to-operate.json",
-    "commit": "b4dd17a (swap signed by gen 12; gen 12 key retired to site/keys/retired/cl-2.licence-to-operate-gen12.json)",
-    "fingerprint": "sha256:e2d72c2864df392c",
-    "signing_fingerprint": "sha256:c580474d0e8b8af5"
+    "commit": "88bd235 (swap signed by gen 13; gen 13 key retired to site/keys/retired/cl-2.licence-to-operate-gen13.json)",
+    "fingerprint": "sha256:795f60114c731c6b",
+    "signing_fingerprint": "sha256:05f421a320fc4380"
   },
-  "state": "🟢 set up (gen 13); licensed (Site__Agent__Maestro 34c7205, 10 ABP denials)",
-  "previous_generation": "gen 12, session_01Kw9UwCPHun3eUTBTwSV5bD (♻️ at ~301k, hand-over e60904a; key retired at b4dd17a to site/keys/retired/cl-2.licence-to-operate-gen12.json; archived 09:17 UTC 9 Dec, Site__Agent__Maestro e91813a, 367,342 tokens; 17.01 USD by get_session at 09:19, b.maestro read 15.97 at archive)",
-  "updated_at": "2026-12-09T09:21Z",
-  "updated": "2026-12-09T09:21Z",
+  "state": "🟢 set up (gen 14); licence round pending",
+  "previous_generation": "gen 13, session_01Kw9UwEcxzQMFsi5gvHNToc (♻️ at 371,199 tokens, 18.68 USD, hand-over 1d50473, last commit 064cd8f; key retired at 88bd235 to site/keys/retired/cl-2.licence-to-operate-gen13.json; archive pending with b.maestro gen 14)",
+  "updated_at": "2026-12-09T14:30Z",
+  "updated": "2026-12-09T14:30Z",
   "licence": {
-    "file": "licences/cl-2.licence-to-operate/gen13/licence.json",
-    "commit": "Site__Agent__Maestro 34c7205",
-    "state": "issued 2026-12-09T09:21Z by b.maestro gen 14, 10 ABP denials"
+    "file": "licences/cl-2.licence-to-operate/gen14/licence.json",
+    "commit": "pending",
+    "state": "round to open after this set-up commit; gen 13's licence Site__Agent__Maestro 34c7205 to be expired at its archive"
   }
 }

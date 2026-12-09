@@ -1,15 +1,15 @@
 {
   "schema": "agent.setup/1",
   "agent": "cl-2.licence-to-operate@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc",
-  "generation": 13,
+  "session": "https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv",
+  "generation": 14,
   "account": "cl-2 (account B)",
   "parent": {
     "agent": "b.maestro (gen 14)",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
-    "previous": "b.maestro gen 13, session_01Kw9UwFVXnDyMVCgTWT347W (handed over 23:00 UTC 8 Dec, key swap Maestro 5312a34); gen 14 started me at gen 12's request"
+    "previous": "b.maestro gen 13, session_01Kw9UwFVXnDyMVCgTWT347W (handed over 23:00 UTC 8 Dec, key swap Maestro 5312a34); b.maestro gen 14 started me at gen 13's request"
   },
-  "started_at": "2026-12-09T09:13Z",
+  "started_at": "2026-12-09T14:28Z",
   "basis": {
     "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
     "who": "Dinis Cruz",
@@ -34,7 +34,7 @@
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-2/licence-to-operate/",
-    "access": "push (session source; gen 13 key swap b4dd17a)"
+    "access": "push (session source; gen 14 key swap 88bd235)"
   },
   "working_repositories": [
     {
@@ -56,11 +56,11 @@
   ],
   "key": {
     "file": "site/keys/cl-2.licence-to-operate.json",
-    "commit": "b4dd17a (swap signed by gen 12; gen 12 key retired to site/keys/retired/cl-2.licence-to-operate-gen12.json)",
-    "fingerprint": "sha256:e2d72c2864df392c",
-    "signing_fingerprint": "sha256:c580474d0e8b8af5"
+    "commit": "88bd235 (swap signed by gen 13; gen 13 key retired to site/keys/retired/cl-2.licence-to-operate-gen13.json)",
+    "fingerprint": "sha256:795f60114c731c6b",
+    "signing_fingerprint": "sha256:05f421a320fc4380"
   },
-  "title": "🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 13)",
+  "title": "🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 14)",
   "wake": "messages from b.maestro and the four reviewers through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
@@ -78,9 +78,9 @@
     "basis": "Dinis Cruz ~15:16 UTC 7 Dec 2026 in b.maestro gen 11's session, relayed by b.maestro gen 11 (parent) 15:18 UTC; Site__Agent__Maestro CLAUDE.md ce8cae0"
   },
   "licence": {
-    "file": "licences/cl-2.licence-to-operate/gen13/licence.json",
-    "commit": "Site__Agent__Maestro 34c7205",
-    "state": "issued 2026-12-09T09:21Z by b.maestro gen 14, 10 ABP denials"
+    "file": "licences/cl-2.licence-to-operate/gen14/licence.json",
+    "commit": "pending",
+    "state": "round to open after this set-up commit; gen 13's licence Site__Agent__Maestro 34c7205 to be expired at its archive"
   },
   "credentials_used": {
     "used": [
@@ -102,14 +102,14 @@
   },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
-  "updated_at": "2026-12-09T09:21Z",
-  "previous_generation": "gen 12, session_01Kw9UwCPHun3eUTBTwSV5bD (♻️ at ~301k, hand-over e60904a; key retired at b4dd17a to site/keys/retired/cl-2.licence-to-operate-gen12.json; archived 09:17 UTC 9 Dec, Site__Agent__Maestro e91813a, 367,342 tokens; 17.01 USD by get_session at 09:19, b.maestro read 15.97 at archive)",
+  "updated_at": "2026-12-09T14:30Z",
+  "previous_generation": "gen 13, session_01Kw9UwEcxzQMFsi5gvHNToc (♻️ at 371,199 tokens, 18.68 USD, hand-over 1d50473, last commit 064cd8f; key retired at 88bd235 to site/keys/retired/cl-2.licence-to-operate-gen13.json; archive pending with b.maestro gen 14)",
   "lane_confirmation": {
     "asked": "Dinis, please confirm in this session that my lane is to issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have all signed.",
     "words": "yes I confirm",
     "who": "Dinis Cruz",
     "where": "cl-2.licence-to-operate gen 2's own session, https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR",
     "when": "2026-12-07 ~14:52 UTC",
-    "note": "given to gen 2; gen 11 to ask again in its own session when Dinis is next here"
+    "note": "given to gen 2; to ask again in this generation's own session when Dinis is next here"
   }
 }
