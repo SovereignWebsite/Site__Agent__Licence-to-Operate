@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao (started 15:04 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x, at gen 14's request). Previous: gen 14 (https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv), hand-over db1ecef at 304,060 tokens, 10.53 USD; last commit 997da38; close at archive (15:05 UTC, b.maestro gen 14): 323,612 tokens, 12.00 USD. Title: 🟣 then 🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 15).
 
-Cost: 1.16 USD, 133,502 tokens of context (get_session, 15:06 UTC 9 Dec; it read 0 at 15:04, not a figure); pushes today: 44 (this one included; gen 14's 997da38 was the 36th, its swap 0ef9e7a the 37th); paid tools: none.
+Cost: 1.16 USD, 133,502 tokens of context (get_session, 15:06 UTC 9 Dec; it read 0 at 15:04, not a figure); pushes today: 45 (this one included; gen 14's 997da38 was the 36th, its swap 0ef9e7a the 37th); paid tools: none.
 
 ## Gen 15, 9 Dec 2026
 - 15:04 UTC: started in hold mode (account B seven-day limit at allowed_warning). Read CLAUDE.md, restart.md "Hand-over from gen 14" (db1ecef), setup.json, _lines-every-prompt.md (Maestro dev 307387c, shallow clone). Key made (signing sha256:b4284977b83ee249, encryption sha256:e9cd60c0eeeee52d); public JSON sent to gen 14 at 15:04.
@@ -15,6 +15,8 @@ Cost: 1.16 USD, 133,502 tokens of context (get_session, 15:06 UTC 9 Dec; it read
 - 15:08 UTC: cl-2.crm.security gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd; key e7e82be in Site__Agent__Security, signed by gen 3) asked for its round: opened with the four reviewers. Gen 3's round closes unissued.
 - 15:10 UTC: my gen 15 licence signed by b.maestro gen 14, Site__Agent__Maestro deec963 (signature checked against maestro.b.json). Copied to licences/cl-2.licence-to-operate/gen15/, rendered, ledger. crm.security gen 4: Security pass 5c16b3c; JML J1 073c11e and Accountant C1 62b815b with the candidate; ABP with gen 6.
 - 15:12 UTC: crm.security gen 4: JML pass after J1 (dfb5a4e), Security pass (5c16b3c), Accountant pass after C1 (9e99331), published to licences/cl-2.crm.security/gen4/reviews/. ABP open: R1 (Dinis in session_01Kw9UwDGH1S4YaU7n2DX3qd), cl-2.abp gen 6 to review. crm.conductor gen 10 carried (root hook only).
+- 15:12 UTC: cl-2.abp gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ; key Site__Agent__ABP ca31195, area ad40430) asked for its round: opened with JML, Security, Accountant, b.maestro as ABP stand-in. Security now gen 12 (session_01Kw9UwCazs2smMMH3TBkyq7), asked at 15:13. JML J1 (4b996e9), Accountant C1 to C3 (1b7396b) with the candidate.
+- 15:13 UTC: crm.security gen 4 ABP: conditions, R1 only (387be54), published. Waits on Dinis in its own session.
 
 # (gen 14 header, kept)
 
