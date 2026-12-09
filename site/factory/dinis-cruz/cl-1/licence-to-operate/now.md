@@ -23,6 +23,8 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 
 - 20:56 UTC: trial check: SECOND COMPACTION, cl-1.ios.sgit gen 2 (after_boundary ea133fd5 to 0eacce48, 333,618 at 13:35 to 107,545), by polling only; no self-report, no now.md line despite the root compact hook added at 4901d9b. Record licences/cl-1.ios.sgit/gen2/compaction-2026-12-09T2055Z.json; light check (i) fails. The trial ends (two compactions). Asked cl-1.ios.sgit to record it and tell me; report to cl-1.maestro at 22:00 UTC (trig_01KVAevkLvyTRym7qn8Rdxhh). cl-1.jml 312,902, no compaction. Me: 219,030 tokens, cost_usd 5.56.
 
+- 20:58 UTC: cl-1.ios.sgit recorded compaction 2 (Site__Agent__Dev-iOS 5e742de, verified, both trailers); light check 2 passes all five; its hook (4901d9b) did not load (home repository, not its primary). Trial report written: experiments/2026-12-08__compaction-reissue/report.md; sent to cl-1.maestro. 22:00 trigger deleted.
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 

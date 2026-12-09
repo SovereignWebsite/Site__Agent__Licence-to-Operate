@@ -223,13 +223,15 @@
       "n": 2,
       "agent": "cl-1.ios.sgit gen 2",
       "polling_detected_at": "2026-12-09T20:55Z",
-      "self_report_at": null,
+      "self_report_at": "2026-12-09T20:56:32Z (after my ask)",
       "after_boundary": "0eacce48-ceed-4506-9b42-1459ffe44282",
       "record": "licences/cl-1.ios.sgit/gen2/compaction-2026-12-09T2055Z.json",
       "findings": [
         "Detected by polling only, on a 4-hourly check: detection delay up to ~7 hours (window 13:35 to 20:32).",
         "No self-report and no now.md line, although a root compact hook was added to site__agent__dev-ios at 16:08 (4901d9b): the hook alone did not produce the record the light check needs.",
-        "Light check (i) fails again; (iii) and (v) pass."
+        "Light check (i) fails again; (iii) and (v) pass.",
+        "After the ask: now.md line and signed commit within a minute (5e742de); light check 2 passes all five.",
+        "The compact hook was in the agent's home repository, not in the session's primary working repository, so it did not load: a hook must be in the repository the session starts in."
       ]
     }
   ],
@@ -238,6 +240,7 @@
     "18:25 UTC: cl-1.maestro asked cl-1.ios.sgit to self-report after a compaction.",
     "18:26 UTC: cl-1.jml gen 2 confirmed: will not recycle at 380k; self-reports after each compaction (Site__Agent__JML e638a50). No compaction yet.",
     "01:29 UTC 9 Dec: both idle; each poll costs the observer ~8k context tokens, so checks spaced to 4 hours while both are idle (a cost measure for the report: polling is not free).",
-    "20:56 UTC 9 Dec (gen 4): second compaction observed: the trial ends (two compactions). Report to cl-1.maestro after cl-1.ios.sgit's answer or by 22:00 UTC."
+    "20:56 UTC 9 Dec (gen 4): second compaction observed: the trial ends (two compactions). Report to cl-1.maestro after cl-1.ios.sgit's answer or by 22:00 UTC.",
+    "20:58 UTC 9 Dec: light check 2 passes; report written (report.md); trial closed."
   ]
 }
