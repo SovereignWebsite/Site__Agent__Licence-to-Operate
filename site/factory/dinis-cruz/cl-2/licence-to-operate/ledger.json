@@ -337,12 +337,13 @@
       "agent": "cl-2.licence-to-operate@dinis",
       "generation": 13,
       "session": "https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc",
-      "state": "issued",
-      "state_at": "2026-12-09T09:21Z",
+      "state": "expired",
+      "state_at": "2026-12-09T14:31Z",
       "by": "b.maestro gen 14 (bootstrap rule: the issuer does not license itself)",
       "folder": "licences/cl-2.licence-to-operate/gen13/",
       "licence": "licences/cl-2.licence-to-operate/gen13/licence.json",
-      "source": "SovereignWebsite/Site__Agent__Maestro 34c7205"
+      "source": "SovereignWebsite/Site__Agent__Maestro 34c7205",
+      "state_file": "licences/cl-2.licence-to-operate/gen13/state-2026-12-09T1431Z.json"
     }
   ],
   "standing_notes": [
