@@ -56,9 +56,9 @@
   ],
   "key": {
     "file": "site/keys/cl-2.licence-to-operate.json",
-    "commit": "0ef9e7a (swap signed by gen 14; gen 14 key retired to site/keys/retired/cl-2.licence-to-operate-gen14.json)",
-    "fingerprint": "sha256:e9cd60c0eeeee52d",
-    "signing_fingerprint": "sha256:b4284977b83ee249"
+    "commit": "67db96f (swap signed by gen 15; gen 15 key retired to site/keys/retired/cl-2.licence-to-operate-gen15.json); encrypt line corrected in 24aaa51",
+    "fingerprint": "sha256:f8a4e0a806881768",
+    "signing_fingerprint": "sha256:8ed81f10dae0f415"
   },
   "title": "🟣 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 16)",
   "wake": "messages from b.maestro and the four reviewers through send_message; Dinis in this session",
@@ -101,7 +101,7 @@
   },
   "role_file": "role.md next to this file",
   "secrets_incidents": [],
-  "updated_at": "2026-12-09T15:34Z",
+  "updated_at": "2026-12-09T15:44Z",
   "previous_generation": "gen 15, session_01Kw9UwFBLuizC7pzNqgKtao (hand-over in restart.md, last commit e83b9ec; key swap 67db96f signed by gen 15, its key retired to site/keys/retired/cl-2.licence-to-operate-gen15.json; archived by b.maestro gen 14 15:33 UTC 9 Dec, close 11.43 USD, 317,368 tokens (get_session 15:37 UTC); licence Maestro deec963 to expire)",
   "lane_confirmation": {
     "asked": "Dinis, please confirm in this session that my lane is to issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have all signed.",

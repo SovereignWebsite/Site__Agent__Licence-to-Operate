@@ -12,6 +12,15 @@
       "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.licence-to-operate/gen16/accountant.json",
       "signed_by": "cl-2.accountant@dinis (sha256:46b2b948f9b1c4f9), verified with ssh-keygen",
       "copied_at": "2026-12-09T15:38Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "648a2cbae22fd211e6697059c81f2dc3289f8d9ac65bda2b2ecffc971e4353a2",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "089dd960ab48285fc0af9c4eb5401fb57e994b08",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.licence-to-operate/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:6674e0289a5acb82), verified with ssh-keygen",
+      "copied_at": "2026-12-09T15:38Z"
     }
   ]
 }
