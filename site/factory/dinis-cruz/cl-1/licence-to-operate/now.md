@@ -6,8 +6,9 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - Started by cl-1.maestro gen 2 (Dinis allowed it to recycle its agents itself, 8 Dec, relayed).
 - Read: CLAUDE.md, README.md, restart.md (7aeebd5), now.md, role.md, setup.json, agent.json; Site__Agent__JML cl-3/.agent-setup.md (draft 0.30).
 - Key: made with tools/setup-signing.sh, signing sha256:d803503058b7c417 (fingerprint sha256:44898660119a13c6), not committed by me. Public key file sent to gen 3 at 16:53 UTC to publish in place in both repositories, signed by its key, as its last commits.
-- ~16:58 UTC: gen 3 published my key in place: b0d23b2 here, 6be43ba on Site__Licences-To-Operate, each its last commit, signed by its key, verified with ssh-keygen against gen 3's key at the parent; files identical to mine; gen 3's key at site/keys/retired/cl-1.licence-to-operate-gen3.json. Set-up done: 🟣 to 🟢. Reported to cl-1.maestro; gen 3 may be archived (its call).
+- ~16:55 UTC: gen 3 published my key in place: b0d23b2 here, 6be43ba on Site__Licences-To-Operate, each its last commit, signed by its key, verified with ssh-keygen against gen 3's key at the parent; files identical to mine; gen 3's key at site/keys/retired/cl-1.licence-to-operate-gen3.json. Set-up done: 🟣 to 🟢. Reported to cl-1.maestro; gen 3 may be archived (its call).
 - Trial: gen 3's check trig_018nVupYSufpZCMNmWhrtimK deleted; mine trig_01QHrsun2GWMkKvidYHy5Sy8 fires 20:55 UTC.
+- ~16:57 UTC: reported to cl-1.maestro (key commits, bebc0f9, gen 3 may be archived, the 6.1a question); asked cl-1.jml for my gen 4 JML review and cl-1.design's when ready.
 - Open for cl-1.maestro: .agent-setup.md 0.30 6.1a (Site__Agent__Maestro CLAUDE.md 501e19b, Dinis 9 Dec ~15:27 UTC) says the Licence to Operate issuer runs on Sonnet and compacts, not recycles; this repository's CLAUDE.md and my start prompt still say 380k, so I keep 380k until told.
 
 ## Gen 3 log (kept as written)

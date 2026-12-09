@@ -59,7 +59,7 @@
       "role": "keeper of the licences site https://licences-to-operate.sovereignweb.site (proposal section 9): static mirror of the signed ledgers",
       "access": "push (gen 4: attach with add_repo push when I next push there)",
       "push_needed": true,
-      "checked": "2026-12-09T16:58Z gen 4 key published there by gen 3 in 6be43ba (verified with ssh-keygen); attach with add_repo push when I next push"
+      "checked": "2026-12-09T16:55Z gen 4 key published there by gen 3 in 6be43ba (verified with ssh-keygen); attach with add_repo push when I next push"
     }
   ],
   "key": {
@@ -102,7 +102,7 @@
   },
   "role_file": "role.md next to this file: Do, Never, Policy, Wrong session",
   "secrets_incidents": [],
-  "updated_at": "2026-12-09T16:58Z",
+  "updated_at": "2026-12-09T16:55Z",
   "predecessor": {
     "generation": 3,
     "session": "https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT",
