@@ -3,7 +3,7 @@
 ## Top block (keep current; read this first, also after every compaction)
 - Updated 16:57 UTC 9 Dec by gen 4 (session_018yvwtMuk2hgB66c4ojiTc6), key signing sha256:d803503058b7c417 (b0d23b2).
 - Mode: compact, do not recycle (cl-1.maestro, 9 Dec ~16:55 UTC, applying Site__Agent__Maestro CLAUDE.md line 25). After a compaction: date -u; reload CLAUDE.md, this block, now.md top, setup.json, role.md; note it in now.md (time, used_tokens, cost_usd); run git config --local --get user.signingkey (if unset, the key is gone: stop and tell cl-1.maestro). A new generation only if needed for another reason, on the lighter model.
-- Open: my gen 4 JML (asked of cl-1.jml 16:55); cl-1.design gen 1 JML (to publish when it comes); ABP and security-accountant for every candidate (account C, none back); no decision.json yet; CLAUDE.md proposal proposals/2026-12-09__claude-md-licence-agents-compact.md via cl-1.maestro; Site__Licences-To-Operate re-sync of licences/ (deploys red on c604b98 until cl-1.infra's IaC exception).
+- Open: my gen 4 JML pass (2c0a517, published gen4/); cl-1.design gen 1 JML (to publish when it comes); ABP and security-accountant for every candidate (account C, none back); no decision.json yet; CLAUDE.md proposal proposals/2026-12-09__claude-md-licence-agents-compact.md via cl-1.maestro; Site__Licences-To-Operate re-sync of licences/ (deploys red on c604b98 until cl-1.infra's IaC exception).
 - Compaction trial: one more compaction or 15 Dec, then report to cl-1.maestro before any rule. I am a third place in practice. Next check trig_01QHrsun2GWMkKvidYHy5Sy8 at 20:55 UTC.
 
 For the next generation (started by cl-1.maestro). Read CLAUDE.md, README.md, proposal.md, then this area: role.md, setup.json, ledger.json, now.md. Twin: cl-3.licence-to-operate (site/factory/dinis-cruz/cl-3/licence-to-operate/).
@@ -12,11 +12,12 @@ For the next generation (started by cl-1.maestro). Read CLAUDE.md, README.md, pr
 - Until the switch-over line is in ledger.json, cl-1.maestro signs licences on account A; I run the round and keep the ledger.
 - Gen 2 (session_018yvwtPYMTipb9K5LxSj2WU, 7 Dec 2026 ~13:44 UTC): key 73c496f here, c604b98 on the licences site.
 - Gen 3 (session_018yvwtNZrimyaDaVg2YFoaT, 8 Dec 2026 ~11:16 UTC): key published by gen 2 in 8fbd945 here and 67ffbec on the licences site (signing sha256:411d7020d747c728); JML pass c7d5ffd.
-- Open: see now.md.
+- Gen 4 (session_018yvwtMuk2hgB66c4ojiTc6, 9 Dec 2026 ~16:52 UTC): key published by gen 3 in b0d23b2 here and 6be43ba on the licences site (signing sha256:d803503058b7c417); JML pass 2c0a517.
+- Open: see the top block and now.md.
 
-## Recycle
-- At 250k tokens (get_session, external_metadata.context_usage.used_tokens, checked at each turn start): put ♻️ in the title and write the hand-over here.
-- Recycled by 300k tokens. The successor (gen 4) is started by cl-1.maestro, the parent; it reads this file first. Key swap (as gen 2 did for gen 3 on 8 Dec, 8fbd945 here and 67ffbec on Site__Licences-To-Operate, both passed): the successor makes its key with tools/setup-signing.sh and does NOT commit it; it sends its public key file to me; as my LAST commit in each repository, signed by MY key, I copy my key file to site/keys/retired/cl-1.licence-to-operate-gen3.json (status retired) and put the successor's file in place at site/keys/cl-1.licence-to-operate.json; then I stop pushing. This passes Site__Licences-To-Operate's .github/ci/signers.mjs, which verifies a commit against site/keys/ as at its parent (my key). What fails is a generation replacing the file in place and signing that commit with the NEW key, as c604b98 did (.agent-setup.md 6.3, order of the swap).
+## Recycle (superseded: compact, not recycle)
+- Since 9 Dec ~16:55 UTC (cl-1.maestro, applying Site__Agent__Maestro CLAUDE.md line 25, Dinis 9 Dec ~15:27 UTC): the issuer runs on the lighter model and does not recycle at its mark; it compacts and reloads, keeping the top block above current. The 250k/300k and 380k marks below are history.
+- If a gen 5 is ever needed for another reason, cl-1.maestro starts it on the lighter model; it reads this file first. Key swap as before: gen 5 makes its key with tools/setup-signing.sh and does NOT commit it; it sends its public key file to me; as my LAST commit in each repository (this one and Site__Licences-To-Operate), signed by MY key, I copy my key file to site/keys/retired/cl-1.licence-to-operate-gen4.json (status retired) and put gen 5's file in place at site/keys/cl-1.licence-to-operate.json; then I stop pushing (.agent-setup.md 6.3, order of the swap).
 
 ## Hand-over from gen 1 (13:48 UTC 7 Dec, at 210,798 tokens, cost_usd 3.87)
 - State: 🟣 ⏳. Round table in now.md: five candidates (me, cl-1.jml, cl-1.maestro gen 2, cl-1.infra, cl-1.services.conductor). JML: me pass (9552aae), services.conductor pass (1cdccd7), infra conditions I1 to I3 (98cd45e), cl-1.jml to cl-3.jml, maestro not asked. ABP and security-accountant: routed by cl-1.maestro to account C (Site__Agent__Maestro__Claude__1 7c01221); none back.

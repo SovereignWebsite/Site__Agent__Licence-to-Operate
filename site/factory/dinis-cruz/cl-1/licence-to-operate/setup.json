@@ -96,7 +96,7 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "gen 4: JML to ask of cl-1.jml; ABP and security-accountant wait on account C; signer: me, on Dinis's word (~14:20 UTC 7 Dec), until his signing workflow exists"
+    "state": "gen 4: JML pass (cl-1.jml gen 2, Site__Agent__JML 2c0a517; published in licences/cl-1.licence-to-operate/gen4/); ABP and security-accountant wait on account C; signer: me, on Dinis's word (~14:20 UTC 7 Dec), until his signing workflow exists"
   },
   "credentials_used": {
     "used": [
@@ -106,7 +106,7 @@
   },
   "role_file": "role.md next to this file: Do, Never, Policy, Wrong session",
   "secrets_incidents": [],
-  "updated_at": "2026-12-09T16:57Z",
+  "updated_at": "2026-12-09T16:59Z",
   "predecessor": {
     "generation": 3,
     "session": "https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT",

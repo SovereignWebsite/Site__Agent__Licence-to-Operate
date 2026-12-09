@@ -12,6 +12,11 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - 16:55 UTC: gen 3 confirmed the swap (b0d23b2, 6be43ba), has stopped pushing; get_session shows it archived at 16:54 UTC (cost_usd 29.17, 374,789 tokens).
 - 16:55 UTC: cl-1.maestro: Site__Agent__Maestro CLAUDE.md line 25 (Dinis, 9 Dec ~15:27 UTC) applies on account A: I do not recycle at my mark; I compact and reload, keeping restart.md's top block current; round unchanged; next generation, if ever needed, on the lighter model. Asked for a usage baseline and a CLAUDE.md proposal through it.
 - 16:57 UTC: done: usage/baseline-2026-12-09.json; setup.json recycle mode compact; restart.md top block; proposals/2026-12-09__claude-md-licence-agents-compact.md (with a note that tools/after-compact.sh maps only cl-2's area). Title drops the recycle mark.
+- 16:59 UTC: cl-1.jml gen 2: my gen 4 JML is pass (Site__Agent__JML 2c0a517, verified with ssh-keygen against cl-1.jml's key at the parent, signing sha256:f7d2c5510ac9ba49; both trailers); published licences/cl-1.licence-to-operate/gen4/ with manifest.json. Non-blocking, fixed in the same commit: L4-2 role.md names cl-1.decisions@dinis; L4-3 restart.md gen 4 line, gen 5 and the gen4 retired path, Recycle section replaced by the compaction rule; L4-4 cost line below. L4-1 (model and recycling) is cl-1.maestro's and is settled by its 16:55 message.
+- Round table, my row: cl-1.licence-to-operate gen 4: JML pass (2c0a517), folder gen4; ABP and security-accountant wait on account C; signer: me.
+
+## Cost line
+- Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows.
 
 ## Gen 3 log (kept as written)
 
