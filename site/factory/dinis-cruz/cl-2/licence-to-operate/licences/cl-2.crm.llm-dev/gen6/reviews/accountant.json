@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc), 14:18 UTC 9 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__LLM dev at 29d5f04 (clone): swap 49878f5, area site/factory/dinis-cruz/cl-2/crm/llm-dev/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session read by me at 14:18 UTC 9 Dec: created 14:14 UTC, parent cl-2.crm.conductor gen 9; context_usage 0 and no usage figure yet (mid-turn); configured model matches the served model; memory_mode read only. Model not named here.",
   "now.md gen 6 cost line: 'just started; cost line from get_session at the next read.' No read time, pushes or paid tools (1 push by gen 6 on 9 Dec by the clone: 29d5f04).",
@@ -28,5 +28,12 @@
  ],
  "guidance": [
   "Gen 5 closed at 17.13 USD, near the top of the conductor's 5 to 20 USD per-session quote; its line stopped at 9.62 USD at 00:43. Refresh the cost line at each wake, not only at start and hand-over."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T14:28Z",
+  "commit": "Site__Agent__LLM dev e46d708 (clone, all files read at this head)",
+  "C1": "met: 'cost unknown: get_session reads 0 tokens and no cost (read 14:27 UTC, lagging); pushes on 9 Dec by gen 6: 4; paid tools: none'",
+  "C2": "met: gen 5's close (17.13 USD, 370,366 tokens) in now.md and setup.json previous_generation.close",
+  "result": "pass"
+ }
 }
