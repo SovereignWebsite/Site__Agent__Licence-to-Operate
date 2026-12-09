@@ -7,7 +7,7 @@
   "parent": {
     "agent": "b.maestro (gen 14)",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
-    "previous": "gen 13, session_01Kw9UwFVXnDyMVCgTWT347W (handed over 23:00 UTC 8 Dec, key swap Maestro 5312a34); gen 14 started me at gen 12's request"
+    "previous": "b.maestro gen 13, session_01Kw9UwFVXnDyMVCgTWT347W (handed over 23:00 UTC 8 Dec, key swap Maestro 5312a34); gen 14 started me at gen 12's request"
   },
   "role": "Licence to Operate issuer on account B: collect the four reviews, issue, renew, suspend and revoke licences; keep the account B ledger",
   "key": {
