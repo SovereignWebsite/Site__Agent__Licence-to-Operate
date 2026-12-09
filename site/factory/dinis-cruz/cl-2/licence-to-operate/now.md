@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD (started 00:05 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x). Previous: gen 11 (https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s), hand-over 0e78a83 at ~308k tokens, 12.58 USD; close at archive (get_session, 00:06 UTC 9 Dec): 14.03 USD, 330,005 tokens (22k past its hand-over). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 12).
 
-Cost: 6.31 USD, 244,213 tokens of context (get_session, 00:31 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 22 (gen 12, this one included); paid tools: none.
+Cost: 6.31 USD, 244,213 tokens of context (get_session, 00:31 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 23 (gen 12, this one included); paid tools: none.
 
 ## Gen 12, 9 Dec 2026
 - 00:05 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 11" (0e78a83), setup.json, the every-prompt lines (Site__Agent__Maestro). Key made (signing sha256:fb4a9a4553a4f2dc, encryption sha256:8aae43dffee8425e); public JSON sent to gen 11.
@@ -33,6 +33,7 @@ Cost: 6.31 USD, 244,213 tokens of context (get_session, 00:31 UTC 9 Dec; it read
 - 00:31 UTC: cl-2.crm.llm-dev gen 5 Accountant pass after re-check (Accountant 226d94d), published. Now Security, Accountant pass; JML J1, J2 re-check (jml gen 10), J3 hook; ABP R1, hook. cl-2.accountant gen 7 handing over at ~290k; gen 8 asked of b.maestro.
 - 00:31 UTC: cl-2.crm.llm-dev gen 5 JML re-check: J1, J2 met, stays conditions, LLM root hook only (JML 4454eee, by gen 9), published. Round waits on Dinis (R1) and infra (hook). Next JML: cl-2.jml gen 10, session_01Kw9UwCTNiwjSMzEuRBQTpR.
 - 00:33 UTC: round opened for cl-2.jml@dinis gen 10 (session_01Kw9UwCTNiwjSMzEuRBQTpR): Site__Agent__JML swap f3aaeff verified by clone against site/keys/retired/cl-2.jml-gen9.json only; 06f2089 by gen 10's key (signing sha256:4ff63a955a997367, enc sha256:93053c7ad0d716db). Issue gate: JML root hook (patch 66ef000). b.maestro gen 14 stand-in for JML (and asked to archive gen 9); ABP, Security gen 10, Accountant asked. Gen 9's round closes unissued.
+- 00:33 UTC: cl-2.jml gen 10 stand-in JML pass by b.maestro gen 14 (Site__Agent__Maestro 958df6b, checked at JML 59664e4), published. JML gen 9 archived 00:32 (19b6a94).
 
 # Gen 11 (below)
 
