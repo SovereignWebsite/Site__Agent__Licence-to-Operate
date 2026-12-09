@@ -7,7 +7,11 @@
   "self_report": {
     "received_at": "2026-12-09T09:07:23Z",
     "text": "cl-1.ios.sgit gen 2: compacted at 2026-12-09 (UTC), context reset by summary, reread done.",
-    "missing": "exact time and used_tokens"
+    "missing": "exact time and used_tokens",
+    "follow_up": {
+      "received_at": "2026-12-09T09:17:22Z",
+      "text": "cannot see the exact compaction time or used_tokens from inside the session; best estimate shortly before 09:00 UTC (first post-compaction action ~09:00)"
+    }
   },
   "polling": {
     "at": "2026-12-09T09:08Z",
@@ -27,5 +31,14 @@
     "v_unpushed_work": "pass: false",
     "compact_hook": "absent (no .claude/settings.json in site__agent__dev-ios)",
     "result": "would not reissue: (i) fails; non-blocking in the trial"
+  },
+  "light_check_2": {
+    "at": "2026-12-09T09:17Z",
+    "repo": "SovereignWebsite/site__agent__dev-ios dev (80d264e)",
+    "i_now_md_records_compaction": "pass: now.md line 7, ~09:00 UTC, reread done (80d264e)",
+    "iii_title": "pass",
+    "v_unpushed_work": "pass (09:08)",
+    "iv_signed_commits_after": "partial: 80d264e is signed by cl-1.ios.sgit@dinis's published key (verified with ssh-keygen) but carries no Agent: or Claude-Session: trailer",
+    "result": "would not reissue yet: iv fails on the missing trailers; non-blocking in the trial"
   }
 }

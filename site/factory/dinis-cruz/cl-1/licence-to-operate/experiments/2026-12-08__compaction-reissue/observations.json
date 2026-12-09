@@ -146,9 +146,13 @@
         "Self-report was the only signal: get_session at 09:08Z had no after_boundary and used_tokens 782,433 (no drop).",
         "Self-report lacked the exact time and tokens.",
         "Light check (i) fails: no compaction entry in its now.md; no compact hook in its repository.",
-        "No licence to suspend (JML fail), so only the record."
+        "No licence to suspend (JML fail), so only the record.",
+        "The agent cannot see its own compaction time or tokens from inside the session (only get_session can, if it shows them).",
+        "After the ask, it wrote the now.md line within 10 minutes (80d264e, signed) but without trailers: light check iv fails."
       ],
-      "record": "licences/cl-1.ios.sgit/gen2/compaction-2026-12-09T0907Z.json"
+      "record": "licences/cl-1.ios.sgit/gen2/compaction-2026-12-09T0907Z.json",
+      "estimated_compaction_at": "~2026-12-09T08:55-09:00Z (agent's estimate)",
+      "self_report_delay": "~7-12 minutes after compaction"
     }
   ],
   "notes": [
