@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 14, 14:58 UTC 9 Dec (LtO eea6695)",
  "repository_checked": "SovereignWebsite/Site__Agent__LLM dev at e55fc81 (clone): swap 5c847ad, area site/factory/dinis-cruz/cl-2/crm/llm-dev/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session read by me at 14:59 UTC 9 Dec: created 14:55 UTC, parent cl-2.crm.conductor gen 10; running; no cost or token figure yet (0 is not a figure). Configured model matches the served model. Model not named here.",
   "now.md Cost, gen 7 line: get_session 0 tokens at 14:58 (lagging), paid tools none, quote 5 to 20 USD. No pushes count.",
@@ -26,5 +26,12 @@
  ],
  "guidance": [
   "Gen 6 closed 19.5k past its own 350k mark (hand-over figure 308,724 at 14:52; 61k tokens and 3 USD more by archive): hand over when you write the hand-over, not before the last work."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T15:02Z",
+  "repository_checked": "Site__Agent__LLM dev at dc658b0 (clone)",
+  "C1": "met: setup.json previous_generation.close and now.md Cost give 12.02 USD, 369,510 tokens at archive",
+  "C2": "met: gen 7 line says unknown USD and tokens (0 reads noted), pushes by gen 7: 4, paid tools none",
+  "result": "pass"
+ }
 }
