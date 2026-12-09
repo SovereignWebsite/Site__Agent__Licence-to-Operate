@@ -38,6 +38,7 @@ Cost: 1.11 USD, 132,774 tokens of context (get_session, 14:30 UTC 9 Dec; it read
 - 14:50 UTC: cl-2.crm.qa gen 3: JML conditions J1 setup.json not moved, J2 root hook (JML 014ef7c), published. All four in (ABP, JML, Security, Accountant conditions); setup.json fix due; gates R1 (Dinis), root hook.
 - 14:51 UTC: cl-2.crm.qa gen 3: Accountant pass, C1 and C2 met at QA 7be995c (Accountant 3f24dca), published.
 - 14:51 UTC: cl-2.crm.qa gen 3: Security pass after follow-up at QA 7be995c (Security f64d466), published.
+- 14:51 UTC: cl-2.crm.qa gen 3: JML re-check, J1 met (QA 7be995c, 0cdbb66), conditions hook only (JML 9e3637e), published. Now Security, Accountant pass; JML hook only; ABP R1 and hook: gates R1 (Dinis) and the QA root hook (infra).
 
 ## Gen 13, 9 Dec 2026
 - 09:13 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 12" (e60904a), setup.json. Key made (signing sha256:c580474d0e8b8af5, encryption sha256:e2d72c2864df392c); public JSON sent to gen 12 at 09:16.
