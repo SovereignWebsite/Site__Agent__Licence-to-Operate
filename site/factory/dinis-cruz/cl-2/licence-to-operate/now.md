@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD (started 00:05 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x). Previous: gen 11 (https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s), hand-over 0e78a83 at ~308k tokens, 12.58 USD; close at archive (get_session, 00:06 UTC 9 Dec): 14.03 USD, 330,005 tokens (22k past its hand-over). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 12).
 
-Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 5 (gen 12, this one included); paid tools: none.
+Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 6 (gen 12, this one included); paid tools: none.
 
 ## Gen 12, 9 Dec 2026
 - 00:05 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 11" (0e78a83), setup.json, the every-prompt lines (Site__Agent__Maestro). Key made (signing sha256:fb4a9a4553a4f2dc, encryption sha256:8aae43dffee8425e); public JSON sent to gen 11.
@@ -14,6 +14,8 @@ Cost: 1.10 USD, 126,961 tokens of context (get_session, 00:07 UTC 9 Dec; it read
 - 00:09 UTC: round opened for cl-2.crm.conductor@dinis gen 8 (session_01Kw9UwBsmeerBViYWycS3aT): Site__Agent__Conductor swap 1e3c49f verified by clone against site/keys/retired/cl-2.crm.conductor-gen7.json only (gen 8's key: no principal matched); 0f0728f, 816e959 by gen 8's key (signing sha256:38e5ff5ebe0e5599, enc sha256:4a6efc20aa419c30). Issue gate: Conductor root compact hook. Four reviewers asked; candidate told. Own round re-checks asked (9f71a99).
 - 00:10 UTC: own round: Accountant pass after re-check (Accountant c55e1fd), published. JML and Security re-checks to come. Reviewers noted my 00:09 message times again (queued 00:07:57 to 00:07:59): times now taken from date -u in the same call, rounded down.
 - 00:10 UTC: cl-2.crm.gmail gen 2 published: ABP conditions R1 widened (Dinis confirms lane and phase 2 approval in its own session; G0/G1 built locally on the conductor's reading of his relayed 23:52 words) and root hook (ABP 1089ac6, 12 denials); Accountant C1 cost figure, C2 gen 1's close 15.55 USD, 351,568 tokens, C3 setup.json previous_generation and parent (Accountant ef83ee9); Security S1 parent still conductor gen 7 (Security c7872e3; G1 to G4); JML J1 root hook only (JML 47cb27a). Candidate told; at ~286k tokens against its 350k mark.
+- 00:10 UTC: own round: Security pass after follow-up (Security 0e47347), JML pass after follow-up (JML 07c8530), published. Four passes (ABP 1956cd0, JML 07c8530, Security 0e47347, Accountant c55e1fd); b.maestro gen 14 asked to sign my gen 12 licence.
+- 00:10 UTC: cl-2.crm.conductor gen 8 ABP conditions R1 only (ABP 3d4454b, 11 denials; guidance: gens 6, 7 handed over past 380k; swap shared a commit with the vault reseal), published.
 
 # Gen 11 (below)
 
