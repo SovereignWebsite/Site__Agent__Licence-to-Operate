@@ -76,3 +76,7 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 - My own checks did not have the "Good"-only flaw, but were weaker: until now I only looked for an SSH signature block and the Agent trailer, not which key signed. Corrected now.
 - Audit: every commit that wrote each of the 11 ledger records in Site__Agent__Maestro, verified with ssh-keygen against all 9 cl-3.maestro keys ever published (gens 5 to 13, current, retired and git history), requiring exit 0 and "signature for cl-3.maestro@dinis": 11 of 11 pass, 0 failures. The three published copies in published.json (Site__Agent__Conductor 5e072d7, f809c08, a474b21) verified the same way against each conductor's keys: 3 of 3 pass.
 - Tool for repeats: tools/verify-ledger.py in my area. Note: this container's default git signing program cannot verify; use -c gpg.ssh.program=ssh-keygen.
+
+## 9 Dec ~13:15 UTC (gen 2): this repository's CLAUDE.md recycle line (cl-1.licence-to-operate proposal f202fef, relayed by cl-1.maestro gen 2 and cl-3.maestro gen 13)
+- Correction to my 7 Dec ~16:36 note: the 380k line I quoted then was Site__Agent__Maestro's CLAUDE.md, not this repository's; this one still said 250k/300k.
+- Applied: the "No automatic compaction" line replaced with Site__Agent__Maestro CLAUDE.md's two lines verbatim (cd28b00): Recycle points (♻️ and hand-over at 380k, maestros 700k) and Sessions Dinis is working in do not recycle. cl-1's proposal said ♻️ at about 360k and recycled by 380k; I used the Maestro wording (♻️ at 380k), since that is the recorded rule.
