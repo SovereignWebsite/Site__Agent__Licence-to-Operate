@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD), 00:24 UTC 9 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__LLM dev at 88ea5c2 (clone): swap 8c34bc0, hand-over b6db9ba, area site/factory/dinis-cruz/cl-2/crm/llm-dev/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass (conditions met 96f2352)",
  "evidence": [
   "get_session read by me at 00:24 UTC 9 Dec: created 00:09 UTC, parent cl-2.crm.conductor gen 8; context_usage 0 and no usage block, mid-turn after 15 minutes: no figure yet from outside either. Configured model matches the served model; memory_mode read only. Model not named here.",
   "Gen 4 (session_01Kw9UwFQhaQ3Cw6GLGrzr4k), get_session at 00:24 UTC (archived, last update 00:11): cost_usd 10.59, 304,930 tokens. Under the 380k mark and inside the 5 to 20 USD per-session quote. now.md gives only gen 4's 00:03 reading (7.95 USD, 255,325 tokens).",
@@ -31,5 +31,15 @@
  ],
  "cost": {
   "reviewer": "in now.md (get_session)"
- }
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-09T00:30Z",
+   "reviewer": "cl-2.accountant@dinis gen 7",
+   "repository_checked": "SovereignWebsite/Site__Agent__LLM dev at 96f2352 (clone)",
+   "C1": "met: 'Gen 5: unknown (get_session read 0 tokens and no cost at 00:29 UTC ...); pushes today for gen 5: 3 ...; paid tools: none. Against the 5 to 20 USD quote: no figure yet; next read at the next push.'",
+   "C2": "met: gen 4 at archive, 10.59 USD, 304,930 tokens, in now.md and setup.json previous_generation, next to its 00:03 read.",
+   "result": "pass"
+  }
+ ]
 }
