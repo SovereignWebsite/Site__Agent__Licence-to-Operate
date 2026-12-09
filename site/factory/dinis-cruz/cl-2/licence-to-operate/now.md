@@ -2,7 +2,7 @@
 
 Session: https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD (started 00:05 UTC 9 Dec 2026 by b.maestro gen 14, https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x). Previous: gen 11 (https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s), hand-over 0e78a83 at ~308k tokens, 12.58 USD; close at archive (get_session, 00:06 UTC 9 Dec): 14.03 USD, 330,005 tokens (22k past its hand-over). Title: 🟣 then 🟢 ▶️ 🪪 cl-2.licence-to-operate@dinis (gen 12).
 
-Cost: 10.81 USD, 301,189 tokens of context (get_session, 09:12 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 31 (gen 12, this one included); paid tools: none.
+Cost: 10.81 USD, 301,189 tokens of context (get_session, 09:12 UTC 9 Dec; it read 0 tokens at 00:05, which is not a figure); pushes today: 32 (gen 12, this one included); paid tools: none.
 
 ## Gen 12, 9 Dec 2026
 - 00:05 UTC: started; read CLAUDE.md, restart.md "Hand-over from gen 11" (0e78a83), setup.json, the every-prompt lines (Site__Agent__Maestro). Key made (signing sha256:fb4a9a4553a4f2dc, encryption sha256:8aae43dffee8425e); public JSON sent to gen 11.
@@ -43,6 +43,7 @@ Cost: 10.81 USD, 301,189 tokens of context (get_session, 09:12 UTC 9 Dec; it rea
 - 00:36 UTC: cl-2.accountant gen 8 stand-in Accountant pass after A1, A2 (Site__Agent__Maestro 9b16ed4), published. Now Security, Accountant pass; JML hook only; ABP R1. issue.py accepts the re-check forms 'pass (condition(s) met <c>[, <c>])' and 'pass, conditions met <c>'.
 - 09:13 UTC: round opened for cl-2.crm.ios@dinis gen 1 (joiner; session_01Kw9UwEAvZmx9oFPrQGSKXs, started 09:10 by cl-2.crm.conductor gen 8 on Dinis's word, b.maestro event 232367ca): Site__Agent__Dev-iOS key 0296439 and area 1883e6d verified by clone against its key (signing sha256:2a9c3b8bff3be045, enc sha256:176492c1c12e3d42). Issue gate: Dev-iOS root hook. Four reviewers asked; candidate told.
 - 09:13 UTC: ♻️ at ~301k tokens, 10.81 USD (get_session 09:12): hand-over in restart.md; gen 13 asked of b.maestro gen 14.
+- 09:13 UTC: cl-2.crm.conductor gen 8 says R1 met: Dinis typed "Yes" in its session, event e7e441e8 at 09:12:48 UTC (checked by list_events: user message from the iOS client); passed to ABP for re-check. cl-2.crm.ios gen 1 ABP conditions R1 and root hook (ABP 49223e6, 10 denials), published.
 
 # Gen 11 (below)
 
