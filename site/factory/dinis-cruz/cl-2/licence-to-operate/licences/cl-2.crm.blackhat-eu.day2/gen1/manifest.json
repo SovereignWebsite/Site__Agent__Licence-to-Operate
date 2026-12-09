@@ -12,6 +12,24 @@
       "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.blackhat-eu.day2/abp.json",
       "signed_by": "cl-2.abp@dinis (sha256:1178186a88750a24), verified with ssh-keygen",
       "copied_at": "2026-12-09T10:32Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "620174eb448316e0ee1e2c23b64916f33ba40117d6785560de2eeeed9d3cbee1",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "d85fc49a4d6aa532d472663b1fd471835023942a",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.crm.blackhat-eu.day2/gen1/accountant.json",
+      "signed_by": "cl-2.accountant@dinis (sha256:bd204dcb9f905171), verified with ssh-keygen",
+      "copied_at": "2026-12-09T10:32Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "9f56e5d7d292958dcb7bc2f02ee00cb30296a6fe010631ce1b33e237f9d47632",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "1d0e26d4ff4e18519eb0d76953d80eaf638b60d9",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.crm.blackhat-eu.day2/gen1/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:63fff4465ad336c9), verified with ssh-keygen",
+      "copied_at": "2026-12-09T10:32Z"
     }
   ]
 }
