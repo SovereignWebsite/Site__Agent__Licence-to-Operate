@@ -21,6 +21,7 @@ Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.m
 - 09:45 UTC 9 Dec: cl-1.crm.ios@dinis gen 1 (session_018yvwtQBEF4tvf3EULWrZhc, parent cl-1.maestro gen 2) joins the round: home SovereignWebsite/Site__Agent__Dev-iOS dev, area site/factory/dinis-cruz/account-a/crm-ios/ (2f8da5f), key 0988136 (signing sha256:851c3ec0310447a8). JML: to ask of cl-1.jml gen 2; ABP and security-accountant via cl-1.maestro to account C; signer cl-1.maestro.
 - ~09:52 UTC: renamed cl-1.ios.crm@dinis (Dinis in its session, as it reports): key under the new name 044ecd0 (same key, signing sha256:851c3ec0310447a8), area site/factory/dinis-cruz/account-a/ios-crm/ at 71200a0; folder licences/cl-1.ios.crm/gen1/.
 - Round table, new row: cl-1.ios.crm gen 1 (was cl-1.crm.ios): JML conditions (Site__Agent__JML 03a9a93, verified; published licences/cl-1.ios.crm/gen1/ at 2026-12-09T09:52Z; blocking C1 role.md; C2 to C8 not blocking, C7 old key file cl-1.crm.ios.json still live under the signer check); ABP waits; security-accountant waits; signer cl-1.maestro.
+- 09:56 UTC 9 Dec: cl-1.ios.sgit gen 2 JML re-check: fail to conditions (Site__Agent__JML bf47feb, verified; republished licences/cl-1.ios.sgit/gen2/). Met IS1, IS2; blocking IS3 setup.json and cost line, IS4 role.md, IS9 area path (cl-1/ios-sgit/); not blocking IS5, IS7, IS8, IS10.
 - Licences site deploys: still red on c604b98 until cl-1.infra's IaC exception lands (gen 2's hand-over); not mine to fix.
 
 ## Open (carried from gen 2)
