@@ -12,8 +12,18 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "pass carried from gen 14 (non-blocking: gen 15 cost line; harvest per_run_cost about 2 to 3 USD)",
       "copied_at": "2026-12-10T22:38Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "c377553fb06f592842c44e68620a072fe062fdacebcd8a7f1a0e09bf12f6e258",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "8b53fa0",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.maestro-gen15/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: blocking J1 restart.md top block still says gen 14; non-blocking J2 times, J3 gen 15 cost line",
+      "copied_at": "2026-12-10T22:39Z"
     }
   ],
   "note": "gen 14's reviews (licences/cl-8.maestro/gen14/) superseded by gen 15",
-  "updated_at": "2026-12-10T22:38Z"
+  "updated_at": "2026-12-10T22:39Z"
 }
