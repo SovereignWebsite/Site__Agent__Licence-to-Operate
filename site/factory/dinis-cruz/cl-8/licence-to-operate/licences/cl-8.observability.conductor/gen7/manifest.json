@@ -24,16 +24,6 @@
       "copied_at": "2026-12-10T19:25Z"
     },
     {
-      "path": "reviews/security.json",
-      "sha256": "099c5a1037960494f4fa3acd80c80b63e2a9c593e54eb9da5f573b613ec7f171",
-      "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "950175f",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.observability.conductor-gen7.json",
-      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: setup.json generation, credentials, environment; read-only, no key or token held; live key file",
-      "copied_at": "2026-12-10T19:29Z"
-    },
-    {
       "path": "reviews/abp.json",
       "sha256": "1c1a48ddf8b832639bad8118b106579af944b4283ca4245c676bd34a1e2a1498",
       "source_repo": "SovereignWebsite/Site__Agent__Maestro",
@@ -42,7 +32,17 @@
       "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against site/keys/cl-3.abp.json at the parent)",
       "result": "conditions (4 conditions)",
       "copied_at": "2026-12-10T22:25Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "a59855912b1d97db156cd79fde04fda9e9527d7d495ccedb27ad776a270de6f8",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "d79a9cb (supersedes 950175f; re-checked at Site__Agent__Conductor 82658bc)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.observability.conductor-gen7-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T22:33Z"
     }
   ],
-  "updated_at": "2026-12-10T22:25Z"
+  "updated_at": "2026-12-10T22:33Z"
 }
