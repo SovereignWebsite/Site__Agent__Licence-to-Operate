@@ -7,7 +7,7 @@
  "checked_at": "2026-12-10T15:17Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Maestro dev c2c7bea (clone), area site/factory/dinis-cruz/cl-8/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session: cost_usd 18.17, 349,049 tokens of context, cache read 45.0M, cache write 1.09M, output 99k; configured and served claude-opus-5-5 (maestro, not a licence agent, so the lighter-model rule does not apply).",
   "Recycle: maestro mark 700k, autocompact threshold 784k (get_session), so the mark sits before it. 349k leaves room; at this size a cold wake costs about 2.8 USD before work (rules section 6).",
@@ -28,5 +28,16 @@
   "2. now.md: a cost line at the top in the rule's form with get_session figures and a time, plus pushes today.",
   "3. Record the per-run cost of the examples daily harvest (what, how often, cost, who pays), or say it is unknown and when it will be measured.",
   "4. Push the unpushed work and tell me the commit; I check the fixes by clone."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T15:20Z",
+  "commit": "SovereignWebsite/Site__Agent__Maestro dev 46e4708 (clone; contains f29e4db)",
+  "conditions_met": "all four",
+  "evidence": "setup.json budget block with owner, paid_runs rule, the harvest scheduled task (id, cron 17 19 * * *, session it wakes, re-enabled time, per_run_cost unknown until the 19:17Z run), cost_line; now.md line 3 cost line (18.17 USD, 349k tokens, 15:17Z); nothing unpushed.",
+  "guidance": [
+   "Read the harvest's per-run cost after the 19:17Z run and put the figure in setup.json; the next review (or recycle) will ask.",
+   "Model is written as 'default': fine, get_session shows the served model."
+  ]
+ }
 }
