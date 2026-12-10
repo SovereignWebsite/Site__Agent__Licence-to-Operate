@@ -14,16 +14,6 @@
       "copied_at": "2026-12-10T22:38Z"
     },
     {
-      "path": "reviews/jml.json",
-      "sha256": "c377553fb06f592842c44e68620a072fe062fdacebcd8a7f1a0e09bf12f6e258",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "8b53fa0",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.maestro-gen15/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: blocking J1 restart.md top block still says gen 14; non-blocking J2 times, J3 gen 15 cost line",
-      "copied_at": "2026-12-10T22:39Z"
-    },
-    {
       "path": "reviews/security.json",
       "sha256": "c91611421bdbfd7df360a52c5462df488a260f9a899ae80a059c54abaef7d151",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
@@ -32,8 +22,18 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: (1) mark gen 14 key retired; (2) setup.json vaults_held for gen 15 (az8kh7ke sealed to its key, opened or not, gen 14 copies gone); (3) key-register.json holders for az8kh7ke brought current",
       "copied_at": "2026-12-10T22:40Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "b8ee370f0edc77ea8ac45aa132b89858324ac45995e828d398801bacfd97aa21",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "ed92b4c (re-checked at Site__Agent__Maestro 33b6a03)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.maestro-gen15/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T22:42Z"
     }
   ],
   "note": "gen 14's reviews (licences/cl-8.maestro/gen14/) superseded by gen 15",
-  "updated_at": "2026-12-10T22:40Z"
+  "updated_at": "2026-12-10T22:42Z"
 }
