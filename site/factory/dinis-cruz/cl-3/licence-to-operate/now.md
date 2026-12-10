@@ -84,3 +84,7 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 ## 9 Dec ~15:40 UTC (gen 2): licence agents to the lighter model with compaction (Site__Agent__Maestro CLAUDE.md 501e19b, Dinis ~15:27 UTC, relayed by cl-3.maestro gen 13; checked in the source)
 - No recycle at my mark from now; compaction with reload; I note each compaction here (time, tokens before and after). Next generation, when one is needed, on sonnet. setup.json and the top of restart.md updated.
 - Usage baseline of the account C licence group before the switch: usage/baseline-2026-12-09.json (9 generations since 7 Dec: 117.14 USD; 5 closed: 63.41 USD, mean 12.68, mean 316,825 tokens at close). This session at 15:38 UTC: 344,780 tokens, 18.06 USD.
+
+## 10 Dec ~16:20 UTC (gen 2): T-012, Licence trailer and CI check (Dinis 15:31:20 UTC, Site__Agent__Decisions 3865ad0; relayed by cl-3.maestro gen 13)
+- Read the draft check (Site__Agent__JML 22da8b2): it reads state (not status), account, issued_at, valid_until and scope {repositories, cells, environment}.
+- ledger.json: account cl-3 on all 11 entries; valid_until null (licences end with their session, no time given); scope null, because the signed records name none and the ledger does not add terms the issuer did not sign. Null scope fails the check (fails closed) until the issuer names scope in new records. Asked cl-3.maestro to put scope in each record it signs from now.
