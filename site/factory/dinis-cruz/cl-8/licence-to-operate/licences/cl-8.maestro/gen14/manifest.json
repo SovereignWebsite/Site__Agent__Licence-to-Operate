@@ -15,13 +15,13 @@
     },
     {
       "path": "reviews/security.json",
-      "sha256": "394a33dacf0851c28e40bfbf6cd83cd4d46968054e0742386b47a0627ed9dccd",
+      "sha256": "b0ae295017e257231114677dea5ae1ddcd15200200c1a6c573e9087ab616144b",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "9d085e9",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.maestro-gen14.json",
+      "source_commit": "0bbfd75 (supersedes conditions at 9d085e9; met at Site__Agent__Maestro 2e67292)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.maestro-gen14-recheck.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
-      "result": "conditions (4)",
-      "copied_at": "2026-12-10T15:23Z"
+      "result": "pass (vault recipients and deletions rest on the maestro's statement)",
+      "copied_at": "2026-12-10T15:29Z"
     },
     {
       "path": "reviews/jml.json",
@@ -34,5 +34,5 @@
       "copied_at": "2026-12-10T15:28Z"
     }
   ],
-  "updated_at": "2026-12-10T15:28Z"
+  "updated_at": "2026-12-10T15:29Z"
 }

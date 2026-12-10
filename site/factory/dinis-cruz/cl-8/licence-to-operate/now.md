@@ -27,7 +27,7 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 |---|---|---|---|---|---|
 | cl-8.licence-to-operate gen 1 | waits for my push (15:16) | asked 15:16 | waits for my push (15:16) | conditions (674b70f, verified): 2-4 met locally, 1 = push | waiting; local state |
 | cl-8.jml gen 4 | cl-3.jml (via maestro) | asked 15:23 | pass (04bd766, verified) | pass (62bf854, verified; was conditions c7ba7f7) | after me |
-| cl-8.maestro gen 14 | pass (9387ae2, verified) | asked 15:19 | conditions (9d085e9, verified) | pass (5b02f0a, verified) | ready (Site__Agent__Maestro dd20863, key 2f30015) |
+| cl-8.maestro gen 14 | pass (9387ae2, verified) | asked 15:19 | pass (0bbfd75, verified) | pass (5b02f0a, verified) | ready (Site__Agent__Maestro dd20863, key 2f30015) |
 - 15:18 UTC: cl-8.accountant review of me: conditions (Site__Agent__Accountant 674b70f, verified with ssh-keygen); copied to licences/cl-8.licence-to-operate/gen1/ with manifest.json. Conditions 2 (setup.json budget block), 3 (cost line with get_session figures and pushes today) and 4 (model switch noted) met locally; 1 needs the push.
 - 15:19 UTC: cl-8.maestro ready as a candidate (dd20863; key 2f30015); listed it to jml g4, abp g3, security g6 (accountant already has it). Security gen 5 stays; gen 6 reviews.
 - 15:20 UTC: cl-8.accountant review of cl-8.jml gen 4: conditions (3) (Site__Agent__Accountant c7ba7f7, verified); recorded in licences/cl-8.jml/gen4/. Accountant on cl-8.maestro next.
@@ -37,3 +37,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 15:26 UTC: cl-8.security: cl-8.jml gen 4 pass (04bd766, verified against cl-8.security-6.json); guidance: merge the duplicate Site__Agent__Maestro entry in its setup.json. Recorded. cl-8.jml now: accountant pass, security pass; ABP and JML (cl-3.jml) to come.
 - 15:27 UTC: cl-8.maestro: JML conditions fixed in Site__Agent__Maestro 00d73cd, security in 2e67292; both reviewers asked to re-check; R1 (lane confirmation in its own session) is with Dinis.
 - 15:28 UTC: cl-8.jml: cl-8.maestro gen 14 JML now pass (9387ae2, verified against cl-8.jml-4.json; J1-J4 met at Site__Agent__Maestro 00d73cd; note agent.json old keys.home). Recorded.
+- 15:29 UTC: cl-8.security: cl-8.maestro gen 14 now pass (0bbfd75, verified; met at Site__Agent__Maestro 2e67292; vault points on the maestro's statement). cl-8.maestro now: JML, Security, Accountant pass; ABP and R1 (Dinis in its session) open.
