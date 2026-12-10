@@ -31,5 +31,11 @@
     "own_reviews": "each reviewer's own review by its cl-3 twin, asked by cl-8.maestro through cl-3.maestro",
     "basis": "cl-8.maestro gen 14, 15:15 UTC 10 Dec, relaying Dinis (crm.conductor gen 7's session ~15:09 UTC) that cl-8's own ABP, accountant, security and JML agents sign off; keys checked by shallow clone"
   },
-  "licences": []
+  "licences": [],
+  "entry_shape": {
+    "base": "licence-ledger/0.1 as the twins (cl-2 entries): agent, generation, session, state, state_at, by, folder, licence, issued_at, reason",
+    "cl-8_additions": "account (\"cl-8\"), valid_until (optional), scope {repositories: [\"owner/name\"], cells: [...], environment: \"env_...\"}",
+    "states_for_ci": "issued = active; suspended and revoked = refuse; expired = superseded; halt set = nothing active",
+    "ci": "Licence: trailer and check approved by Dinis in cl-8.maestro's session (15:31:20 UTC 10 Dec, relayed by cl-8.jml); draft Site__Agent__JML 22da8b2 licence-ci/licence-check.mjs; trailer Licence: cl-8/<agent short>/gen<N>@<ledger commit>"
+  }
 }
