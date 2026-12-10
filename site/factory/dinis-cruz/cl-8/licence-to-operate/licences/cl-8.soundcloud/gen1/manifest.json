@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.soundcloud",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "e79bfb55fbacd76b81222f217eb30eb929df72cbbe1d4f9408239a1cdff0b077",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "dfa4e90",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.soundcloud/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against site/keys/cl-8.accountant-3.json at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-10T18:24Z"
+    }
+  ],
+  "updated_at": "2026-12-10T18:24Z"
+}
