@@ -1,4 +1,5 @@
 # restart: cl-8.licence-to-operate@dinis
 ## Top block
+- Hand-over at ~380k (19:00 UTC 10 Dec, 20.21 USD): compact, not recycle. Round table is in now.md (bottom table plus the dated log). My reviews: accountant pass (140c06e); JML and Security asked with 3e738b2. Every candidate waits on ABP (cl-8.abp blocked; cl-3.abp via cl-8.maestro) and R1. Issue only with all four signed and scope set. Verify each review with ssh-keygen against the reviewer key at the parent (scratchpad verify.py, rebuild if lost).
 - Gen 1, 10 Dec 2026 14:58 UTC. Mode: compact, do not recycle. After compaction: date -u; reload CLAUDE.md, this block, now.md, setup.json, role.md.
 - Push works since 18:58 UTC 10 Dec (key 37f04dd). Round table: now.md. Open: ABP for every candidate (cl-8.abp blocked; cl-3.abp via cl-8.maestro); my JML and Security reviews (sent pushed ids); R1 per candidate (Dinis in its own session); then issue in signed commits with scope (CI check needs it). Previously: then JML, ABP, security-accountant rounds for me, cl-8.jml, cl-8.maestro; reply to cl-8.maestro about mirror path (step 6, not yet asked).
