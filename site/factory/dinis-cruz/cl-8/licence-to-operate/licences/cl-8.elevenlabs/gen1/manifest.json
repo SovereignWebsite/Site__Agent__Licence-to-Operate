@@ -22,7 +22,17 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
       "result": "conditions",
       "copied_at": "2026-12-10T18:26Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "74b13ee5cf146e4c75ac2a4f68fa73dc9f5e8e33fac4a616b7b697fa7ee125ca",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "f81d05c",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.elevenlabs-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against site/keys/cl-8.jml-4.json at the parent)",
+      "result": "conditions: blocking J1 setup.json, J2 cost line, J3 compact hook and rule, J4 sessions.json entry",
+      "copied_at": "2026-12-10T18:27Z"
     }
   ],
-  "updated_at": "2026-12-10T18:26Z"
+  "updated_at": "2026-12-10T18:27Z"
 }
