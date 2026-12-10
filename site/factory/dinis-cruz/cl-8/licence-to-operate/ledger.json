@@ -36,6 +36,7 @@
     "base": "licence-ledger/0.1 as the twins (cl-2 entries): agent, generation, session, state, state_at, by, folder, licence, issued_at, reason",
     "cl-8_additions": "account (\"cl-8\"), valid_until (optional), scope {repositories: [\"owner/name\"], cells: [...], environment: \"env_...\"}",
     "states_for_ci": "issued = active; suspended and revoked = refuse; expired = superseded; halt set = nothing active",
-    "ci": "Licence: trailer and check approved by Dinis in cl-8.maestro's session (15:31:20 UTC 10 Dec, relayed by cl-8.jml); draft Site__Agent__JML 22da8b2 licence-ci/licence-check.mjs; trailer Licence: cl-8/<agent short>/gen<N>@<ledger commit>"
+    "ci": "Licence: trailer and check approved by Dinis in cl-8.maestro's session (15:31:20 UTC 10 Dec, relayed by cl-8.jml); draft Site__Agent__JML 22da8b2 licence-ci/licence-check.mjs; trailer Licence: cl-8/<agent short>/gen<N>@<ledger commit>",
+    "basis": "Dinis Cruz, cl-8.maestro's session, event d0ddd94b, 15:31:20 UTC 10 Dec: \"yes, go with the Licence trailer and CI check\" (record Site__Agent__Decisions 3865ad0), relayed by cl-8.maestro and cl-8.jml"
   }
 }
