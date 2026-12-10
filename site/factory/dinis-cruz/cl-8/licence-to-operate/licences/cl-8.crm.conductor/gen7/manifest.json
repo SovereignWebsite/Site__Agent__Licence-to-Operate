@@ -4,16 +4,6 @@
   "generation": 7,
   "files": [
     {
-      "path": "reviews/security.json",
-      "sha256": "b65d4c90b7bad54995419a1d08976d232de2badb252aae91fba4d5c11620cdb4",
-      "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "f093f11",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.conductor-gen7.json",
-      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
-      "result": "conditions: (1) setup.json secrets_incidents, environment, vaults_held with recipient fingerprints and dates; (2) whether llm-dev and ontologist opened the 15:13 full-key copies, deletion confirmed, rotation for cl-8.maestro and Dinis if opened; (3) vaults in the maestro's key register; (4) read-only form tested on a throwaway vault with cl-8.crm.security",
-      "copied_at": "2026-12-10T19:21Z"
-    },
-    {
       "path": "reviews/accountant.json",
       "sha256": "61814d1cf03717fe2f9bf51b0ea3af1da159b43b38e9f25270584439a249b7b2",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
@@ -32,7 +22,17 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions",
       "copied_at": "2026-12-10T19:25Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "df6335fe754b27479a3b76dec32e1b2095b3e09a52f016dd32417933017b92e7",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "d8face9",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.conductor-gen7-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: one open, live test that a read-only key cannot write (needs a vault maker or Dinis's yes); maestro's no-rotation ruling agreed",
+      "copied_at": "2026-12-10T19:42Z"
     }
   ],
-  "updated_at": "2026-12-10T19:25Z"
+  "updated_at": "2026-12-10T19:42Z"
 }

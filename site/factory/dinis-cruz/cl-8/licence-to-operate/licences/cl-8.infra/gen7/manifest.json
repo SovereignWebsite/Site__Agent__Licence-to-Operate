@@ -22,7 +22,17 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass (re-checked at Site__Agent__Factory bfdc85d)",
       "copied_at": "2026-12-10T19:35Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "44c1a998d287bbccc7f2bdbdf2a16b69b43bebd558d37c782a909da816930028",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "d8face9",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.infra-gen7.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: environment block; say cl-8.infra and cl-8.factory are one agent; record Dinis's basis for its root hook files",
+      "copied_at": "2026-12-10T19:42Z"
     }
   ],
-  "updated_at": "2026-12-10T19:35Z"
+  "updated_at": "2026-12-10T19:42Z"
 }

@@ -5,22 +5,22 @@
   "reviewer": "cl-8.security@dinis",
   "reviewer_generation": 6,
   "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
-  "checked_at": "2026-12-10T19:07Z",
-  "checked_commit": "Site__Agent__Conductor dev 6f782a0e (area site/factory/dinis-cruz/cl-8/services/)",
-  "result": "conditions",
+  "checked_at": "2026-12-10T19:12Z",
+  "checked_commit": "Site__Agent__Conductor dev dfc4e0e",
+  "supersedes": "reviews/cl-8.services.conductor-gen5.json (427d203)",
+  "result": "pass",
   "checked": [
-    "Key site/keys/cl-8.services.conductor-5.json (signing sha256:555876ae4b8ff47d) added alone in 7645f839; trailer name cl-8.services.conductor-5@dinis matches the file name.",
-    "All six commits with that trailer verified by hand against that key file alone: valid.",
-    "No token, cloud key, private key or vault key pattern in its area; secrets_incidents is empty; no sealed files held.",
-    "setup.json lists repositories by kind: push only to Site__Agent__Conductor (its area, key and index entry); Site__Factory, Maestro and Decisions by clone; R14 stated; connectors_used is empty."
+    "6a4f686 and dfc4e0e verified against site/keys/cl-8.services.conductor-5.json: valid.",
+    "Condition 1 met: setup.json environment block names the shared default (read via get_environment at 19:08Z), its credential names (names only) and that it uses none.",
+    "Condition 2 met: site/keys/cl-8.services.conductor-4.json now reads retired (status field only changed, not deleted), on cl-8.maestro's word.",
+    "No token, cloud key, private key or vault key pattern in the added lines of the new commits."
   ],
-  "not_checked": ["Transcripts.", "Its environment's variables (not stated in setup.json)."],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables."
+  ],
   "guidance": [
-    "Least access holds: one push repository; deliveries' agents push to Site__Factory, not this conductor.",
-    "Its recycle line (380k) is the default for agents not on the licence round's compaction rule; the maestro rules on it."
+    "SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET are now on the shared default environment (added by Dinis, 10 Dec 18:33Z per the account conductor's setup.json), so every cl-8 session can reach them. That is Dinis's choice and no candidate's fault; it is a standing exposure for the maestro to track (rotate the secret after the round or move it to an environment of its own for cl-8.soundcloud)."
   ],
-  "conditions": [
-    "1. setup.json: add the environment id and the credential names reachable on it (names only), with what it uses, as the maestro's setup.json does.",
-    "2. site/keys/cl-8.services.conductor-4.json still reads status active while gen 5 is live. Have gen 4's key marked retired, by the owner of that key or on cl-8.maestro's word (never deleted, never replaced), so one generation is active."
-  ]
+  "conditions": []
 }
