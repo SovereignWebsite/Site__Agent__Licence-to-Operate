@@ -38,3 +38,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 15:27 UTC: cl-8.maestro: JML conditions fixed in Site__Agent__Maestro 00d73cd, security in 2e67292; both reviewers asked to re-check; R1 (lane confirmation in its own session) is with Dinis.
 - 15:28 UTC: cl-8.jml: cl-8.maestro gen 14 JML now pass (9387ae2, verified against cl-8.jml-4.json; J1-J4 met at Site__Agent__Maestro 00d73cd; note agent.json old keys.home). Recorded.
 - 15:29 UTC: cl-8.security: cl-8.maestro gen 14 now pass (0bbfd75, verified; met at Site__Agent__Maestro 2e67292; vault points on the maestro's statement). cl-8.maestro now: JML, Security, Accountant pass; ABP and R1 (Dinis in its session) open.
+- 15:30 UTC: cl-8.abp gen 3 is 🟣, idle, blocked (its summary: waiting on key, repo access, reply permission). Told cl-8.maestro, its parent; I did not instruct it. ABP blocks every candidate.
