@@ -93,7 +93,7 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 | cl-8.decisions gen 12 | conditions (aa04c2d) | via maestro (cl-3.abp) | asked 19:17 | conditions (4d53725) |
 | cl-8.infra gen 7 | conditions (aa04c2d) | via maestro (cl-3.abp) | asked 19:17 | conditions (4d53725) |
 | cl-8.send.conductor gen 5 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | conditions (4d53725) |
-| cl-8.padel.conductor gen 11 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | conditions (4d53725) |
+| cl-8.padel.conductor gen 11 | asked 19:17 | via maestro (cl-3.abp) | conditions (a37f2e2) | conditions (4d53725) |
 | cl-8.account.conductor gen 9 | conditions (aa04c2d) | via maestro (cl-3.abp) | asked 19:17 | conditions (4d53725) |
 | cl-8.observability.conductor gen 7 | conditions (aa04c2d) | via maestro (cl-3.abp) | asked 19:17 | conditions (4d53725) |
 
@@ -116,3 +116,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 19:21 UTC: cl-8.security: cl-8.crm.conductor gen 7 conditions (f093f11, verified): setup.json secrets/environment/vaults_held; whether llm-dev and ontologist opened the 15:13 full-key copies (rotation for cl-8.maestro and Dinis if so); vaults in the maestro's key register; read-only form test. Sent to crm.conductor.
 - 19:23 UTC: cl-8.accountant: all eight conductors conditions (Site__Agent__Accountant 4d53725, verified). Common: budget block and cost line. Notable: crm.conductor 45.84 USD at 609k (past 380k, no exemption stated); CRM cells about 35 USD an hour each while running (llm-dev ~40.8 USD in 1.2 h), so a per-cell quote from Dinis before twelve run at once; services.conductor cost line wrong (says 0, is 3.68); infra 10.51 USD in 11 min, 301k, hand-over due; observability unpushed work; send.conductor no setup.json; padel and send new (re-review after first turns).
 - 19:25 UTC: cl-8.jml JML of six conductors, all conditions (Site__Agent__JML aa04c2d, verified; send and padel not yet, 0 tokens at review). cl-8.security: services.conductor conditions (427d203, verified). Recorded; each conductor told where its files are.
+- 19:27 UTC: cl-8.security: padel.conductor gen 11 conditions (a37f2e2, verified). crm.conductor gen 7 hands over to gen 8 at 608k (cl-8.maestro starts it); its children write the model as "read from get_session" (accepted: CLAUDE.md forbids model names in pushed files); lane sentences asked of Dinis in each child's session, none answered yet. The crm.conductor licence will be for gen 8, with the reviews that the change touches re-done.

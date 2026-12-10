@@ -12,7 +12,17 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions",
       "copied_at": "2026-12-10T19:23Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "960f2cc45d416876be0476cdd7ccb78bbff8ef1ee6f83571c56a3515aaf44df4",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "a37f2e2",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.padel.conductor-gen11.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: area still gen 10's; vaults or write keys held (or []); environment and reachable credentials",
+      "copied_at": "2026-12-10T19:27Z"
     }
   ],
-  "updated_at": "2026-12-10T19:23Z"
+  "updated_at": "2026-12-10T19:27Z"
 }
