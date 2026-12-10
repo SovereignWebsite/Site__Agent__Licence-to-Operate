@@ -157,3 +157,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 | crm cells blackhat-eu, designer, ios, outreach, researcher, ux | all pass (gates) | not yet reviewed | open |
 | crm cells llm-dev, ontologist, librarian, security, qa, cell | accountant conditions (Dinis's quote) | not yet reviewed | open |
 | cl-8.jml g4, cl-8.accountant g3, cl-8.security g6 | cl-8 passes; cl-3 twin re-checks pending | conditions fixed, re-check pending | open |
+- 22:31 UTC: ABP fixes reported: account g9 ACC1-3 (Site__Agent__Conductor dc616eb), padel g11 PAD1-3 (ea894a7). All eight conductors except observability have now reported ABP fixes; re-checks via cl-8.maestro to cl-3.abp.
