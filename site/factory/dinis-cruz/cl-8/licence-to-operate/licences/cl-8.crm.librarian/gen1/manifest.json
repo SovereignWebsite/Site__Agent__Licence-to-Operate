@@ -4,16 +4,6 @@
   "generation": 1,
   "files": [
     {
-      "path": "reviews/jml.json",
-      "sha256": "e73d71f6c4e6d99806630c61420985069c0c4ceb3fa1d421bd6b253fd657e851",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "1b88a06",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.librarian-gen1/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: setup.json lacks parent, recycle, lane, title",
-      "copied_at": "2026-12-10T19:29Z"
-    },
-    {
       "path": "reviews/accountant.json",
       "sha256": "6aaea325258bbf2e154eabffbc05e95d4eb7e80f1b7b526baf785b88bcb531f2",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
@@ -32,7 +22,17 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions",
       "copied_at": "2026-12-10T19:37Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "fb2cbdf380e55ebef6fa8cfb64fb9b775176b77bfd1e285907e7a9065040b970",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "8da4f9f (re-checked at Site__Agent__Librarian dea4908)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.librarian-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:48Z"
     }
   ],
-  "updated_at": "2026-12-10T19:37Z"
+  "updated_at": "2026-12-10T19:48Z"
 }

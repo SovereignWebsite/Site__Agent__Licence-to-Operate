@@ -26,7 +26,7 @@
     "cl-8.elevenlabs (gen 1)",
     "cl-8.accountant (gen 3)",
     "cl-8.security (gen 6)",
-    "cl-8.crm.conductor (gen 7)",
+    "cl-8.crm.conductor (gen 8; gen 7 handed over)",
     "cl-8.services.conductor (gen 5)",
     "cl-8.decisions (gen 12)",
     "cl-8.infra (gen 7)",
