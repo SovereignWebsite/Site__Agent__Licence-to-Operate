@@ -5,8 +5,10 @@
   "generation": 1,
   "account": "cl-8",
   "parent": {
-    "agent": "cl-8.maestro@dinis (gen 14)",
-    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
+    "agent": "cl-8.maestro@dinis (gen 15)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+    "since": "2026-12-10T22:25Z (gen 14 archived)",
+    "key": "Site__Agent__Maestro 5dc21ee (signed by itself, alone, names its session; verified)"
   },
   "started_at": "2026-12-10T14:48Z",
   "basis": {
@@ -57,7 +59,7 @@
   },
   "secrets_incidents": [],
   "role_file": "role.md",
-  "updated_at": "2026-12-10T18:59Z",
+  "updated_at": "2026-12-10T22:36Z",
   "repositories": {
     "may_attach": [
       {
