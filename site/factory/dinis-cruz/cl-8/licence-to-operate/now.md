@@ -63,3 +63,15 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 18:44 UTC: cl-8.security: cl-8.soundcloud gen 1 now pass (a8cca48, verified; root files removed at 22021c8). cl-8.soundcloud now has JML, Security, Accountant; ABP and R1 open. Recorded.
 - 18:58 UTC: Dinis granted write access (in this session: "try pushing again, I've granted write access"); gh api push=true. Rebased my 40 commits onto origin/dev (d1ef342, a cl-3 commit) and pushed: d1ef342..e02c54e; all 40 verify against my key; key alone at 37f04dd. 🟡 to 🟢. Reviewers told the commit ids.
 - 19:00 UTC: cl-8.accountant: my accountant review now pass (140c06e, verified; checked at 3e738b2). Note: ~379k tokens, 20.21 USD at 18:58; a cold wake costs ~3 USD, so batch replies.
+- 19:03 UTC: recorded (all verified with ssh-keygen): my JML pass (cl-8.jml, Site__Agent__JML dddd275; J1 non-blocking done: cell_map and repositories by kind in setup.json). cl-3 results via cl-8.maestro (Site__Agent__Maestro account-c/outbox/2026-12-10__to-cl-8-maestro__cl-8-licence-reviews-routed.md): cl-3.abp gen 7 ABP conditions for cl-8.maestro (MA1-3; fixed per maestro at 699f0b8), cl-8.jml (JM1-5), cl-8.accountant (AC1-4), cl-8.security (SE1-5) (Site__Agent__Maestro 1b88645); cl-3.jml gen 7 JML of cl-8.jml conditions (Site__Agent__JML ea9f905; J1/J2 fixed, re-check asked); cl-3.security-accountant gen 5 of cl-8.accountant and cl-8.security conditions (Site__Agent__Maestro 5a171b5). New candidates: cl-8.accountant gen 3, cl-8.security gen 6 (their own reviews by cl-3 twins; JML of each by cl-8.jml still to ask). ABP for me, soundcloud, elevenlabs asked of cl-3.abp by cl-8.maestro.
+
+## Round table (19:03 UTC)
+| Candidate | JML | ABP | Security | Accountant |
+|---|---|---|---|---|
+| cl-8.licence-to-operate gen 1 | pass (dddd275) | asked via maestro | asked (3e738b2) | pass (140c06e) |
+| cl-8.jml gen 4 | cl-3.jml conditions (ea9f905), re-check asked | cl-3.abp conditions JM1-5 | pass (04bd766) | pass (62bf854) |
+| cl-8.maestro gen 14 | pass (9387ae2) | cl-3.abp conditions MA1-3, fixed 699f0b8, re-check | pass (0bbfd75) | pass (5b02f0a) |
+| cl-8.soundcloud gen 1 | pass (94df92b) | asked via maestro (dde52cc) | pass (a8cca48) | pass with gates (fa282cc) |
+| cl-8.elevenlabs gen 1 | pass (3b9ecdb) | asked via maestro (dde52cc) | pass (ba1a7b1) | pass with gates (d20cf8b) |
+| cl-8.accountant gen 3 | not asked | cl-3.abp conditions AC1-4 | cl-3.security-accountant conditions (5a171b5) | same |
+| cl-8.security gen 6 | not asked | cl-3.abp conditions SE1-5 | cl-3.security-accountant conditions (5a171b5) | same |

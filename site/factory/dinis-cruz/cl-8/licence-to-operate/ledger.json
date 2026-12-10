@@ -23,7 +23,9 @@
     "cl-8.jml (gen 3)",
     "cl-8.maestro (gen 14)",
     "cl-8.soundcloud (gen 1)",
-    "cl-8.elevenlabs (gen 1)"
+    "cl-8.elevenlabs (gen 1)",
+    "cl-8.accountant (gen 3)",
+    "cl-8.security (gen 6)"
   ],
   "reviewers": {
     "jml": "cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y; key Site__Agent__JML 80283fd)",

@@ -32,7 +32,17 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against site/keys/cl-8.jml-4.json at the parent)",
       "result": "pass (note: agent.json old keys.home)",
       "copied_at": "2026-12-10T15:28Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "ce55432e3d34daf9a2085e85ca05cb44ecfc5fdcf83aca519a2ef8e08702cb3a",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "1b88645",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/cl-8/cl-8.maestro.json",
+      "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions MA1-MA3 (cl-8.maestro says fixed in Site__Agent__Maestro 699f0b8; re-check pending)",
+      "copied_at": "2026-12-10T19:03Z"
     }
   ],
-  "updated_at": "2026-12-10T15:29Z"
+  "updated_at": "2026-12-10T19:03Z"
 }

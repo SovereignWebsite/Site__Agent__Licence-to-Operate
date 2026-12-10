@@ -77,6 +77,15 @@
         "basis": "Dinis Cruz, ~15:10 UTC 10 Dec 2026, in this session (session_015gaHddqLWG9CBjk4r8CuQU): \"You should not have the maestro repo here, I agree, but you should have the license to operate\"; \"just to confirm that you should not be able to push to that master repo. So you should have a policy that prevents you from doing that.\""
       }
     ],
-    "rule": "Every repository not under may_attach is never attached for push; a parent's or agent's suggested route does not widen this."
+    "rule": "Every repository not under may_attach is never attached for push; a parent's or agent's suggested route does not widen this.",
+    "by_kind": {
+      "agent": "SovereignWebsite/Site__Agent__Licence-to-Operate (home, ledger)",
+      "cell": null,
+      "delivery": "SovereignWebsite/Site__Agent__Licence-to-Operate (licences published here; public mirror read only)"
+    }
+  },
+  "cell_map": {
+    "cell": "none: the issuer serves every cl-8 cell",
+    "account": "cl-8"
   }
 }
