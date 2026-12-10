@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.account.conductor",
+  "generation": 9,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "0069da7d5ff1df5862714ead472d1dcb374375b317e1dc15ddbeeaae3cf75db3",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "4d53725",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.account.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-10T19:23Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:23Z"
+}

@@ -12,7 +12,17 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
       "result": "conditions: (1) setup.json secrets_incidents, environment, vaults_held with recipient fingerprints and dates; (2) whether llm-dev and ontologist opened the 15:13 full-key copies, deletion confirmed, rotation for cl-8.maestro and Dinis if opened; (3) vaults in the maestro's key register; (4) read-only form tested on a throwaway vault with cl-8.crm.security",
       "copied_at": "2026-12-10T19:21Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "61814d1cf03717fe2f9bf51b0ea3af1da159b43b38e9f25270584439a249b7b2",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "4d53725",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-10T19:23Z"
     }
   ],
-  "updated_at": "2026-12-10T19:21Z"
+  "updated_at": "2026-12-10T19:23Z"
 }
