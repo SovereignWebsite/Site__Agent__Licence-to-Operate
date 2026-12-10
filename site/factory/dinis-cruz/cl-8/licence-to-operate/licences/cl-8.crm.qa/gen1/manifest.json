@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.crm.qa",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "335a3e76233c1dbfce164e484b114842dac92f17da8776eab997d7d403ec384c",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "1b88a06",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.qa-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (gen 1 handed over at 382k; successor needs its own review)",
+      "copied_at": "2026-12-10T19:29Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:29Z"
+}

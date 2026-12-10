@@ -22,7 +22,17 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions",
       "copied_at": "2026-12-10T19:25Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "7fb8e09f888e2b5d80fb71ccea5bed911cbd944c91f56f0d6368b2e3a3b7902b",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "950175f",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.account.conductor-gen9.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: setup.json to gen 9 with environment, credentials, vaults; started agents' environments; live key file",
+      "copied_at": "2026-12-10T19:29Z"
     }
   ],
-  "updated_at": "2026-12-10T19:25Z"
+  "updated_at": "2026-12-10T19:29Z"
 }
