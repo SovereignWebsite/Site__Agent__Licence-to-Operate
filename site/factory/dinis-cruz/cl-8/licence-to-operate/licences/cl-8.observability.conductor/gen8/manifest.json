@@ -1,0 +1,41 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.observability.conductor",
+  "generation": 8,
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "1db19c5280825e936f1d57b9a152d862494fc1d4ccf53e723f0c792aaa0e1503",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "23306f7",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.observability.conductor-gen8.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (gen 7 answers carry; swap 5272155 and takeover 9ce552b verified)",
+      "copied_at": "2026-12-10T22:46Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "12b179b4872968d6918f553b24ac7837cc0a650aad757865947e4c197bbbd883",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "4d53725",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.observability.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-10T19:23Z",
+      "carried_from": "gen7"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "1c1a48ddf8b832639bad8118b106579af944b4283ca4245c676bd34a1e2a1498",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "bff070f",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/cl-8/cl-8.observability.conductor.json",
+      "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against site/keys/cl-3.abp.json at the parent)",
+      "result": "conditions (4 conditions)",
+      "copied_at": "2026-12-10T22:25Z",
+      "carried_from": "gen7"
+    }
+  ],
+  "note": "gen 7 superseded; JML re-check of gen 8 pending",
+  "updated_at": "2026-12-10T22:46Z"
+}
