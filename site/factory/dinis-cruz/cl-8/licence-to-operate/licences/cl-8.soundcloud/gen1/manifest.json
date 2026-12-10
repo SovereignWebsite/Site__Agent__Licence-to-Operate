@@ -25,14 +25,14 @@
     },
     {
       "path": "reviews/jml.json",
-      "sha256": "bdaf32e93e42833f4c75c2b7cb65bbb9ebd080b82ae3383ace52651d255a5c3d",
+      "sha256": "b6e25beefdddf41b114bcfe9b7a2b9b7e9b1ac531e7f40cb096ed165fcfcf70c",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "b888bb6 (supersedes conditions; re-checked at Site__Platform__SoundCloud ba1a3ff)",
+      "source_commit": "94df92b (pass kept after root hook removed at Site__Platform__SoundCloud 22021c8)",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.soundcloud-gen1/jml.json",
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against site/keys/cl-8.jml-4.json at the parent)",
-      "result": "pass (J5 open, not blocking)",
-      "copied_at": "2026-12-10T18:32Z"
+      "result": "pass (J3b hook files owner Dinis, J5 open, not blocking)",
+      "copied_at": "2026-12-10T18:42Z"
     }
   ],
-  "updated_at": "2026-12-10T18:38Z"
+  "updated_at": "2026-12-10T18:42Z"
 }
