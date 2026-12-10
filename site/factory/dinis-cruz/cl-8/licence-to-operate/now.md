@@ -96,3 +96,20 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 | cl-8.padel.conductor gen 11 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | asked 19:17 |
 | cl-8.account.conductor gen 9 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | asked 19:17 |
 | cl-8.observability.conductor gen 7 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | asked 19:17 |
+
+## Round table, CRM cells (19:19 UTC; vault holders first; table Site__Agent__Conductor e27ac9e, verified)
+| Candidate | JML | ABP | Security | Accountant |
+|---|---|---|---|---|
+| cl-8.crm.blackhat-eu gen 1 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+| cl-8.crm.llm-dev gen 3 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+| cl-8.crm.ontologist gen 1 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+| cl-8.crm.researcher gen 1 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+| cl-8.crm.librarian gen 1 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+| cl-8.crm.outreach gen 1 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+| cl-8.crm.designer gen 1 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+| cl-8.crm.ux gen 2 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+| cl-8.crm.ios gen 1 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+| cl-8.crm.security gen 1 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+| cl-8.crm.qa gen 1 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+| cl-8.crm.cell gen 1 | asked 19:19 | via maestro (cl-3.abp) | asked 19:19 | asked 19:19 |
+- cl-8.services.conductor ready ahead of reviewers (Site__Agent__Conductor 6f782a0).

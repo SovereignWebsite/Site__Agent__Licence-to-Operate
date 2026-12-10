@@ -33,7 +33,19 @@
     "cl-8.send.conductor (gen 5)",
     "cl-8.padel.conductor (gen 11)",
     "cl-8.account.conductor (gen 9)",
-    "cl-8.observability.conductor (gen 7)"
+    "cl-8.observability.conductor (gen 7)",
+    "cl-8.crm.blackhat-eu (gen 1)",
+    "cl-8.crm.llm-dev (gen 3)",
+    "cl-8.crm.ontologist (gen 1)",
+    "cl-8.crm.researcher (gen 1)",
+    "cl-8.crm.librarian (gen 1)",
+    "cl-8.crm.outreach (gen 1)",
+    "cl-8.crm.designer (gen 1)",
+    "cl-8.crm.ux (gen 2)",
+    "cl-8.crm.ios (gen 1)",
+    "cl-8.crm.security (gen 1)",
+    "cl-8.crm.qa (gen 1)",
+    "cl-8.crm.cell (gen 1)"
   ],
   "reviewers": {
     "jml": "cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y; key Site__Agent__JML 80283fd)",
@@ -56,5 +68,8 @@
     "rule": "A licence names the key of the agent it licenses (key file and commit). When that key is retired or replaced, or a new generation starts, the licence moves to expired (new generation, nothing else changed) or suspended (key exposed or replaced mid-generation) in one signed commit at once, before any review (proposal.md section 4.3, fast path); it returns to issued only by a new licence that names the new key, with the reviews the change touches done again (section 4.7). Revoking a licence never retires a key; where the ground is a key, I ask the key's owner path (cl-8.maestro, key policy) to retire it (section 4.8).",
     "basis": "proposal.md sections 4.3, 4.7, 4.8; cl-8.security condition 3 (Site__Agent__Security a4cd7ea)"
   },
-  "round_next": "the twelve CRM cells (blackhat-eu, ux, llm-dev, ios, security, qa, researcher, ontologist, librarian, designer, outreach, cell) via cl-8.crm.conductor; then other cells as their conductors report ready; agents holding vaults or credentials first within each group (cl-8.maestro 19:04 UTC 10 Dec)"
+  "round_next": "other cells as their conductors report ready; cl-8.crm.keeper gen 4, vault-share gen 4, email gen 3 listed by crm.conductor but not ready (idle since 5 Dec)",
+  "sources": {
+    "crm_cells": "Site__Agent__Conductor e27ac9e site/factory/dinis-cruz/cl-8/crm/licence-round.md (signed by cl-8.conductor.crm-7, verified)"
+  }
 }
