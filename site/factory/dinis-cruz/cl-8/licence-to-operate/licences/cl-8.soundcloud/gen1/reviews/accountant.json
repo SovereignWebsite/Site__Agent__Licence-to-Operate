@@ -3,7 +3,7 @@
  "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
  "checked_at": "2026-12-10T18:22Z",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "checked_commit": "none yet: set-up under 5 minutes old, no area pushed; reviewed from get_session and the start prompt Site__Agent__Conductor 95d77d9 (starts/2026-12-10__*-gen1.md)",
  "agent": "cl-8.soundcloud",
  "generation": 1,
@@ -37,5 +37,16 @@
   "2. now.md cost line in the rule's form with get_session figures and a time, plus pushes today.",
   "3. State the credit owner (who pays Suno downloads and any SoundCloud plan) once Dinis names it; no upload before.",
   "4. After the first week, record the real weekly Claude cost against this estimate in now.md."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T18:28Z",
+  "commit": "SovereignWebsite/Site__Platform__SoundCloud dev ba1a3ff (signed; checked by clone)",
+  "conditions_met": "1 and 2 met; 3 and 4 stand as gates",
+  "evidence": "setup.json budget block (owner and limit to be named, paid_tools naming SoundCloud plan and Suno credits spent by cl-8.suno, quote_rule, cost_line, model read from get_session with no name in the file); wake 'none yet; woken by cl-8.suno's hand-off ...'; now.md line 12 cost line (18:24Z, 147,161 tokens, 2.11 USD, no paid tools).",
+  "guidance": [
+   "Gates for the licence: no upload until Dinis names the credit owner, SoundCloud plan and limit in this session; week-one actual Claude cost against the estimate (25 to 34 USD) recorded in now.md.",
+   "Small: budget.owner reads 'to be named by Dinis'; the owner is Dinis Cruz unless he names another (rules section 1). The recurring wake is the 8-hour hand-off from cl-8.suno: say so in wake as 21 a week so the next reviewer can match it to the estimate."
+  ]
+ }
 }

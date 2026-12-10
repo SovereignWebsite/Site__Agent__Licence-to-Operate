@@ -28,7 +28,7 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 | cl-8.licence-to-operate gen 1 | waits for my push (15:16) | asked 15:16 | waits for my push (15:16) | conditions (674b70f, verified): 2-4 met locally, 1 = push | waiting; local state |
 | cl-8.jml gen 4 | cl-3.jml (via maestro) | asked 15:23 | pass (04bd766, verified) | pass (62bf854, verified; was conditions c7ba7f7) | after me |
 | cl-8.maestro gen 14 | pass (9387ae2, verified) | asked 15:19 | pass (0bbfd75, verified) | pass (5b02f0a, verified) | ready (Site__Agent__Maestro dd20863, key 2f30015) |
-| cl-8.soundcloud gen 1 | pass (b888bb6, verified) | cl-3.abp via maestro | conditions (48a2654, verified) | conditions (dfa4e90, verified) | before first public upload |
+| cl-8.soundcloud gen 1 | pass (b888bb6, verified) | cl-3.abp via maestro | conditions (48a2654, verified) | pass with gates (9ffb67a, verified) | before first public upload |
 | cl-8.elevenlabs gen 1 | pass (3b9ecdb, verified) | cl-3.abp via maestro | pass (ba1a7b1, verified) | pass with gates (d20cf8b, verified) | before first public upload |
 - 15:18 UTC: cl-8.accountant review of me: conditions (Site__Agent__Accountant 674b70f, verified with ssh-keygen); copied to licences/cl-8.licence-to-operate/gen1/ with manifest.json. Conditions 2 (setup.json budget block), 3 (cost line with get_session figures and pushes today) and 4 (model switch noted) met locally; 1 needs the push.
 - 15:19 UTC: cl-8.maestro ready as a candidate (dd20863; key 2f30015); listed it to jml g4, abp g3, security g6 (accountant already has it). Security gen 5 stays; gen 6 reviews.
@@ -55,3 +55,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 18:33 UTC: cl-8.jml: cl-8.elevenlabs gen 1 JML now pass (3b9ecdb, verified; re-checked at f5beb5d); J3b hook files owner Dinis, J5, J6 not blocking. Recorded.
 - 18:35 UTC: cl-8.security: cl-8.elevenlabs gen 1 now pass (ba1a7b1, verified); guidance: ElevenLabs key in its own session or a separate environment; no full model id in pushed files (checked mine: current files name only the family). Recorded.
 - 18:36 UTC: cl-8.accountant: cl-8.elevenlabs gen 1 now pass (d20cf8b, verified), with gates its licence must carry: no generation or upload until Dinis names credit owner, plan, limit and SoundCloud account in its session; first album needs a quote and his yes. cl-8.elevenlabs now has JML, Security, Accountant; ABP and R1 open.
+- 18:37 UTC: cl-8.accountant: cl-8.soundcloud gen 1 now pass (9ffb67a, verified), with gates: no upload until Dinis names credit owner, plan and limit in its session; week-one cost against estimate. Recorded.
