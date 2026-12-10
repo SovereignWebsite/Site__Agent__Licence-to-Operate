@@ -32,8 +32,18 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "met for the read-only form: a read-only clone cannot commit or push (sgit refuses), the read key cannot derive the write key; server-side refusal of a hand-built call not tested (stated limit)",
       "copied_at": "2026-12-10T22:21Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "0c1f676e70c6dd3cbd2189503aa3dbb9c2e9f7bb52d4f603955f831b5ebadb93",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "bff070f",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/cl-8/cl-8.crm.conductor.json",
+      "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against site/keys/cl-3.abp.json at the parent)",
+      "result": "conditions (3 conditions)",
+      "copied_at": "2026-12-10T22:25Z"
     }
   ],
   "note": "gen 7's reviews (licences/cl-8.crm.conductor/gen7/) are superseded by this generation",
-  "updated_at": "2026-12-10T22:21Z"
+  "updated_at": "2026-12-10T22:25Z"
 }

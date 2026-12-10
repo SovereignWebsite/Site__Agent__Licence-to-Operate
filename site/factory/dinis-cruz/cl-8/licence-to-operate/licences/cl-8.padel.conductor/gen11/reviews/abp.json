@@ -1,0 +1,61 @@
+{
+  "agent": "cl-8.padel.conductor-11@dinis",
+  "account": "cl-8",
+  "generation": 11,
+  "session": "https://claude.ai/code/session_015gaHdc9ZKY2GeVxtRXiqjK",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T19:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec (generations updated 19:13 UTC); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "about 25k, by a helper agent, no paid tools"
+  },
+  "evidence": [
+    "Site__Agent__Conductor dev 1896352 (HEAD at review), site/factory/dinis-cruz/cl-8/padel/: setup.json, role.md, now.md, restart.md, agent.json, start-prompts/",
+    "8 of 8 own gen 11 commits (2b3b1146 key, 99da26aa, 271166b7, 63b179bb, 9f71e62b, 027bc12b, 5c7c55e8, bb53797d; set-up bb53797d) verified against site/keys/cl-8.padel.conductor-11.json: exit 0, Good signature for cl-8.padel.conductor-11@dinis; trailers Agent: cl-8.padel.conductor-11@dinis and Claude-Session: session_015gaHdc9ZKY2GeVxtRXiqjK",
+    "Key commit 2b3b1146 is signed by its own gen 11 key, not by gen 10's (site/keys/cl-8.padel.conductor-10.json: could not verify); gen 10 vouched in e895f635, which verifies against its own key. Guidance only.",
+    "0 em dashes in the area and in this generation's commit messages; no Claude model named in the area",
+    "Gen 10 started gen 11 itself (setup.json started_by, with the note 'outside the rule (only the maestro starts conductors)'); maestro gen 14 accepted gen 11 after the fact (J5, 19:05Z). role.md now says 'my successor is started by cl-8.maestro, not by me'. Met, guidance",
+    "role.md (bb53797d): Who instructs names gen 11's session; recycle line now 380k; Never covers publishing about real coaches or players without Dinis's approval and consent, social posting, scraping, keys, facts, main; still no Wrong session line, no outreach, paid-run or repository entry, no basis quote",
+    "setup.json (63b179bb) now has lane, budget, recycle, secrets_incidents [] , started_by, parent, key"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (PAD1)",
+    "lane": "pass (agent.json role; names no owner, guidance)",
+    "wrong-session": "conditions (PAD2)",
+    "yes-gates": "conditions (PAD3)",
+    "language": "pass",
+    "people": "pass (coaches named are public; guidance)",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "PAD1",
+      "section": "1.3",
+      "fix": "No file in the padel area quotes Dinis's own words for the padel conductor lane; the quote (4 Dec ~04:34 UTC, cl-8.maestro's session: 'can you start a paddle cell here ...') is only in the maestro's brief Site__Agent__Maestro cl-8/briefs/cl-8.padel.conductor.md. Put it in setup.json basis with session and time, or ask Dinis to confirm the lane in this session."
+    },
+    {
+      "id": "PAD2",
+      "section": "2.2, 2.4",
+      "fix": "role.md has no Wrong session line. Add one: outside its lane is \"this is the wrong session for this\", names the owner by agent name (cl-8.maestro for anything across cells or accounts, cl-8.crm.conductor for CRM padel work, and for licence questions), offers to pass Dinis's words verbatim, acts only on its own part, and sends licence questions to cl-8.maestro."
+    },
+    {
+      "id": "PAD3",
+      "section": "3.1, 3.2",
+      "fix": "role.md Never lacks, without Dinis's yes in this session: outreach to a real person or organisation, paid runs (with a quote first), new repositories (R14) and publishing beyond its own repositories (only real coaches and players are covered today). Add them."
+    }
+  ],
+  "guidance": [
+    "Guidance: R14, R16, memory, model and no-main-model rules are absent from Never.",
+    "Guidance: the key commit of gen 11 is not signed by gen 10's key.",
+    "Guidance: role.md names real coaches (Richard, Oscar, Dima) and their Instagram handles; they are public coaches whose sites the cell serves, but keep consent evidence in the padel map."
+  ],
+  "history": [
+    "2026-12-10 first review: PAD1, PAD2, PAD3"
+  ]
+}
