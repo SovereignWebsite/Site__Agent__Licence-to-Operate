@@ -10,7 +10,8 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - Candidate table (to prepare): 1 me, 2 cl-8.jml, 3 cl-8.maestro. Not yet checked.
 
 ## Cost line
-- Gen 1: started on sonnet (claude-sonnet-5-5); opus (claude-opus-5-5) since Dinis's /model at ~15:10 UTC 10 Dec. No paid tools or runs, no new sessions. get_session 15:14 UTC: cost_usd 2.83 at 210,587 tokens.
+- Model: configured sonnet; Dinis switched this session with /model at ~15:10 UTC 10 Dec, so get_session shows configured sonnet and served opus.
+- 10 Dec, get_session 15:14 UTC: cost_usd 2.83, context 210,587 tokens. Pushes today: 0 (403). No paid tools or runs, no new sessions, no scheduled wakes.
 
 ## Log (continued)
 - 14:52 UTC: cl-8.maestro suggested pushing to Site__Agent__Maestro instead; held (my lane lists it read-only; needs Dinis's words in this session). Local commits to push to home once granted: f4741cb (key), 21e52e0 (area). Still 🔴.
@@ -24,6 +25,8 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 ## Round table
 | Candidate | JML | ABP | Security | Accountant | State |
 |---|---|---|---|---|---|
-| cl-8.licence-to-operate gen 1 | waits for my push (15:16) | asked 15:16 | waits for my push (15:16) | asked; list sent 15:17 | waiting; local state |
+| cl-8.licence-to-operate gen 1 | waits for my push (15:16) | asked 15:16 | waits for my push (15:16) | conditions (674b70f, verified): 2-4 met locally, 1 = push | waiting; local state |
 | cl-8.jml gen 4 | cl-3.jml (via maestro) | not asked | not asked | not asked | after me |
-| cl-8.maestro gen 14 | not asked | not asked | not asked | not asked | after cl-8.jml |
+| cl-8.maestro gen 14 | asked 15:19 | asked 15:19 | asked 15:19 | on accountant's list | ready (Site__Agent__Maestro dd20863, key 2f30015) |
+- 15:18 UTC: cl-8.accountant review of me: conditions (Site__Agent__Accountant 674b70f, verified with ssh-keygen); copied to licences/cl-8.licence-to-operate/gen1/ with manifest.json. Conditions 2 (setup.json budget block), 3 (cost line with get_session figures and pushes today) and 4 (model switch noted) met locally; 1 needs the push.
+- 15:19 UTC: cl-8.maestro ready as a candidate (dd20863; key 2f30015); listed it to jml g4, abp g3, security g6 (accountant already has it). Security gen 5 stays; gen 6 reviews.

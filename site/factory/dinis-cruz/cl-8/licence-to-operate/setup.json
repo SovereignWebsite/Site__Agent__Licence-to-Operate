@@ -44,8 +44,10 @@
   "title": "🟣 ▶️ 🪪 cl-8.licence-to-operate@dinis (gen 1)",
   "budget": {
     "owner": "Dinis Cruz",
-    "model": "opus (claude-opus-5-5), set by Dinis with /model in this session, 10 Dec",
+    "model": "read from get_session (session_context.model and external_metadata.last_served_model); switched by Dinis with /model at ~15:10 UTC 10 Dec",
+    "wake": "none (no scheduled wakes); messages from cl-8.maestro and reviewers, Dinis in this session",
     "paid_tools": "none",
+    "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
     "cost_line": "now.md"
   },
   "recycle": {
