@@ -25,14 +25,14 @@
     },
     {
       "path": "reviews/jml.json",
-      "sha256": "6c99c28e767237033d784dee90c5e4f5ded72fd093dd5ddb706187135ef65bf5",
+      "sha256": "82ff672cf03dd6df335d0aa239013b01439a92e8f3da7927626e14239c626960",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "faf090e (updates f81d05c: J4 met at Site__Agent__Maestro fdb3de9)",
+      "source_commit": "3b9ecdb (supersedes conditions; re-checked at Site__Platform__ElevenLabs f5beb5d)",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.elevenlabs-gen1/jml.json",
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against site/keys/cl-8.jml-4.json at the parent)",
-      "result": "conditions: blocking J1 setup.json, J2 cost line, J3 compaction",
-      "copied_at": "2026-12-10T18:29Z"
+      "result": "pass (J3b hook files with Dinis, J5, J6 open, not blocking)",
+      "copied_at": "2026-12-10T18:33Z"
     }
   ],
-  "updated_at": "2026-12-10T18:29Z"
+  "updated_at": "2026-12-10T18:33Z"
 }
