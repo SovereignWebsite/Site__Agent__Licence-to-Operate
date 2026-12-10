@@ -87,5 +87,14 @@
   "cell_map": {
     "cell": "none: the issuer serves every cl-8 cell",
     "account": "cl-8"
+  },
+  "environment": {
+    "id": "env_01SXbi2s3vpJYxREyCxBU5em",
+    "shared": "yes, with other cl-8 sessions",
+    "credentials_reachable": "GitHub (session, through the git proxy; push to Site__Agent__Licence-to-Operate only); connectors present in the session (Drive, Docs, media tools) are reachable but not used (R16)",
+    "credentials_used": [
+      "GitHub (session)"
+    ],
+    "secrets_held": "none besides my own session signing key (private half in ~/.sw-secret and ~/.sg-send, mode 600, never read or printed)"
   }
 }

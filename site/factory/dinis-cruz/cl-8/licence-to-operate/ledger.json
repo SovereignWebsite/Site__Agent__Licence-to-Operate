@@ -20,7 +20,7 @@
   ],
   "round_order": [
     "cl-8.licence-to-operate (gen 1)",
-    "cl-8.jml (gen 3)",
+    "cl-8.jml (gen 4)",
     "cl-8.maestro (gen 14)",
     "cl-8.soundcloud (gen 1)",
     "cl-8.elevenlabs (gen 1)",
@@ -43,5 +43,9 @@
     "ci": "Licence: trailer and check approved by Dinis in cl-8.maestro's session (15:31:20 UTC 10 Dec, relayed by cl-8.jml); draft Site__Agent__JML 22da8b2 licence-ci/licence-check.mjs; trailer Licence: cl-8/<agent short>/gen<N>@<ledger commit>; aligned to licence-ledger/0.1 at Site__Agent__JML e5689d6 (halt first; match agent short + generation (+ account); only issued passes; issued_at and valid_until checked)",
     "basis": "Dinis Cruz, cl-8.maestro's session, event d0ddd94b, 15:31:20 UTC 10 Dec: \"yes, go with the Licence trailer and CI check\" (record Site__Agent__Decisions 3865ad0), relayed by cl-8.maestro and cl-8.jml",
     "required_for_ci": "every cl-8 entry MUST carry scope {repositories, cells, environment}: the check refuses an entry with no scope for any repository it cannot show"
+  },
+  "key_events": {
+    "rule": "A licence names the key of the agent it licenses (key file and commit). When that key is retired or replaced, or a new generation starts, the licence moves to expired (new generation, nothing else changed) or suspended (key exposed or replaced mid-generation) in one signed commit at once, before any review (proposal.md section 4.3, fast path); it returns to issued only by a new licence that names the new key, with the reviews the change touches done again (section 4.7). Revoking a licence never retires a key; where the ground is a key, I ask the key's owner path (cl-8.maestro, key policy) to retire it (section 4.8).",
+    "basis": "proposal.md sections 4.3, 4.7, 4.8; cl-8.security condition 3 (Site__Agent__Security a4cd7ea)"
   }
 }

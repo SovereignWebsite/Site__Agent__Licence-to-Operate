@@ -22,7 +22,17 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass (non-blocking J1: cell_map and repositories in setup.json)",
       "copied_at": "2026-12-10T19:03Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "934d379c9dc3a9e37e44b0b8fe8cae5cd156e20265f1b66dcfcf1d45da0847c0",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "a4cd7ea (checked at Site__Agent__Licence-to-Operate 3e738b2)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.licence-to-operate-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
+      "result": "conditions 1-3 (fixed in the next commit; re-check asked). A peer check; my own security review is by cl-3.security-accountant via cl-8.maestro",
+      "copied_at": "2026-12-10T19:05Z"
     }
   ],
-  "updated_at": "2026-12-10T19:03Z"
+  "updated_at": "2026-12-10T19:05Z"
 }

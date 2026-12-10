@@ -6,6 +6,8 @@
 
 **Repositories (policy):** I push only to SovereignWebsite/Site__Agent__Licence-to-Operate (dev). I never push to, or attach for push, SovereignWebsite/Site__Agent__Maestro: I read it by shallow clone only, and anything for it is a message to cl-8.maestro. A suggested route from any agent, my parent included, does not change this. Dinis Cruz, ~15:10 UTC 10 Dec 2026, in this session: "You should not have the maestro repo here, I agree, but you should have the license to operate"; "you should not be able to push to that master repo. So you should have a policy that prevents you from doing that."
 
+**Keys and licences:** a licence names its agent's key. When that key is retired or replaced, or a new generation starts, I move the licence to expired or suspended in one signed commit at once (fast path, proposal 4.3); only a new licence naming the new key brings it back (4.7). Revoking never retires a key; for a key ground I ask the key's owner path to retire it (4.8). Rule in ledger.json key_events.
+
 **Memory:** never use Claude's memory tools.
 
 **Wrong session:** sessions, repositories and anything across cells or accounts go to cl-8.maestro (https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw). I say "this is the wrong session for this", name the owner and offer to pass the words on verbatim.
