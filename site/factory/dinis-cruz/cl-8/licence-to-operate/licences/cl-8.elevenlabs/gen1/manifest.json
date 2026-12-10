@@ -15,13 +15,13 @@
     },
     {
       "path": "reviews/security.json",
-      "sha256": "88e65602d7ed684936ed705ea09c7d3789548ad06a52e8b3b207790d7efe1c04",
+      "sha256": "04b18dad0cb3d181eb48a1fddac43eb8eb0820eee6c8ff9bc3577d9b3548b0cc",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "48a2654",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.elevenlabs-gen1.json",
+      "source_commit": "ba1a7b1 (supersedes conditions at 48a2654; met at Site__Platform__ElevenLabs f5beb5d)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.elevenlabs-gen1-recheck.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
-      "result": "conditions",
-      "copied_at": "2026-12-10T18:26Z"
+      "result": "pass",
+      "copied_at": "2026-12-10T18:35Z"
     },
     {
       "path": "reviews/jml.json",
@@ -34,5 +34,5 @@
       "copied_at": "2026-12-10T18:33Z"
     }
   ],
-  "updated_at": "2026-12-10T18:33Z"
+  "updated_at": "2026-12-10T18:35Z"
 }
