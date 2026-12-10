@@ -4,16 +4,6 @@
   "generation": 5,
   "files": [
     {
-      "path": "reviews/accountant.json",
-      "sha256": "bba6f749a76289da926555a2d220b38928e3fb07ee5e35825eb5f1482ae48543",
-      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "4d53725",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.send.conductor/accountant.json",
-      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions",
-      "copied_at": "2026-12-10T19:23Z"
-    },
-    {
       "path": "reviews/security.json",
       "sha256": "c0a81ac2dfa7922505807d1658f45b65ec4cd466f68c598b5b5ee3b4068f832d",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
@@ -22,7 +12,17 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: no setup.json, earlier-generation area files; mark gen 4 key retired",
       "copied_at": "2026-12-10T19:29Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "bf946b5f3409db27aeabd6b0facbc9dc2f1fb1ceb75a62272dab675446e8830b",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "bc63da6",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.send.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:34Z"
     }
   ],
-  "updated_at": "2026-12-10T19:29Z"
+  "updated_at": "2026-12-10T19:34Z"
 }

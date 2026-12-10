@@ -21,5 +21,17 @@
   "1. setup.json budget block (owner Dinis Cruz unless he names another, model read from get_session and not written as an identifier, wake, paid_tools or none, quote_rule, cost_line).",
   "2. now.md cost line in the rule's form with get_session figures and a time, plus pushes today once get_session reports.",
   "3. now.md: update the cell state and the list of live padel sessions."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:12Z",
+  "commit": "SovereignWebsite/Site__Agent__Conductor dev 3697f26 (clone; contains bb53797, 99da26a, 5c7c55e)",
+  "conditions_met": "none of the three yet",
+  "evidence": "setup.json now has generation, signs_as, three_repositories, credentials and environment (set at bb53797), but still no budget block (owner, model, wake, paid_tools, quote_rule, cost_line); now.md has no cost line in the rule's form; get_session at 19:10Z: 4.84 USD, 210,948 tokens (idle, waiting on nine agents' repo answers). The now.md entry for gen 11 names environment variable names (not values), none used by it: fine.",
+  "remaining_conditions": [
+   "1. budget block in setup.json.",
+   "2. now.md cost line from get_session with time (4.84 USD, 211k at 19:10Z), plus pushes today.",
+   "3. Live padel sessions listed in now.md."
+  ]
+ }
 }
