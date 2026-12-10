@@ -25,14 +25,14 @@
     },
     {
       "path": "reviews/jml.json",
-      "sha256": "eec428ca5d637fdf7f2915bb94cf2246ce95731b0478fadb6f11a497ec897a5e",
+      "sha256": "5ea913afde6e4e1131da135c20598238e9f54d2432e6b894ca552a644d18cb2a",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "157f195",
+      "source_commit": "f0d2f10 (re-checked at Site__Agent__Conductor 9f71e62, 027bc12)",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.padel.conductor-gen11/jml.json",
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: J1 setup.json, J2 cost line, J3 gen 11 restart block; J5 maestro to confirm it authorised gen 11",
-      "copied_at": "2026-12-10T19:35Z"
+      "result": "pass (J6 non-blocking: model named in now.md)",
+      "copied_at": "2026-12-10T19:40Z"
     }
   ],
-  "updated_at": "2026-12-10T19:39Z"
+  "updated_at": "2026-12-10T19:40Z"
 }
