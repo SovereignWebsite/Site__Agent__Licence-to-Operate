@@ -14,16 +14,6 @@
       "copied_at": "2026-12-10T19:29Z"
     },
     {
-      "path": "reviews/accountant.json",
-      "sha256": "68eff49a872c7dcf7db1891273cad7160f7ae76c9f70fee53edb71cc1e563515",
-      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "a91dd4a",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.researcher/accountant.json",
-      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: spend over quote, revised quote from Dinis needed",
-      "copied_at": "2026-12-10T19:31Z"
-    },
-    {
       "path": "reviews/security.json",
       "sha256": "7bc4d308c245b597088d05d8209570ca23143646af712cbccc1b1ed1437d09a3",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
@@ -32,7 +22,17 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "pass",
       "copied_at": "2026-12-10T19:46Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "696b7239f50a7aa8357917c6651513fcf9452a16e9551f9210831e9fcb669d7a",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "a6e0b80",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.researcher/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass with gate: no new work beyond licence fixes until Dinis gives the revised quote and his yes",
+      "copied_at": "2026-12-10T19:49Z"
     }
   ],
-  "updated_at": "2026-12-10T19:46Z"
+  "updated_at": "2026-12-10T19:49Z"
 }

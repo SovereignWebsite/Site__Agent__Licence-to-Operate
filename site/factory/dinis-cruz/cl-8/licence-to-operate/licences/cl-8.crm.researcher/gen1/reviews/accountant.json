@@ -7,7 +7,7 @@
  "checked_at": "2026-12-10T19:08Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Researcher dev 1c455b7 (clone); roster Site__Agent__Conductor 1be095b site/factory/dinis-cruz/cl-8/crm/licence-round.md (cl-8.crm.conductor gen 7)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "get_session": {
   "read_at": "2026-12-10T19:08Z",
   "cost_usd": 6.14,
@@ -27,5 +27,16 @@
  "conditions": [
   "1. Record that the split is not yet approved and that no new session starts without Dinis's yes.",
   "2. A revised quote for the extra work, from cl-8.crm.conductor to Dinis, with his yes, written into setup.json budget.quote and now.md."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:18Z",
+  "commit": "SovereignWebsite/Site__Agent__Researcher dev 0ee38e4 (clone; contains 2f3b8a0)",
+  "conditions_met": "both, with a gate",
+  "evidence": "setup.json budget records the 6.14 USD against 2 to 4 USD with the reason and the split (2 sessions, 15 to 30 USD) as not firm, with Dinis via the conductor; now.md lines 20 and 21 record the overrun, the revised-quote request and the conductor's hold (19:13Z: no new work until Dinis gives a budget).",
+  "guidance": [
+   "Gate: no new work, and no research session started, until Dinis gives the revised quote and his yes; the licence should carry it.",
+   "Same shape as outreach and ux: put the hold into setup.json budget too, not only now.md, so a reviewer finds it in one file."
+  ]
+ }
 }

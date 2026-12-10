@@ -14,16 +14,6 @@
       "copied_at": "2026-12-10T19:31Z"
     },
     {
-      "path": "reviews/security.json",
-      "sha256": "d09ab5f8d85db55f3b175556b63db2b3ad6c28dafe50f8168ba52c11a85c88b1",
-      "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "2cac435",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.librarian-gen1.json",
-      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions",
-      "copied_at": "2026-12-10T19:37Z"
-    },
-    {
       "path": "reviews/jml.json",
       "sha256": "fb2cbdf380e55ebef6fa8cfb64fb9b775176b77bfd1e285907e7a9065040b970",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
@@ -32,7 +22,17 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass",
       "copied_at": "2026-12-10T19:48Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "6077a487a2d8933ecfb2a0bd30e6982ef6fa6ea45481632a826c330e2e613e1e",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "f3a30a8",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.librarian-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:49Z"
     }
   ],
-  "updated_at": "2026-12-10T19:48Z"
+  "updated_at": "2026-12-10T19:49Z"
 }
