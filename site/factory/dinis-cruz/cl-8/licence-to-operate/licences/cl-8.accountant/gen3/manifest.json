@@ -22,7 +22,17 @@
       "source_signed_by": "cl-3.security-accountant gen 5 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions",
       "copied_at": "2026-12-10T19:03Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "06611f949c0593515d2b378cb7a6c46cb56fef9393175ecb24c2414a61e3cb58",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "0bf7e5b",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.accountant-gen3/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: blocking J1 setup.json lacks generation, parent, recycle, repositories by kind, cell_map; J2 two active key files (not blocking)",
+      "copied_at": "2026-12-10T19:09Z"
     }
   ],
-  "updated_at": "2026-12-10T19:03Z"
+  "updated_at": "2026-12-10T19:09Z"
 }
