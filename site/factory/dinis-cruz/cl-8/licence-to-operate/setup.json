@@ -22,7 +22,7 @@
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-8/licence-to-operate/",
-    "access": "push needed; session has read only (403 on push, 10 Dec 14:55 UTC)"
+    "access": "push (granted by Dinis ~18:57 UTC 10 Dec; gh api push=true)"
   },
   "working_repositories": [
     {
@@ -37,11 +37,11 @@
   ],
   "key": {
     "file": "site/keys/cl-8.licence-to-operate.json",
-    "commit": "f4741cb (local, not yet pushed)",
+    "commit": "37f04dd (alone, signed by it; pushed 18:58 UTC 10 Dec after Dinis's write grant)",
     "fingerprint": "sha256:3ea6e4c67524e570",
     "signing_fingerprint": "sha256:870ab68fb8fd9816"
   },
-  "title": "🟣 ▶️ 🪪 cl-8.licence-to-operate@dinis (gen 1)",
+  "title": "🟢 ▶️ 🪪 cl-8.licence-to-operate@dinis (gen 1)",
   "budget": {
     "owner": "Dinis Cruz",
     "model": "read from get_session (session_context.model and external_metadata.last_served_model); switched by Dinis with /model at ~15:10 UTC 10 Dec",
@@ -53,12 +53,11 @@
   "recycle": {
     "mode": "compact",
     "handover_file": "restart.md",
-    "note": "licence agents compact, not recycle (Dinis, 9 Dec 2026 ~15:27 UTC); hand-over written past 380k",
-    "until_push": "no recycle and no archive while my state is local (Dinis, ~15:15 UTC 10 Dec, in this session; cl-8.maestro confirmed)"
+    "note": "licence agents compact, not recycle (Dinis, 9 Dec 2026 ~15:27 UTC); hand-over written past 380k"
   },
   "secrets_incidents": [],
   "role_file": "role.md",
-  "updated_at": "2026-12-10T15:12Z",
+  "updated_at": "2026-12-10T18:59Z",
   "repositories": {
     "may_attach": [
       {

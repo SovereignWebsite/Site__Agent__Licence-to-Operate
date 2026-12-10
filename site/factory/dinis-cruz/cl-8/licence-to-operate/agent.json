@@ -2,5 +2,10 @@
   "agent": "cl-8.licence-to-operate@dinis",
   "generation": 1,
   "session": "https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU",
-  "state": "🟣 setting up; push blocked"
+  "state": "🟢 set up, key 37f04dd pushed; running the cl-8 round",
+  "key": {
+    "file": "site/keys/cl-8.licence-to-operate.json",
+    "commit": "37f04dd",
+    "signing_fingerprint": "sha256:870ab68fb8fd9816"
+  }
 }
