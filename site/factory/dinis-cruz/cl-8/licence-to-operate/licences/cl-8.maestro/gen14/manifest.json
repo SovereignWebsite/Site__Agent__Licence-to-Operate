@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.maestro",
+  "generation": 14,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "f91e6e2386e8e71c0efa2eaba21f8dd8e283c7c141f9d0a67c5ea4b5d640178b",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "6d9e846",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.maestro/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against site/keys/cl-8.accountant-3.json at the parent)",
+      "result": "conditions (4)",
+      "copied_at": "2026-12-10T15:21Z"
+    }
+  ],
+  "updated_at": "2026-12-10T15:21Z"
+}
