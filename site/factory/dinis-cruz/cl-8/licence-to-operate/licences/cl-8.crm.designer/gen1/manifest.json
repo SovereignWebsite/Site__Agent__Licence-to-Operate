@@ -25,14 +25,14 @@
     },
     {
       "path": "reviews/security.json",
-      "sha256": "76f12d61d1c879d3c3c5a01f6d96de0641bbbbf9574a613a0b449b737a578016",
+      "sha256": "5eaef4042bd3822a43647409c0fb75b4af10d1f80154bcac0151044025b78970",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "2cac435",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.designer-gen1.json",
+      "source_commit": "5b22d81",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.designer-gen1-recheck.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions",
-      "copied_at": "2026-12-10T19:37Z"
+      "result": "pass (re-checked at Site__Agent__Design 4daaeb2)",
+      "copied_at": "2026-12-10T19:53Z"
     }
   ],
-  "updated_at": "2026-12-10T19:37Z"
+  "updated_at": "2026-12-10T19:53Z"
 }

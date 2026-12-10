@@ -5,28 +5,16 @@
   "reviewer": "cl-8.security@dinis",
   "reviewer_generation": 6,
   "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
-  "checked_at": "2026-12-10T19:11Z",
-  "checked_commit": "SovereignWebsite/Site__Agent__Design dev 338a088 (area site/factory/dinis-cruz/cl-8/crm-designer/)",
-  "result": "conditions",
+  "checked_at": "2026-12-10T19:17Z",
+  "checked_commit": "Site__Agent__Design dev 4daaeb2",
+  "supersedes": "reviews/cl-8.crm.designer-gen1.json (2cac435)",
+  "result": "pass",
   "checked": [
-    "Key site/keys/cl-8.crm.designer.json: first-generation key added alone in its own commit, or swapped by the outgoing key (9f9ff7c (agent field corrected in 040270d, a one-line change)); trailer name matches the file name.",
-    "All 6 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid.",
-    "No token, cloud key, private key or vault key pattern in its area.",
-    "setup.json is generation 1's.",
-    "Its encryption fingerprint sha256:9075aec5e16e85ac equals the recipient the conductor's sealed README names for its copy of lw6wfak9 read form."
+    "4daaeb2 verified against site/keys/cl-8.crm.designer.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: setup.json has secrets_incidents ([]) and credentials_used.",
+    "Condition 2 met: vaults_held names lw6wfak9, read form; it states the seal was not opened, so nothing was decrypted and no value reached a commit, log or transcript."
   ],
-  "not_checked": [
-    "Transcripts.",
-    "Its environment's variables.",
-    "Which recipient each sealed envelope is sealed to (only the sender is readable without opening it); the match above is between published fingerprints.",
-    "That a read-key holder cannot write to the vault (the conductor's open test)."
-  ],
-  "guidance": [
-    "Least access: push to its own repository only; the shared default environment carries other credentials, so no key it ever holds should be placed there (key-policy rule 5).",
-    "Read form only: a full vault key goes only to cl-8.crm.blackhat-eu, and writes need Dinis's yes in that agent's own session."
-  ],
-  "conditions": [
-    "1. setup.json has no secrets_incidents. Add it ([] if none).",
-    "2. Add vaults_held naming lw6wfak9, read form only, the sealed file and date, and that the read key is held only at mode 600 outside the repository."
-  ]
+  "not_checked": ["Transcripts.", "Its environment's variables.", "That the seal was left unopened: stated by the agent."],
+  "guidance": ["If it later opens the read form, apply key-policy rule 8 and say so in now.md."],
+  "conditions": []
 }
