@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.crm.conductor",
+  "generation": 7,
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "b65d4c90b7bad54995419a1d08976d232de2badb252aae91fba4d5c11620cdb4",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "f093f11",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.conductor-gen7.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
+      "result": "conditions: (1) setup.json secrets_incidents, environment, vaults_held with recipient fingerprints and dates; (2) whether llm-dev and ontologist opened the 15:13 full-key copies, deletion confirmed, rotation for cl-8.maestro and Dinis if opened; (3) vaults in the maestro's key register; (4) read-only form tested on a throwaway vault with cl-8.crm.security",
+      "copied_at": "2026-12-10T19:21Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:21Z"
+}
