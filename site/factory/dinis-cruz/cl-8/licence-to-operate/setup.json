@@ -28,7 +28,7 @@
     {
       "repo": "SovereignWebsite/Site__Agent__Maestro",
       "branch": "dev",
-      "access": "read (clone only)"
+      "access": "read by shallow clone only; never push (Dinis, 10 Dec ~15:10 UTC, this session)"
     },
     {
       "repo": "SovereignWeb-Site/Site__Licences-To-Operate",
@@ -44,7 +44,7 @@
   "title": "🟣 ▶️ 🪪 cl-8.licence-to-operate@dinis (gen 1)",
   "budget": {
     "owner": "Dinis Cruz",
-    "model": "sonnet (claude-sonnet-5-5)",
+    "model": "opus (claude-opus-5-5), set by Dinis with /model in this session, 10 Dec",
     "paid_tools": "none",
     "cost_line": "now.md"
   },
@@ -55,5 +55,26 @@
   },
   "secrets_incidents": [],
   "role_file": "role.md",
-  "updated_at": "2026-12-10T14:58Z"
+  "updated_at": "2026-12-10T15:12Z",
+  "repositories": {
+    "may_attach": [
+      {
+        "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+        "access": "push",
+        "why": "home and ledger; publishes the licences issued"
+      }
+    ],
+    "read_by_clone_only": [
+      "SovereignWebsite/Site__Agent__Maestro",
+      "SovereignWeb-Site/Site__Licences-To-Operate"
+    ],
+    "never_attach": [
+      {
+        "repo": "SovereignWebsite/Site__Agent__Maestro",
+        "why": "never push or attach for push; read by shallow clone only; records the maestro wants there go as a message to cl-8.maestro",
+        "basis": "Dinis Cruz, ~15:10 UTC 10 Dec 2026, in this session (session_015gaHddqLWG9CBjk4r8CuQU): \"You should not have the maestro repo here, I agree, but you should have the license to operate\"; \"just to confirm that you should not be able to push to that master repo. So you should have a policy that prevents you from doing that.\""
+      }
+    ],
+    "rule": "Every repository not under may_attach is never attached for push; a parent's or agent's suggested route does not widen this."
+  }
 }

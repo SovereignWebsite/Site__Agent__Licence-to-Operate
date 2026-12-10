@@ -12,3 +12,5 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 ## Cost line
 - Gen 1: model sonnet (claude-sonnet-5-5), no paid tools or runs, no new sessions.
 - 14:52 UTC: cl-8.maestro suggested pushing to Site__Agent__Maestro instead; held (my lane lists it read-only; needs Dinis's words in this session). Local commits to push to home once granted: f4741cb (key), 21e52e0 (area). Still 🔴.
+- ~15:10 UTC: Dinis, in this session: I should have push on Site__Agent__Licence-to-Operate ("you need to publish your accrued licenses") and must never push to Site__Agent__Maestro ("you should have a policy that prevents you from doing that"). Re-tried: add_repo push says already attached; fresh clone works; push and dry-run 403; gh api push=false; list_repos shows push only on PrompTugal/PrompTugal__Agent__Licence-to-Operate (not mine, unused). Cause looks like the Claude GitHub App not installed or linked for the SovereignWebsite organisation on this account.
+- 15:12 UTC: policy written: role.md "Repositories (policy)", setup.json repositories.never_attach Site__Agent__Maestro. Model now opus (Dinis, /model). Still 🔴, nothing pushed.
