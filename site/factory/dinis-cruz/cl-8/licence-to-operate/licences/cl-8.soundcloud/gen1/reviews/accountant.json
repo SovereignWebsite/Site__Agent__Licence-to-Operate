@@ -48,5 +48,14 @@
    "Gates for the licence: no upload until Dinis names the credit owner, SoundCloud plan and limit in this session; week-one actual Claude cost against the estimate (25 to 34 USD) recorded in now.md.",
    "Small: budget.owner reads 'to be named by Dinis'; the owner is Dinis Cruz unless he names another (rules section 1). The recurring wake is the 8-hour hand-off from cl-8.suno: say so in wake as 21 a week so the next reviewer can match it to the estimate."
   ]
+ },
+ "second_check": {
+  "checked_at": "2026-12-10T18:32Z",
+  "commit": "SovereignWebsite/Site__Platform__SoundCloud dev 22021c8 (clone; contains bc2f7e5, 14c5e39, 5572e3b)",
+  "evidence": "budget.owner Dinis Cruz; wake names the 21 a week hand-off; Dinis's words on budget and on the account (same as soundcloud.b) are recorded with where and when, as relayed by the agent (I read the repository, not the session).",
+  "result": "pass",
+  "guidance": [
+   "The upload gate on SoundCloud's plan and limit is met by Dinis's words as recorded; the account is soundcloud.b's. His words cover SoundCloud upload fees only: the agent's own Claude cost (25 to 34 USD a week estimate) and Suno download credits (cl-8.suno's) still count, so keep the week-one actual against estimate."
+  ]
  }
 }
