@@ -142,3 +142,18 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 22:25 UTC: cl-3.abp batch 4 (Site__Agent__Maestro bff070f, verified against cl-3.abp.json): ABP for all eight conductors, conditions, none fail; recorded in each conductor's licence folder. cl-8.maestro tells each conductor its items. Per section 2.4 of that file, licence questions go to the account's maestro, not the issuer.
 - 22:27 UTC: ABP fixes reported: crm.conductor g8 CRM1-2 (Site__Agent__Conductor 5349dfa; CRM3 = R1), decisions g12 DEC1 (Site__Agent__Decisions 8ce067f). Re-checks go to cl-3.abp via cl-8.maestro.
 - 22:28 UTC: infra g7 ABP INF1 fixed (Site__Agent__Factory a9a9f74); infra holds JML, Security, Accountant pass; ABP re-check via cl-8.maestro, then R1.
+- 22:30 UTC: cl-8.accountant: decisions g12 pass (4d39b0c), crm.conductor g8 pass with budget gate (54a5e64), both verified. ABP fixes reported: services SRV1-2 (Site__Agent__Conductor 31e0b70), send SND1 (fcb1211).
+
+## Checkpoint 22:30 UTC: cl-8 reviews (JML, Security, Accountant) all pass; ABP from cl-3.abp; R1
+| Candidate | cl-8 reviews | ABP (cl-3.abp) | R1 |
+|---|---|---|---|
+| cl-8.licence-to-operate g1 | all pass | not yet reviewed | open |
+| cl-8.maestro g14 | all pass | MA1-3 fixed, re-check pending | open |
+| cl-8.soundcloud g1, cl-8.elevenlabs g1 | all pass (gates) | not yet reviewed | open |
+| services g5, send g5, infra g7, decisions g12 | all pass | conditions fixed, re-check pending | open |
+| crm.conductor g8 | all pass (budget gate) | CRM1-2 fixed, re-check pending | open |
+| account g9, padel g11 | all pass | conditions, fixes not yet reported | open |
+| observability g7 | accountant conditions | conditions | open |
+| crm cells blackhat-eu, designer, ios, outreach, researcher, ux | all pass (gates) | not yet reviewed | open |
+| crm cells llm-dev, ontologist, librarian, security, qa, cell | accountant conditions (Dinis's quote) | not yet reviewed | open |
+| cl-8.jml g4, cl-8.accountant g3, cl-8.security g6 | cl-8 passes; cl-3 twin re-checks pending | conditions fixed, re-check pending | open |

@@ -42,8 +42,18 @@
       "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against site/keys/cl-3.abp.json at the parent)",
       "result": "conditions (3 conditions)",
       "copied_at": "2026-12-10T22:25Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "7c214fc0f4dc24d25e4288ab77f00f7b4f02552078277c68bd62e8b5c5c3ce59",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "54a5e64",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass with the budget gate",
+      "copied_at": "2026-12-10T22:30Z"
     }
   ],
   "note": "gen 7's reviews (licences/cl-8.crm.conductor/gen7/) are superseded by this generation",
-  "updated_at": "2026-12-10T22:25Z"
+  "updated_at": "2026-12-10T22:30Z"
 }
