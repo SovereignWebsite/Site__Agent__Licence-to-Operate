@@ -15,13 +15,13 @@
     },
     {
       "path": "reviews/accountant.json",
-      "sha256": "a57e8a970741be5f010347bbe98ab5e9c1059c2289c566da1ea19e6f3f580c78",
+      "sha256": "c66af7c5455bcd97d23b3f5c4a7b46e74d00a15cea34a8c2a268a790270581c0",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "bc63da6",
+      "source_commit": "1a95378 (checked at Site__Agent__Conductor 49405a2)",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.padel.conductor/accountant.json",
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: no budget block, no cost line (4.84 USD, 211k at 19:10Z)",
-      "copied_at": "2026-12-10T19:34Z"
+      "result": "pass, gate: no paid run in the padel cell without a quote and Dinis's yes",
+      "copied_at": "2026-12-10T19:39Z"
     },
     {
       "path": "reviews/jml.json",
@@ -34,5 +34,5 @@
       "copied_at": "2026-12-10T19:35Z"
     }
   ],
-  "updated_at": "2026-12-10T19:35Z"
+  "updated_at": "2026-12-10T19:39Z"
 }
