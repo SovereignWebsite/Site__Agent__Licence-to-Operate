@@ -15,13 +15,13 @@
     },
     {
       "path": "reviews/security.json",
-      "sha256": "427a3ce8d9fba94de7622faf52cdf9e13a4fdcfbe973a3806198982a74e7c7b0",
+      "sha256": "c7658bb7fa8ef8cdb73b916e254e0e722334d9b1a6a3d32e847a7bd11260c4d7",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "ac1ee74 (supersedes 48a2654; re-checked at Site__Platform__SoundCloud ba1a3ff)",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.soundcloud-gen1-recheck.json",
+      "source_commit": "a8cca48 (supersedes ac1ee74; re-checked at Site__Platform__SoundCloud 22021c8)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.soundcloud-gen1-recheck2.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
-      "result": "conditions: root control files (.claude/settings.json, tools/after-compact.sh) outside its area need Dinis's yes and a single writer on record",
-      "copied_at": "2026-12-10T18:38Z"
+      "result": "pass (guidance: client id and secret not on the shared environment; sealed to the maestro if they must outlive the session)",
+      "copied_at": "2026-12-10T18:44Z"
     },
     {
       "path": "reviews/jml.json",
@@ -34,5 +34,5 @@
       "copied_at": "2026-12-10T18:42Z"
     }
   ],
-  "updated_at": "2026-12-10T18:43Z"
+  "updated_at": "2026-12-10T18:44Z"
 }

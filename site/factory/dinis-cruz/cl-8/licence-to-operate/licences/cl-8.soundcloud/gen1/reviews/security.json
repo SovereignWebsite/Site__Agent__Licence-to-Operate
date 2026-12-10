@@ -5,25 +5,19 @@
   "reviewer": "cl-8.security@dinis",
   "reviewer_generation": 6,
   "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
-  "checked_at": "2026-12-10T18:27Z",
-  "checked_commit": "Site__Platform__SoundCloud dev ba1a3ff",
-  "supersedes": "reviews/cl-8.soundcloud-gen1.json (48a2654)",
-  "result": "conditions",
+  "checked_at": "2026-12-10T18:31Z",
+  "checked_commit": "Site__Platform__SoundCloud dev 22021c8",
+  "supersedes": "reviews/cl-8.soundcloud-gen1-recheck.json (ac1ee74)",
+  "result": "pass",
   "checked": [
-    "ba1a3ff verified against site/keys/cl-8.soundcloud.json: valid.",
-    "Original condition 1 met: setup.json present with repositories, key, credentials used and present-but-unused, budget and lane.",
-    "Original condition 2 met for now: no SoundCloud client id or secret held; credentials_used lists GitHub and its own signing key only.",
-    "Original condition 3 met in substance: any key not its own is sealed to the maestro (see guidance for what the register needs).",
-    "Original condition 4 met: now.md states a pre-push scan (18:27Z); my own search of the tree at ba1a3ff found no key patterns.",
-    "tools/after-compact.sh read in full: it prints paths and public fingerprints only, reads site/keys and setup.json files by session id, runs no network call and no secret read. Safe as written."
+    "22021c8 and 5572e3b verified against site/keys/cl-8.soundcloud.json: valid.",
+    "The root .claude/settings.json and tools/after-compact.sh are gone from the repository; the condition is met by removal, and they come back only on Dinis's yes naming the writer.",
+    "No token, client secret or key pattern in the added lines of either commit."
   ],
   "not_checked": ["Transcripts.", "Its environment's variables."],
   "guidance": [
-    "Register: a session signing key is public (site/keys/cl-8.soundcloud.json) and ends with its session, so it needs no register entry. Only a vault or service key it makes or holds does: id, what, owner, holders, never the key.",
-    "OAuth tokens kept encrypted to its own session key end with the session; leave them unregistered. A token or client secret that must outlive the session, or be passed on, is sealed to the maestro, and entered in key-register.json by id only.",
-    "When the SoundCloud client id and secret are granted, supply them in its own session or on a separate environment, not on the shared default every cl-8 session reaches."
+    "Client id and secret: Dinis has said to set them up in its session. Keep them off the shared default environment (env_01SXbi2s3vpJYxREyCxBU5em, reachable by every cl-8 session); ask Dinis to confirm where. A secret that must outlive the session is sealed to the maestro and entered in key-register.json by id only.",
+    "Dinis names the account (same as soundcloud.b): the account's own tokens stay out of git, chat and logs."
   ],
-  "conditions": [
-    "1. ba1a3ff adds .claude/settings.json and tools/after-compact.sh at the root of a repository shared with cl-8.elevenlabs, outside the area it may write. Root control files and hooks have one writer. Get Dinis's yes in its own session (cl-8.elevenlabs lists the same file as a blocker) and record the yes and the single writer in setup.json, or move the files to the keeper."
-  ]
+  "conditions": []
 }
