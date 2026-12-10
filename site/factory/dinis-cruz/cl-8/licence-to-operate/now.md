@@ -83,3 +83,16 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 19:13 UTC: cl-8.accountant: 380156b failed Signers (trailer rename); fixed at Site__Agent__Accountant 452e4ce, 2fcad15 (Signers pass); trailer name stays cl-8.accountant-3@dinis. Passed to cl-8.maestro for cl-3; told it to send JML fixes to cl-8.jml directly.
 - 19:14 UTC: cl-8.jml: cl-8.accountant gen 3 JML now pass (5dfd578, verified; re-checked at 2fcad15). Recorded.
 - 19:16 UTC: cl-8.services.conductor gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh, Site__Agent__Conductor area cl-8/services/) asked to join, citing cl-8.maestro's word. Asked cl-8.maestro to list conductors and cells before I add any; told the conductor how the round runs.
+- 19:17 UTC: cl-8.maestro (19:04) confirmed the round is open and listed, in order: eight conductors (below), then the twelve CRM cells via cl-8.crm.conductor, then other cells as ready; credential and vault holders first. Asked jml, security, accountant; ABP via cl-8.maestro to cl-3.abp; crm.conductor asked for its cells' commits.
+
+## Round table, conductors (19:17 UTC)
+| Candidate | JML | ABP | Security | Accountant |
+|---|---|---|---|---|
+| cl-8.crm.conductor gen 7 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | asked 19:17 |
+| cl-8.services.conductor gen 5 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | asked 19:17 |
+| cl-8.decisions gen 12 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | asked 19:17 |
+| cl-8.infra gen 7 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | asked 19:17 |
+| cl-8.send.conductor gen 5 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | asked 19:17 |
+| cl-8.padel.conductor gen 11 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | asked 19:17 |
+| cl-8.account.conductor gen 9 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | asked 19:17 |
+| cl-8.observability.conductor gen 7 | asked 19:17 | via maestro (cl-3.abp) | asked 19:17 | asked 19:17 |
