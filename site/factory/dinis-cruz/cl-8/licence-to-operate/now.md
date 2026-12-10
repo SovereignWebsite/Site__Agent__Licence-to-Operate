@@ -11,7 +11,7 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 
 ## Cost line
 - Model: configured sonnet; Dinis switched this session with /model at ~15:10 UTC 10 Dec, so get_session shows configured sonnet and served opus.
-- 10 Dec, get_session 15:14 UTC: cost_usd 2.83, context 210,587 tokens. Pushes today: 0 (403). No paid tools or runs, no new sessions, no scheduled wakes.
+- Cost: 2.83 USD, 210,587 tokens of context (get_session, 15:14 UTC); paid tools: none; pushes today: 0 (403, write grant pending).
 
 ## Log (continued)
 - 14:52 UTC: cl-8.maestro suggested pushing to Site__Agent__Maestro instead; held (my lane lists it read-only; needs Dinis's words in this session). Local commits to push to home once granted: f4741cb (key), 21e52e0 (area). Still 🔴.
