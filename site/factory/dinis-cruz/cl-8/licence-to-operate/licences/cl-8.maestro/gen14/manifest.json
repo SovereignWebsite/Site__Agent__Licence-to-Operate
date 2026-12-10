@@ -25,14 +25,14 @@
     },
     {
       "path": "reviews/jml.json",
-      "sha256": "aa38794a23c9852345dc0dc96bbf8ec894c40cd3b7d17becdf8d015548bd8ba8",
+      "sha256": "b49df8db113d13b3166136d8e2955599e47419ac8c440bf21fe5dfe96cf57ec5",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "d1976e3 (corrects checked_at of 098a713; both verified)",
+      "source_commit": "9387ae2 (supersedes conditions at d1976e3; met at Site__Agent__Maestro 00d73cd)",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.maestro-gen14/jml.json",
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against site/keys/cl-8.jml-4.json at the parent)",
-      "result": "conditions: blocking J1 sessions.json gen 14 entry, J2 agent.json gen 1 content, J3 restart.md top block; J4 not blocking",
-      "copied_at": "2026-12-10T15:25Z"
+      "result": "pass (note: agent.json old keys.home)",
+      "copied_at": "2026-12-10T15:28Z"
     }
   ],
-  "updated_at": "2026-12-10T15:25Z"
+  "updated_at": "2026-12-10T15:28Z"
 }
