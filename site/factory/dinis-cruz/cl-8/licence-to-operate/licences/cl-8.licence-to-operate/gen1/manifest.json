@@ -25,14 +25,14 @@
     },
     {
       "path": "reviews/security.json",
-      "sha256": "934d379c9dc3a9e37e44b0b8fe8cae5cd156e20265f1b66dcfcf1d45da0847c0",
+      "sha256": "bb32d379587f65c85b02f6299b1d5493803bdb57d38a968d86b6d53d321f3e77",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "a4cd7ea (checked at Site__Agent__Licence-to-Operate 3e738b2)",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.licence-to-operate-gen1.json",
+      "source_commit": "04b7778 (supersedes a4cd7ea; re-checked at cc88605)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.licence-to-operate-gen1-recheck.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
-      "result": "conditions 1-3 (fixed in the next commit; re-check asked). A peer check; my own security review is by cl-3.security-accountant via cl-8.maestro",
-      "copied_at": "2026-12-10T19:05Z"
+      "result": "pass (peer check; the cl-3.security-accountant review via cl-8.maestro also stands)",
+      "copied_at": "2026-12-10T19:10Z"
     }
   ],
-  "updated_at": "2026-12-10T19:05Z"
+  "updated_at": "2026-12-10T19:10Z"
 }
