@@ -22,7 +22,17 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions",
       "copied_at": "2026-12-10T19:25Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "ddc452ed4f18045972016c46eeb9602b3daf476fc2a33a44413000fb5632698b",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "f2e8d8f",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.decisions-gen12.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: mark gen 11 key retired; environment text dated 3 Dec; recycle line vs Dinis-is-working rule",
+      "copied_at": "2026-12-10T19:31Z"
     }
   ],
-  "updated_at": "2026-12-10T19:25Z"
+  "updated_at": "2026-12-10T19:31Z"
 }

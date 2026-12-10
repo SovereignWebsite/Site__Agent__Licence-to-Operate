@@ -1,0 +1,31 @@
+{
+ "agent": "cl-8.crm.ux",
+ "generation": 2,
+ "session": "https://claude.ai/code/session_015gaHdaU41jneuNaMQrTutd",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__UX dev addd03f (clone); roster Site__Agent__Conductor 1be095b site/factory/dinis-cruz/cl-8/crm/licence-round.md (cl-8.crm.conductor gen 7)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "get_session": {
+  "read_at": "2026-12-10T19:08Z",
+  "cost_usd": 6.52,
+  "context_tokens": 224645,
+  "served": "the heavier model",
+  "earlier_generations_usd": 9.98
+ },
+ "quote_on_record": "shape and walks 3 to 8 USD (account B's figures, not firm)",
+ "evidence": [
+  "Gen 2 6.52 USD plus gen 1 9.98 USD = 16.5 USD against 3 to 8 USD: over by about 8 USD in total.",
+  "Budget block has owner, model rule, paid_tools none, quote, cost_line and cost_at_last_read (19:06, 217k, 6.14 USD, consistent with get_session).",
+  "It records one line per wake or milestone: the right habit."
+ ],
+ "guidance": [
+  "Recycle point was reached by gen 1 (9.98 USD); the cost of one more generation is about the same as the quote."
+ ],
+ "conditions": [
+  "1. Record the cumulative cost across both generations (16.5 USD) in budget and now.md.",
+  "2. A revised quote for the extra work, from cl-8.crm.conductor to Dinis, with his yes, written into setup.json budget.quote and now.md."
+ ]
+}
