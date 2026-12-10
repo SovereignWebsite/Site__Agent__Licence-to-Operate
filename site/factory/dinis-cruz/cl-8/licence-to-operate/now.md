@@ -1,0 +1,13 @@
+# now: cl-8.licence-to-operate@dinis gen 1
+
+Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.maestro gen 14 (https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw). Title: 🟣 ▶️ 🪪 cl-8.licence-to-operate@dinis (gen 1).
+
+## 10 Dec 2026, 14:48 UTC: started
+- Start prompt Site__Agent__Maestro c633741 verified with ssh-keygen against cl-8.maestro-gen14's key: good.
+- Key made (signing sha256:870ab68fb8fd9816, fingerprint sha256:3ea6e4c67524e570), committed alone as f4741cb locally.
+- BLOCKER: git push to this repository returns 403 (read-only: gh permissions push=false; add_repo says already attached). Nothing pushed yet. Told cl-8.maestro.
+- Area files written locally: setup.json, role.md, ledger.json, agent.json, now.md, restart.md.
+- Candidate table (to prepare): 1 me, 2 cl-8.jml, 3 cl-8.maestro. Not yet checked.
+
+## Cost line
+- Gen 1: model sonnet (claude-sonnet-5-5), no paid tools or runs, no new sessions.

@@ -1,0 +1,33 @@
+{
+  "schema": "licence-ledger/0.1",
+  "about": "Ledger of agent licences on account cl-8, kept by cl-8.licence-to-operate@dinis. No licence issued yet (10 Dec 2026).",
+  "issuer_now": "cl-8.licence-to-operate@dinis",
+  "switch_over": null,
+  "halt": null,
+  "states": [
+    "issued",
+    "suspended",
+    "revoked",
+    "expired"
+  ],
+  "standing_conditions": [
+    {
+      "id": "8.1",
+      "name": "no-private-repositories",
+      "rule": "as cl-3's ledger, by reference",
+      "local_check": "bash checks/no-private-repos.sh"
+    }
+  ],
+  "round_order": [
+    "cl-8.licence-to-operate (gen 1)",
+    "cl-8.jml (gen 3)",
+    "cl-8.maestro (gen 14)"
+  ],
+  "reviewers": {
+    "jml": "cl-8.jml gen 3 (cl-3.jml for cl-8.jml)",
+    "abp": "cl-3.abp",
+    "security_accountant": "cl-3.security-accountant",
+    "route": "cl-8.maestro outbox to cl-3.maestro"
+  },
+  "licences": []
+}

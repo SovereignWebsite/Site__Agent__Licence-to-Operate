@@ -1,0 +1,59 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-8.licence-to-operate@dinis",
+  "session": "https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU",
+  "generation": 1,
+  "account": "cl-8",
+  "parent": {
+    "agent": "cl-8.maestro@dinis (gen 14)",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
+  },
+  "started_at": "2026-12-10T14:48Z",
+  "basis": {
+    "words": "I think we don't have a license to operate here, so you need to set all the thing up, set all the reviews",
+    "who": "Dinis Cruz",
+    "where": "cl-8.maestro gen 14's session session_015gaHddk5VTBshofoAQwwfw",
+    "when": "2026-12-10 ~14:44 UTC, relayed in my start prompt (Site__Agent__Maestro c633741, verified with ssh-keygen against cl-8.maestro-gen14's key)"
+  },
+  "twin_of": "cl-1.licence-to-operate, cl-2.licence-to-operate, cl-3.licence-to-operate",
+  "lane": "run the Licence to Operate round for cl-8 agents and keep the cl-8 ledger; issue and revoke only when all four reviews have signed; R1: Dinis confirms each agent's lane in that agent's own session",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-8/licence-to-operate/",
+    "access": "push needed; session has read only (403 on push, 10 Dec 14:55 UTC)"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "branch": "dev",
+      "access": "read (clone only)"
+    },
+    {
+      "repo": "SovereignWeb-Site/Site__Licences-To-Operate",
+      "access": "read only"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-8.licence-to-operate.json",
+    "commit": "f4741cb (local, not yet pushed)",
+    "fingerprint": "sha256:3ea6e4c67524e570",
+    "signing_fingerprint": "sha256:870ab68fb8fd9816"
+  },
+  "title": "🟣 ▶️ 🪪 cl-8.licence-to-operate@dinis (gen 1)",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "sonnet (claude-sonnet-5-5)",
+    "paid_tools": "none",
+    "cost_line": "now.md"
+  },
+  "recycle": {
+    "mode": "compact",
+    "handover_file": "restart.md",
+    "note": "licence agents compact, not recycle (Dinis, 9 Dec 2026 ~15:27 UTC); hand-over written past 380k"
+  },
+  "secrets_incidents": [],
+  "role_file": "role.md",
+  "updated_at": "2026-12-10T14:58Z"
+}
