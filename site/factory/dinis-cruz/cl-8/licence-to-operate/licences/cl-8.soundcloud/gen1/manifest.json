@@ -25,14 +25,14 @@
     },
     {
       "path": "reviews/jml.json",
-      "sha256": "e1f9360a8b5d88c82eeabc579bdcc72102a9454042de548665bd62787d06220a",
+      "sha256": "bdaf32e93e42833f4c75c2b7cb65bbb9ebd080b82ae3383ace52651d255a5c3d",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "faf090e (updates f81d05c: J4 met at Site__Agent__Maestro fdb3de9)",
+      "source_commit": "b888bb6 (supersedes conditions; re-checked at Site__Platform__SoundCloud ba1a3ff)",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.soundcloud-gen1/jml.json",
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against site/keys/cl-8.jml-4.json at the parent)",
-      "result": "conditions: blocking J1 setup.json, J2 cost line, J3 compaction",
-      "copied_at": "2026-12-10T18:29Z"
+      "result": "pass (J5 open, not blocking)",
+      "copied_at": "2026-12-10T18:32Z"
     }
   ],
-  "updated_at": "2026-12-10T18:29Z"
+  "updated_at": "2026-12-10T18:32Z"
 }

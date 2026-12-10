@@ -28,7 +28,7 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 | cl-8.licence-to-operate gen 1 | waits for my push (15:16) | asked 15:16 | waits for my push (15:16) | conditions (674b70f, verified): 2-4 met locally, 1 = push | waiting; local state |
 | cl-8.jml gen 4 | cl-3.jml (via maestro) | asked 15:23 | pass (04bd766, verified) | pass (62bf854, verified; was conditions c7ba7f7) | after me |
 | cl-8.maestro gen 14 | pass (9387ae2, verified) | asked 15:19 | pass (0bbfd75, verified) | pass (5b02f0a, verified) | ready (Site__Agent__Maestro dd20863, key 2f30015) |
-| cl-8.soundcloud gen 1 | conditions (f81d05c, verified) | cl-3.abp via maestro | conditions (48a2654, verified) | conditions (dfa4e90, verified) | before first public upload |
+| cl-8.soundcloud gen 1 | pass (b888bb6, verified) | cl-3.abp via maestro | conditions (48a2654, verified) | conditions (dfa4e90, verified) | before first public upload |
 | cl-8.elevenlabs gen 1 | conditions (f81d05c, verified) | cl-3.abp via maestro | conditions (48a2654, verified) | conditions (dfa4e90, verified) | before first public upload |
 - 15:18 UTC: cl-8.accountant review of me: conditions (Site__Agent__Accountant 674b70f, verified with ssh-keygen); copied to licences/cl-8.licence-to-operate/gen1/ with manifest.json. Conditions 2 (setup.json budget block), 3 (cost line with get_session figures and pushes today) and 4 (model switch noted) met locally; 1 needs the push.
 - 15:19 UTC: cl-8.maestro ready as a candidate (dd20863; key 2f30015); listed it to jml g4, abp g3, security g6 (accountant already has it). Security gen 5 stays; gen 6 reviews.
@@ -51,3 +51,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 18:29 UTC: cl-8.jml: J4 met for cl-8.soundcloud and cl-8.elevenlabs (sessions.json at Site__Agent__Maestro fdb3de9); still conditions on J1-J3 (the agents'). Latest copies (faf090e, verified) recorded.
 - 18:30 UTC: cl-8.elevenlabs: fixes at Site__Platform__ElevenLabs 13d60cd (setup.json with budget, cost line, pre-push scan clean, restart.md compaction rule); compact hook outside its area, asked Dinis; credit owner, plan, limit and SoundCloud account open for Dinis. Told it to send the commit to each reviewer itself.
 - 18:31 UTC: cl-8.soundcloud: fixes at Site__Platform__SoundCloud ba1a3ff (setup.json with repositories and budget, cost line, compact hook and rule, pre-push scan); credit owner and limit open for Dinis. Gave it the reviewers' session ids to send the commit itself.
+- 18:32 UTC: cl-8.jml: cl-8.soundcloud gen 1 JML now pass (b888bb6, verified; re-checked at ba1a3ff); scope unchanged. Recorded.
