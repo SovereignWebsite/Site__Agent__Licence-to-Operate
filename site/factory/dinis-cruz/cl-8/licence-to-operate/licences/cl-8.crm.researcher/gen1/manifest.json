@@ -22,7 +22,17 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: spend over quote, revised quote from Dinis needed",
       "copied_at": "2026-12-10T19:31Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "e74759d412f6ae3f075bb51d92c0131e3d8f25a2cf69d40cf34de2b70ed62bc9",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "2cac435",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.researcher-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-10T19:37Z"
     }
   ],
-  "updated_at": "2026-12-10T19:31Z"
+  "updated_at": "2026-12-10T19:37Z"
 }

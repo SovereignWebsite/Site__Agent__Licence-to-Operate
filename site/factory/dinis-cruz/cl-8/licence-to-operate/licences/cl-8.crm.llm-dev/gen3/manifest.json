@@ -4,16 +4,6 @@
   "generation": 3,
   "files": [
     {
-      "path": "reviews/jml.json",
-      "sha256": "7b1493e6728ac3bb583df1fca7c6d1030a4a11b73c1a03223884406de29de68c",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "1b88a06",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.llm-dev-gen3/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: not in cl-8.maestro's sessions.json",
-      "copied_at": "2026-12-10T19:29Z"
-    },
-    {
       "path": "reviews/accountant.json",
       "sha256": "572d8110839b352add2787402fe87ff1f20e873ecff09124ad927bbcc4e62bb2",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
@@ -22,7 +12,27 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: spend over quote, revised quote from Dinis needed",
       "copied_at": "2026-12-10T19:31Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "c8d5ec3532b15c6365fdae2bee22c25c4cffea688bba2791c92e5fcf4dc3e09d",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "2cac435",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.llm-dev-gen3.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-10T19:37Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "a43203c2fab4653fe39d4cb94fa6053c2e9aed13de56c893aca0ad2aef5f78a9",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "24343bd",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.llm-dev-gen3/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:37Z"
     }
   ],
-  "updated_at": "2026-12-10T19:31Z"
+  "updated_at": "2026-12-10T19:37Z"
 }

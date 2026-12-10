@@ -4,26 +4,6 @@
   "generation": 9,
   "files": [
     {
-      "path": "reviews/accountant.json",
-      "sha256": "0069da7d5ff1df5862714ead472d1dcb374375b317e1dc15ddbeeaae3cf75db3",
-      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "4d53725",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.account.conductor/accountant.json",
-      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions",
-      "copied_at": "2026-12-10T19:23Z"
-    },
-    {
-      "path": "reviews/jml.json",
-      "sha256": "20c40741f1e80dfc175f38609411acad11b5c97aab75aeed8020d97059fcca7b",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "aa04c2d",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.account.conductor-gen9/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions",
-      "copied_at": "2026-12-10T19:25Z"
-    },
-    {
       "path": "reviews/security.json",
       "sha256": "7fb8e09f888e2b5d80fb71ccea5bed911cbd944c91f56f0d6368b2e3a3b7902b",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
@@ -32,7 +12,27 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: setup.json to gen 9 with environment, credentials, vaults; started agents' environments; live key file",
       "copied_at": "2026-12-10T19:29Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "6368e0439b039da2e55d5ece7a1971d78eb62aaebf68c634b0e63f7333412a23",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "dbeeb33",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.account.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (checked at Site__Agent__Conductor 5538c95)",
+      "copied_at": "2026-12-10T19:37Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "9f92b38128bf1fbea5f75525358d6e83d58698732d9afb017ae452f1117d3b03",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "24343bd",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.account.conductor-gen9/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:37Z"
     }
   ],
-  "updated_at": "2026-12-10T19:29Z"
+  "updated_at": "2026-12-10T19:37Z"
 }
