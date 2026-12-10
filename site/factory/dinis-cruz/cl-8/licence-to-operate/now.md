@@ -133,3 +133,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 19:48 UTC: cl-8.jml: crm.librarian g1 pass (8da4f9f, verified). crm.conductor in the round is now gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m); its JML, security and accountant reviews to be done once its set-up is pushed.
 - 19:49 UTC: cl-8.security: crm.librarian pass (f3a30a8). cl-8.accountant (a6e0b80): researcher, outreach, ux pass with a shared gate (no new work beyond licence fixes until Dinis's revised quote and yes). All verified.
 - 19:51 UTC: cl-8.jml: crm.conductor gen 8 conditions (582dc17, verified): J1 setup.json lane, recycle, title; J2 agent.json time. Gen 7 superseded. Decisions g12 reports fixes (Site__Agent__Decisions bcca498, 807813a); designer security fix (Site__Agent__Design 4daaeb2).
+- 19:52 UTC: cl-8.security (a9a17f9, verified): decisions g12 pass; crm.conductor g8 conditions (retire gen 7 key; read-key write test with Dinis; resealing question).
