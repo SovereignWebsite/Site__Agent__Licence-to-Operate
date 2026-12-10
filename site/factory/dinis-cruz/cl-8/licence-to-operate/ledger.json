@@ -33,7 +33,7 @@
     "cl-8.send.conductor (gen 5)",
     "cl-8.padel.conductor (gen 11)",
     "cl-8.account.conductor (gen 9)",
-    "cl-8.observability.conductor (gen 7)",
+    "cl-8.observability.conductor (gen 8; gen 7 archived)",
     "cl-8.crm.blackhat-eu (gen 1)",
     "cl-8.crm.llm-dev (gen 3)",
     "cl-8.crm.ontologist (gen 1)",
