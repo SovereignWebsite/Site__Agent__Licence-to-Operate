@@ -5,13 +5,13 @@
   "files": [
     {
       "path": "reviews/accountant.json",
-      "sha256": "c217e2ccef251baf0eb40409bd42af849a0504b952f0d5f2809f4e588e32b6b7",
+      "sha256": "7b085814ca5d0b13136123f7b9277f99f4c62bfc6dca9ff24f9c71f436de01de",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "4d53725",
+      "source_commit": "0562b53 (supersedes 4d53725; checked at Site__Agent__Conductor 9e5a607)",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.services.conductor/accountant.json",
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions",
-      "copied_at": "2026-12-10T19:23Z"
+      "result": "pass",
+      "copied_at": "2026-12-10T19:33Z"
     },
     {
       "path": "reviews/security.json",
@@ -34,5 +34,5 @@
       "copied_at": "2026-12-10T19:31Z"
     }
   ],
-  "updated_at": "2026-12-10T19:31Z"
+  "updated_at": "2026-12-10T19:33Z"
 }
