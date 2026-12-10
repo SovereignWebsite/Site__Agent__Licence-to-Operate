@@ -24,10 +24,12 @@
     "cl-8.maestro (gen 14)"
   ],
   "reviewers": {
-    "jml": "cl-8.jml gen 3 (cl-3.jml for cl-8.jml)",
-    "abp": "cl-3.abp",
-    "security_accountant": "cl-3.security-accountant",
-    "route": "cl-8.maestro outbox to cl-3.maestro"
+    "jml": "cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y; key Site__Agent__JML 80283fd)",
+    "abp": "cl-8.abp gen 3 (session_015gaHdegAdq9ovmRr1zZcLc)",
+    "security": "cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM)",
+    "accountant": "cl-8.accountant gen 3 (session_015gaHdeEZWfjN6rkoyfY4m4; key Site__Agent__Accountant 3509f53)",
+    "own_reviews": "each reviewer's own review by its cl-3 twin, asked by cl-8.maestro through cl-3.maestro",
+    "basis": "cl-8.maestro gen 14, 15:15 UTC 10 Dec, relaying Dinis (crm.conductor gen 7's session ~15:09 UTC) that cl-8's own ABP, accountant, security and JML agents sign off; keys checked by shallow clone"
   },
   "licences": []
 }

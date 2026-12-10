@@ -15,3 +15,11 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - ~15:10 UTC: Dinis, in this session: I should have push on Site__Agent__Licence-to-Operate ("you need to publish your accrued licenses") and must never push to Site__Agent__Maestro ("you should have a policy that prevents you from doing that"). Re-tried: add_repo push says already attached; fresh clone works; push and dry-run 403; gh api push=false; list_repos shows push only on PrompTugal/PrompTugal__Agent__Licence-to-Operate (not mine, unused). Cause looks like the Claude GitHub App not installed or linked for the SovereignWebsite organisation on this account.
 - 15:12 UTC: policy written: role.md "Repositories (policy)", setup.json repositories.never_attach Site__Agent__Maestro. Model now opus (Dinis, /model). Still 🔴, nothing pushed.
 - ~15:15 UTC: Dinis will grant write access "in a bit"; asked me to tell cl-8.maestro (to pass on) to operate normally, knowing I cannot recycle and hold local state until then. Sent. GitHub user here: diniscruz-agent (read only on this repository). Title 🟡 ⏳. A stray test message "placeholder" was sent to my own session by mistake at ~15:15 UTC; ignore it.
+- 15:15 UTC: stray "placeholder" arrived (mine; ignored). cl-8.maestro: reviewers are now cl-8's own (jml gen 4, abp gen 3, security gen 6, accountant gen 3), relaying Dinis (~15:09 UTC, crm.conductor gen 7's session); keys 80283fd and 3509f53 checked by clone. Asked all four for my review, with the local-state caveat. ledger.json reviewers updated.
+
+## Round table
+| Candidate | JML | ABP | Security | Accountant | State |
+|---|---|---|---|---|---|
+| cl-8.licence-to-operate gen 1 | asked 15:16 | asked 15:16 | asked 15:16 | asked 15:16 | waiting; local state |
+| cl-8.jml gen 4 | cl-3.jml (via maestro) | not asked | not asked | not asked | after me |
+| cl-8.maestro gen 14 | not asked | not asked | not asked | not asked | after cl-8.jml |
