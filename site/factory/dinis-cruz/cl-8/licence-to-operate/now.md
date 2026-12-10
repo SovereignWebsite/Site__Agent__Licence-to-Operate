@@ -136,3 +136,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 19:52 UTC: cl-8.security (a9a17f9, verified): decisions g12 pass; crm.conductor g8 conditions (retire gen 7 key; read-key write test with Dinis; resealing question).
 - 19:53 UTC: cl-8.jml: decisions g12 pass (2fcac44). cl-8.security: crm.designer pass (5b22d81). Per cl-8.security, every first-round candidate now has a security pass except crm.conductor g8. All verified.
 - 19:54 UTC: cl-8.jml: crm.conductor g8 pass (c1e28ef, verified).
+- 19:55 UTC: cl-8.security: crm.conductor g8 re-check (7bfc975, verified): one standing item (read-only write test, Dinis); reviewer allows it as standing. My plan at issue: carry it into the licence as a standing condition (no vault writes by read-only holders until the test is done), not a block; Dinis may say otherwise.

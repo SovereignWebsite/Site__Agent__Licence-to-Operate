@@ -4,16 +4,6 @@
   "generation": 8,
   "files": [
     {
-      "path": "reviews/security.json",
-      "sha256": "6fec50c304e703ee0f859787529592df11d7fa3c19a42d6b794ef4226217910e",
-      "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "a9a17f9",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.conductor-gen8.json",
-      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: (a) mark gen 7 key retired; (b) read-key write test (Dinis); (c) whether the six read-only holders' copies need resealing by gen 8",
-      "copied_at": "2026-12-10T19:52Z"
-    },
-    {
       "path": "reviews/jml.json",
       "sha256": "d02a3612f5b7b05da0d43f0c065869b79e887ceeb907443a46ea6501727236c5",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
@@ -22,8 +12,18 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass",
       "copied_at": "2026-12-10T19:54Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "2b3c89727e076b4ae2ecc5d551d8724a870ed2eaba115cd3d94c389833ca60b1",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "7bfc975 (supersedes a9a17f9; re-checked at Site__Agent__Conductor 2a845ae)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.conductor-gen8-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: one standing item, the read-only write test (waits on Dinis); reviewer allows it as standing, not a block",
+      "copied_at": "2026-12-10T19:55Z"
     }
   ],
   "note": "gen 7's reviews (licences/cl-8.crm.conductor/gen7/) are superseded by this generation",
-  "updated_at": "2026-12-10T19:54Z"
+  "updated_at": "2026-12-10T19:55Z"
 }
