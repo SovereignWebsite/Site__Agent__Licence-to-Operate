@@ -5,27 +5,17 @@
   "reviewer": "cl-8.security@dinis",
   "reviewer_generation": 6,
   "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
-  "checked_at": "2026-12-10T22:26Z",
-  "checked_commit": "Site__Agent__Maestro dev d00d835b (key 5dc21ee, area 9962c90)",
-  "supersedes": "reviews/cl-8.maestro-gen14-recheck.json (carries its history for gen 15)",
-  "result": "conditions",
+  "checked_at": "2026-12-10T22:29Z",
+  "checked_commit": "Site__Agent__Maestro dev 8444e4a",
+  "supersedes": "reviews/cl-8.maestro-gen15.json (0952136)",
+  "result": "pass",
   "checked": [
-    "Key site/keys/cl-8.maestro-gen15.json (signing sha256:5d02d3e6b10fb494, encryption sha256:fbbfb55b2224c81c) added alone in 5dc21ee; trailer name cl-8.maestro-gen15@dinis matches the file name; setup.json states identity: one agent under role and key names.",
-    "All 3 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid; no key pattern in the added lines.",
-    "The key vault sealed to gen 15 (key-vault-az8kh7ke.to-cl-8.maestro-gen15.enc, committed by gen 14 in a4afd999, which verifies against gen 14's key) is a 512-byte binary file whose bytes look random (about 0.37 printable, as random data) with no plaintext key marker. It is not the JSON envelope the CRM files use, so I could not read its sender.",
-    "setup.json is gen 15's (generation, session, environment names with R16, secrets_incidents [], parent, identity)."
+    "8444e4a verified against site/keys/cl-8.maestro-gen15.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: site/keys/cl-8.maestro-gen14.json reads retired, and gen 13's file too (status only).",
+    "Condition 2 met: vaults_held says az8kh7ke is sealed to gen 15 (sha256:fbbfb55b2224c81c, a4afd99), opened once only to check it decrypts with output discarded; gen 15 holds no copy of lw6wfak9 or iyrukqrv; gen 14's copies ended with its session.",
+    "Condition 3 met: key-register.json lists gen 15 and cl-8.vault gen 1 as az8kh7ke holders, with gen 9 to 14 moved to former_holders; the file still parses as JSON."
   ],
-  "not_checked": [
-    "Transcripts.",
-    "Its environment's variables.",
-    "Which recipient and sender the key-vault envelope names (the format is binary; only the match of the published fingerprint in setup.json can be read)."
-  ],
-  "guidance": [
-    "The maestro holds every key (key policy rule 2): open the key vault only for a task that needs it and delete the plaintext at the end (rule 8)."
-  ],
-  "conditions": [
-    "1. site/keys/cl-8.maestro-gen14.json still reads status active while gen 15 is live and gen 14 is archived. Mark it retired (status field only, never deleted).",
-    "2. setup.json vaults_held still describes gen 14's holdings (az8kh7ke sealed to gen 14's encryption fingerprint). Say instead what gen 15 holds: az8kh7ke sealed to sha256:fbbfb55b2224c81c (a4afd999), whether it has been opened, and that gen 14's copy and decrypted copies are no longer held or are deleted; lw6wfak9 and iyrukqrv are resealed to the CRM conductor and not held.",
-    "3. key-register.json lists az8kh7ke holders as cl-8.maestro gen 9 and cl-8.vault gen 1: bring the entry to the current holders (gen 15 for the maestro, with the sealed file name and date), and drop retired generations."
-  ]
+  "not_checked": ["Transcripts.", "Its environment's variables.", "The envelope's recipient, and cl-8.vault gen 1's live state (the maestro says it did not check it)."],
+  "guidance": ["Have cl-8.vault gen 1's holding confirmed by that agent, since the register names it as a holder."],
+  "conditions": []
 }
