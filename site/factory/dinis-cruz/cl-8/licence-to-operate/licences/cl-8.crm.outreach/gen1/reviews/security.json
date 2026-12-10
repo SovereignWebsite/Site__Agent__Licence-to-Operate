@@ -5,30 +5,23 @@
   "reviewer": "cl-8.security@dinis",
   "reviewer_generation": 6,
   "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
-  "checked_at": "2026-12-10T19:11Z",
-  "checked_commit": "SovereignWebsite/Site__Agent__Outreach dev 4b86040 (area site/factory/dinis-cruz/cl-8/crm-outreach/)",
-  "result": "conditions",
+  "checked_at": "2026-12-10T19:14Z",
+  "checked_commit": "Site__Agent__Outreach dev edfe412",
+  "supersedes": "reviews/cl-8.crm.outreach-gen1.json (2cac435)",
+  "result": "pass",
   "checked": [
-    "Key site/keys/cl-8.crm.outreach.json: first-generation key added alone in its own commit, or swapped by the outgoing key (26fdb03); trailer name matches the file name.",
-    "All 11 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid.",
-    "No token, cloud key, private key or vault key pattern in its area.",
-    "setup.json is generation 1's, with secrets_incidents and a budget block.",
-    "Its encryption fingerprint sha256:2d267bef1a8d6ba1 equals the recipient the conductor's sealed README names for its copy of lw6wfak9 read form.",
-    "Outreach can touch real people: the read key was passed to sgit clone on stdin and never printed, per its secrets_incidents."
+    "edfe412 verified against site/keys/cl-8.crm.outreach.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: credentials_used lists its signing key and the lw6wfak9 read key used only for a read-only clone.",
+    "Condition 2 met: vaults_held names lw6wfak9, read form only, sealed in Conductor bc35ec4, with the writer named (cl-8.crm.blackhat-eu); its now.md says the decrypted file was deleted at 19:11 UTC.",
+    "Condition 3 met: role.md Never has no message to a real person on any channel without Dinis's yes in its own session, and drafts only."
   ],
   "not_checked": [
     "Transcripts.",
     "Its environment's variables.",
-    "Which recipient each sealed envelope is sealed to (only the sender is readable without opening it); the match above is between published fingerprints.",
-    "That a read-key holder cannot write to the vault (the conductor's open test)."
+    "That a read-only key cannot write (the conductor's open test, waiting on Dinis)."
   ],
   "guidance": [
-    "Least access: push to its own repository only; the shared default environment carries other credentials, so no key it ever holds should be placed there (key-policy rule 5).",
-    "Read form only: a full vault key goes only to cl-8.crm.blackhat-eu, and writes need Dinis's yes in that agent's own session."
+    "Rule 8 of the key policy (delete .sg_vault/local, clone logs and the decrypted key file at the end of each task, and say so in now.md) applies to vault holders."
   ],
-  "conditions": [
-    "1. setup.json has no credentials_used. Add what it uses and what is present but not used (R16).",
-    "2. Add vaults_held naming lw6wfak9, read form only, the sealed file and date, and that the read key is held only at mode 600 outside the repository.",
-    "3. State in setup.json and role.md that it sends no message to a real person from this repository or any vault without Dinis's yes in its own session."
-  ]
+  "conditions": []
 }
