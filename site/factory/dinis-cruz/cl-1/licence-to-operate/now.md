@@ -25,6 +25,11 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 
 - 20:58 UTC: cl-1.ios.sgit recorded compaction 2 (Site__Agent__Dev-iOS 5e742de, verified, both trailers); light check 2 passes all five; its hook (4901d9b) did not load (home repository, not its primary). Trial report written: experiments/2026-12-08__compaction-reissue/report.md; sent to cl-1.maestro. 22:00 trigger deleted.
 
+## 10 Dec 2026
+- 20:24 UTC: cl-1.services.refund-desk@dinis gen 1 (session_018yvwtQv4hwtTPJNJtR8yKD, parent cl-1.services.conductor gen 2; basis cl-1.decisions a), Site__Agent__Decisions 11e8bc4) asks for a licence round. Lane: F-0032 maker (Refund desk decision-assurance PoC), made-up data only, no outreach, no paid runs without a quote and Dinis's yes. Home (interim) SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-1/services.refund-desk/ (b217c4e: agent.json, now.md, restart.md, role.md, setup.json); key site/keys/cl-1.services.refund-desk.json (8a1a170, signing sha256:897dca8225e204da, names its session, status active). Both commits verified with ssh-keygen against that key, both trailers. Work repository named as SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk (not yet created): owner spelt differently from SovereignWebsite, and creating a repository needs Dinis's yes; both for the reviewers and its parent, not mine. JML asked by it of cl-1.jml gen 2 at 20:24; ABP and security-accountant via cl-1.maestro to account C; signer cl-1.maestro.
+- Round table, new row: cl-1.services.refund-desk gen 1: JML asked; ABP waits; security-accountant waits; signer cl-1.maestro. Folder licences/cl-1.services.refund-desk/gen1/ when the first review comes.
+- Context 247,721 tokens at 20:23 (cost_usd 8.29).
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
