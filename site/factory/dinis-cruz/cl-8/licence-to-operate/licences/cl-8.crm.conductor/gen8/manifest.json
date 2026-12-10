@@ -1,0 +1,19 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.crm.conductor",
+  "generation": 8,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "b57b527b15191edda9e93754102fd79814cecdf36235019431f8e6d247be5767",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "582dc17",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.conductor-gen8/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: J1 setup.json lane, recycle, title (blocking); J2 agent.json time",
+      "copied_at": "2026-12-10T19:51Z"
+    }
+  ],
+  "note": "gen 7's reviews (licences/cl-8.crm.conductor/gen7/) are superseded by this generation",
+  "updated_at": "2026-12-10T19:51Z"
+}
