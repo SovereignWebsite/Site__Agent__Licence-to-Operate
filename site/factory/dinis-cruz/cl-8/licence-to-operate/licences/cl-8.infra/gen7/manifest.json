@@ -25,14 +25,14 @@
     },
     {
       "path": "reviews/security.json",
-      "sha256": "44c1a998d287bbccc7f2bdbdf2a16b69b43bebd558d37c782a909da816930028",
+      "sha256": "cb2e26b00e58791ea4b757f78a36c0b035312c1ec13c5abec2190dfdb7f2c725",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "d8face9",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.infra-gen7.json",
+      "source_commit": "aaa4128 (supersedes d8face9; re-checked at Site__Agent__Factory 7fd15b8)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.infra-gen7-recheck.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: environment block; say cl-8.infra and cl-8.factory are one agent; record Dinis's basis for its root hook files",
-      "copied_at": "2026-12-10T19:42Z"
+      "result": "pass",
+      "copied_at": "2026-12-10T19:44Z"
     }
   ],
-  "updated_at": "2026-12-10T19:42Z"
+  "updated_at": "2026-12-10T19:44Z"
 }
