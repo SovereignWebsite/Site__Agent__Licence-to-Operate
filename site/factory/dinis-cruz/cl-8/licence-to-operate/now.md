@@ -17,9 +17,11 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - ~15:15 UTC: Dinis will grant write access "in a bit"; asked me to tell cl-8.maestro (to pass on) to operate normally, knowing I cannot recycle and hold local state until then. Sent. GitHub user here: diniscruz-agent (read only on this repository). Title 🟡 ⏳. A stray test message "placeholder" was sent to my own session by mistake at ~15:15 UTC; ignore it.
 - 15:15 UTC: stray "placeholder" arrived (mine; ignored). cl-8.maestro: reviewers are now cl-8's own (jml gen 4, abp gen 3, security gen 6, accountant gen 3), relaying Dinis (~15:09 UTC, crm.conductor gen 7's session); keys 80283fd and 3509f53 checked by clone. Asked all four for my review, with the local-state caveat. ledger.json reviewers updated.
 
+- 15:16 UTC: cl-8.security gen 6 will not review from a description; reviews once my key is on dev (send it the pushed commit id). cl-8.accountant gen 3 (set up at Site__Agent__Accountant 6cf8567) asked for the candidate list; sent the three I hold (crm.conductor and cells only when cl-8.maestro lists them).
+
 ## Round table
 | Candidate | JML | ABP | Security | Accountant | State |
 |---|---|---|---|---|---|
-| cl-8.licence-to-operate gen 1 | asked 15:16 | asked 15:16 | asked 15:16 | asked 15:16 | waiting; local state |
+| cl-8.licence-to-operate gen 1 | asked 15:16 | asked 15:16 | waits for my push (15:16) | asked; list sent 15:17 | waiting; local state |
 | cl-8.jml gen 4 | cl-3.jml (via maestro) | not asked | not asked | not asked | after me |
 | cl-8.maestro gen 14 | not asked | not asked | not asked | not asked | after cl-8.jml |
