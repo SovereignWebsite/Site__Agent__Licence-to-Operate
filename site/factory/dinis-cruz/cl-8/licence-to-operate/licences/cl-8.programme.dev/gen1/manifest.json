@@ -32,6 +32,16 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-connect-page-draft.json",
+      "sha256": "5d88383657d372e0cbcceeb5c58828791e50ecb7d326d3681f96f21dc61d6219",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "2bb49c2",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-connect-page-draft-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions on a work draft (not the licence review): 8 lane_tool.py reader crashable by malformed messages; 9 confirmed-list and single-use enrol secret rules plus reader tests. Draft outside site/, not deployed. Licence gate: the connect page stays out of scope until Security passes it.",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
