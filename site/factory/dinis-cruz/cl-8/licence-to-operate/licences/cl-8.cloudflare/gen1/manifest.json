@@ -22,6 +22,16 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: cost line figure; record that access needs a quote",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "5f9326f530e4acb66ee6345e3db83d5f168ba53af92e83a9c094d81f76496116",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "e9c082c",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: (1, urgent) remove published live finding details, keep ids only; setup.json fields; no Cloudflare token until Dinis names the environment; writes in own area only",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"

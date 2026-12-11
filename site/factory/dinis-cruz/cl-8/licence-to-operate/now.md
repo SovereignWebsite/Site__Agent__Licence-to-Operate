@@ -210,3 +210,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 15:00 UTC: JML 7fac25c (verified): cl-8.cloudflare conditions (J1 setup.json fields, J2 cost figure; J3 times ahead non-blocking). Scope per JML: Site__Agent__Maestro cl-8/cloudflare/ only.
 - 15:01 UTC: Accountant d2e4615 (verified): cl-8.cloudflare conditions (cost figure; access needs a quote).
 - 15:01 UTC: JML re-check 5edf642 (verified): cl-8.programme.ux now pass. Security and Accountant still conditions.
+- 15:02 UTC: Security e9c082c (verified): cl-8.cloudflare conditions; urgent: two live findings published with details in its public files (remove, ids only). All three cl-8 reviews of cloudflare are conditions.
