@@ -7,7 +7,7 @@
  "checked_at": "2026-12-11T11:10Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Maestro dev 03d02ff (clone, signed), area site/factory/dinis-cruz/cl-8/programme-manager/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 11:08Z: created 11:05, 0 tokens and no cost yet; started by cl-8.maestro gen 15 (parent session_015gaHdbQM2tYFmsFhLeHuJA); heavier model.",
   "setup.json budget has only paid_runs ('none without a quote and Dinis's yes') and claude_cost ('read from get_session; cost line in now.md'): no owner, model rule, wake or paid_tools fields. recycle: 600k, from Dinis's words of 11 Dec 10:44:10Z as relayed in now.md; the area has no compaction hook yet (its own note).",
@@ -27,5 +27,16 @@
   "1. setup.json budget block in the rule's form: owner (Dinis Cruz unless he names another), model rule (read from get_session, no identifier), wake (what wakes it and how often), paid_tools (none), quote_rule, cost_line now.md.",
   "2. now.md cost line from get_session with a time and pushes today, after its first turns.",
   "3. If it will poll other sessions on a schedule, say how often and quote it (what, how many sessions, cost per round) before it starts; no scheduled task without Dinis's yes."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-11T11:13Z",
+  "commit": "SovereignWebsite/Site__Agent__Maestro dev e6ef872 (clone, signed)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget with owner Dinis Cruz, model rule, wake none, paid_tools none, paid_runs, polling none on a schedule with a quote to Dinis first, estimate recorded; now.md cost line read 11:09Z reporting 0 tokens and no cost (as get_session showed at my read at 11:08Z).",
+  "guidance": [
+   "Re-read get_session after a few turns and replace the 0 with the figure and a time; record the first week's actual against 10 to 30 USD a day.",
+   "Gate: no scheduled polling of other sessions without a quote and Dinis's yes."
+  ]
+ }
 }
