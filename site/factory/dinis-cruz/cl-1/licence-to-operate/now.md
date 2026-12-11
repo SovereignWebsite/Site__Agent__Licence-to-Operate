@@ -91,7 +91,7 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - Context 463,613 tokens at 22:04 (cost_usd 39.87).
 
 - 22:37 UTC: cl-1.ios.client.family@dinis gen 1 (session_018yvwtN7icNbN88KcE5sc9J, a synthetic client in the SGit iOS cell, started by cl-1.maestro gen 2) reports set-up; JML asked of cl-1.jml gen 6; licence not yet asked. Home SovereignWebsite/Site__Agent__Audience-Panel dev, area site/factory/dinis-cruz/cl-1/ios-client-family/ (65908e3, latest area commit); key site/keys/cl-1.ios.client.family.json (2e7f63d, signing sha256:0ec82a09ed633ec4, names its session, active). Both commits verified, both trailers.
-- Round table, new row: cl-1.ios.client.family gen 1: JML conditions (see 22:42); ABP and security-accountant to route; signer cl-1.maestro.
+- Round table, new row: cl-1.ios.client.family gen 1: JML pass after re-check (Site__Agent__JML 9d8a94f at Audience-Panel ccae1e6; republished); was conditions (see 22:42); ABP and security-accountant to route; signer cl-1.maestro.
 
 - 22:37 UTC: two more synthetic clients in the SGit iOS cell (started by cl-1.maestro gen 2), home SovereignWebsite/Site__Agent__Audience-Panel dev, JML asked of cl-1.jml gen 6, licence not yet asked; keys and areas verified, both trailers each:
   - cl-1.ios.client.journalist gen 1 (session_018yvwtPemvJKDSKQoUEVQtN): key a0258cb (signing sha256:114aea9c59b5a194), area site/factory/dinis-cruz/cl-1/ios-client-journalist/ f764493.
