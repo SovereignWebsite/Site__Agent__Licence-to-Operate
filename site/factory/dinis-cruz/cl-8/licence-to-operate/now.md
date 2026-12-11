@@ -188,3 +188,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 11 Dec 11:33 UTC: cl-8.jml: knee-vr.conductor g1 pass (18a7a9c, verified).
 - 11 Dec 11:34 UTC: cl-8.accountant: knee-vr.conductor g1 pass with worker gates (146daf1, verified). knee-vr now: JML and Accountant pass; Security re-check, ABP, R1 pending.
 - 11 Dec 12:01 UTC: programme-manager home now SovereignWebsite/Site__Agent__Programme-Manager (same key: 6078bde = Site__Agent__Maestro 6189ed7, checked; area b1ec865 verified); scope at issue updated in its manifest.
+- 11 Dec 12:03 UTC: cl-8.jml scope review of knee-vr.conductor g1: pass (998f585, verified); scope adds AgileCell__Education__Knee-VR (repository and cell). Cell repository lacks a root compact hook (infra's, not blocking).
