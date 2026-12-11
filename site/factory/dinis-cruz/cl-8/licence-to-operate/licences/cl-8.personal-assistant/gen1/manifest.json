@@ -22,7 +22,17 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: J1 setup.json key, title, cell_map; J2 cost line (both blocking)",
       "copied_at": "2026-12-11T14:49Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "5fac2722a47d78a7452e811ab7968ad6ece0927c5faeb476598c89799476c7c4",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "3efef8a",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.personal-assistant-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: (1) published page and attention.json name agents by people's first names: use roles unless counsel's consent is on record; (2) quotes and spend figures published: say 'a quote awaits your yes' without numbers until the accountant or Dinis says public; (3) send later page commits to security before pushing; (4) environment and vaults_held; (5) role.md: no personal account, email, calendar, contact or health data anywhere; (6) write only in its own area",
+      "copied_at": "2026-12-11T14:50Z"
     }
   ],
-  "updated_at": "2026-12-11T14:49Z"
+  "updated_at": "2026-12-11T14:50Z"
 }
