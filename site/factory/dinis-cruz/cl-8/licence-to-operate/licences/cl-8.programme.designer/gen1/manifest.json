@@ -35,12 +35,22 @@
     },
     {
       "path": "reviews/security-design-v0.1.json",
-      "sha256": "f3cae61e5525428d22fa61692048cf7cad2e73e10559d326baa08ab31e8d2d5a",
+      "sha256": "63625fbf64dd2a19971d198ceabab733477962c68896475ecfb5b7b84577a676",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "da080fb",
+      "source_commit": "bdbf4bd",
       "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.designer-design-v0.1.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
-      "result": "pass on work product design v0.1 (Site__Agent__Design 2064ee3); not the licence review, whose condition (environment, vaults_held in setup.json) is still open; any script, url(), form or send control back to Security first",
+      "result": "pass on work product design v0.1 (Site__Agent__Design 2064ee3); not the licence review, whose condition (environment, vaults_held in setup.json) is still open; any script, url(), form or send control back to Security first (checked_at corrected in bdbf4bd)",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-recheck.json",
+      "sha256": "1f1e2b1f86e97e64d3175ad7ab7ea4d652ddd9b12f35556a47cb7c619a7d8eff",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "bdbf4bd",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.designer-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: one left, environment id and vaults_held [] in setup.json",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
