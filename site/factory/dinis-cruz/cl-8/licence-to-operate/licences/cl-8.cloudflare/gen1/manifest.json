@@ -4,16 +4,6 @@
   "generation": 1,
   "files": [
     {
-      "path": "reviews/jml.json",
-      "sha256": "aaac91b3760560b3dbdfd94f14a7d3d3be50456d1eb21e57513a2cca7f5eb4a7",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "7fac25c",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare-gen1/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: J1 setup.json title, secrets_incidents, cell_map; J2 cost line figure",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/accountant.json",
       "sha256": "c5a7f065529dfb37fa2d947116156a7e0ccb9a107394778f3912628c23442955",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
@@ -31,6 +21,16 @@
       "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare-gen1.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: (1, urgent) remove published live finding details, keep ids only; setup.json fields; no Cloudflare token until Dinis names the environment; writes in own area only",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "f225891d29d2ce0330206f1d8bcf6910720b08659eff6e4e4d1d2f8eb63c3c16",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "3b2ef5f",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
