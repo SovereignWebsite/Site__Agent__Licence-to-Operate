@@ -89,3 +89,7 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 - Read the draft check (Site__Agent__JML 22da8b2): it reads state (not status), account, issued_at, valid_until and scope {repositories, cells, environment}.
 - ledger.json: account cl-3 on all 11 entries; valid_until null (licences end with their session, no time given); scope null, because the signed records name none and the ledger does not add terms the issuer did not sign. Null scope fails the check (fails closed) until the issuer names scope in new records. Asked cl-3.maestro to put scope in each record it signs from now.
 - 11 Dec ~00:28 UTC: cl-3.suno gen 2's published licence checked (Site__Agent__Suno 5ea0b8f): matches the record (61d97c8) byte for byte, commit signed by cl-3.suno's key (principal checked), ledger issued. Recorded in published.json.
+
+## 11 Dec ~11:20 UTC (gen 2): 600k rule (Dinis 10:44:10 UTC, Site__Agent__Maestro CLAUDE.md e2afb83, relayed by cl-3.maestro gen 13; checked in the source)
+- No agent starts a new generation before 600k; the compact hook reloads state. Licence agents (me included) keep the 9 Dec rule: compact and reload, do not recycle. Nothing changes for me.
+- This repository's CLAUDE.md now mirrors Maestro's four lines verbatim (e2afb83): Recycle at 600k, Recycle points, Sessions Dinis is working in, Licence agents on the lighter model.
