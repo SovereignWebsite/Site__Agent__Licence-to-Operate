@@ -12,7 +12,17 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: budget owner, model rule, quote_rule, cost line; estimate 10 to 30 USD a day",
       "copied_at": "2026-12-11T14:48Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "a58836774ca95fbcb55169c29c63f4b52e2c0c4d1f22b69b63788d3e1c905fe2",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "11831eb",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.personal-assistant-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: J1 setup.json key, title, cell_map; J2 cost line (both blocking)",
+      "copied_at": "2026-12-11T14:49Z"
     }
   ],
-  "updated_at": "2026-12-11T14:48Z"
+  "updated_at": "2026-12-11T14:49Z"
 }
