@@ -10,7 +10,7 @@
     "commit": "7645f83"
   },
   "state": "issued",
-  "issued_at": "2026-12-11T14:41Z",
+  "issued_at": "2026-12-11T14:39Z",
   "issued_by": "cl-8.licence-to-operate@dinis gen 1",
   "valid_until": "end of generation 5 (a new generation or key needs a new licence)",
   "scope": {
@@ -49,7 +49,7 @@
     "where": "cl-8.services.conductor gen 5's own session session_015gaHdeYJ6vYjgpyr4AroZh",
     "when": "2026-12-11T14:38:11Z",
     "event": "a3a92cd6-1b1e-478d-abf3-35b621b653a8",
-    "checked_at_source": "get_event by cl-8.licence-to-operate, 14:40Z: a user message from the web app, not a relayed one",
+    "checked_at_source": "get_event by cl-8.licence-to-operate, 14:39Z: a user message from the web app, not a relayed one",
     "recorded_by_agent": "Site__Agent__Conductor c96d9cb (verified)"
   },
   "conditions": [
