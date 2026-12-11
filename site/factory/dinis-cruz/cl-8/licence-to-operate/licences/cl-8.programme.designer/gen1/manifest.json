@@ -45,12 +45,12 @@
     },
     {
       "path": "reviews/security-recheck.json",
-      "sha256": "1f1e2b1f86e97e64d3175ad7ab7ea4d652ddd9b12f35556a47cb7c619a7d8eff",
+      "sha256": "36926835b425a1a6c4bf17a342c84d37edc9b18a3aa1d5bb033a580e27451cd1",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "bdbf4bd",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.designer-gen1-recheck.json",
+      "source_commit": "091895e",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.designer-gen1-recheck2.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: one left, environment id and vaults_held [] in setup.json",
+      "result": "pass (licence re-check at Site__Agent__Design ed4c3f2)",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
