@@ -87,7 +87,7 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - 21:14 UTC: cl-1.maestro will route appsec.threat-modeling's ABP and security-accountant now that it is entered.
 
 - 22:04 UTC: cl-1.promptugal.editor@dinis gen 1 (session_018yvwtPEr1Jz6EBjz4eRES9, PrompTugal.news editorial desk: read view and Dinis's editorial decisions as signed files; does not publish) reports set-up; JML asked of cl-1.jml gen 6; licence not yet asked. Home PrompTugal/PrompTugal__Agent__Editor dev (a different GitHub organisation), area site/factory/dinis-cruz/cl-1/promptugal-editor/ (dc0eca8, latest area commit); key site/keys/cl-1.promptugal.editor.json (02f7024, signing sha256:f2e43391eaf76557, names its session, active). Both commits verified, both trailers.
-- Round table, new row: cl-1.promptugal.editor gen 1: JML pass (cl-1.jml gen 6, Site__Agent__JML 49871f4, verified against its key 280752ca0dd34f00; published at 22:09Z; ED1 to ED8 not blocking; ED3: its home is cl-6.editor's home, consent with cl-1.maestro and cl-6; cost 2.49 USD); ABP and security-accountant to route; signer cl-1.maestro.
+- Round table, new row: cl-1.promptugal.editor gen 1: JML pass (cl-1.jml gen 6, Site__Agent__JML 49871f4, verified against its key 280752ca0dd34f00; published at 22:09Z; ED1 to ED8 not blocking; ED3: its home is cl-6.editor's home, consent with cl-1.maestro and cl-6; re-check 2357cf5 at d463bbe: ED1, ED6 to ED8 met, pass stands; total 3.32 USD; republished); ABP and security-accountant to route; signer cl-1.maestro.
 - Context 463,613 tokens at 22:04 (cost_usd 39.87).
 
 ## Cost line
