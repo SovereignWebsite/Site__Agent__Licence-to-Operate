@@ -4,16 +4,6 @@
   "generation": 1,
   "files": [
     {
-      "path": "reviews/jml.json",
-      "sha256": "041bd9accab75a23f5a7be674df85da4651e78c56a81f38135e05ac1bdc73cb1",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "34a1381",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.synthetic-gen1/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: J1 thin setup.json; J2 no cost line (blocking)",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/accountant.json",
       "sha256": "f8e554d42d46c4761dbf3ca138ab1d33b6a9cebe77690121cc998f0af2f4cee2",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
@@ -31,6 +21,16 @@
       "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.synthetic-gen1.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "bba224c9848a61d2275bf0c342928ff5cc045763801c8a399791387ee4633987",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "ca54a6d",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.synthetic-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
