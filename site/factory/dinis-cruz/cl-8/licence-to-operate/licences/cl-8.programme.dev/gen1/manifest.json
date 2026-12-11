@@ -12,6 +12,26 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "pass",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "fbf534a90cdae318226db13aabcae70108342d10af7426a6626bf4969fb570f4",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "c0d3b22",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen1/jml.json",
+      "source_signed_by": "cl-8 jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "3a60f52268db168fe2c99e3feb00bb70eb27aa60b03e492951e973e58304b40e",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "6acbbd4",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev/accountant.json",
+      "source_signed_by": "cl-8 accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
