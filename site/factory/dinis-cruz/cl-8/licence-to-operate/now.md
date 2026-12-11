@@ -197,3 +197,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 11 Dec 14:49 UTC: cl-8.jml: personal-assistant g1 conditions (11831eb, verified): setup.json key, title, cell_map; cost line.
 - 11 Dec 14:50 UTC: cl-8.security: personal-assistant g1 conditions (3efef8a, verified). Note for Dinis: it published a page before review, naming agents by people's first names and showing quotes and spend in USD and GBP.
 - 11 Dec 14:51 UTC: personal-assistant g1: JML pass (1a74c23), Accountant pass with sweep gate (6997ac6), verified. Security conditions (3efef8a), ABP and R1 open.
+- 11 Dec 14:52 UTC: cl-8.security: personal-assistant g1 pass (71a52ee, verified; names and money removed from its page). personal-assistant now: JML, Security, Accountant pass; ABP and R1 open.

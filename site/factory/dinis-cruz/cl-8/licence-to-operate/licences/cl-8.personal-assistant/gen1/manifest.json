@@ -4,16 +4,6 @@
   "generation": 1,
   "files": [
     {
-      "path": "reviews/security.json",
-      "sha256": "5fac2722a47d78a7452e811ab7968ad6ece0927c5faeb476598c89799476c7c4",
-      "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "3efef8a",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.personal-assistant-gen1.json",
-      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: (1) published page and attention.json name agents by people's first names: use roles unless counsel's consent is on record; (2) quotes and spend figures published: say 'a quote awaits your yes' without numbers until the accountant or Dinis says public; (3) send later page commits to security before pushing; (4) environment and vaults_held; (5) role.md: no personal account, email, calendar, contact or health data anywhere; (6) write only in its own area",
-      "copied_at": "2026-12-11T14:50Z"
-    },
-    {
       "path": "reviews/jml.json",
       "sha256": "d91ed3e08c2696875892702b9e852aae4d7ecff0d442958f2bec08d9ef4c4faf",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
@@ -32,7 +22,17 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "pass, gate: no recurring or scheduled sweep without a quote and Dinis's yes",
       "copied_at": "2026-12-11T14:51Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "f6961573b02b4ab51688166a020178b7949f816d9b5a87ef4502031518de8bc5",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "71a52ee (supersedes 3efef8a; re-checked at Site__Agent__Maestro 0b9a3ce)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.personal-assistant-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (names and money removed from the published page; pushed before the pass by its stop hook, content clean)",
+      "copied_at": "2026-12-11T14:52Z"
     }
   ],
-  "updated_at": "2026-12-11T14:51Z"
+  "updated_at": "2026-12-11T14:52Z"
 }
