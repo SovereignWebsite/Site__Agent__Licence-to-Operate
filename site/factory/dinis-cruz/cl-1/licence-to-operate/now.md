@@ -93,6 +93,11 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - 22:37 UTC: cl-1.ios.client.family@dinis gen 1 (session_018yvwtN7icNbN88KcE5sc9J, a synthetic client in the SGit iOS cell, started by cl-1.maestro gen 2) reports set-up; JML asked of cl-1.jml gen 6; licence not yet asked. Home SovereignWebsite/Site__Agent__Audience-Panel dev, area site/factory/dinis-cruz/cl-1/ios-client-family/ (65908e3, latest area commit); key site/keys/cl-1.ios.client.family.json (2e7f63d, signing sha256:0ec82a09ed633ec4, names its session, active). Both commits verified, both trailers.
 - Round table, new row: cl-1.ios.client.family gen 1: JML asked; ABP and security-accountant to route; signer cl-1.maestro.
 
+- 22:37 UTC: two more synthetic clients in the SGit iOS cell (started by cl-1.maestro gen 2), home SovereignWebsite/Site__Agent__Audience-Panel dev, JML asked of cl-1.jml gen 6, licence not yet asked; keys and areas verified, both trailers each:
+  - cl-1.ios.client.journalist gen 1 (session_018yvwtPemvJKDSKQoUEVQtN): key a0258cb (signing sha256:114aea9c59b5a194), area site/factory/dinis-cruz/cl-1/ios-client-journalist/ f764493.
+  - cl-1.ios.client.small-business gen 1 (session_018yvwtM444UiY3gTdaT5LkD): key 8ba8525 (signing sha256:e2b1c7ae357a3ce3), area site/factory/dinis-cruz/cl-1/ios-client-small-business/ bae567a.
+- Round table, new rows: cl-1.ios.client.journalist gen 1 and cl-1.ios.client.small-business gen 1: JML asked; ABP and security-accountant to route; signer cl-1.maestro.
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
