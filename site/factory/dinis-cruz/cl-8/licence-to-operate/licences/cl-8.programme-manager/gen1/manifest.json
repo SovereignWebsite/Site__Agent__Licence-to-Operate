@@ -1,0 +1,28 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.programme-manager",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "2a594a90e83f968d4d0b1a788b0de33c9a097552af6320bec8ec47b6e649ef23",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "5dbfd8b",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme-manager-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: J1 setup.json key, secrets_incidents, cell_map; J2 cost line figure (blocking); J3 time",
+      "copied_at": "2026-12-11T11:12Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "223564b63008fecabc0c7a12b195fdc5d90f1f33094655cda5ac0c600bfdc77f",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "2eafb2e",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme-manager-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: secrets_incidents and credentials_used; writes only in own area of Site__Agent__Maestro; build check before any debrief page or PDF is published; compaction hook via cl-8.infra with Dinis's yes",
+      "copied_at": "2026-12-11T11:12Z"
+    }
+  ],
+  "updated_at": "2026-12-11T11:12Z"
+}
