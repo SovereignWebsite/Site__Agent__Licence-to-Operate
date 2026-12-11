@@ -22,6 +22,16 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "995b8afba9269c6bf0727a177027785393bb99bb9929edfec270dc514b2b7053",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "3a04916",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.designer-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: add environment, vaults_held, budget to setup.json",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
