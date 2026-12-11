@@ -4,16 +4,6 @@
   "generation": 2,
   "files": [
     {
-      "path": "reviews/jml.json",
-      "sha256": "aed18d9bc442def310dd094cd70aa1e3d0b72a2c50b8c8c7236de47de75419a0",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "ed18fba",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.soundcloud-gen2/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: J1 cost line still gen 1's; J2 no gen 2 restart block (blocking); J3, J4 non-blocking",
-      "copied_at": "2026-12-11T11:17Z"
-    },
-    {
       "path": "reviews/accountant.json",
       "sha256": "0d24002673d7c7d47a93980b285e221fd38b5b0a2895b4e0f291edc42ea9891c",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
@@ -33,8 +23,18 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: (1) say plainly that the SoundCloud client id and secret were used by the upload tool, add secrets_incidents, environment, vaults_held; (2) where the user token is kept and that it is deleted at session end; (3) SoundCloud app client id in the maestro's key register with a rotation date; (4) Dinis's standing word per batch in now.md, new generation or account needs his yes again",
       "copied_at": "2026-12-11T11:18Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "d587a25c96053298733c1891a72b8001630b96b5e92202cbb0447d3f0c05f984",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "a703d61 (re-checked at Site__Platform__SoundCloud d2710a3)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.soundcloud-gen2/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T11:20Z"
     }
   ],
   "note": "gen 1 superseded; security re-check of gen 2 pending; public uploads before any licence noted for the round (on Dinis's word)",
-  "updated_at": "2026-12-11T11:18Z"
+  "updated_at": "2026-12-11T11:20Z"
 }
