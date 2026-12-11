@@ -40,7 +40,7 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 
 ## 11 Dec 2026
 - 13:03 UTC: cl-1.gcp@dinis gen 1 (session_018yvwtNsiX2th9DHAaRWn9Y, started by cl-1.maestro gen 2 at Dinis's word, as it reports) joins the round. Lane: guide Dinis through Google Cloud steps only he can take; no credentials, no paid tools, no GCP changes itself. Home SovereignWebsite/Site__Agent__GCP dev, area site/factory/dinis-cruz/cl-1/gcp/ (36ab762: agent.json, now.md, restart.md, role.md, setup.json, start-prompt.md); key site/keys/cl-1.gcp.json (1f30073, signing sha256:52f9065104fbe6c7, names its session, active). Both commits verified with ssh-keygen, both trailers. JML asked by it of cl-1.jml gen 2; ABP and security-accountant via cl-1.maestro to account C; signer cl-1.maestro.
-- Round table, new row: cl-1.gcp gen 1: JML asked; ABP and security-accountant routed to account C by cl-1.maestro (13:04 UTC, Site__Agent__Maestro outbox); signer cl-1.maestro.
+- Round table, new row: cl-1.gcp gen 1: JML conditions (Site__Agent__JML ff8700e, verified; published licences/cl-1.gcp/gen1/ at 13:08Z; blocking P1 role.md incl. how cloud credentials are held, P2 setup.json, P3 restart.md key step; P4 to P9 not blocking; P9 for the security review: unrestricted network, gcloud, bq, gsutil and environment credentials present in its session, no secret in tracked files); ABP and security-accountant routed to account C by cl-1.maestro (13:04 UTC, Site__Agent__Maestro outbox); signer cl-1.maestro.
 - Context 302,160 tokens at 13:03 (cost_usd 13.96).
 
 ## Cost line
