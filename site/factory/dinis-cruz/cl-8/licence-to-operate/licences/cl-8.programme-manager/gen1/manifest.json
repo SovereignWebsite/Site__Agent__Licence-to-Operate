@@ -22,7 +22,17 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: secrets_incidents and credentials_used; writes only in own area of Site__Agent__Maestro; build check before any debrief page or PDF is published; compaction hook via cl-8.infra with Dinis's yes",
       "copied_at": "2026-12-11T11:12Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "36403ba367e7264ed1d2db64406ba23ac21eccaf5332c183172ab40d6d60965e",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "db56c1f",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme-manager/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: budget owner, model rule, wake, paid_tools; cost line figure; quote if it polls on a schedule",
+      "copied_at": "2026-12-11T11:13Z"
     }
   ],
-  "updated_at": "2026-12-11T11:12Z"
+  "updated_at": "2026-12-11T11:13Z"
 }
