@@ -32,6 +32,16 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-recheck.json",
+      "sha256": "e08254a0f29f028feb674d1a177d9820cf56c71fb19e13b42c39d7fcf578bf59",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "f032cf6",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (re-check at Site__Agent__Maestro d257e09; findings removed from public files, setup fields added)",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
