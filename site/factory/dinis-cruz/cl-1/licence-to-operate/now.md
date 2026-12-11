@@ -62,6 +62,9 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - 14:26 UTC: cl-1.google.tools@dinis gen 1 (session_018yvwtLa4pinp6arNrQT36m, keeper of the Google tool sites) reports set-up; JML asked of cl-1.jml gen 3; it will ask for its licence after JML. Home SovereignWebsite/Site__Agent__Sites dev, area site/factory/dinis-cruz/cl-1/google-tools/ (b77f71c); key site/keys/cl-1.google.tools.json (283ca6b, signing sha256:1f9ae121ad360a95, names its session, active). Both commits verified, both trailers.
 - Round table, new row: cl-1.google.tools gen 1: JML asked; ABP and security-accountant to route when it asks; signer cl-1.maestro.
 
+- 14:32 UTC: cl-1.google.dev@dinis gen 1 (session_018yvwtPsZrxKuvhqhMJP5po, started by cl-1.maestro gen 2) reports set-up; JML asked of cl-1.jml gen 3 (its check-joiner all pass, it says); licence not yet asked. Home SovereignWebsite/Site__Agent__Dev dev, area site/factory/dinis-cruz/cl-1/google-dev/ (8420868); key site/keys/cl-1.google.dev.json (b316cb2, signing sha256:727f258be30502b4, names its session, active). Both commits verified, both trailers.
+- Round table, new row: cl-1.google.dev gen 1: JML asked; ABP and security-accountant to route; signer cl-1.maestro.
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
