@@ -47,7 +47,8 @@
     "cl-8.crm.qa (gen 1)",
     "cl-8.crm.cell (gen 1)",
     "cl-8.programme-manager (gen 1)",
-    "cl-8.knee-vr.conductor (gen 1)"
+    "cl-8.knee-vr.conductor (gen 1)",
+    "cl-8.personal-assistant (gen 1)"
   ],
   "reviewers": {
     "jml": "cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y; key Site__Agent__JML 80283fd)",
