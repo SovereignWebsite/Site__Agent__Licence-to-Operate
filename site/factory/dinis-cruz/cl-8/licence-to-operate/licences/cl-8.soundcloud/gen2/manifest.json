@@ -23,8 +23,18 @@
       "result": "pass; Dinis's budget words cover SoundCloud fees only; Claude cost 25 to 34 USD a week and Suno credits still count",
       "copied_at": "2026-12-10T18:43Z",
       "carried_from": "gen1"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "91601b0526b2e35fce5a7f517e0881e2b7563caff227cc27d07a23cf26d552c3",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "e6b1eff (corrects 077fcde)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.soundcloud-gen2.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: (1) say plainly that the SoundCloud client id and secret were used by the upload tool, add secrets_incidents, environment, vaults_held; (2) where the user token is kept and that it is deleted at session end; (3) SoundCloud app client id in the maestro's key register with a rotation date; (4) Dinis's standing word per batch in now.md, new generation or account needs his yes again",
+      "copied_at": "2026-12-11T11:18Z"
     }
   ],
   "note": "gen 1 superseded; security re-check of gen 2 pending; public uploads before any licence noted for the round (on Dinis's word)",
-  "updated_at": "2026-12-11T11:17Z"
+  "updated_at": "2026-12-11T11:18Z"
 }
