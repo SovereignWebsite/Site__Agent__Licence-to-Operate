@@ -219,3 +219,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 15:11 UTC: Security 2bb49c2 (verified): programme.dev connect page draft v2 re-check, conditions 8 and 9 (reader robustness; enrol secret rules and tests). Not live. dev's licence review stays pass; when issued, its scope excludes deploying the connect page until Security passes it.
 - 15:12 UTC: Security f2a535e (verified): programme.dev connect page draft v3 passes; gate kept: final built files and hashes to Security before any send control goes live.
 - 15:28 UTC: JML re-check f08358e (verified): programme.designer now pass. All four programme agents pass JML.
+- 15:29 UTC: Security da080fb (verified): designer design v0.1 passes (work product). Licence-review Security condition 3a04916 not yet re-checked. Note: its checked_at reads 15:35Z, ahead of the clock (15:27Z when sent).
