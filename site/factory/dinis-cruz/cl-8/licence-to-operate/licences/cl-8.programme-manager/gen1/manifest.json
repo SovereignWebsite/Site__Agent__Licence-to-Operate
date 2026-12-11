@@ -4,16 +4,6 @@
   "generation": 1,
   "files": [
     {
-      "path": "reviews/security.json",
-      "sha256": "223564b63008fecabc0c7a12b195fdc5d90f1f33094655cda5ac0c600bfdc77f",
-      "source_repo": "SovereignWebsite/Site__Agent__Security",
-      "source_commit": "2eafb2e",
-      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme-manager-gen1.json",
-      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: secrets_incidents and credentials_used; writes only in own area of Site__Agent__Maestro; build check before any debrief page or PDF is published; compaction hook via cl-8.infra with Dinis's yes",
-      "copied_at": "2026-12-11T11:12Z"
-    },
-    {
       "path": "reviews/jml.json",
       "sha256": "3b2fabaefa1db1357a5e2620147604750e69b3db804f6112198eb6ccb2f00cf7",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
@@ -32,7 +22,17 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "pass, gate: no scheduled polling of other sessions without a quote and Dinis's yes",
       "copied_at": "2026-12-11T11:19Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "632e77fc9d0e5d2e6448aa6ac2ab6be6a37e16f015b0e801c07509b7ab41eecb",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "616295c (supersedes 2eafb2e; re-checked at Site__Agent__Maestro 3627327)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme-manager-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (debrief v2 scanned clean; first publication preceded the check, noted; hook via infra to come)",
+      "copied_at": "2026-12-11T11:21Z"
     }
   ],
-  "updated_at": "2026-12-11T11:19Z"
+  "updated_at": "2026-12-11T11:21Z"
 }
