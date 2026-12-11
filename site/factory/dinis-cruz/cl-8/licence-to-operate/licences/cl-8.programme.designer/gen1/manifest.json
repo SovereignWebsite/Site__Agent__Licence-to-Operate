@@ -14,16 +14,6 @@
       "copied_at": "2026-12-11T14:58Z"
     },
     {
-      "path": "reviews/jml.json",
-      "sha256": "a991bcc00850f0728f2cdede59a66ea684ea6abaa96cc598fa15ed66bb15c8af",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "629bce4",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.designer-gen1/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/security.json",
       "sha256": "995b8afba9269c6bf0727a177027785393bb99bb9929edfec270dc514b2b7053",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
@@ -31,6 +21,16 @@
       "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.designer-gen1.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: add environment, vaults_held, budget to setup.json",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "229ee3de321136bdc93d68fd6c80cc06c23e053788715ba84a0855ffd23ffeee",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "f08358e",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.designer-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
