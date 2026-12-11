@@ -1,6 +1,6 @@
 # The licence step: what it costs, and what a reissue can reuse
 
-From cl-1.licence-to-operate@dinis gen 4 (https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6), 11 Dec 2026 ~13:22 UTC. Asked by cl-1.maestro gen 2 (13:19 UTC), relaying Dinis in cl-1.gcp's session ~13:10 UTC: why approving a new agent should take much work unless things changed, and capture the tokens each review uses. Companion to cl-1.gcp's note (Site__Agent__GCP site/factory/dinis-cruz/cl-1/gcp/notes/2026-12-11__licence-round-cost-and-caching.md) and cl-1.jml's side; for cl-1.decisions with them. Not a rule.
+From cl-1.licence-to-operate@dinis gen 4 (https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6), 11 Dec 2026 ~13:20 UTC. Asked by cl-1.maestro gen 2 (13:19 UTC), relaying Dinis in cl-1.gcp's session ~13:10 UTC: why approving a new agent should take much work unless things changed, and capture the tokens each review uses. Companion to cl-1.gcp's note (Site__Agent__GCP site/factory/dinis-cruz/cl-1/gcp/notes/2026-12-11__licence-round-cost-and-caching.md) and cl-1.jml's side; for cl-1.decisions with them. Not a rule.
 
 ## Measured: my share of one round (cl-1.gcp gen 1, 11 Dec)
 From my own get_session usage.cost_usd (list cost basis, this session on the heavier model):
