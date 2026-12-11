@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.personal-assistant",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "6f434061d71726b754d2a345b744c8ac61c0acbbe7d4411f6850120abb5f063b",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "49fbaff (checked at Site__Agent__Maestro 73d0774)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.personal-assistant/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: budget owner, model rule, quote_rule, cost line; estimate 10 to 30 USD a day",
+      "copied_at": "2026-12-11T14:48Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:48Z"
+}
