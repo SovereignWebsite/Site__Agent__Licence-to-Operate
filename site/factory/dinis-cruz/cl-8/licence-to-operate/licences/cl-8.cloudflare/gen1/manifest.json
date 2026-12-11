@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.cloudflare",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "aaac91b3760560b3dbdfd94f14a7d3d3be50456d1eb21e57513a2cca7f5eb4a7",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "7fac25c",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: J1 setup.json title, secrets_incidents, cell_map; J2 cost line figure",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}
