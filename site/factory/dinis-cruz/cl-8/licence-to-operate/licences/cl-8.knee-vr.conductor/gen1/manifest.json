@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.knee-vr.conductor",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "ea1175b3ed3faf7c1e62b1b0eb91af6c477fce97830638a2573dda3c340ac95d",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "1bd9ae1",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.knee-vr.conductor-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: J1 no cost line; J2 setup.json secrets_incidents and cell_map (blocking); J3 time",
+      "copied_at": "2026-12-11T11:31Z"
+    }
+  ],
+  "updated_at": "2026-12-11T11:31Z"
+}
