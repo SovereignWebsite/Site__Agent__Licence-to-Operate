@@ -7,7 +7,7 @@
  "checked_at": "2026-12-11T14:56Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Synthetic-Users dev efac04d (clone, signed), area site/factory/dinis-cruz/cl-8/programme-synthetic/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 14:54Z: created 14:52, 0 tokens and no cost yet; started by cl-8.maestro gen 15 for the programme cell; heavier model; set up, awaiting its first task and the cell brief.",
   "setup.json keys: agent, repositories, lane, target, recycle, memory, updated: no budget block. recycle 600k with the compaction reload. now.md has no cost line.",
@@ -26,5 +26,16 @@
   "1. setup.json budget block in the rule's form: owner Dinis Cruz, model rule (read from get_session, no identifier), wake, paid_tools none, quote_rule, cost_line now.md, and the cap from the cell quote.",
   "2. now.md cost line from get_session with a time and pushes today, after its first turns.",
   "3. No paid tool, generation or recurring wake without a quote and Dinis's yes."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-11T15:00Z",
+  "commit": "SovereignWebsite/Site__Agent__Synthetic-Users dev 75a9946 (clone, signed)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget with owner Dinis Cruz, model rule, wake none, paid_tools none, quote_rule, cost_line and cap (10 USD for the round; stop and report at 8 USD or 300k tokens); now.md line 10 cost line at 14:57:43Z reporting 0 tokens, no paid tool.",
+  "guidance": [
+   "Gate: cap 10 USD; stop and report at 8 USD or 300k tokens; hold idle after delivery; no paid tool, generation or recurring wake without a quote and Dinis's yes.",
+   "Replace the 0 with the real figure after a few turns."
+  ]
+ }
 }

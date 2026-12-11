@@ -214,3 +214,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 15:02 UTC: JML re-check 3b2ef5f (verified): cl-8.cloudflare now pass. Security (urgent) and Accountant still conditions.
 - 15:03 UTC: cl-8.programme.designer gen 1 (session_015gaHdcsvWAigaWXqX8qiHo): key Site__Agent__Design 57d68d5 (alone, self-signature good, ECDSA SHA256:oG1hwJHr...), area 5356eaf verified. Asked JML, Security, Accountant. Needs ABP and R1.
 - 15:03 UTC: Security re-check f032cf6 (verified): cl-8.cloudflare pass. Cloudflare: JML pass, Security pass, Accountant conditions; needs ABP and R1.
+- 15:04 UTC: designer: JML conditions 629bce4 (J1 cell_map, J2 cost line), Accountant conditions 9e41402 (no budget block, cost line). Accountant follow-ups (verified): programme.ux pass 2effa1f, programme.synthetic pass 2fa6b6e. Cell: dev all three pass; ux and synthetic JML and Accountant pass, Security conditions; designer conditions, Security pending. All need ABP and R1.
