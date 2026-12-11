@@ -35,14 +35,14 @@
     },
     {
       "path": "reviews/abp.json",
-      "sha256": "65026826065aa4733a45402b2bbeefee53708cef0a920d8e0492762180adbebc",
+      "sha256": "79fb8a8df5a990e38cbc0bbe2164817decfd1389d7fde497728cec9d9a359e4f",
       "source_repo": "SovereignWebsite/Site__Agent__Maestro",
-      "source_commit": "bff070f",
+      "source_commit": "bb6187c (re-check; supersedes bff070f)",
       "source_path": "site/factory/dinis-cruz/account-c/licence/abp/cl-8/cl-8.infra.json",
       "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against site/keys/cl-3.abp.json at the parent)",
-      "result": "conditions (1 conditions)",
-      "copied_at": "2026-12-10T22:25Z"
+      "result": "pass",
+      "copied_at": "2026-12-11T11:10Z"
     }
   ],
-  "updated_at": "2026-12-10T22:25Z"
+  "updated_at": "2026-12-11T11:10Z"
 }

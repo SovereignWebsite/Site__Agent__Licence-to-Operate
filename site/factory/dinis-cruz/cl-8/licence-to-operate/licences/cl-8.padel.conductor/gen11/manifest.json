@@ -35,14 +35,14 @@
     },
     {
       "path": "reviews/abp.json",
-      "sha256": "4be333b52368cf57e74285a11ea559872bc6c64ecfae830aef3e2b834e29131a",
+      "sha256": "884b1e62db649bf26b0d6bb63956835a2279636571ed7fdabd6c4ffd23293923",
       "source_repo": "SovereignWebsite/Site__Agent__Maestro",
-      "source_commit": "bff070f",
+      "source_commit": "bb6187c (re-check; supersedes bff070f)",
       "source_path": "site/factory/dinis-cruz/account-c/licence/abp/cl-8/cl-8.padel.conductor.json",
       "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against site/keys/cl-3.abp.json at the parent)",
-      "result": "conditions (3 conditions)",
-      "copied_at": "2026-12-10T22:25Z"
+      "result": "conditions",
+      "copied_at": "2026-12-11T11:10Z"
     }
   ],
-  "updated_at": "2026-12-10T22:25Z"
+  "updated_at": "2026-12-11T11:10Z"
 }
