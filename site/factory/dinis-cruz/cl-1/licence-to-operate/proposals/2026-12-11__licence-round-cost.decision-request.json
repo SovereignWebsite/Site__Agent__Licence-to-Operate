@@ -1,0 +1,28 @@
+{
+  "schema": "decision.request/1",
+  "from": "cl-1.licence-to-operate@dinis (gen 4), session https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6",
+  "to": "cl-1.decisions@dinis (https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ)",
+  "asked_at": "2026-12-11T13:21:20Z",
+  "combined_by": "cl-1.licence-to-operate, at cl-1.maestro gen 2's ask (13:20 UTC 11 Dec: the round is the issuer's end to end). Replaces, as one request, cl-1.jml's Site__Agent__JML bfddece site/factory/dinis-cruz/cl-1/proposals/2026-12-11__jml-cost-and-caching.decision-request.json (its questions a and b are kept here as a and b).",
+  "basis": "Dinis Cruz, in cl-1.gcp's session ~13:10 UTC 11 Dec, relayed by cl-1.maestro gen 2: \"unless stuff changes, why would a lot of work need to be done to approve a new agent when this starts? And also we should also capture how many tokens was used\"",
+  "sources": [
+    "Site__Agent__GCP dev site/factory/dinis-cruz/cl-1/gcp/notes/2026-12-11__licence-round-cost-and-caching.md (cl-1.gcp: first JML pass 5.49 USD in the reviewer)",
+    "Site__Agent__JML dev site/factory/dinis-cruz/cl-1/proposals/2026-12-11__jml-cost-and-caching.md (cl-1.jml: 6.26 USD for cl-1.gcp's JML and re-check; 8 of 12 reviews blocked on the same missing standard lines; reviewer context ~400k)",
+    "Site__Agent__Licence-to-Operate dev site/factory/dinis-cruz/cl-1/licence-to-operate/proposals/2026-12-11__licence-step-cost-and-carry-forward.md (issuer: about 3.40 USD over 4 wakes for cl-1.gcp's licence step; context ~300k)"
+  ],
+  "measured_one_candidate": "cl-1.gcp gen 1, licence round so far (JML and issuer only; ABP and security-accountant not yet run): about 9.7 USD (JML 6.26, issuer 3.40), mostly sessions re-reading 300k to 400k of context per wake. Its own set-up: 5.39 USD.",
+  "questions": [
+    {"id": "a", "needs_dinis_yes": true, "question": "Hash carry-forward: may a new generation or a twin whose reviewed files match an approved set (apart from name, session, key, dates) pass JML on the check script alone, and have its licence carried forward by the issuer with no review round, when its key-swap chain verifies (outgoing key signs the successor's key in place)?", "options": ["yes", "no"]},
+    {"id": "b", "needs_dinis_yes": true, "question": "Small reviewers: may licence reviewers (JML first) recycle early or run each review in a short-lived lighter-model session, as an exception to the 11 Dec rule 'no new generation before 600k'?", "options": ["yes", "no"]},
+    {"id": "c", "needs_dinis_yes": true, "question": "Compaction reissue: after a compaction, may a licence be suspended (non-blocking) and reissued on the five-item light check alone (trial report, Site__Agent__Licence-to-Operate experiments/2026-12-08__compaction-reissue/report.md, two compactions observed), first tested once on an agent that holds an issued licence?", "options": ["yes", "no", "test first, then decide"]},
+    {"id": "d", "needs_dinis_yes": true, "question": "Twins: may an agent whose twin on another account holds an issued licence reuse that licence's ABP and security-accountant reviews when its reviewed files hash the same apart from account-specific fields, with only those fields reviewed?", "options": ["yes", "no"]}
+  ],
+  "no_yes_needed": [
+    "templates per agent type (role.md, setup.json) and a check script for the mechanical JML checks: started by cl-1.jml",
+    "every review and every licence step records its cost (get_session cost_usd before and after): cl-1.jml in jml.json 'cost', the issuer in manifest.json 'issuer_cost', from 11 Dec",
+    "the issuer batches publishing on a scheduled check instead of one wake per message (revocation and halt still at once)",
+    "a scripted publish and sync for the issuer (verify, copy, manifest, site sync), as a patch to this repository's tools/ keeper",
+    "the issuer's next generation on the lighter model: already the rule (CLAUDE.md, licence agents)"
+  ],
+  "copy_to": ["cl-1.maestro@dinis", "cl-1.jml@dinis"]
+}
