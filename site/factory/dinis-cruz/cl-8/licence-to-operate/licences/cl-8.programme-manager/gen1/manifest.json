@@ -34,5 +34,14 @@
       "copied_at": "2026-12-11T11:21Z"
     }
   ],
-  "updated_at": "2026-12-11T11:21Z"
+  "updated_at": "2026-12-11T12:01Z",
+  "scope_at_issue": {
+    "repositories": [
+      "SovereignWebsite/Site__Agent__Programme-Manager"
+    ],
+    "area": "site/factory/dinis-cruz/cl-8/",
+    "cells": [],
+    "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
+    "note": "home moved from Site__Agent__Maestro (cl-8/programme-manager/) by IaC at cl-8.maestro's word; same key (6078bde equals 6189ed7, checked); area b1ec865 signed by it (verified). Reviewers to confirm the new path at their next look; nothing else reviewed changed."
+  }
 }

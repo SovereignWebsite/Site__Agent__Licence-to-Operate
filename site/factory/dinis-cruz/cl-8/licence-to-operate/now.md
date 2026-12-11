@@ -187,3 +187,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 11 Dec 11:32 UTC: knee-vr.conductor g1: Security conditions (ef5c817), Accountant conditions (67775fb), both verified, both checked at 8b98713. It reports fixes at Site__Agent__Conductor 41f38ef and 376e7cc (partner named by account id only); it sends fixes to reviewers itself.
 - 11 Dec 11:33 UTC: cl-8.jml: knee-vr.conductor g1 pass (18a7a9c, verified).
 - 11 Dec 11:34 UTC: cl-8.accountant: knee-vr.conductor g1 pass with worker gates (146daf1, verified). knee-vr now: JML and Accountant pass; Security re-check, ABP, R1 pending.
+- 11 Dec 12:01 UTC: programme-manager home now SovereignWebsite/Site__Agent__Programme-Manager (same key: 6078bde = Site__Agent__Maestro 6189ed7, checked; area b1ec865 verified); scope at issue updated in its manifest.
