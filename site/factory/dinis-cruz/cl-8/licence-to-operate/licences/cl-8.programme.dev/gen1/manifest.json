@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.programme.dev",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "c0a316f31be753a4191b20ff416600aca02752700dea6d147b3dbc80d4dd3ee9",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "58d7b8b",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}
