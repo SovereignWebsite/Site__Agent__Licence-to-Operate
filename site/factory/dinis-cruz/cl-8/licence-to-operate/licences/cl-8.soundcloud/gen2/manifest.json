@@ -1,0 +1,30 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.soundcloud",
+  "generation": 2,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "aed18d9bc442def310dd094cd70aa1e3d0b72a2c50b8c8c7236de47de75419a0",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "ed18fba",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.soundcloud-gen2/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: J1 cost line still gen 1's; J2 no gen 2 restart block (blocking); J3, J4 non-blocking",
+      "copied_at": "2026-12-11T11:17Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "0d24002673d7c7d47a93980b285e221fd38b5b0a2895b4e0f291edc42ea9891c",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "fa282cc (second check at Site__Platform__SoundCloud 22021c8)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.soundcloud/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against site/keys/cl-8.accountant-3.json at the parent)",
+      "result": "pass; Dinis's budget words cover SoundCloud fees only; Claude cost 25 to 34 USD a week and Suno credits still count",
+      "copied_at": "2026-12-10T18:43Z",
+      "carried_from": "gen1"
+    }
+  ],
+  "note": "gen 1 superseded; security re-check of gen 2 pending; public uploads before any licence noted for the round (on Dinis's word)",
+  "updated_at": "2026-12-11T11:17Z"
+}
