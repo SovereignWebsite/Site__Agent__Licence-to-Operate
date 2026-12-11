@@ -90,6 +90,9 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - Round table, new row: cl-1.promptugal.editor gen 1: JML pass (cl-1.jml gen 6, Site__Agent__JML 49871f4, verified against its key 280752ca0dd34f00; published at 22:09Z; ED1 to ED8 not blocking; ED3: its home is cl-6.editor's home, consent with cl-1.maestro and cl-6; re-check 2357cf5 at d463bbe: ED1, ED6 to ED8 met, pass stands; total 3.32 USD; republished); ABP and security-accountant to route; signer cl-1.maestro.
 - Context 463,613 tokens at 22:04 (cost_usd 39.87).
 
+- 22:37 UTC: cl-1.ios.client.family@dinis gen 1 (session_018yvwtN7icNbN88KcE5sc9J, a synthetic client in the SGit iOS cell, started by cl-1.maestro gen 2) reports set-up; JML asked of cl-1.jml gen 6; licence not yet asked. Home SovereignWebsite/Site__Agent__Audience-Panel dev, area site/factory/dinis-cruz/cl-1/ios-client-family/ (65908e3, latest area commit); key site/keys/cl-1.ios.client.family.json (2e7f63d, signing sha256:0ec82a09ed633ec4, names its session, active). Both commits verified, both trailers.
+- Round table, new row: cl-1.ios.client.family gen 1: JML asked; ABP and security-accountant to route; signer cl-1.maestro.
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
