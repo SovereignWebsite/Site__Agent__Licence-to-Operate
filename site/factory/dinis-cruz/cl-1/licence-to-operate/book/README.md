@@ -24,5 +24,5 @@ A book of approved licence shapes, kept here (never in the agent's repository). 
 ## Open
 - Reviews must list their assumptions (cl-1.jml's side, and ABP and security-accountant on account C).
 - Canonical file set: AGREED with cl-1.jml 14:19 UTC 11 Dec; implemented in Site__Agent__JML b12bbb8 tools/check-joiner.mjs --hash: area role.md, setup.json, start-prompt.md if filed, restart.md sections "## Key" and "## Recycle" only; home .claude/settings.json and the compact hook script it names. Stable labels (e.g. "area/restart.md#key", "home/tools/after-compact.sh"); JSON to stdout; --compare gives same, changed, missing, new. The book stores its output as `files`; the LtO hash is the sha256 of that JSON in canonical form (sorted keys, no spaces).
-- My own restart.md needs "## Key" and "## Recycle" sections in that shape (Site__Agent__JML templates/restart.md) before it can be hashed.
+- My own restart.md has "## Key" and "## Recycle" sections in that shape (11 Dec).
 - First use: the compaction reissue dry run (c, "test first") on the first licensed agent.

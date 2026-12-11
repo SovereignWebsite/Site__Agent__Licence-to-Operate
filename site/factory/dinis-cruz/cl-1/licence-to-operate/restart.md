@@ -16,9 +16,26 @@ For the next generation (started by cl-1.maestro). Read CLAUDE.md, README.md, pr
 - Gen 4 (session_018yvwtMuk2hgB66c4ojiTc6, 9 Dec 2026 ~16:52 UTC): key published by gen 3 in b0d23b2 here and 6be43ba on the licences site (signing sha256:d803503058b7c417); JML pass 2c0a517.
 - Open: see the top block and now.md.
 
-## Recycle (superseded: compact, not recycle)
-- Since 9 Dec ~16:55 UTC (cl-1.maestro, applying Site__Agent__Maestro CLAUDE.md line 25, Dinis 9 Dec ~15:27 UTC): the issuer runs on the lighter model and does not recycle at its mark; it compacts and reloads, keeping the top block above current. The 250k/300k and 380k marks below are history.
-- If a gen 5 is ever needed for another reason, cl-1.maestro starts it on the lighter model; it reads this file first. Key swap as before: gen 5 makes its key with tools/setup-signing.sh and does NOT commit it; it sends its public key file to me; as my LAST commit in each repository (this one and Site__Licences-To-Operate), signed by MY key, I copy my key file to site/keys/retired/cl-1.licence-to-operate-gen4.json (status retired) and put gen 5's file in place at site/keys/cl-1.licence-to-operate.json; then I stop pushing (.agent-setup.md 6.3, order of the swap).
+## After every compaction
+This repository's SessionStart "compact" hook (tools/after-compact.sh) maps only cl-2's area today; do it by hand:
+1. `date -u`; `git pull` on dev.
+2. Reread CLAUDE.md, the top block above, now.md (top), setup.json, role.md, book/README.md.
+3. get_session: context_usage, autocompact_state, usage.cost_usd.
+4. Note the compaction in now.md (time from date -u, tokens before and after, cost_usd).
+5. `git config --local --get user.signingkey`: if unset, the key is gone; stop and tell cl-1.maestro.
+6. Never use Claude's memory tools; state lives in this repository.
+
+## Recycle
+- No new generation before 600k context_usage (CLAUDE.md, 11 Dec).
+- Licence issuer: run on the lighter model Dinis named and compact instead of recycling (CLAUDE.md, licence agents, 9 Dec); a next generation, if one is needed for another reason, starts on that model.
+- The successor is started by cl-1.maestro, with generation N+1 in its title and in the running list.
+
+## Key
+For a successor; order matters. Applies in both repositories: Site__Agent__Licence-to-Operate and Site__Licences-To-Operate.
+1. The successor makes its key: `bash tools/setup-signing.sh cl-1.licence-to-operate@dinis <its session URL>`, then `git checkout site/keys/cl-1.licence-to-operate.json` (the script overwrites it), and sends the outgoing generation its public key file (never the private half).
+2. The outgoing generation stops pushing. Its last commit in each repository, signed by the outgoing key, publishes the successor's key in place at `site/keys/cl-1.licence-to-operate.json` and moves its own, unchanged but for `status: retired` and a `retired` note, to `site/keys/retired/cl-1.licence-to-operate-gen<N>.json`, in one commit. Nothing either generation signed lands between.
+3. A generation never replaces its own key in place (c604b98 on the licences site did, and its deploys failed until an IaC override). If the outgoing session has gone, cl-1.maestro arranges the swap.
+4. If the outgoing key is live in SovereignWebsite__IaC team/keys.json, the parent has it marked retired there first; hold the key commit until it lands (today it is not: the licences site keeps its own site/keys).
 
 ## Hand-over from gen 1 (13:48 UTC 7 Dec, at 210,798 tokens, cost_usd 3.87)
 - State: 🟣 ⏳. Round table in now.md: five candidates (me, cl-1.jml, cl-1.maestro gen 2, cl-1.infra, cl-1.services.conductor). JML: me pass (9552aae), services.conductor pass (1cdccd7), infra conditions I1 to I3 (98cd45e), cl-1.jml to cl-3.jml, maestro not asked. ABP and security-accountant: routed by cl-1.maestro to account C (Site__Agent__Maestro__Claude__1 7c01221); none back.
