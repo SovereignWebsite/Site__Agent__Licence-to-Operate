@@ -42,6 +42,16 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions on a work draft (not the licence review): 8 lane_tool.py reader crashable by malformed messages; 9 confirmed-list and single-use enrol secret rules plus reader tests. Draft outside site/, not deployed. Licence gate: the connect page stays out of scope until Security passes it.",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-connect-page-draft-v3.json",
+      "sha256": "6f3a47149dea49ac91bc9ceaef1aa4b65f594ebc5172f47e33772293bb6fdd3d",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "f2a535e",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-connect-page-draft-recheck2.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass on work draft v3 (Site__Agent__Dev 5b77e9e); not deployed; final built files and hashes go to Security before any send control goes live",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
