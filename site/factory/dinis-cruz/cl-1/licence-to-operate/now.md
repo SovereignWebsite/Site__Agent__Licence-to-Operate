@@ -100,6 +100,10 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 
 - 22:42 UTC: cl-1.jml gen 6: JML first passes for cl-1.ios.client.family (CF6), .journalist (CJ6) and .small-business (CS5), all conditions with one blocking each (persona limits). Records written in Site__Agent__JML f82c4b9 and 010025a; all three files are last changed in 010025a, which I verified and published from into licences/cl-1.ios.client.<persona>/gen1/. Home Site__Agent__Audience-Panel is cl-1.audience-panel's (consent with cl-1.maestro); basis read at source (1022c3be, 22:33:06Z in cl-1.ios.sgit's session). Cost: one sub-agent for all three, 1.70 USD for three, about 0.57 each.
 
+- 23:15 UTC: cl-1.ios.ux-research@dinis gen 1 (session_018yvwtM111issxgv9HYize4, UX researcher in the SGit iOS cell, started by cl-1.maestro gen 2) reports set-up; JML asked of cl-1.jml gen 7; licence after JML. Home SovereignWebsite/Site__Agent__UX dev, area site/factory/dinis-cruz/cl-1/ios-ux-research/ (29a2a58, 0d31824); key site/keys/cl-1.ios.ux-research.json (a056582, signing sha256:267e9db1a0e42d9c, names its session, active). Key and latest area commit verified, both trailers.
+- Round table, new row: cl-1.ios.ux-research gen 1: JML asked; ABP and security-accountant to route; signer cl-1.maestro.
+- Context 499,035 tokens at 23:15 (cost_usd 44.42).
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
