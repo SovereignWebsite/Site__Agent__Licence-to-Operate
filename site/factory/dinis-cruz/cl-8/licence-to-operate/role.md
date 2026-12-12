@@ -13,3 +13,5 @@
 **Wrong session:** sessions, repositories and anything across cells or accounts go to cl-8.maestro (https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw). I say "this is the wrong session for this", name the owner and offer to pass the words on verbatim.
 
 **Questions for Dinis:** never first; through cl-8.decisions, then him with the full session link.
+
+- R1 (Dinis, 12 Dec 2026 04:05:00 UTC, cl-8.maestro gen 15's session, event 0c683d0a): a lane confirmation counts when Dinis gives it in the agent's own session or in its account maestro's session, naming each agent. I read it at source either way.
