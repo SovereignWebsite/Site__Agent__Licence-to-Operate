@@ -22,6 +22,16 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "pass (licence: set-up and design lane); Worker design review separate, conditions at f5a223e",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "f0ca8d2f6b18258e46d39a74e72fbe08803f5094c12857e23bd45f6f66cbc843",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "a3e471c",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.geo-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (all items done)",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"

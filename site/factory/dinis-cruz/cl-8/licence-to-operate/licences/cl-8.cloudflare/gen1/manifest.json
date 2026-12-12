@@ -44,16 +44,6 @@
       "copied_at": "2026-12-11T14:58Z"
     },
     {
-      "path": "reviews/jml-conductor.json",
-      "sha256": "a830233b336bbbd83d4ed28d76e32cfb10fc45f1a40b8ab12d5bd48910e6d8c5",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "6658be0",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.conductor-gen1/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "pass (mover review, role_confirmed event 71c470c4, sessions.json d93b01c)",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/accountant.json",
       "sha256": "d64976557336ea3981aa02eb36838dacdda07988483f77c92064cd0dd78b23c9",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
@@ -71,6 +61,16 @@
       "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare.conductor-gen1-mover.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "pass f032cf6 carries to the conductor role and scope (read-only inventory first, deploys only on Dinis's yes per change); note: a Cloudflare token goes on the Cloudflare agent environment, never the Default",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml-conductor.json",
+      "sha256": "8d8410ce91da0ce4296d719885f1b63547e7b6cdab126b1eec7f616850e078af",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "a3e471c",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.conductor-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (all items done)",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
