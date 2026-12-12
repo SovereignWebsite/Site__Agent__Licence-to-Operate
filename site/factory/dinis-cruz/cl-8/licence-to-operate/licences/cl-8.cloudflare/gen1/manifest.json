@@ -42,6 +42,16 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "pass (follow-up at Site__Agent__Maestro 0f3c6ad; supersedes conditions d2e4615)",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-lane-widening-worker.json",
+      "sha256": "133ac3d35692e0d4874da2bf6c58d3096beaf29515eaf5a2b3810823053ed94e",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "0c97f7f",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare-fetch-worker-draft.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions (7) on a lane widening draft: signed-request fetch Worker with Workers AI (Site__Agent__Cloudflare d6239bc, not deployed). Outside the licence scope being issued (public sources only); a widened scope needs its own R1 check at source, Security pass, Accountant quote, and a dedicated environment recorded",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
