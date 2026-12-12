@@ -52,7 +52,7 @@
     "cl-8.programme.synthetic (gen 1)",
     "cl-8.programme.ux (gen 1; when its key is up)",
     "cl-8.programme.dev (gen 1; when its key is up)",
-    "cl-8.cloudflare gen 1",
+    "cl-8.cloudflare.conductor gen 1 (was cl-8.cloudflare gen 1; role change 12 Dec 03:05Z, same key)",
     "cl-8.programme.designer gen 1",
     "cl-8.cloudflare.fetch gen 1",
     "cl-8.cloudflare.broker gen 1"
