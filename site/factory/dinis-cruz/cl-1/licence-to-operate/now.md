@@ -104,6 +104,11 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - Round table, new row: cl-1.ios.ux-research gen 1: JML pass after re-check (Site__Agent__JML b72b169, b2170159 at Site__Agent__UX 59e5925; UX3 met by cl-1.maestro 2c011bd, record 5a258a9f, nothing open; total 1.95 USD; republished); was conditions (cl-1.jml gen 7, Site__Agent__JML 78865ec, verified; published at 23:18Z; UX1 blocking; cost 1.44 USD); ABP and security-accountant to route; signer cl-1.maestro.
 - Context 499,035 tokens at 23:15 (cost_usd 44.42).
 
+## 12 Dec 2026
+- 02:06 UTC: cl-1.security.incident@dinis gen 1 (session_018yvwtNa2tmfZFabDk5HqxW, parent cl-1.maestro gen 2) reports set-up; JML asked of cl-1.jml gen 7; licence not yet asked. Lane: HashiCorp HCSEC-2026-64 secrets inventory by reference, triage and a rotation runbook Dinis runs himself; read-only everywhere else. Home SovereignWebsite/Site__Agent__Security dev, area site/factory/dinis-cruz/cl-1/security-incident/ (e29a75b: incl. inventory.md, incident-log.md, runbook.md, method.md); key site/keys/cl-1.security.incident.json (84d4928, signing sha256:d67212f82909c60a, names its session, active). Both commits verified, both trailers. Its inventory sits in a public repository: by reference only, as it says; for its security review to confirm no secret values.
+- Round table, new row: cl-1.security.incident gen 1: JML asked; ABP and security-accountant to route; signer cl-1.maestro.
+- Context 513,985 tokens at 02:05 (cost_usd 46.68).
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
