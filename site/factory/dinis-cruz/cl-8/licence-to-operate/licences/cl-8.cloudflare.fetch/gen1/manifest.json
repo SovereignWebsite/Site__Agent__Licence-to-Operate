@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.cloudflare.fetch",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "c252af95751147da5fd3b950232cf86e54a18d2b046137930528ecc1f45854ed",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "761fc41",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.fetch/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: model rule and paid_tools; cost line after first turns; state its environment (runs in a different environment from the cl-8 default)",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

@@ -1,0 +1,30 @@
+{
+ "agent": "cl-8.cloudflare.fetch",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdcZuHwfZKmsxH2WCdg",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-12T03:14Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Cloudflare dev aad0117 (clone, signed; contains 9875cde), area site/factory/dinis-cruz/cl-8/fetch/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 03:11Z: created 03:07, 0 tokens and no cost yet; started by cl-8.cloudflare gen 1; heavier model; environment id differs from the cl-8 sessions reviewed so far (env_01NNw... against env_01SXbi...), and its sources include a second repository (site__platform__cloudflare).",
+  "setup.json budget: owner Dinis Cruz, access_quote (Workers Free and the Workers AI free daily allowance only; nothing billed beyond; no paid plan without a quote and Dinis's yes), gates_before_deploy (my gate: re-read the model's neurons before the first deploy; then security, parent, Dinis), caps_in_code (24,000 characters in, 600 tokens out, 40 calls per agent a day, 100 total), stop_rule, usage_record, claude_cost, wake none, polling none. No model rule or paid_tools field.",
+  "now.md line 18 cost line 03:10Z: 0 tokens, cost not reported, no paid tools, pushes today 3.",
+  "It carries the widening I checked for cl-8.cloudflare (my 9e367bd): same caps and gates."
+ ],
+ "cost_estimate": {
+  "basis": "a range, not a quote; the same shape as cl-8.cloudflare (about 1.5 to 3 USD a wake at 175k to 250k; zero while idle)",
+  "this_agent": "about 3 to 6 USD for set-up and the Worker code if it stays in one generation; Worker running costs: free plan only, worst day about 8,200 neurons of the 10,000 free (my check 9e367bd)"
+ },
+ "guidance": [
+  "The sessions' environment differs from the other cl-8 sessions: say in setup.json which environment it runs in and whether its limits or secrets differ (JML and security own the access question; for cost it decides whose usage the session is counted against).",
+  "No deploy before the gate: re-read the model's neurons per million tokens on the pricing page or dashboard, lower the call ceiling if higher, then security, parent and Dinis."
+ ],
+ "conditions": [
+  "1. setup.json budget: add a model rule (read from get_session, no identifier) and paid_tools none, in the rule's form.",
+  "2. now.md cost line from get_session with a time, after its first turns (it reads 0 now).",
+  "3. State the environment it runs in (id and why it differs from the cl-8 default) in setup.json environment."
+ ]
+}
