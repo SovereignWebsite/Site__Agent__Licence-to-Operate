@@ -26,5 +26,15 @@
   "1. setup.json budget: add a model rule (read from get_session, no identifier) and paid_tools none, in the rule's form.",
   "2. now.md cost line from get_session with a time, after its first turns (it reads 0 now).",
   "3. State the environment it runs in (id and why it differs from the cl-8 default) in setup.json environment."
- ]
+ ],
+ "lowered_ceiling_check": {
+  "checked_at": "2026-12-12T03:20Z",
+  "commit": "Site__Platform__Cloudflare e14a085 as reported by the agent (numbers only, prices out of public files); I did not clone that repository",
+  "result": "pass holds",
+  "evidence": "The agent re-read the pricing page at 03:10Z, lists 11,161 and 24,215 neurons per million input and output tokens (the figures I could not confirm from the static page), takes 3 characters a token for the worst call (about 8,700 input tokens, about 97 neurons, plus 600 output tokens about 15: about 112 a call) and lowered the daily total from 100 to 80 calls (about 8,900 neurons against 10,000 free). My arithmetic agrees: 8,700 x 11,161 / 1e6 = 97.1; 600 x 24,215 / 1e6 = 14.5; 80 x 111.6 = 8,929.",
+  "guidance": [
+   "Margin about 11 percent at the full 80 calls; at fewer characters per token (non-English pages can be 1.5 to 2) the same 26,100 characters would be 13,000 to 17,000 tokens, about 145 to 190 neurons a call and 80 calls would pass the free allowance: count input tokens (or cap characters lower) so the worst case holds in tokens, not characters.",
+   "Gate: free plan only; no deploy before security, parent and Dinis's yes; beyond the allowance calls fail."
+  ]
+ }
 }

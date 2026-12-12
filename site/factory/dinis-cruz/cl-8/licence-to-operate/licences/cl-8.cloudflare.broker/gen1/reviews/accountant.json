@@ -1,0 +1,28 @@
+{
+ "agent": "cl-8.cloudflare.broker",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHddQ8wnMjuwww4uznk1",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-12T03:20Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Cloudflare dev aad0117 (clone, signed), area site/factory/dinis-cruz/cl-8/broker/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 03:11Z: created 03:07, 0 tokens and no cost yet; started by cl-8.cloudflare gen 1; heavier model; environment env_01NNw... (named 'Cloudflare agent (cl-8.cloudflare)', personal, limited network, changes only with Dinis's yes), recorded in setup.json.",
+  "setup.json budget: owner Dinis Cruz, model rule (no identifier), paid_tools none, access_quote (any Cloudflare access or plan the broker needs, including Access, Workers and KV, gets a quote first from Cloudflare's own pages, my pass and Dinis's yes before use), wake none, polling none, cost_line.",
+  "now.md cost line 03:12Z (read 03:10Z): 0 tokens, not reported, pushes today 2.",
+  "Lane: design only for a Cloudflare access broker (a Worker holding the token as a secret, scoped actions, signed requests, people through Cloudflare Access with Google); no deploy, token or spend until cl-8.security and I pass it and Dinis says yes."
+ ],
+ "cost_estimate": {
+  "basis": "a range, not a quote",
+  "this_agent": "about 3 to 6 USD for set-up and the design if it stays in one generation; zero while idle",
+  "cloudflare_charges": "unknown until quoted from Cloudflare's pages: the broker would use Workers, possibly KV and Cloudflare Access (Zero Trust), each with its own free allowance and paid tiers; none is priced here and none is to be used before a quote"
+ },
+ "guidance": [
+  "Design only: the pass covers the design phase. Before any build or deploy it needs, in this order: a quote of every Cloudflare product it uses (plan, free allowance, charge beyond it, payer, each read from Cloudflare's pages with the date), my review of the quote, security's pass, then Dinis's yes.",
+  "Prefer the free allowances; a design that avoids KV or paid Access seats keeps the broker at zero spend.",
+  "A token held as a Worker secret is the real cost risk: scope it to the actions the broker exposes; an over-broad token can create charges (new Workers, DNS, bandwidth) that no cap in the broker prevents."
+ ],
+ "conditions": []
+}
