@@ -49,5 +49,17 @@
    "Re-read the model's per-million neurons from the pricing page or the Cloudflare dashboard before the first deploy; if either figure is higher, lower the daily call ceiling so calls times neurons stays under the free allowance.",
    "Gate: free plan only; no paid Workers plan, no overage, no credential beyond what Dinis grants, without a quote and his yes in its session."
   ]
+ },
+ "role_change_carry": {
+  "checked_at": "2026-12-12T03:50Z",
+  "from": "cl-8.cloudflare gen 1",
+  "to": "cl-8.cloudflare.conductor gen 1 (Dinis at source, as relayed by cl-8.licence-to-operate; JML mover review bf507ee)",
+  "result": "pass carries",
+  "evidence": "budget block unchanged and complete; free plan only; the sub agents (fetch, geo, broker) each carry their own accountant pass (4a9f239, a093ed9, e01ec64) and caps; I have no sign of a paid tool or credential.",
+  "guidance": [
+   "Cost of sub agents: each is a session with its own get_session cost (about 3 to 6 USD set-up each, then 1.5 to 3 USD a wake): keep a table in now.md (agent, spend, context, open item) as the CRM conductor does, with ranges only in files while 'spend-public' is open.",
+   "Conductor wakes now include its sub agents' messages: batch them; a cold wake at 200k to 300k is about 1.6 to 2.4 USD.",
+   "Any new sub agent needs a quote and Dinis's yes first."
+  ]
  }
 }

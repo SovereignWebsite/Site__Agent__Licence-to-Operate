@@ -44,16 +44,6 @@
       "copied_at": "2026-12-11T14:58Z"
     },
     {
-      "path": "reviews/accountant.json",
-      "sha256": "d64976557336ea3981aa02eb36838dacdda07988483f77c92064cd0dd78b23c9",
-      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "9e367bd",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare/accountant.json",
-      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "pass",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/security-conductor.json",
       "sha256": "1f8997d4627e9685b4a23fe692f21633b3c86e52cdecd6ab36e4154218dd86e6",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
@@ -71,6 +61,16 @@
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.conductor-gen1/jml.json",
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass (all items done)",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "9189a996649ad5e9c7c5ff77a7eefa79d584e5c645272a351fbff1e375d93ee1",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "823d571",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass; role_change_carry to cl-8.cloudflare.conductor; cost table of sub agents in now.md; quote and Dinis yes for any new sub agent",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],

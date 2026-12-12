@@ -25,12 +25,12 @@
     },
     {
       "path": "reviews/accountant.json",
-      "sha256": "e46614d0e5f8d57e6286f253aa486e672f1976f3c8b4a98c5905b27ce960e603",
+      "sha256": "154ca897a146811e1c1685e7e107bc42705240fcbaee72408f2641a274faae4b",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "e01ec64",
+      "source_commit": "823d571",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.broker/accountant.json",
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "pass",
+      "result": "pass for design only stands; draft1_quote conditions before any build (KV writes 1,000 a day; Zero Trust free seats unconfirmed; Workers Logs allowance unread)",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
