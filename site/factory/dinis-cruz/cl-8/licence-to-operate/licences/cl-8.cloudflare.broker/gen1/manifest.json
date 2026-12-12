@@ -4,16 +4,6 @@
   "generation": 1,
   "files": [
     {
-      "path": "reviews/accountant.json",
-      "sha256": "e46614d0e5f8d57e6286f253aa486e672f1976f3c8b4a98c5905b27ce960e603",
-      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "e01ec64",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.broker/accountant.json",
-      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "pass",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/security.json",
       "sha256": "55cd1befc3b7384eb48bdc944a61dca18f5198fe4876f13d14ef631d8525e2a2",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
@@ -21,6 +11,26 @@
       "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare.broker-gen1.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "pass for set-up and a design-only lane; not for code, token use or deploy (seven design items listed, and withdrawal of the raw proxy-injected token from the shared environment)",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "3f523543b460582401159aa4419203315bec4905170274b3ed191341c37aba66",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "6658be0",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.broker-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass; scope Site__Agent__Cloudflare cl-8/broker/, Site__Platform__Cloudflare docs/broker/ and docs/workers/broker/ and its key file, env_01NNwmQkdALSgCXgxeCQFrpf, design only, never sees the token",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "e46614d0e5f8d57e6286f253aa486e672f1976f3c8b4a98c5905b27ce960e603",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "e01ec64",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.broker/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],

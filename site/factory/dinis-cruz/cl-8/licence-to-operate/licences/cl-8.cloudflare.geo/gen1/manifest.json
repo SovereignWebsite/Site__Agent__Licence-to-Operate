@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.cloudflare.geo",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "0b9921abc4a78d7f57d27b3715fe12cbf3d71ae58a9ab579a01195b3ff98b32e",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "a093ed9",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.geo/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

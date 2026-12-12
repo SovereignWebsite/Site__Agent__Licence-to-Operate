@@ -44,23 +44,23 @@
       "copied_at": "2026-12-11T14:58Z"
     },
     {
+      "path": "reviews/jml-conductor.json",
+      "sha256": "a830233b336bbbd83d4ed28d76e32cfb10fc45f1a40b8ab12d5bd48910e6d8c5",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "6658be0",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.conductor-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (mover review, role_confirmed event 71c470c4, sessions.json d93b01c)",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
       "path": "reviews/accountant.json",
       "sha256": "d64976557336ea3981aa02eb36838dacdda07988483f77c92064cd0dd78b23c9",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
       "source_commit": "9e367bd",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare/accountant.json",
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "pass; lane_widening_check (Worker) pass with gates: free plan only, re-read model neurons before first deploy, no paid plan without a quote and Dinis's yes",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
-      "path": "reviews/jml-conductor.json",
-      "sha256": "1e686ab9f85ff98ab7b60c7ec5ae2a5012f8c31379075d78ce84683fc25eedbd",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "bf507ee",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.conductor-gen1/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "pass (mover review, role change to cl-8.cloudflare.conductor); new scope Site__Agent__Cloudflare cl-8/ (not its agents' areas), Site__Platform__Cloudflare dev, Maestro cl-8/cloudflare/ until retired; Cloudflare cell as conductor; read-only on Cloudflare itself",
+      "result": "pass",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],

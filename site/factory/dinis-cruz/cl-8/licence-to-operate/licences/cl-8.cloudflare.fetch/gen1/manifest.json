@@ -14,16 +14,6 @@
       "copied_at": "2026-12-11T14:58Z"
     },
     {
-      "path": "reviews/accountant.json",
-      "sha256": "1eb91f90fcf21b5f6d8fdbd6dbfef3b8112d4f51c92321d7a53469faf6dbd6e9",
-      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "e01ec64",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.fetch/accountant.json",
-      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/jml.json",
       "sha256": "e9d6fc3ed1de76cdd2d76d3fbf851ea104f53e8b2dac21219266ae566832c668",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
@@ -31,6 +21,16 @@
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.fetch-gen1/jml.json",
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass; scope Site__Agent__Cloudflare cl-8/fetch/, Site__Platform__Cloudflare docs/workers/fetch/ and its key file, env_01NNwmQkdALSgCXgxeCQFrpf, code only; J1 (non-blocking) add key field to setup.json",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "6fe70c56230e9040c8185df495b3a6e3929b3d25de51bb1da4d7ab12d2d36e20",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "8749a11",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.fetch/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
