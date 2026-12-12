@@ -22,6 +22,16 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "pass; notes: update setup.json environment block, vaults_held []",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "15fe0c520da8bfe56a48675c0f91ac91c51d7a94c33a615b10d3c19567e251f2",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "9979fd2",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.services.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions (field generation_6): usage figures still gen 5's; F-0037 to F-0039 not in the cost table; F-0039 paid tools need their own quote; quote for the three deliveries about 5 to 25 USD more Claude cost, paid tools excluded",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
