@@ -1,0 +1,28 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.services.conductor",
+  "generation": 6,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "9c339e47683a185048ddf1c61246b6bcc35d533290218ca6060afd4133853f63",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "2744f55",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.services.conductor-gen6/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: J1 (blocking) no gen 6 cost line; J2 times ahead of the clock; scope Site__Agent__Conductor cl-8/services/ and its key file, Site__Factory read only, env_01SXbi2s3vpJYxREyCxBU5em, Services cell as conductor",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "c276fe9be6d077576354af82271607505e597c8f479febb149dc4a7128fb0114",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "b84cbee",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.services.conductor-gen6.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass; notes: update setup.json environment block, vaults_held []",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}
