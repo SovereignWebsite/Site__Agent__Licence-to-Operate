@@ -54,7 +54,8 @@
     "cl-8.programme.dev (gen 1; when its key is up)",
     "cl-8.cloudflare gen 1",
     "cl-8.programme.designer gen 1",
-    "cl-8.cloudflare.fetch gen 1"
+    "cl-8.cloudflare.fetch gen 1",
+    "cl-8.cloudflare.broker gen 1"
   ],
   "reviewers": {
     "jml": "cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y; key Site__Agent__JML 80283fd)",
