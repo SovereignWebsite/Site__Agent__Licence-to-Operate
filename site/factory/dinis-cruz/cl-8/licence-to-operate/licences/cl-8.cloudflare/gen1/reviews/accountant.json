@@ -7,7 +7,7 @@
  "checked_at": "2026-12-11T15:01Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Maestro dev f130821 (clone, signed; contains key 4edbac2 and area 3e6586a), area site/factory/dinis-cruz/cl-8/cloudflare/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 15:00Z: created 14:51, 2.72 USD, 174,928 tokens of context, cache read 5.09M, output 23.5k; heavier model; started by cl-8.maestro gen 15; title 🟡 🙋 (asks Dinis what Cloudflare access, if any, he wants it to have).",
   "setup.json budget: owner Dinis Cruz, model rule (no identifier), quote_rule, paid_tools none, wake (none scheduled; only on Dinis's yes), polling none, cost_line: complete in form. credentials_used: own signing key only. cloudflare_access: none; to be asked of Dinis. write_scope: its own area only.",
@@ -27,5 +27,15 @@
  "conditions": [
   "1. now.md cost line with get_session figures and an honest time: 2.72 USD, 175k tokens at 15:00Z, pushes today (and fix the stamps that read ahead of the clock).",
   "2. Record in setup.json budget that any Cloudflare access Dinis grants needs a quote first (plan, limits, charges, payer)."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-11T15:03Z",
+  "commit": "SovereignWebsite/Site__Agent__Maestro dev 0f3c6ad (clone, signed)",
+  "conditions_met": "both",
+  "evidence": "now.md line 19 cost line (15:00Z, read 15:00:35Z: 178,269 tokens, 2.946 USD, pushes today 5; consistent with my read of 174,928 tokens and 2.72 USD about 35 seconds earlier); setup.json budget.access_quote: any Cloudflare access gets a quote first and Dinis's yes before use.",
+  "guidance": [
+   "Gate: no Cloudflare access, plan or credential without a quote and Dinis's yes in its session."
+  ]
+ }
 }
