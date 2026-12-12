@@ -14,16 +14,6 @@
       "copied_at": "2026-12-11T14:58Z"
     },
     {
-      "path": "reviews/jml.json",
-      "sha256": "3f523543b460582401159aa4419203315bec4905170274b3ed191341c37aba66",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "6658be0",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.broker-gen1/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "pass; scope Site__Agent__Cloudflare cl-8/broker/, Site__Platform__Cloudflare docs/broker/ and docs/workers/broker/ and its key file, env_01NNwmQkdALSgCXgxeCQFrpf, design only, never sees the token",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/accountant.json",
       "sha256": "154ca897a146811e1c1685e7e107bc42705240fcbaee72408f2641a274faae4b",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
@@ -41,6 +31,16 @@
       "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare.broker-design-draft1.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions (8) on design draft 1: deploy path and token custody; Dinis sets the secret; worker.invoke confused deputy; least scope; public-door flood; resolve to-confirm items; logging; code before deploy. Lane pass 6a96402 stands for set-up only",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "e60d8991579c161c2deef5dff9c3b8d0bc98b6bab35046ee77dd083dbd0bcf7f",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "2463910",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.broker-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, all items done (re-check at Site__Agent__Cloudflare 90879e4)",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
