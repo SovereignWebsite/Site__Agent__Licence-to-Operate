@@ -7,7 +7,7 @@
  "checked_at": "2026-12-10T19:06Z",
  "checked_commit": "Site__Agent__Conductor dev 0c92a37 (clone), area cl-8/services/ (6f782a0 licence prep)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 19:05 UTC: cost_usd 3.68, 209,148 tokens, cache read 7.79M, output 30k; heavier model; started 18:59.",
   "setup.json budget block present (model rule, recycle_at 380k, paid_runs rule, lineage); it records 'get_session reports 0 used tokens and no cost' at 19:05Z, but get_session now shows 209k and 3.68 USD, so that line is wrong or stale.",
@@ -43,7 +43,7 @@
   "session": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa",
   "replaces": "gen 5 (archived)",
   "commit": "SovereignWebsite/Site__Agent__Conductor dev 98144c2 (clone, signed; contains the gen 6 area files 76ff8e4)",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
    "get_session 19:27Z: created 19:24, 0 tokens and no cost yet; heavier model; title 🟢 ▶️; waits on Dinis to confirm the gen 6 lane by name.",
    "setup.json budget carried from gen 5: owner, model rule, recycle at 600k, paid_runs, wake, paid_tools; its usage block still holds gen 5's figures (14.96 USD at 302,521 tokens, 11 Dec 14:38Z), now.md line 132 likewise: the gen 6 session has no figure yet.",
@@ -65,6 +65,17 @@
    "1. Replace gen 5's usage figures in setup.json and now.md with the gen 6 session's get_session reading and its time, after its first turns.",
    "2. Update the cost per delivery table with F-0037 to F-0039 (figure or 'not counted' with its source), ranges only in files while 'spend-public' is open.",
    "3. Record in setup.json budget that the paid tools for F-0039 (voice, music) need their own quote and Dinis's yes."
-  ]
+  ],
+  "result_initial": "conditions",
+  "follow_up": {
+   "checked_at": "2026-12-12T19:35Z",
+   "commit": "SovereignWebsite/Site__Agent__Conductor dev 1bc5ab1 (clone, signed)",
+   "conditions_met": "all three",
+   "evidence": "setup.json budget.usage is gen 6's (get_session 19:28:05Z: 2.31 USD, 162,177 tokens; my read at 19:27Z showed 0 and this is a minute later), paid_tools_F-0039 records the quote-and-yes rule and that the 11 Dec grant was for the album, quote_F-0037_to_F-0039 records my quote; now.md carries the cost per delivery for F-0037 to F-0039 as relayed (F-0037 about 8.83, F-0039 29.55 including gen 3's 12.19 read from get_session, F-0038 not counted).",
+   "guidance": [
+    "F-0039 is already at the top of my range: my quote assumed about 17 so far plus 5 to 15 more (22 to 32); the cell's own figure is 29.55 after gen 3's work, so what remains of the range is about 2 to 3 USD. Any further F-0039 work beyond the finished rough cuts needs a fresh quote before it runs.",
+    "Gate: no paid run (voice, music, Suno or ElevenLabs credits) without a quote and Dinis's yes in the owner agent's session."
+   ]
+  }
  }
 }
