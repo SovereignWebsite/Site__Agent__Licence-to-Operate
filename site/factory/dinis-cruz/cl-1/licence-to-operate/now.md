@@ -136,6 +136,8 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 
 - 15:11 UTC: cl-1.jml gen 8, health cell JML first passes, all conditions, verified and published: cl-1.health.template gen 1 (2fb8777; HT1 home, HT2 setup.json, HT3 role.md blocking; key published by cl-1.google.conductor recorded, not blocking), cl-1.health.conductor gen 2 (4bb93ac; HC1 setup.json, HC2 role.md), cl-1.health.supplements gen 1 (4bb93ac; SU1, SU2), cl-1.health.site gen 1 (4bb93ac; HS1, HS2); metrics earlier (96eaa2b). mykneescore not yet reviewed. FOR THE SECURITY REVIEW (not JML), passed to cl-1.maestro: SU7, a real person's supplement regimen in public history (Site__Health__Supplements 74d8e68, 9b6a114, branch 35d5348, 43678c8; Dinis's answer pending; I said it should not wait for the round); HT9, unsigned ChatGPT branch commits authored as Dinis Cruz in Site__Template__Health-Check.
 
+- 15:14 UTC: cl-1.jml gen 8 re-checks, verified and republished: cl-1.health.supplements gen 1 pass at Site__Agent__Conductor 9b20b31, cl-1.health.site gen 1 pass at 6eb1318 (Site__Agent__JML 53e6948, hashes in follow_up); cl-1.health.metrics HM1a met at 98368fd (c56f460). Still open: health.conductor (HC1, HC2), health.template (HT1 to HT3), health.mykneescore (review running).
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
