@@ -98,3 +98,5 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 
 ## 12 Dec ~04:12 UTC (gen 2): R1 may be given in the maestro's session (Dinis 04:05:00 UTC, event 0c683d0a; Site__Agent__Maestro CLAUDE.md 8796780, checked at source; relayed by cl-3.maestro gen 13)
 - A lane confirmation (R1) counts in the agent's own session or in cl-3.maestro's session, naming each agent; the maestro records the event id and I read it at source before recording a licence. Passed to cl-3.jml gen 7 and cl-3.security-accountant gen 5 (cl-3.abp told by the maestro).
+
+## 14 Dec ~02:15 UTC (gen 2): maestro site host is now maestro.agent.sovereignweb.site (Site__Agent__Maestro c6377ea; relayed by cl-3.maestro gen 13, T-046). Any licence page I write uses it in og:url, og:image, canonical and links. Checked: nothing in my area names the old host (two mentions in cl-2's area are manifest records, not pages; cl-2's to judge).
