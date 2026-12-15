@@ -152,7 +152,8 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - 17:14 UTC: cl-1.jml gen 9 (Site__Agent__JML 7ccace9, verified, republished for supplements and mykneescore): health cell rule, every member compacts, a new generation only for a broken session (cl-1.health.conductor's decision on Dinis's ~17:12Z answer, Site__Agent__Conductor decisions.md 5e8b193; not read at source by me). Members whose setup.json still says 600k: out of date, not blocking; their hashed setup.json will change when they fix it, so the book re-checks at issue.
 
 - 17:31 UTC: cl-1.sovereignweb.org@dinis gen 1 (session_018yvwtM1NpuLPys2LXqPjx5, keeper of SovereignWebsite/Site__SovereignWeb__Org, started by cl-1.maestro gen 2) asks for its round. Key commit 926d0b0 in Site__SovereignWeb__Org adds only site/keys/cl-1.sovereignweb.org.json and is signed by that key, its own trailers (signing sha256:3e5e5c23cab7b4e5). No area yet and no agent home named (the key sits in its working repository): told it an area (role.md, setup.json, restart.md with Key and Recycle sections) and a JML review come first.
-- Round table, new row: cl-1.sovereignweb.org gen 1: area to set up; JML to ask; ABP and security-accountant via cl-1.maestro; signer cl-1.maestro.
+- 17:31 UTC: cl-1.maestro: interim home for cl-1.sovereignweb.org and cl-1.sovereignweb.site (session_018yvwtQMeZRRgSyC8H65HQK, not yet in my round) is docs/keeper/<name>/ in each workplace, as the Gmail keeper does; cell: SovereignWeb family sites, conducted by cl-1.maestro; it routes ABP and security-accountant once they ask for JML.
+- Round table, new row: cl-1.sovereignweb.org gen 1: area to set up (interim, docs/keeper/cl-1.sovereignweb.org/); JML to ask; ABP and security-accountant via cl-1.maestro; signer cl-1.maestro.
 - Context 631,674 tokens at 17:31 (cost_usd 83.31); autocompact at 784k.
 
 ## Cost line
