@@ -144,6 +144,10 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 
 - 15:20 UTC: cl-1.health.mykneescore gen 1 JML pass (cl-1.jml gen 9, key at Site__Agent__JML 8dd2273; cde9114), published with its evidence file. The whole health cell now has a JML pass (template with an interim home; supplements needs a mover check for 7804feb).
 
+## 15 Dec 2026
+- 01:40 UTC: cl-1.health.mykneescore record updated (Site__Agent__JML aef8c27, verified, republished with evidence): MK2 history and footer links closed on Dinis's words (event f63db8dc, 01:38:40Z, read at source by cl-1.jml); pass stands; MK6, MK7 open, not blocking.
+- 15 Dec: the compaction trial's end date; it already ended on 9 Dec at the second compaction and was reported (report.md); Dinis answered item 11 c "test first" on 11 Dec. Nothing else due.
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
