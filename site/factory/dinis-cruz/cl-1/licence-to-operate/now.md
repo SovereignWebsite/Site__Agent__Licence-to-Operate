@@ -146,7 +146,7 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 
 ## 15 Dec 2026
 - 01:40 UTC: cl-1.health.mykneescore record updated (Site__Agent__JML aef8c27, verified, republished with evidence): MK2 history and footer links closed on Dinis's words (event f63db8dc, 01:38:40Z, read at source by cl-1.jml); pass stands; MK6, MK7 open, not blocking.
-- 01:40 UTC: cl-1.jml gen 9 (Site__Agent__JML 1bedd1b, verified, republished): recycle_note in cl-1.health.supplements and .mykneescore records: Dinis told both to keep building in gen 1; per cl-1.maestro they compact instead of recycling at 600k; results unchanged. Supplements' 7804feb mover check on hashed files still to confirm with cl-1.jml.
+- 01:40 UTC: cl-1.jml gen 9 (Site__Agent__JML 1bedd1b, verified, republished): recycle_note in cl-1.health.supplements and .mykneescore records: Dinis told both to keep building in gen 1; per cl-1.maestro they compact instead of recycling at 600k; results unchanged. Supplements' mover check done 01:41 (Site__Agent__JML fd770a8, verified, republished): 9b20b31 to 822f1b1 incl. 7804feb, pass; current hashes recorded (book takes these, not 9b20b31's); SU-M1, SU-M2 not blocking.
 - 15 Dec: the compaction trial's end date; it already ended on 9 Dec at the second compaction and was reported (report.md); Dinis answered item 11 c "test first" on 11 Dec. Nothing else due.
 
 ## Cost line
