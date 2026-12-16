@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.programme.dev",
+  "generation": 2,
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "1d97ec388d0d45e806ef6789d9029c5e75a51d074ee0351b400c5f1eb4645f06",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "5bc82e9",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-gen2.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: (1) record the health-site code-review lane in setup.json (by clone only, no push, merge or signing); (2) gen 1's vouch for the gen 2 key missing",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}
