@@ -62,6 +62,16 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "cost pass for MyKneeScore code review, about 1 to 3 USD a commit range; cap 15 USD for the lane (stop and report at 12) pending from Dinis via cl-8.maestro; no review work until he sets it",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-amendment-mykneescore.json",
+      "sha256": "13f6bc5adbde592155e7b904787789770af54b016eb9c11eb43c8cb45cfab685",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "5a81e89",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-mykneescore-lane.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass for MyKneeScore code review by clone only; never reads or asks for vault, read key or sealed keeper set; never runs the site's code with real data; live-weakness findings go to the keeper's session only",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
