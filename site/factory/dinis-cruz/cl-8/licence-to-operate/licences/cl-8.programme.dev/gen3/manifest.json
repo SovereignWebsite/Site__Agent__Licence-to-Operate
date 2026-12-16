@@ -12,6 +12,16 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "pass carries (generation_3); small fixes: budget.estimate says gen 2; gen 3 cost line after first turns",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "5ea466e90e6448d54a8e851a8d963151da273ff089efec23d8668ebbcab1c688",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "ce842ef",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen3/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: J1 (blocking) agent.json still gen 2; J2 setup.json vouch field; J3 gen 1 and gen 2 keys still active; scope as gen 2",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
