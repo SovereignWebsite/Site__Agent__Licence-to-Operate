@@ -22,6 +22,16 @@
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: budget block lacks owner, model rule, quote_rule, cost line; own quote about 17 to 33 USD for the 14 places' sources then 1 to 2 a place, 50 USD first-week stop (replaces F-0038's 0 to 5 in the 5 to 25 range)",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "a2b4b13112f07001514028320a3873db5d9f05a0bdac9615d90109d393c881c2",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "f1dffef",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.services.regions-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass; delivery repository is under SovereignWeb-Site (confirmed by clone); tidy-ups: vaults_held [], never list in setup.json too",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"

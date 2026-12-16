@@ -275,3 +275,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 16:03 UTC 16 Dec: services.regions gen 1 round opened. Start prompt Site__Agent__Conductor f1609d9 (signed by services.conductor gen 6's key), key Site__Agent__Regions 518a156 (alone, self-signature good, ECDSA SHA256:s6rnMKai...; also in Site__Delivery__F-0038__Portugal-by-Region 43e8dc4, not checked), area 85a91eb and ea79c33 verified. Lane: F-0038 delivery (1e976654 evidence; R1 naming regions needed). Asked JML, Security, Accountant.
 - 16:05 UTC 16 Dec: programme.dev gen 2: JML pass d1803b8, Security pass 0d9cf21 (verified). All three cl-8 reviews pass; needs ABP and R1 naming gen 2.
 - 16:07 UTC 16 Dec: regions: JML conditions b9286c4, Accountant conditions 25fc43a (both verified). Correction: F-0038 is not inside the earlier 5 to 25 USD; its own quote is about 17 to 33 USD (50 USD first-week stop).
+- 16:09 UTC 16 Dec: regions: Security pass f1dffef (verified).
