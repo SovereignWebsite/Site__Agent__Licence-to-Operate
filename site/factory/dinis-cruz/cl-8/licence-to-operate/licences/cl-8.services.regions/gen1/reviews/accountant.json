@@ -7,7 +7,7 @@
  "checked_at": "2026-12-16T16:20Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Regions dev ea79c33 (clone, signed; contains key 518a156 and area 85a91eb), area site/factory/dinis-cruz/cl-8/services/regions/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 15:54Z: created 15:47, 239,203 tokens of context after 7 minutes; heavier model; started by cl-8.services.conductor gen 6 (depth 8 of 8: cannot start sessions); sources Site__Agent__Regions and the F-0038 delivery repository.",
   "setup.json budget: paid_tools none; agent_usage 'quoted 3 to 5 USD set-up, then about 1 to 2 USD per place; first week stops at 50 USD for the whole delivery unless Dinis raises it'; recycle at 600k; wake messages only. No owner, model rule, quote_rule or cost_line fields; no cost line in now.md.",
@@ -31,5 +31,17 @@
   "1. setup.json budget in the rule's form: owner Dinis Cruz, model rule (read from get_session, no identifier), wake, paid_tools none, quote_rule, cost_line now.md, and the first-week stop of 50 USD as the cap.",
   "2. now.md cost line from get_session with a time and pushes today, then at each place or each 15 USD, ranges only in files while 'spend-public' is open.",
   "3. Record that this agent's quote replaces my 12 Dec F-0038 range, and that any raise of the 50 USD stop comes from Dinis, in its session or through the services conductor."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-16T16:25Z",
+  "commit": "SovereignWebsite/Site__Agent__Regions dev e64619b (clone, signed)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget with owner Dinis Cruz, model rule, wake, paid_tools none, quote_rule, cap (50 USD first week for the whole delivery, raises from Dinis only), quote recorded as replacing my 12 Dec F-0038 range, my estimate recorded, cost_line; now.md line 9 cost line at 15:56Z: 7.59 USD and 243,679 tokens, including three in-session sub-agents that opened the sources of songs 1 to 14 (done).",
+  "guidance": [
+   "The 14 source checks came in well under my 14 to 28 USD estimate: the whole session is at 7.59 USD with set-up and song 15 research included; use this as the per-place figure going forward (well under 1 USD each so far) and tell me when it settles.",
+   "Gate: first-week stop 50 USD for the whole delivery; any raise from Dinis; no paid tool without a quote and Dinis's yes.",
+   "The sub-agents are in-session helpers: their cost is in this session's get_session, which is the figure to report."
+  ]
+ }
 }

@@ -4,16 +4,6 @@
   "generation": 1,
   "files": [
     {
-      "path": "reviews/accountant.json",
-      "sha256": "6eeed43652b2050dde93ff4591983c70cec7dac8aa3e37977ce3557ba3cfe943",
-      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "25fc43a",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.services.regions/accountant.json",
-      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: budget block lacks owner, model rule, quote_rule, cost line; own quote about 17 to 33 USD for the 14 places' sources then 1 to 2 a place, 50 USD first-week stop (replaces F-0038's 0 to 5 in the 5 to 25 range)",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/security.json",
       "sha256": "a2b4b13112f07001514028320a3873db5d9f05a0bdac9615d90109d393c881c2",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
@@ -31,6 +21,16 @@
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.services.regions-gen1/jml.json",
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass, all items done (Regions e64619b)",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "65e78982609127cd4830f962f95886e455f2eee8894e0c2d0af646db22f9147f",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "4e70035",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.services.regions/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (re-check at Regions e64619b): conditions met; 7.59 USD set-up overrun recorded; first-week stop 50 USD, raises from Dinis only",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
