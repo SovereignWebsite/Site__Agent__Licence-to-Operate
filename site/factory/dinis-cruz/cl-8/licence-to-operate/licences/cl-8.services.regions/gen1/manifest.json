@@ -4,16 +4,6 @@
   "generation": 1,
   "files": [
     {
-      "path": "reviews/jml.json",
-      "sha256": "07f94d6281255511592f9d787b1423a9b44272d84e3c1564c73bd17ec647da8b",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "b9286c4",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.services.regions-gen1/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: J1 setup.json key, title, cell_map; J2 cost line; scope Site__Agent__Regions area and key, SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region dev, Site__Agent__Suno read only, Services cell, env_01SXbi2s3vpJYxREyCxBU5em, no paid tool",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/accountant.json",
       "sha256": "6eeed43652b2050dde93ff4591983c70cec7dac8aa3e37977ce3557ba3cfe943",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
@@ -31,6 +21,16 @@
       "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.services.regions-gen1.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "pass; delivery repository is under SovereignWeb-Site (confirmed by clone); tidy-ups: vaults_held [], never list in setup.json too",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "4fb0987e115a97031c4403c4ed319df864b4af67eb99a4b6fcab257719740bc2",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "e4b0dc4",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.services.regions-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, all items done (Regions e64619b)",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],

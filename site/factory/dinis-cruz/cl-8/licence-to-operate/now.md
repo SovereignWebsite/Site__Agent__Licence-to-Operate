@@ -276,3 +276,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 16:05 UTC 16 Dec: programme.dev gen 2: JML pass d1803b8, Security pass 0d9cf21 (verified). All three cl-8 reviews pass; needs ABP and R1 naming gen 2.
 - 16:07 UTC 16 Dec: regions: JML conditions b9286c4, Accountant conditions 25fc43a (both verified). Correction: F-0038 is not inside the earlier 5 to 25 USD; its own quote is about 17 to 33 USD (50 USD first-week stop).
 - 16:09 UTC 16 Dec: regions: Security pass f1dffef (verified).
+- 16:11 UTC 16 Dec: regions: JML pass e4b0dc4 (verified). JML notes cost 7.59 USD at 15:56Z, over the 3 to 5 USD set-up quote (for Accountant). Regions: JML, Security pass; Accountant conditions; ABP, R1 open.
