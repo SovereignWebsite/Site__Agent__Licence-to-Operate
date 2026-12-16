@@ -15,12 +15,12 @@
     },
     {
       "path": "reviews/jml.json",
-      "sha256": "5ea466e90e6448d54a8e851a8d963151da273ff089efec23d8668ebbcab1c688",
+      "sha256": "c483b85a65a866ac31543a216113dc80c5872f60af6f5f319a521f16fecf7f0a",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "ce842ef",
+      "source_commit": "ccc90ac",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen3/jml.json",
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: J1 (blocking) agent.json still gen 2; J2 setup.json vouch field; J3 gen 1 and gen 2 keys still active; scope as gen 2",
+      "result": "pass, all items done (Dev 942a939; gen 1 and gen 2 keys retired); scope as gen 2",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
