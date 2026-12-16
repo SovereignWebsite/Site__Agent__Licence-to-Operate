@@ -63,7 +63,7 @@
     "cl-8.health.<site> keepers x11 (awaiting their requests)",
     "cl-8.omkneehealth.mykneescore gen 1 (awaiting its request)",
     "cl-8.omkneehealth.observability gen 1 (awaiting its request)",
-    "cl-8.services.regions gen 1 (awaiting its request; key Site__Agent__Regions 518a156 per maestro)"
+    "cl-8.services.regions gen 1"
   ],
   "reviewers": {
     "jml": "cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y; key Site__Agent__JML 80283fd)",
