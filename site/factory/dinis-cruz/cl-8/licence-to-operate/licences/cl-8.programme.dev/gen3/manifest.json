@@ -22,6 +22,16 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass, all items done (Dev 942a939; gen 1 and gen 2 keys retired); scope as gen 2",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "c6169d96ec7c2ce8c025f8421d8addd0f458b7292441162657bcc5776da23886",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "52b005a",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-gen3.json",
+      "source_signed_by": "cl-8.security (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, no conditions",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
