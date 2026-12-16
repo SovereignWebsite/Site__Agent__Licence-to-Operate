@@ -12,6 +12,26 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "conditions: (1) record the health-site code-review lane in setup.json (by clone only, no push, merge or signing); (2) gen 1's vouch for the gen 2 key missing",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "bad02262367e03f546422b92cb18900ed9c5932d0cbb2dc515d36f43810ebdd6",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "3b1d66f",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen2/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: J1 setup.json key still gen 1's; J2 no gen 2 cost line; gen 1's vouch 9efacc8 verifies; scope: Site__Agent__Dev area, Programme-Manager cell area, Site__Health* and Site__Template__Health-Check read by clone only",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "f459b29dad6641c18c40741c2cf00a448922d1c3bcdc56945993a0cc4d238330",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "d582c45",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (generation_2) with notes; ruling: ff6e938 'no review work until a cap' superseded by cl-8.decisions 33200ad (no cap, report every 15 USD), basis Dinis d242a146 and 6afa560c as read by other agents; paid third-party runs still need a quote and Dinis yes; same for cl-8.security's Semgrep",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
