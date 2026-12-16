@@ -57,7 +57,12 @@
     "cl-8.cloudflare.fetch gen 1",
     "cl-8.cloudflare.broker gen 1",
     "cl-8.cloudflare.geo gen 1",
-    "cl-8.services.conductor gen 6"
+    "cl-8.services.conductor gen 6",
+    "cl-8.health.conductor gen 1 (awaiting its request)",
+    "cl-8.omkneehealth.conductor gen 1 (awaiting its request)",
+    "cl-8.health.<site> keepers x11 (awaiting their requests)",
+    "cl-8.omkneehealth.mykneescore gen 1 (awaiting its request)",
+    "cl-8.omkneehealth.observability gen 1 (awaiting its request)"
   ],
   "reviewers": {
     "jml": "cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y; key Site__Agent__JML 80283fd)",
