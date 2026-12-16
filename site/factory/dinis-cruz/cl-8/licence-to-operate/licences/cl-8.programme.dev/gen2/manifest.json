@@ -25,12 +25,22 @@
     },
     {
       "path": "reviews/jml.json",
-      "sha256": "05a8d37614f963bc611bc3155b1e602c70c385ee2c998b5c5352c122b460e976",
+      "sha256": "edbcd2514f717839fb37ed4c3cf8ff8ac1aeb62a881196e51c3af3d2ab54d77d",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "7536011",
+      "source_commit": "d1803b8",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen2/jml.json",
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: J2 done (Dev 44f544f); J1 setup.json key field still open",
+      "result": "pass, all items done",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-recheck.json",
+      "sha256": "626661f5c1764e8c9ceb35f208fdccf04bc73c0ec619aadb530107a3db8dca35",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "0d9cf21",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-gen2-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (re-check): health code-review lane in setup.json; gen 1 vouch 9efacc8 verified",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],
