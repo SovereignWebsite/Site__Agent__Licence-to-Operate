@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.programme.dev",
+  "generation": 3,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "707cc3b31f0df5ef0b36565d12110ce166f5840d86e9aad2549f36daa59e7013",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "243d5a0",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass carries (generation_3); small fixes: budget.estimate says gen 2; gen 3 cost line after first turns",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}
