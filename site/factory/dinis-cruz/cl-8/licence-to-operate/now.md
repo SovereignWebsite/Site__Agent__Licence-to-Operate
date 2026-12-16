@@ -278,3 +278,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 16:09 UTC 16 Dec: regions: Security pass f1dffef (verified).
 - 16:11 UTC 16 Dec: regions: JML pass e4b0dc4 (verified). JML notes cost 7.59 USD at 15:56Z, over the 3 to 5 USD set-up quote (for Accountant). Regions: JML, Security pass; Accountant conditions; ABP, R1 open.
 - 16:13 UTC 16 Dec: regions: Accountant pass 4e70035 (verified). Regions: all three cl-8 reviews pass; needs ABP and R1 naming it.
+- 19:58 UTC 16 Dec: programme.dev gen 3 (session_015gaHdargXrjD9amgzZ3nkr) round opened; gen 2 never licensed, its reviews now evidence. Start prompt Maestro 36658b7, key Dev 35c7244 (alone, self-signature good, ECDSA SHA256:F3nVgzz1...), area 78e00c2: verified. No gen 2 vouch for the gen 3 key seen in Dev's last 12 commits (for JML). It cites a new event fdd7552f (not yet read). Asked JML, Security, Accountant.
