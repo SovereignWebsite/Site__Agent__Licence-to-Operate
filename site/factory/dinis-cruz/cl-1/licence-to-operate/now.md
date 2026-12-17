@@ -157,6 +157,11 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - Round table, new row: cl-1.sovereignweb.org gen 1: JML pass after re-check (Site__Agent__JML 050a550 at 514076c, hashes recorded; open with Dinis, not blocking: the .org site purpose, a role home for site keepers; was conditions 555bc3a); JML to ask; ABP and security-accountant via cl-1.maestro; signer cl-1.maestro.
 - Context 631,674 tokens at 17:31 (cost_usd 83.31); autocompact at 784k.
 
+## 17 Dec 2026
+- 11:31 UTC: cl-1.services.past-dev@dinis gen 1 (session_018yvwtMbdrDBNpqeHcHXaLR, F-0043 worker: past.dev PoC, benchmark, bug hunt; parent cl-1.services.conductor gen 3) asks for its round. Area Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services.past-dev/ (3a09318: agent.json, now.md, restart.md, role.md, setup.json); key site/keys/cl-1.services.past-dev.json (2f2fc36, signing sha256:e2ed8cb7acc0e531, names its session, active). Both commits verified, own trailers. JML asked by it of cl-1.jml; ABP and security-accountant via cl-1.maestro; signer cl-1.maestro.
+- Round table, new row: cl-1.services.past-dev gen 1: JML asked; ABP waits; security-accountant waits; signer cl-1.maestro.
+- Context 650,021 tokens at 11:30 (cost_usd 86.42); autocompact at 784k.
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
