@@ -12,7 +12,6 @@ OUT = os.path.join(AREA, 'certificates')
 
 CSS = """
 :root{--paper:#fbf8f1;--ink:#1f1a14;--soft:#6b6257;--rule:#b9ad98;--ok:#1d6b3a;--ok-bg:#e3f2e8;--ex:#7a2e22;--ex-bg:#f5e4e0;--bg:#e9e4d9}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b1a17}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Georgia,'Times New Roman',serif}
 main{max-width:46rem;margin:0 auto;padding:1.5rem 16px 3rem}
@@ -30,7 +29,7 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1rem;margin:1.2
 dt{color:var(--soft)}dd{margin:0;word-break:break-word}
 .seal{margin:1.2rem auto 0;width:6.5rem;height:6.5rem;border:3px double var(--rule);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:.7rem/1.25 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
 .seal b{font-size:1.1rem;letter-spacing:.04em;color:var(--ink)}
-.stamp{position:absolute;right:.8rem;top:-1.1rem;background:var(--paper);border:3px solid var(--ex);color:var(--ex);padding:.1rem .6rem;transform:rotate(8deg);font:700 1rem system-ui,sans-serif;letter-spacing:.2em;opacity:.85}
+.stamp{position:absolute;right:.8rem;top:-1.1rem;background:var(--paper);border:3px solid var(--ex);color:var(--ex);padding:.1rem .6rem;transform:rotate(8deg);font:700 1rem system-ui,sans-serif;letter-spacing:.2em}
 .note{font-size:.85rem;color:var(--soft);margin-top:1.2rem;text-align:center}
 a{color:inherit}
 nav{margin:.8rem 0;font:.9rem system-ui,sans-serif}
@@ -39,9 +38,22 @@ table{width:100%;border-collapse:collapse;font:.9rem system-ui,sans-serif}th,td{
 @media print{body{background:#fff}main{padding:0}.cert{box-shadow:none}nav{display:none}}
 """
 
-def page(title, body):
-    return ('<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{e(title)}</title><style>{CSS}</style></head><body><main>{body}</main></body></html>\n')
+SITE = 'https://licences-to-operate.sovereignweb.site'
+CARD = SITE + '/assets/share/card-1200x630.jpg'
+
+def page(title, body, path, desc):
+    # The 14 Open Graph and Twitter tags the licences site's deploy requires (its share-check), copied from its own pages.
+    url = f'{SITE}/cl-2/certificates/{path}'
+    t, d, u = e(title), e(desc), e(url)
+    return ('<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+            f'<title>{t}</title><meta name="description" content="{d}">'
+            '<meta property="og:type" content="website"><meta property="og:site_name" content="Licences to Operate"><meta property="og:locale" content="en_GB">'
+            f'<meta property="og:url" content="{u}"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}">'
+            f'<meta property="og:image" content="{CARD}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200">'
+            '<meta property="og:image:height" content="630"><meta property="og:image:alt" content="Licences to Operate">'
+            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{t}"><meta name="twitter:description" content="{d}">'
+            f'<meta name="twitter:image" content="{CARD}"><link rel="canonical" href="{u}">'
+            f'<style>{CSS}</style></head><body><main>{body}</main></body></html>\n')
 
 def slug(r):
     f = r['folder'].strip('/').split('/')
@@ -90,7 +102,8 @@ for r in rows:
             f'<dt>Licence file</dt><dd><a href="{depth}licences/{e(sl)}/gen{n}/licence.json">licence.json</a> (in the issuer area)</dd></dl>'
             f'<div class="seal"><span>Account</span><b>B</b><span>cl-2 ledger</span></div>'
             f'<p class="note">Made from the account B ledger only, on request of b.maestro (17 Dec 2026). A certificate is a record, not the licence: the signed licence.json is.</p></article>')
-    open(os.path.join(d, 'index.html'), 'w').write(page(f'{who} generation {n} licence', body))
+    desc = f'Licence to Operate for {who}, generation {n}, account B: {(r.get("status") or r["state"])}. Made from the signed account ledger.'
+    open(os.path.join(d, 'index.html'), 'w').write(page(f'{who} generation {n}: Licence to Operate', body, f'{sl}/gen{n}/', desc))
     index_rows.append((sl, n, who, r.get('status') or r['state'], r.get('issued_at'), r.get('state_at'), active))
 
 index_rows.sort(key=lambda x: (x[0], x[1]))
@@ -100,5 +113,5 @@ tr = ''.join(f'<tr><td><a href="{e(sl)}/gen{n}/index.html">{e(who)}</a></td><td>
 act = sum(1 for x in index_rows if x[6])
 idx = (f'<h1>Account B licences</h1><p class="gen">{len(index_rows)} licences in the cl-2 ledger: {act} active, {len(index_rows)-act} ended. Each certificate is made from the ledger only.</p>'
        f'<div class="list"><table><thead><tr><th>Agent</th><th>Gen</th><th>State</th><th>Issued</th><th>Ended</th></tr></thead><tbody>{tr}</tbody></table></div>')
-open(os.path.join(OUT, 'index.html'), 'w').write(page('Account B licences', idx))
+open(os.path.join(OUT, 'index.html'), 'w').write(page('Account B licences', idx, '', f'Every licence in the account B ledger ({len(index_rows)}): {act} active, {len(index_rows)-act} ended.'))
 print(len(index_rows), 'certificates,', act, 'active, in', OUT)
