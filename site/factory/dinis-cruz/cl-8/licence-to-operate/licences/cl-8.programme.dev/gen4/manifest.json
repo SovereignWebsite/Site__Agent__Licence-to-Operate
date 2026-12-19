@@ -4,16 +4,6 @@
   "generation": 4,
   "files": [
     {
-      "path": "reviews/jml.json",
-      "sha256": "5e1d79faab54acdd6e22a4bae8244b58af7d0471e32b6644344ac3b4b46aa6cd",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "65686aa",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen4/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "pass; J1 (non-blocking) retire gen 3's key, record 1c76ca1 in setup.json; scope as gen 3",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/accountant.json",
       "sha256": "65aa4708f0fffb7ee47a94ea33edcba3ec00c9d1d6bd2536a077b4f462bb2522",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
@@ -21,6 +11,16 @@
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev/accountant.json",
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
       "result": "pass carries (generation_4); small fix: budget.estimate still says gen 2; note: session context window 400k",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "095e878af1744ca7515ac7e3852394c0664fcb302c606a467bfac56dc91dd40e",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "33ae46a",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen4/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, all items done (gen 3 key retired 2d15189, vouch recorded 055b9eb); scope as gen 3",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],

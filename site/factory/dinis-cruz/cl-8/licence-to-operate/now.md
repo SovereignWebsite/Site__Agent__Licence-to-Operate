@@ -288,3 +288,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 15:44 UTC 19 Dec: dev gen 4: gen 3's vouch Dev 1c76ca1 names 3eb5ca2, verified against gen 3's key.
 - 15:46 UTC 19 Dec: dev gen 4: JML pass 65686aa (verified).
 - 15:48 UTC 19 Dec: dev gen 4: Accountant pass carries e54af42 (verified). Accountant notes new sessions show a 400k context window, so the 600k recycle rule is past the window (they compact first).
+- 15:50 UTC 19 Dec: dev gen 4: JML pass, all items done 33ae46a (verified).
