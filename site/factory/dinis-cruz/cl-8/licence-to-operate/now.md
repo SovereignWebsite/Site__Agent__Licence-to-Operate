@@ -285,3 +285,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 20:06 UTC 16 Dec: dev gen 3: JML pass ccc90ac (verified); gen 1 and gen 2 keys retired. Gen 3: JML, Accountant pass; Security pending; ABP, R1 open.
 - 20:23 UTC 16 Dec: dev gen 3: Security pass 52b005a (verified). Gen 3: all three cl-8 reviews pass; needs ABP and R1 naming gen 3.
 - 15:42 UTC 19 Dec: programme.dev gen 4 (session_015gaHddHsukBVPeUJ7zoBQx) round opened; gen 3 never licensed (its passes are evidence). Start prompt Maestro 08b403d (signed by maestro gen 15), key Dev 3eb5ca2 (alone, self-signature good, ECDSA SHA256:iT/hvJt7...), area 37e2dbb, gen 3 hand-over 342956d (signed by gen 3; it does not name the gen 4 key, so the vouch is still to come): verified. Asked JML, Security, Accountant.
+- 15:44 UTC 19 Dec: dev gen 4: gen 3's vouch Dev 1c76ca1 names 3eb5ca2, verified against gen 3's key.
