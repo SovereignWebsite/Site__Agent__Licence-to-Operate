@@ -289,3 +289,4 @@ Session: https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU. Parent: cl-8.m
 - 15:46 UTC 19 Dec: dev gen 4: JML pass 65686aa (verified).
 - 15:48 UTC 19 Dec: dev gen 4: Accountant pass carries e54af42 (verified). Accountant notes new sessions show a 400k context window, so the 600k recycle rule is past the window (they compact first).
 - 15:50 UTC 19 Dec: dev gen 4: JML pass, all items done 33ae46a (verified).
+- 15:52 UTC 16 Dec... correction 19 Dec 15:52 UTC: dev gen 4: Security conditions 3e3f25f (verified): record the diniscruz-agent/Site__Health__MyKneeScore fork review in setup.json with its basis. The fork is a new repository for the lane; its basis (Dinis 17 Dec ~13:53Z, maestro's session) is not yet read at source by me.
