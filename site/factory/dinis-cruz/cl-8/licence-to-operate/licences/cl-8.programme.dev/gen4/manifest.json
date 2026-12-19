@@ -12,6 +12,16 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass; J1 (non-blocking) retire gen 3's key, record 1c76ca1 in setup.json; scope as gen 3",
       "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "65aa4708f0fffb7ee47a94ea33edcba3ec00c9d1d6bd2536a077b4f462bb2522",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "e54af42",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass carries (generation_4); small fix: budget.estimate still says gen 2; note: session context window 400k",
+      "copied_at": "2026-12-11T14:58Z"
     }
   ],
   "updated_at": "2026-12-11T14:58Z"
