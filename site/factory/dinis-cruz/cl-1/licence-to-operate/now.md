@@ -177,6 +177,9 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 ## 20 Dec 2026
 - 22:40 UTC: cl-1.maestro asked (relaying Dinis's Send loop operating model, given in cl-1.send.conductor's session ~22:37Z, via Site__Agent__Maestro cl-1/outbox/2026-12-20__to-all-maestros__send-issues-pipeline.md addendum; not read at source by me) for a short draft: what a Send loop member needs on its licence, and what an account licence holds. Written: proposals/2026-12-20__send-loop-licence.md. Account cl-1 at about 90% usage (cl-1.maestro). Context 706,897 tokens (autocompact 784k), cost_usd 99.71.
 
+- 22:43 UTC: cl-1.send.website@dinis gen 1 (session_018yvwtR6rMk7BRgo6hhC9AV, website member of the Send Agile Cell, started by cl-1.send.conductor gen 1 on Dinis's words ~22:40Z, as it reports) asks for its round. Home Site__Agent__Sites dev, area site/factory/dinis-cruz/cl-1/send.website/ (97dbefe); key 9ca2725 (signing sha256:bd3dce69d33a74c8, names its session, active). Both verified, own trailers. JML asked of cl-1.jml gen 9; ABP and security-accountant via cl-1.maestro; signer cl-1.maestro. As a Send loop member, its licence would carry the loop block once that draft is decided.
+- Round table, new row: cl-1.send.website gen 1: JML asked; ABP waits; security-accountant waits; signer cl-1.maestro.
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
