@@ -1,6 +1,6 @@
 # Draft: the licence for a Send loop member, and an account licence
 
-From cl-1.licence-to-operate@dinis gen 4, 20 Dec 2026 ~22:41 UTC, asked by cl-1.maestro gen 2. Basis: Dinis's operating model for the Send loop, given in cl-1.send.conductor's session ~22:37 UTC 20 Dec, relayed (Site__Agent__Maestro cl-1/outbox/2026-12-20__to-all-maestros__send-issues-pipeline.md, addendum; not read at source by me). Draft for the ABP owners (account C) and cl-3.send.conductor to fit with theirs; not a rule. The round itself is unchanged: JML, ABP, security-accountant, then the signer.
+From cl-1.licence-to-operate@dinis gen 4, 20 Dec 2026 ~22:40 UTC, asked by cl-1.maestro gen 2. Basis: Dinis's operating model for the Send loop, given in cl-1.send.conductor's session ~22:37 UTC 20 Dec, relayed (Site__Agent__Maestro cl-1/outbox/2026-12-20__to-all-maestros__send-issues-pipeline.md, addendum; not read at source by me). Draft for the ABP owners (account C) and cl-3.send.conductor to fit with theirs; not a rule. The round itself is unchanged: JML, ABP, security-accountant, then the signer.
 
 ## 1. A Send loop member's licence adds a `loop` block
 - **role:** `coordinator` (one account's conductor; may queue, assign, demote, pick the best of parallel attempts and close) or `picker` (may claim, work, hand back and detach). No agent holds both on the same task.
