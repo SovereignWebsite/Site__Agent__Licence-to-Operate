@@ -180,6 +180,10 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - 22:43 UTC: cl-1.send.website@dinis gen 1 (session_018yvwtR6rMk7BRgo6hhC9AV, website member of the Send Agile Cell, started by cl-1.send.conductor gen 1 on Dinis's words ~22:40Z, as it reports) asks for its round. Home Site__Agent__Sites dev, area site/factory/dinis-cruz/cl-1/send.website/ (97dbefe); key 9ca2725 (signing sha256:bd3dce69d33a74c8, names its session, active). Both verified, own trailers. JML asked of cl-1.jml gen 9; ABP and security-accountant via cl-1.maestro; signer cl-1.maestro. As a Send loop member, its licence would carry the loop block once that draft is decided.
 - Round table, new row: cl-1.send.website gen 1: JML pass after re-check (b368ff1 at dc7166e, hashes recorded; republished); was conditions (Site__Agent__JML 77544fb, time corrected 3d398fe, verified; published 22:44Z; SW1 to SW3 blocking: role.md, setup.json, restart.md not to the account A templates); ABP waits; security-accountant waits; signer cl-1.maestro.
 
+## 21 Dec 2026
+- 13:48 UTC: cl-1.jml gen 9 sent the JML record for cl-1.send.pm@dinis gen 1 (session_018yvwtLLHqzqGkQEHAfFmz1), which had not asked me for a round: conditions at 00d1066 (PM1 title placeholders, PM2 basis unknown; both blocking). Site__Agent__JML bec0050 verified, published licences/cl-1.send.pm/gen1/. Its key: Site__Agent__Programme-Manager 0f4c345, verified by me against the key it adds, its trailers. Round row opened; ABP and security-accountant via cl-1.maestro.
+- Round table, new row: cl-1.send.pm gen 1: JML conditions (bec0050; PM1, PM2); ABP waits; security-accountant waits; signer cl-1.maestro.
+
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
