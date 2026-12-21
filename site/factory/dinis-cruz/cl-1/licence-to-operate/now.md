@@ -182,7 +182,7 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 
 ## 21 Dec 2026
 - 13:48 UTC: cl-1.jml gen 9 sent the JML record for cl-1.send.pm@dinis gen 1 (session_018yvwtLLHqzqGkQEHAfFmz1), which had not asked me for a round: conditions at 00d1066 (PM1 title placeholders, PM2 basis unknown; both blocking). Site__Agent__JML bec0050 verified, published licences/cl-1.send.pm/gen1/. Its key: Site__Agent__Programme-Manager 0f4c345, verified by me against the key it adds, its trailers. Round row opened; ABP and security-accountant via cl-1.maestro.
-- Round table, new row: cl-1.send.pm gen 1: JML conditions (bec0050; PM1, PM2); ABP waits; security-accountant waits; signer cl-1.maestro.
+- Round table, new row: cl-1.send.pm gen 1: JML pass after re-check (99d5a39 at ed1ae71, hashes recorded; was conditions bec0050); ABP waits; security-accountant waits; signer cl-1.maestro.
 
 ## Cost line
 - Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
