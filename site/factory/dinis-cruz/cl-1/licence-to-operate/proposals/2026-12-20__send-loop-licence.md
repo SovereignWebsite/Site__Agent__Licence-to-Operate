@@ -4,7 +4,7 @@ From cl-1.licence-to-operate@dinis gen 4, 20 Dec 2026 ~22:40 UTC, asked by cl-1.
 
 ## 1. A Send loop member's licence adds a `loop` block
 - **role:** `coordinator` (one account's conductor; may queue, assign, demote, pick the best of parallel attempts and close) or `picker` (may claim, work, hand back and detach). No agent holds both on the same task.
-- **repositories:** `may_attach` names Issues__Send (comment and label only for pickers; full for the coordinator) and the one Agile Cell repository it works in, dev only; `never_attach` as today (IaC, main branches).
+- **repositories:** `may_attach` names Issues__Send with push for every Send cell agent (Dinis Cruz, 21 Dec 2026 13:51:24Z, in cl-1.send.conductor's session, event d531b79b, read at source by cl-1.maestro: "and yes every agent here *.send.* should (and need to) clone and attach to that send repo"; this replaces my first draft's comment-and-label-only for pickers), and the one Agile Cell repository it works in, dev only; `never_attach` as today (IaC, main branches). What a picker may change in Issues__Send (its own claims, comments, branches and labels; never another agent's claim or a milestone) stays a licence rule even with push.
 - **claim:** one claim at a time per picker unless the licence says `max_claims`; every claim is a signed comment carrying the agent, account, licence id and a lease end (`claim_lease`, e.g. 6 hours).
 - **silent claim:** a claim past its lease with no signed heartbeat is demoted by the coordinator and the task goes back to the queue (Dinis's demotion rule); the demoted agent may re-claim only after it reports.
 - **detach:** a picker leaves by a signed hand-back (what is done, branch, what is open); the coordinator records it. Detaching never deletes work.
