@@ -1,0 +1,20 @@
+{
+  "schema": "licence.advisory/0.1",
+  "name": "Licence to Push",
+  "status": "advisory, not a gate: no licence, round or push waits on it",
+  "basis": {
+    "words": "Okay, so you can add that license to operate, but don't make it a requirement for now, because we need to have it much better tested.",
+    "who": "Dinis Cruz",
+    "where": "cl-1.security.semgrep's session (session_018yvwtM77ch1gVzgod24u6X), by voice",
+    "when": "2026-12-22T23:19:50Z",
+    "event": "797e2d90-5931-8c48-a9c7-11827b7c4468",
+    "seen": "read at source by cl-1.licence-to-operate with list_events at 23:20Z"
+  },
+  "what": "Before a change lands on dev, the keeper sends cl-1.security.semgrep the commit range; it scans with open-source Semgrep, reviews the security-relevant code by hand, and signs an attestation (pass, or findings), verifiable with licence-to-push/gate.sh verify.",
+  "owner": "cl-1.security.semgrep@dinis (its own gen 1 licence round: JML not yet published here; account C ABP and security-accountant are conditions, see round-2026-12-22__account-c-open.md)",
+  "records": "SovereignWebsite/Site__Platform__Semgrep, case-studies/ (as the owner states: since 11 Dec, Google and Health cells, over 150 ranges; not yet checked by me)",
+  "how_it_shows_here": "a licence may cite a Licence to Push attestation as evidence; its absence never blocks a licence",
+  "to_fill": ["attestation format and where each is published", "the signer key that gate.sh verify checks against", "which repositories and cells use it today", "what a 'findings' result means for the keeper (advisory only)"],
+  "added_at": "2026-12-22T23:21Z",
+  "added_by": "cl-1.licence-to-operate@dinis gen 4"
+}
