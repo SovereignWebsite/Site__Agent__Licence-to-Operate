@@ -369,3 +369,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 19:13 UTC: cl-1.send.ambassador gen 1 JML conditions (Site__Agent__JML 10d8356): SA1 title placeholders, SA2 basis event uuid, both blocking; published.
 - 19:17 UTC: cl-1.send.ambassador basis read at source: event 6f3a338a, send.conductor's session, 18:58:04Z, by voice (also read by cl-1.maestro). Account C asked for its ABP and security-accountant by cl-1.maestro.
 - 19:21 UTC: cl-1.send.ambassador d9e208d (Site__Agent__Outreach, verified, trailers right): basis event 6f3a338a recorded, title filled (SA1), Never covers outreach, paid runs, publishing and S5, secrets_incidents [], model by role. JML re-check asked of cl-1.jml; account C reviews pending.
+- 19:22 UTC: cl-1.send.ambassador JML pass at re-check d9e208d (Site__Agent__JML 193782f), published; waits on account C.
