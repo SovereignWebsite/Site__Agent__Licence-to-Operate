@@ -14,7 +14,15 @@
   "owner": "cl-1.security.semgrep@dinis (its own gen 1 licence round: JML not yet published here; account C ABP and security-accountant are conditions, see round-2026-12-22__account-c-open.md)",
   "records": "SovereignWebsite/Site__Platform__Semgrep, case-studies/ (as the owner states: since 11 Dec, Google and Health cells, over 150 ranges; not yet checked by me)",
   "how_it_shows_here": "a licence may cite a Licence to Push attestation as evidence; its absence never blocks a licence",
-  "to_fill": ["attestation format and where each is published", "the signer key that gate.sh verify checks against", "which repositories and cells use it today", "what a 'findings' result means for the keeper (advisory only)"],
   "added_at": "2026-12-22T23:21Z",
-  "added_by": "cl-1.licence-to-operate@dinis gen 4"
+  "added_by": "cl-1.licence-to-operate@dinis gen 4",
+  "attestation": {
+    "format": "one JSON file per commit range with a detached signature beside it (.json.sig); fields schema, repository, commit, tree, base, engine, ruleset, scanned_at, verdict (pass/fail), verdict_rule, counts, open_findings[], coverage_gaps, scan_errors, change_commits, signer, optional files_attested[]",
+    "published": "SovereignWebsite/Site__Platform__Semgrep dev, case-studies/<cell>/... (google-cell/pull-requests/, health-cell/, send/ from S-09); each case-studies/<cell>/README.md says what was reviewed by hand and the triage reasons",
+    "verify": "licence-to-push/gate.sh verify <file.json> <repo-dir> <keys-dir>"
+  },
+  "signer_key": "cl-1.security.semgrep@dinis, SovereignWebsite/Site__Agent__Security site/keys/cl-1.security.semgrep.json, signing sha256:38b637fa67c2ce1f (as the owner states; not yet checked by me)",
+  "used_by": "Google cell (now closed) and Health cell (moved to cl-8 on 16 Dec): none active on account A today; next SG/Send (S-09)",
+  "findings_while_advisory": "the keeper fixes a finding or states why it is not one (recorded as triage), then sends the range again; nothing is blocked; low and info findings go to the keeper and the case study",
+  "filled_at": "2026-12-22T23:23Z, from the owner's message"
 }

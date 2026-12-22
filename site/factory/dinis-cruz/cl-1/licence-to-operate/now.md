@@ -371,3 +371,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 19:21 UTC: cl-1.send.ambassador d9e208d (Site__Agent__Outreach, verified, trailers right): basis event 6f3a338a recorded, title filled (SA1), Never covers outreach, paid runs, publishing and S5, secrets_incidents [], model by role. JML re-check asked of cl-1.jml; account C reviews pending.
 - 19:22 UTC: cl-1.send.ambassador JML pass at re-check d9e208d (Site__Agent__JML 193782f), published; waits on account C.
 - 23:21 UTC: cl-1.security.semgrep asked to add Licence to Push as advisory, on Dinis's word; read at source: event 797e2d90, its session, 23:19:50Z (the agent wrote ~23:25Z). Added advisory/licence-to-push.json and ledger.json 'advisory' (not a gate). Asked the owner for the fields to fill.
+- 23:22 UTC: Licence to Push entry filled from cl-1.security.semgrep's answer (format, key, users, findings rule); key and records not yet checked by me.
