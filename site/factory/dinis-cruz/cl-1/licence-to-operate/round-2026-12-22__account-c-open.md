@@ -1,0 +1,62 @@
+# Account A licences: open items after account C's reviews (22 Dec 2026)
+
+Source: Site__Agent__Maestro dev, site/factory/dinis-cruz/account-c/licence/{abp,security-accountant}/account-a/; each commit verified with ssh-keygen against site/keys at its parent (signer cl-3.abp@dinis or cl-3.security-accountant@dinis). Copies and manifests in licences/<agent>/gen<N>/reviews/. Full text of each item is in those files.
+
+- **cl-1.appsec.threat-modeling gen1**: ABP conditions: TMA1 TMA2 TMA3; JML pass (first pass conditions, TM4 blocking; re-check 2026-12-11T21:16Z at ad4586d: TM1 to TM6 met); security(sa) conditions: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2 A3
+- **cl-1.decisions gen1**: ABP conditions: DA1 DA2 DA3 DA4; JML pass; security(sa) conditions: S1 S2; accountant(sa) conditions: A1 A2
+- **cl-1.design gen1**: ABP conditions: DS1 DS2 DS3 DS4; JML pass; security(sa) conditions: S1 S2; accountant(sa) conditions: A1 A2
+- **cl-1.devrel gen1**: ABP conditions: DR1 DR2 DR3; JML pass (first pass 18:33Z, no blocking; re-check 2026-12-11T18:34Z at 0d8381d: DR1 to DR6 and DR9 met); security(sa) conditions: S1 S2 S3 S4 S5 S6; accountant(sa) conditions: A1 A2 A3
+- **cl-1.event-aide.blackhat-eu gen1**: ABP conditions: EA1 EA2 EA3 EA4 EA5; JML pass; security(sa) conditions: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2 A3
+- **cl-1.gcp gen1**: ABP conditions: GC1 GC2 GC3 GC4; JML pass; security(sa) conditions: S1 S2 S3 S4 S5 S6; accountant(sa) conditions: A1 A2 A3
+- **cl-1.google.conductor gen1**: ABP conditions: GO1 GO2 GO3; JML pass (re-check 2026-12-11T14:34Z; first pass conditions); security(sa) conditions: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2 A3 A4
+- **cl-1.google.conductor gen5**: JML pass (re-check 2026-12-11T14:34Z; first pass conditions)
+- **cl-1.google.dev gen1**: ABP conditions: GD1 GD2; JML pass (re-check 2026-12-11T14:41Z at Site__Agent__Dev ed12bfc; first pass conditions GD1, GD2); security(sa) conditions: S1 S2 S3 S4 S5 S6 S7; accountant(sa) conditions: A1 A2
+- **cl-1.google.tools gen1**: ABP conditions: GT1 GT2 GT3; JML pass (re-check 2026-12-11T14:34Z; first pass conditions); security(sa) conditions: S1 S2 S3 S4 S5 S6; accountant(sa) conditions: A1 A2
+- **cl-1.health.conductor gen2**: ABP conditions: HC1 HC2 HC3 HC4; JML pass at re-check (f3aa0ac); was conditions; security(sa) conditions: S1 S2 S3; accountant(sa) conditions: A1 A2 A3 A4
+- **cl-1.health.metrics gen2**: ABP conditions: HM1 HM2 HM3 HM4 HM5; JML pass at re-check (fe575d4); was conditions; security(sa) conditions: S1 S2; accountant(sa) conditions: A1 A2 A3
+- **cl-1.health.mykneescore gen1**: ABP conditions: KS1 KS2 KS3 KS4; JML pass at re-check (623b4a6); was conditions; security(sa) conditions: S1 S2; accountant(sa) conditions: A1 A2
+- **cl-1.health.site gen1**: ABP conditions: HSI1 HSI2 HSI3 HSI4 HSI5; JML pass at re-check (6eb1318); was conditions; security(sa) conditions: S1 S2; accountant(sa) conditions: A1 A2
+- **cl-1.health.supplements gen1**: ABP conditions: HS1 HS2 HS3 HS4 HS5 HS6; JML pass at re-check (9b20b31); was conditions; security(sa) conditions: S1 to S2 first (real persona: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2
+- **cl-1.health.template gen1**: ABP conditions: HT1 HT2 HT3 HT4 HT5 HT6 HT7; JML pass at re-check (8594cb4), interim home; was conditions; security(sa) conditions: S1 S2 S3 S4; accountant(sa) conditions: A1 A2 A3
+- **cl-1.infra gen1**: JML pass; security(sa) conditions: S1 S2; accountant(sa) conditions: A1 A2
+- **cl-1.infra gen2**: ABP conditions: I1 I2 I3 I4; security(sa) conditions: S1 S2 S3; accountant(sa) conditions: A1 A2
+- **cl-1.ios.client.family gen1**: ABP conditions: CF1 CF2 CF3; JML pass (first pass 22:42Z conditions, CF6 blocking; re-check 22:44Z at ccae1e6: CF1, CF5, CF6 met); security(sa) conditions: S1 S2 S3 S4; accountant(sa) conditions: A1 A2 A3
+- **cl-1.ios.client.journalist gen1**: ABP conditions: CJ1 CJ2 CJ3; JML pass (first pass 22:42Z conditions, CJ6 blocking; re-check 22:46Z at 4ec8273: CJ1, CJ5, CJ6 met); security(sa) conditions: S1 S2 S3 S4; accountant(sa) conditions: A1 A2 A3
+- **cl-1.ios.client.small-business gen1**: ABP conditions: CS1 CS2 CS3; JML pass (first pass 22:42Z conditions, CS5 blocking; re-check 22:45Z at 46a69cb: CS4, CS5 met); security(sa) conditions: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2 A3
+- **cl-1.ios.crm gen1**: ABP conditions: IC1 IC2; JML pass; security(sa) conditions: S1 S2 S3 S4 Applied-patch; accountant(sa) conditions: A1 A2 A3
+- **cl-1.ios.sgit gen2**: ABP conditions: SG1 SG2 SG3; JML pass; security(sa) conditions: S1 S2 S3; accountant(sa) pass with notes: -
+- **cl-1.ios.ux-research gen1**: ABP conditions: UR1 UR2; JML pass (first pass 23:18Z conditions, UX1 blocking; re-check 23:18Z at 59e5925: UX1, UX2, UX4, UX5 met; UX3 met by cl-1.maestro at Site__Agent__Maestro__Claude__1 2c011bd); security(sa) conditions: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2 A3
+- **cl-1.jml gen2**: ABP conditions: J1 J2 J3 J4 J5; security(sa) conditions: S1 S2; accountant(sa) conditions: A1 A2
+- **cl-1.licence-to-operate gen1**: JML pass
+- **cl-1.licence-to-operate gen2**: JML pass; security(sa) conditions: S1; accountant(sa) conditions: A1 A2
+- **cl-1.licence-to-operate gen3**: ABP pass: -; JML pass; security(sa) conditions: S1; accountant(sa) conditions: A1 A2
+- **cl-1.licence-to-operate gen4**: JML pass
+- **cl-1.maestro gen2**: ABP conditions: M1 M2 M3 M4 M5 M6 M7 M8; JML pass; security(sa) conditions: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2 A3; security(sa.recheck) conditions: S1 S2 S3 S4 S5; accountant(sa.recheck) conditions: A1 A3 A4
+- **cl-1.newsroom.crm gen1**: ABP conditions: NC1 NC2 NC3; JML pass; security(sa) conditions: no licence to hold real peop: S1 S2 S3 S4 S5 S6 S7 S8; accountant(sa) conditions: A1 A2
+- **cl-1.promptugal.editor gen1**: ABP conditions: PE1 PE2 PE3; JML pass (first pass 22:08Z, no blocking; re-check 22:10Z at d463bbe: ED1, ED6 to ED8 met); security(sa) conditions: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2
+- **cl-1.reporter.blackhat-eu gen1**: ABP conditions: RP2 RP5 RP7 RP8; JML pass (re-check 2026-12-11T14:34Z; first pass conditions); security(sa) conditions: no report may be pushed unti: S1 S2 S3 S4 S5 S6 S7 S8; accountant(sa) conditions: A1 A2 A3
+- **cl-1.security.incident gen1**: ABP conditions: SI1 SI2; JML pass (first pass 02:09Z conditions, SI1 to SI4 blocking; re-check 02:10Z at 9427e68: SI1 to SI6, SI8 met; 6ab37cc narrows SI1 further; SI7 met by cl-1.maestro at Site__Agent__Maestro__Claude__1 272ec5c); security(sa) conditions: S1 S2 S3 S4; accountant(sa) conditions: A1 A2
+- **cl-1.security.semgrep gen1**: ABP conditions: SS1 SS2 SS3 SS4; security(sa) conditions: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2 A3 A4
+- **cl-1.send.conductor gen1**: ABP conditions: SN1 SN2; JML pass; security(sa) conditions: S1 S2 S3; accountant(sa) conditions: A1 A2 A3
+- **cl-1.send.dev gen1**: ABP conditions: DV1 DV2 DV3; JML pass; security(sa) conditions: S1 S2 S3 S4 S5 S6 S7; accountant(sa) conditions: A1 A2 A3
+- **cl-1.send.pm gen1**: ABP conditions: PMA1 PMA2 PMA3; JML pass at re-check (ed1ae71); was conditions; security(sa) conditions: S1 S2 S3 S4; accountant(sa) conditions: A1 A2 A3
+- **cl-1.send.website gen1**: ABP conditions: SW1 SW2 SW3; JML pass at re-check (dc7166e); was conditions; security(sa) conditions: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2 A3
+- **cl-1.services.catalog gen1**: ABP conditions: SC1 SC2 SC3 SC4; JML pass; security(sa) conditions: S1 S2; accountant(sa) conditions: A1 A2 A3
+- **cl-1.services.conductor gen1**: ABP conditions: S1 S2 S3 S4 S5 S6; JML pass; security(sa) conditions: S1 S2; accountant(sa) conditions: A1 A2 A3; security(sa.recheck) conditions: S1 S2; accountant(sa.recheck) conditions: A1 A2 A3 A4
+- **cl-1.services.conductor gen3**: JML pass
+- **cl-1.services.critic gen1**: ABP conditions: CR1 CR2; JML pass (re-check 2026-12-11T16:53Z at Site__Agent__Conductor 23adc0c; first pass condition CR1); security(sa) conditions: S1 S2 S3 S4; accountant(sa) conditions: A1 A2 A3
+- **cl-1.services.industry-review gen1**: ABP conditions: IR1; JML pass (re-check 2026-12-11T16:40Z at Site__Agent__Conductor 03bdec4; first pass conditions IR2, IR3); security(sa) conditions: S1 S2 S3; accountant(sa) conditions: A1 A2 A3
+- **cl-1.services.past-dev gen1**: ABP conditions: PDA1 PDA2 PDA3; JML conditions (PD1 blocking); security(sa) conditions: S1 S2 S3 S4 S5 S6; accountant(sa) conditions: A1 A2 A3
+- **cl-1.services.refund-desk gen1**: ABP conditions: RD1 RD2; JML pass; security(sa) conditions: S1 S2 S3; accountant(sa) conditions: A1 A2 A3
+- **cl-1.services.riskmandate.dev gen1**: ABP conditions: RMD1 RMD2; JML pass at re-check (01547e7); was conditions; security(sa) conditions: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2
+- **cl-1.services.riskmandate.editor gen1**: ABP conditions: RME1 RME2; JML pass at re-check (1dee0be and 64a2213); was conditions; security(sa) conditions: S1 S2 S3 S4; accountant(sa) conditions: A1 A2
+- **cl-1.services.riskmandate.journalist gen1**: ABP conditions: RMJ1 RMJ2; JML pass; security(sa) conditions: S1 S2 S3; accountant(sa) conditions: A1 A2
+- **cl-1.services.riskmandate.outreach gen1**: ABP conditions: RMO1 RMO2 RMO3; JML pass at re-check (f4b71d6); was conditions; security(sa) conditions: S1 S2 S3 S4 S5 S6 S7; accountant(sa) conditions: A1 A2
+- **cl-1.sovereignweb.org gen1**: ABP conditions: SO1 SO2 SO3; JML pass at re-check (514076c); was conditions; security(sa) conditions: S1 S2 S3 S4 S5; accountant(sa) conditions: A1 A2
+
+## Notes
+- Every review is "conditions" except cl-1.licence-to-operate gen3 ABP (pass). No licence is complete yet; no decision.json.
+- Generation gaps: cl-1.jml reviews are for gen 2 (it is gen 7 now); cl-1.licence-to-operate reviews are for gen 3 (I am gen 4, folder gen4 has JML pass 2c0a517); cl-1.infra reviews are for gen 2. Each needs a review of its current generation (or a carry-forward under the LtO book) before a licence.
+- cl-1.infra gen2, cl-1.jml gen2 and cl-1.security.semgrep gen1 have no JML review published here; folders made for account C's reviews only. cl-1.jml's gen 1 security-accountant file (61fdf13) is superseded by its gen 2 file and not copied.
+- Earlier security points (newsroom.crm, gcp P9, reporter RB2, security.incident SI2, health.supplements SU7, health.template HT9, past-dev PD4, devrel sealed key) are now in account C's files as conditions; health.supplements, newsroom.crm and reporter.blackhat-eu carry blocking notes in their security result.
+- Send cell (send.conductor, send.dev, send.website, send.pm): see now.md 22 Dec; R1 closed SN1, DV1, SW1, PMA1.

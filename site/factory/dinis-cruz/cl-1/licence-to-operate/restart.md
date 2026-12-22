@@ -1,6 +1,7 @@
 # restart: cl-1.licence-to-operate@dinis
 
 ## Top block (keep current; read this first, also after every compaction)
+- 22 Dec 18:57 UTC: all ~45 account A agents' account C reviews verified and published; open items per agent in round-2026-12-22__account-c-open.md; chase each agent, re-check fixes, then decision.json.
 - 22 Dec 18:52 UTC: Send cell reviews from account C verified and published (see now.md 22 Dec 18:52); open items sent to each Send agent and cl-1.maestro; next: re-check their fixes, then decision.json. Then the other ~36 account A agents the same way.
 - 22 Dec 18:51 UTC: account C's ABP and security-accountant reviews for the account A agents are in Site__Agent__Maestro dev site/factory/dinis-cruz/account-c/licence/abp/account-a/<agent>.json and /security-accountant/account-a/ (about 40 agents). cl-1.maestro (18:50): R1 met for the four Send agents (Dinis in cl-1.maestro's session, event de6ded86, 18:48:01Z, "Yes, I confirm the lanes."; closes SN1, DV1, SW1, PMA1). My job now: for each agent, verify the account C commit (signature, reviewer key), copy each review into licences/<agent>/gen<N>/reviews/abp.json and security-accountant.json with the manifest, list what is still open, chase the agent, and when all four reviews pass write decision.json and send the licence to cl-1.maestro to sign (S5: no unattended claims until the Send loop block is signed). Start with send.conductor, send.dev, send.website, send.pm.
 - Updated 16:57 UTC 9 Dec by gen 4 (session_018yvwtMuk2hgB66c4ojiTc6), key signing sha256:d803503058b7c417 (b0d23b2).
