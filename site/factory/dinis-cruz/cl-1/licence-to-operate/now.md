@@ -343,3 +343,14 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - My key there: 7b10758. First build: 82281b7 (tools/sync-ledgers.py; /halt.json, /index.json, /cl-1/ and /cl-3/ ledger.json and revocations.json, mirrored from this repository at 1c3b4eb; a Ledgers section on the home page). tools/check.sh: all checks passed. Certificate pending (cl-1.infra).
 - Next: the CI build with signature checks (section 9.3), per-licence pages and check.js; the site's agents.json entry for me.
 - JML: cl-1.services.conductor pass (Site__Agent__JML 1cdccd7) after its 8.1 fix.
+
+## 22 Dec 2026, 18:52 UTC: compaction, then account C reviews for the Send cell
+- Compacted near 755k (autocompact 784k); reloaded by hand (restart.md top, now.md, setup.json, role.md); signer set; cost_usd 118.82.
+- Account C ABP and security-accountant reviews for the four Send agents verified with ssh-keygen against site/keys at each commit's parent in Site__Agent__Maestro: send.conductor abp d181c29 (cl-3.abp), security-accountant 8a7d95b (cl-3.security-accountant); send.dev c4e732c, acd0115; send.website and send.pm bba6235, 911d7b4. All good, Agent trailers name the reviewer. Copied to licences/cl-1.send.<x>/gen1/reviews/abp.json and security-accountant.json, manifests updated.
+- All eight are "conditions". Closed by R1 (Dinis, event de6ded86, 18:48:01Z): SN1, DV1, SW1, PMA1. Still open:
+  - send.conductor: ABP SN2; security S1 (key file id, generation, supersedes), S2 (cl-1.maestro: least access), S3 (other-account lanes stay a proposal); accountant A1 to A3.
+  - send.dev: ABP DV2, DV3; security S1 to S7; accountant A1 to A3.
+  - send.website: ABP SW2, SW3; security S1 to S5; accountant A1 to A3.
+  - send.pm: ABP PMA2, PMA3; security S1 to S4; accountant A1 to A3.
+  - S1 (Issues__Send push bounds) and S5 (no unattended claims) belong in the Send loop licence block (proposals/2026-12-20__send-loop-licence.md) for cl-1.maestro to sign.
+- Round table, Send rows: JML pass; ABP conditions; security-accountant conditions; no decision.json until the agents' fixes are re-checked.
