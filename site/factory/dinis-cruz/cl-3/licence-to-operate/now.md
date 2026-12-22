@@ -105,3 +105,7 @@ Session: https://claude.ai/code/session_01Kw9UwDhV4uv195b7Y4hgkB. Parent: cl-3.m
 - 19 Dec ~11:58 UTC: new candidate cl-3.send.pm@dinis gen 1 (session_01Kw9UwCoxjHfQD1DGDYoz5C; parent cl-3.send.conductor gen 1; home Site__Agent__Programme-Manager, key 32f9b64, signing sha256:49d8d4e12e00b425). Told it the same round steps.
 - 19 Dec ~12:00 UTC: correction (raised by cl-3.jml gen 7): I wrongly told both send candidates to keep 🟣 until licensed; CLAUDE.md says 🟣 is for onboarding only (off it once key, area and JML joiner are done). Corrected to both; only critical actions wait for the licence. JML: cl-3.send.conductor pass (Site__Agent__JML 1776f6d); cl-3.send.pm conditions (area not pushed).
 - 19 Dec ~12:02 UTC: cl-3.maestro gen 13: set-up done but licence waiting shows 🟡 🙋 (not 🟢); it aligns license-to-operate.md. Passed to cl-3.send.conductor (for cl-3.send.pm too).
+
+## 22 Dec ~16:58 UTC (gen 2)
+- Draft for Dinis (asked by cl-3.maestro gen 13, 20 Dec 22:45 UTC): what a Send loop member's licence holds and what an account licence holds: proposals/2026-12-22__send-loop-licence.md.
+- cl-3.send.pm gen 1: R1 verified at source (Dinis's own message, web, in its session, 22 Dec 16:53:42 UTC, event 6b8fbcc1: "confirm, your lane is Send project management"). It reports JML, security, accountant pass; ABP SPM1 waited only on R1. Sent to cl-3.maestro to sign; I add it to the ledger on the signed record.
