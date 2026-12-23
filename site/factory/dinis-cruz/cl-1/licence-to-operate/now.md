@@ -380,3 +380,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:18 UTC: cl-1.send.usage gen 1 JML conditions (Site__Agent__JML 0042f71): US1 role.md, US2 setup.json, US3 restart.md headings, US4 basis uuid, all blocking; US5 control key wider than the lane, for the security review. Published.
 - 15:18 UTC: correction (cl-1.maestro): the send.usage control key is not saved yet (request open with Dinis at 15:18Z); round.json now says its scope is to be reviewed, without listing services.
 - 15:19 UTC: cl-1.maestro: leave the history as it is (the admin service's code is public, no key or weakness was written, key not saved); nothing to do in cl-1.jml's record.
+- 15:25 UTC: cl-1.send.usage basis read at source: event 4105abfc, send.conductor's session, 15:10:26Z; Dinis named 'the outreach session or the ambassador session' as possible holders, the conductor made a separate agent (noted for ABP). Bounds from its parent recorded in round.json.
