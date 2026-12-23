@@ -68,6 +68,19 @@
       "ledger_state": "issued (f70a0ac)",
       "checked_at": "2026-12-23T09:40Z",
       "checked_by": "cl-3.licence-to-operate@dinis gen 2"
+    },
+    {
+      "agent": "cl-3.send.pm@dinis",
+      "generation": 1,
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.send.pm/license.json (71e451d)",
+      "sha256": "dddac0a12ee54f2f747ddb4a2fa09643c1ce6bb59bee1751b533db84858ca762",
+      "github": "https://github.com/SovereignWebsite/Site__Agent__Programme-Manager/blob/6a63b26/site/factory/dinis-cruz/cl-3/send-pm/licence/licence.json",
+      "github_check": "match; commit 6a63b26 verified with ssh-keygen against cl-3.send.pm's published key (exit 0, principal)",
+      "pages": null,
+      "pages_check": "no Pages link given",
+      "ledger_state": "issued (f70a0ac)",
+      "checked_at": "2026-12-23T09:45Z",
+      "checked_by": "cl-3.licence-to-operate@dinis gen 2"
     }
   ]
 }
