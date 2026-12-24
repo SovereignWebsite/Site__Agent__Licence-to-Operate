@@ -404,3 +404,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 10:37 UTC: cl-1.observability JML pass at re-check b025b27 (Site__Agent__JML c64fa73), published; waits on account C.
 - 10:39 UTC: cl-1.security.semgrep JML pass at re-check 64906b1 (Site__Agent__JML 5662b96), published; licence draft written for cl-1.maestro (gen 1, hand-over due).
 - 10:40 UTC: semgrep SG4 met at 718a437, still pass (Site__Agent__JML 6d58fa5); draft updated (changes noted, recycle floor condition).
+- 10:41 UTC: cl-1.security.semgrep gen 1 issued (cl-1.maestro b90c03b, verified), recorded with cl-1.maestro's note (718a437 wording, JML 6d58fa5, mark 600000; gen 2 is sdlc.semgrep).
