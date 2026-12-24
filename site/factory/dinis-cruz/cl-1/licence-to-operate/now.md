@@ -402,3 +402,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 10:35 UTC: semgrep basis read at source (01f3511d, 10 Dec 15:37:36Z); same message is the origin of Licence to Push.
 - 10:36 UTC: JML: cl-1.observability re-check at e9c25e4 (87ada74): OB4 basis event still blocking (asked of cl-1.maestro); cl-1.security.semgrep gen 1 (0e3672b): conditions SG1 to SG3; its gen 2 needs its own joiner review. Both published.
 - 10:37 UTC: cl-1.observability JML pass at re-check b025b27 (Site__Agent__JML c64fa73), published; waits on account C.
+- 10:39 UTC: cl-1.security.semgrep JML pass at re-check 64906b1 (Site__Agent__JML 5662b96), published; licence draft written for cl-1.maestro (gen 1, hand-over due).
