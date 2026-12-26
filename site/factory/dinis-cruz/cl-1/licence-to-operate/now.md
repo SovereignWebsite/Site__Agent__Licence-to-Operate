@@ -432,3 +432,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:38 UTC: observability OBS6/S1 decided by Dinis ('Keep 400 days', ~15:35Z, agent's report; event id asked). Open with Dinis: OBS7/S2, A2; sealed S5, S7.
 - 16:32 UTC: cl-1.send.dev-ops gen 1 round opened (Site__Agent__Conductor send.dev-ops/ 32efcb77, key 5983b7c4, verified). Basis relayed; the given event id is not on the server.
 - 16:32 UTC: time correction: my two 16:3x messages to send.dev-ops and cl-1.maestro said 16:33; date -u was 16:32:23 when they went.
+- 16:34 UTC: cl-1.send.dev-ops JML conditions (a6d1ed5): DO1 basis not on server, DO2 setup.json title and wake; DO5 Website__Send push needs its own basis. Published.
