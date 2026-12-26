@@ -438,3 +438,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 16:37 UTC: send.dev-ops JML final pass at 98e0f7a (9ba1352).
 - 17:06 UTC: send.dev-ops push to its own branches on SGit-AI__Website__Send on Dinis's 17:04:31Z words (8f88856d, read at source); JML stays pass (c0b800f).
 - 17:07 UTC: per cl-1.maestro, removed from round.json and now.md a quotation about keys (it answered a report, not a new rule; no such words in public files). Least access, S1 and S7 unchanged.
+- 17:09 UTC: send.dev-ops request back to branch push on Website__Send (Dinis 8f88856d); role.md and setup.json changed at a7a1be6: JML re-check asked.
