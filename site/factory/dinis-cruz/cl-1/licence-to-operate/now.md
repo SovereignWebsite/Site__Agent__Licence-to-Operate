@@ -414,3 +414,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:02 UTC: issued and recorded: cl-1.licence-to-operate gen 4 (cl-1.maestro 18cbeae, least-access condition added) and cl-1.jml gen 9 (3bc3dd4; key-exposure condition replaced, rule read at source b56c8909). cl-1.maestro has told Dinis that he and I sign each other's and he may sign those two himself.
 - 13:04 UTC: re-checks recorded (verified): send.usage 9c97164 (open US1, S1, A1 with Dinis; S4 vs access-key pictures needs account C), observability 452c2cb and template cc4ea90 (open: retention, log operator, drain schedule with Dinis; sealed S5, S7), infra 16b7dfe (A3 model still named; sealed S1).
 - 13:05 UTC: cl-1.jml shows its licence (bde89ed). cl-1.infra A3 met at cfe5e03 (no model names in setup.json); only the sealed S1 left.
+- 13:05 UTC: cl-1.decisions gen 1 answered account C at 277bb4e (verified); open DA1 (event ids, via cl-1.maestro) and a JML re-check.
