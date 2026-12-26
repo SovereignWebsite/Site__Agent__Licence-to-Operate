@@ -406,3 +406,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 10:40 UTC: semgrep SG4 met at 718a437, still pass (Site__Agent__JML 6d58fa5); draft updated (changes noted, recycle floor condition).
 - 10:41 UTC: cl-1.security.semgrep gen 1 issued (cl-1.maestro b90c03b, verified), recorded with cl-1.maestro's note (718a437 wording, JML 6d58fa5, mark 600000; gen 2 is sdlc.semgrep).
 - 10:42 UTC: semgrep shows its licence (2f0f152), mark 600000; at 734k, hand-over to sdlc.semgrep near.
+- 12:55 UTC 26 Dec: cl-1.send.crm gen 1 round opened (Site__Agent__Conductor send.crm/ 60d2b56, key 42f66ad, verified; basis 0b57f472 read at source; made-up data only in its area). Erasure risk flagged for account C.
