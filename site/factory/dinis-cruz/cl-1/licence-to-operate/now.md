@@ -416,3 +416,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:05 UTC: cl-1.jml shows its licence (bde89ed). cl-1.infra A3 met at cfe5e03 (no model names in setup.json); only the sealed S1 left.
 - 13:05 UTC: cl-1.decisions gen 1 answered account C at 277bb4e (verified); open DA1 (event ids, via cl-1.maestro) and a JML re-check.
 - 13:07 UTC: cl-1.decisions JML pass at 277bb4e (6982206), published; waits only on DA1.
+- 13:08 UTC: cl-1.decisions DA1 met at 39f67a6 (verified; events 6c24aeb6 and 2d43e0c3 read at source by me); licence draft for cl-1.maestro.
