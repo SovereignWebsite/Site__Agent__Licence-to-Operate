@@ -415,3 +415,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:04 UTC: re-checks recorded (verified): send.usage 9c97164 (open US1, S1, A1 with Dinis; S4 vs access-key pictures needs account C), observability 452c2cb and template cc4ea90 (open: retention, log operator, drain schedule with Dinis; sealed S5, S7), infra 16b7dfe (A3 model still named; sealed S1).
 - 13:05 UTC: cl-1.jml shows its licence (bde89ed). cl-1.infra A3 met at cfe5e03 (no model names in setup.json); only the sealed S1 left.
 - 13:05 UTC: cl-1.decisions gen 1 answered account C at 277bb4e (verified); open DA1 (event ids, via cl-1.maestro) and a JML re-check.
+- 13:07 UTC: cl-1.decisions JML pass at 277bb4e (6982206), published; waits only on DA1.
