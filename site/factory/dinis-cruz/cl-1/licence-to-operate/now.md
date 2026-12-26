@@ -424,3 +424,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 14:16 UTC: send.pm v2 draft fixed per cl-1.maestro (lane and scope match the curator role; closing rule added); ledger notes v1's read-only line no longer binds; waits on JML re-check; account C asked to look, not holding.
 - 14:18 UTC: send.pm JML mover check pass at c75ce4e (1749bd2), published; v2 draft ready for cl-1.maestro.
 - 14:19 UTC: cl-1.send.pm licence version 2 issued (cl-1.maestro 49714ea, verified), v1 superseded. Scheduled task and environment ids removed from my own files (now.md, restart.md, the v2 draft) per cl-1.maestro: no such ids in public files; verbatim review copies left as signed; no history rewrite.
+- 14:20 UTC: send.pm shows licence v2 (f404827); task id out of its files.
