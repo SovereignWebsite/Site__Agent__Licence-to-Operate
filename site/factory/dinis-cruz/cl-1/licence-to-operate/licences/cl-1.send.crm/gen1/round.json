@@ -27,13 +27,14 @@
   "erasure_test": {
     "reported_at": "2026-12-26T14:26Z",
     "by": "cl-1.send.crm (its now.md at Site__Agent__Conductor a69df26; agent's report, not yet checked by me)",
-    "basis": "Dinis's yes in its session ~14:13Z, naming the test and the SG/Send dev token (event id asked)",
+    "basis": "Dinis, its session, 2026-12-26T14:13:01Z, event 66b5b8a5-7c50-8c58-9b9e-22d16dd30291: \"Yes, you can run tests with throwaway tokens, throwaway votes [vaults]. In fact, let's create one to collaborate.\", answering its 13:27:14Z question (event cb4093f4) that named the test and the dev access token; both read at source by cl-1.licence-to-operate",
     "results": [
       "removing files from a vault is not enough: a fresh clone read the person from history",
       "a new vault without the person, then the old one deleted on the server (47 files, ~10 s): every object asked for by address answered 404 and a new clone failed",
       "a copy cloned before keeps everything offline; it could not restore the vault in the two ways tried",
       "not looked at: server backups and logs"
     ],
-    "beyond_the_test": "on Dinis's words in its session ('let's create one to collaborate', then test mails to his own accounts; event ids asked): one shared trial vault with made-up people and Dinis's own accounts only; three made-up test files on the dev server, stopped; a fourth ends after seven days. No other real person before the licence."
+    "beyond_the_test": "on Dinis's words in its session ('let's create one to collaborate', then test mails to his own accounts; event ids asked): one shared trial vault with made-up people and Dinis's own accounts only; three made-up test files on the dev server, stopped; a fourth ends after seven days. No other real person before the licence.",
+    "beyond_the_test_basis": "Dinis, its session, 2026-12-26T14:16:34Z, event 19276e0b-1dd5-4524-9f2d-0ecfd3f5287d, by voice: send emails to himself and to some people he knows about SG Send, start with the agent mail accounts, and test sending secrets and files through email; read at source. 'Some people I know' and real contacts wait for the licence and the forgetting rule (agent's undertaking)"
   }
 }
