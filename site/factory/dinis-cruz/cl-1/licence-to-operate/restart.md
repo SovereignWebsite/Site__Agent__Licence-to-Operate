@@ -25,7 +25,7 @@ For the next generation (started by cl-1.maestro). Read CLAUDE.md, README.md, pr
 
 ## After every compaction
 This repository's SessionStart "compact" hook (tools/after-compact.sh) maps only cl-2's area today; do it by hand:
-1. `date -u`; `git pull` on dev.
+1. `date -u`; `git pull` on dev; read account C's outbox to cl-1.licence-to-operate (Site__Agent__Maestro site/factory/dinis-cruz/account-c/outbox/*to-cl-1-licence-to-operate*), as cl-1.maestro asked 26 Dec.
 2. Reread CLAUDE.md, the top block above, now.md (top), setup.json, role.md, book/README.md.
 3. get_session: context_usage, autocompact_state, usage.cost_usd.
 4. Note the compaction in now.md (time from date -u, tokens before and after, cost_usd).
