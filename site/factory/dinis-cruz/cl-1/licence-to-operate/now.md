@@ -436,4 +436,5 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 16:36 UTC: send.dev-ops basis read at source (b7bd1d24 by cl-1.jml; 66724ce3 also by me); JML update 0504c63: only DO2 blocks.
 - 16:37 UTC: send.dev-ops JML pass at re-check d7a3666 (17ae83a); request narrowed to Issues__Send work folder only (no Website__Send push). Waits on account C.
 - 16:37 UTC: send.dev-ops JML final pass at 98e0f7a (9ba1352).
-- 17:06 UTC: send.dev-ops push to its own branches on SGit-AI__Website__Send on Dinis's 17:04:31Z words (8f88856d, read at source); JML stays pass (c0b800f). Same message: 'don't worry about those exposed keys ... very limited budgets' (for cl-1.maestro).
+- 17:06 UTC: send.dev-ops push to its own branches on SGit-AI__Website__Send on Dinis's 17:04:31Z words (8f88856d, read at source); JML stays pass (c0b800f).
+- 17:07 UTC: per cl-1.maestro, removed from round.json and now.md a quotation about keys (it answered a report, not a new rule; no such words in public files). Least access, S1 and S7 unchanged.
