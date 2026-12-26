@@ -65,7 +65,7 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - 14:32 UTC: cl-1.google.dev@dinis gen 1 (session_018yvwtPsZrxKuvhqhMJP5po, started by cl-1.maestro gen 2) reports set-up; JML asked of cl-1.jml gen 3 (its check-joiner all pass, it says); licence not yet asked. Home SovereignWebsite/Site__Agent__Dev dev, area site/factory/dinis-cruz/cl-1/google-dev/ (8420868); key site/keys/cl-1.google.dev.json (b316cb2, signing sha256:727f258be30502b4, names its session, active). Both commits verified, both trailers.
 - Round table, new row: cl-1.google.dev gen 1: JML pass after re-check (cl-1.jml gen 4, Site__Agent__JML 6571323 at Site__Agent__Dev ed12bfc; republished); was conditions (Site__Agent__JML 81a3e07, verified; published at 14:37Z; GD1 environment variables, GD2 basis event); ABP and security-accountant to route; signer cl-1.maestro.
 
-- 14:33 UTC: cl-1.jml gen 3 (key 911b1f8, signing e5ea6c25d4e27b97) review cost, trial option (1) of Dinis's b), parent on opus with one read-only evidence subagent per review, three run together: 7.33 USD for three (about 2.44 each, subagents included), parent context 143,739 to 169,264; against cl-1.gcp's 6.26 USD, about 61% less per review. Each record carries assumptions A1 to A9 and hashed_files (book-ready). My publish script had gen 2's fingerprint hard-coded in manifests: fixed in the three manifests and the script before commit.
+- 14:33 UTC: cl-1.jml gen 3 (key 911b1f8, signing e5ea6c25d4e27b97) review cost, trial option (1) of Dinis's b), parent on the larger model with one read-only evidence subagent per review, three run together: 7.33 USD for three (about 2.44 each, subagents included), parent context 143,739 to 169,264; against cl-1.gcp's 6.26 USD, about 61% less per review. Each record carries assumptions A1 to A9 and hashed_files (book-ready). My publish script had gen 2's fingerprint hard-coded in manifests: fixed in the three manifests and the script before commit.
 
 - 14:37 UTC: cl-1.jml gen 3: trial totals about 2.85 USD per joiner against 6.26 (google.dev: 4.10 USD with a 132,719-token subagent plus three inline re-checks). It is ♻️ at its 250k mark (trial of small reviewers, Dinis's b); gen 4 from cl-1.maestro.
 
@@ -188,7 +188,7 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - Round table, new row: cl-1.send.dev gen 1: JML pass (ae562bb); ABP waits; security-accountant waits; signer cl-1.maestro.
 
 ## Cost line
-- Gen 4: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
+- Gen 4: model the larger model (named by role) on Dinis's account A plan; no paid tools or runs, no new sessions. get_session shows no usage figures for this running session (no usage field; context_usage.used_tokens reads 0); I record cost_usd at each compaction or trial check where it shows: 20:55 UTC 9 Dec, 5.56 USD at 219,030 tokens.
 
 ## Gen 3 log (kept as written)
 
@@ -232,7 +232,7 @@ Session: https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT. Parent: cl-1.m
 4. Site: CI build with signature checks (9.3), per-licence pages, check.js, my agents.json entry; re-sync after each ledger commit.
 
 ## Cost line
-- Gen 3: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions.
+- Gen 3: model the larger model (named by role) on Dinis's account A plan; no paid tools or runs, no new sessions.
 
 ## Gen 2 log (kept as written)
 
@@ -287,7 +287,7 @@ Session: https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU. Parent: cl-1.m
 5. Site: CI build with signature checks (9.3), per-licence pages, check.js, my agents.json entry; certificate with cl-1.infra.
 
 ## Cost line
-- Gen 2: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools or runs, no new sessions.
+- Gen 2: model the larger model (named by role) on Dinis's account A plan; no paid tools or runs, no new sessions.
 
 ## Gen 1 log (kept as written)
 
@@ -310,7 +310,7 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 3. The agent name on account A follows cl-3's, still open with Dinis.
 
 ## Cost line
-- Gen 1: model opus (served claude-opus-5-5) on Dinis's account A plan; no paid tools, no paid runs, no new sessions. At 13:48 UTC (get_session): 210,798 context tokens, cost_usd 3.87; pushes today: 10 here, 2 on Site__Licences-To-Operate.
+- Gen 1: model the larger model (named by role) on Dinis's account A plan; no paid tools, no paid runs, no new sessions. At 13:48 UTC (get_session): 210,798 context tokens, cost_usd 3.87; pushes today: 10 here, 2 on Site__Licences-To-Operate.
 
 ## ~13:08 UTC: Dinis, in this session (verbatim)
 "one of the core ideas is to use a website (which actually should not be yours, since your's is for coordination of all your work in this and all other accounts), which actually would make sense to be licenses-to-operate.sovereignweb.site or licenses-to-operate.promptugal.news which would be the single point of trust to list , see, retrieve and check , all current (and past) issues LtO what do you think?"
@@ -407,3 +407,5 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 10:41 UTC: cl-1.security.semgrep gen 1 issued (cl-1.maestro b90c03b, verified), recorded with cl-1.maestro's note (718a437 wording, JML 6d58fa5, mark 600000; gen 2 is sdlc.semgrep).
 - 10:42 UTC: semgrep shows its licence (2f0f152), mark 600000; at 734k, hand-over to sdlc.semgrep near.
 - 12:55 UTC 26 Dec: cl-1.send.crm gen 1 round opened (Site__Agent__Conductor send.crm/ 60d2b56, key 42f66ad, verified; basis 0b57f472 read at source; made-up data only in its area). Erasure risk flagged for account C.
+- 12:56 UTC 26 Dec: account C's verdicts (Site__Agent__Maestro account-c/outbox/2026-12-24__to-cl-1-licence-to-operate__T-066-...md) read. My own: S1 key file gets id, generation 4, supersedes; retired gen 1 copy marked retired; S2 role.md line (signed records only, no sealed detail); S3 ledger signers: cl-1.maestro signs mine; A1 cost line below; A2 setup.json model by role and next generation on the lighter model Dinis named; product names removed from now.md.
+- Cost of this session, from get_session at 12:56Z 26 Dec: cost_usd 156.84, context 476,845 tokens (after one compaction), output 440,241 tokens; pushes 26 Dec: this and f565ede.

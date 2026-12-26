@@ -1,7 +1,7 @@
 {
   "agent": "cl-1.licence-to-operate@dinis",
   "session": "https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:dd522f6ced57828c",
   "signing_fingerprint": "sha256:d110d311753644f3",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBBVd3r/SYfCY8mBQk5vA1Y9WtatGxCTKgcoEdM+giCLqHqFoFKVFN72UnWcmYal4sjUPjwkS/8pzMDyTjDrorHo=",
@@ -13,5 +13,6 @@
     "fingerprint": "sha256:dd522f6ced57828c",
     "signing_fingerprint": "sha256:d110d311753644f3"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-07: gen 1 (session_018yvwtLoTip7n9WYfP6Q2NB) recycled; replaced by gen 2 (73c496f). Status corrected 2026-12-26T12:56Z by gen 4 (account C S1); the ssh line is unchanged"
 }

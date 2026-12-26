@@ -75,7 +75,7 @@
   "wake": "messages from cl-1.maestro, cl-1.jml and the reviewers through send_message; Dinis in this session",
   "budget": {
     "owner": "Dinis Cruz",
-    "model": "opus (served claude-opus-5-5)",
+    "model": "by role: the issuer runs on the model its session reports (get_session); no product or family name here",
     "plan": "Dinis's account A plan",
     "paid_tools": "none",
     "sg_send": "free for now (Dinis, 6 Dec 2026)",
@@ -84,7 +84,7 @@
   },
   "recycle": {
     "mode": "compact",
-    "model": "sonnet (next generation only, if ever needed; this session runs on opus)",
+    "model": "by role: a next generation, if ever needed, runs on the lighter model Dinis named for licence agents (Site__Agent__Maestro CLAUDE.md, licence agents, 9 Dec)",
     "mark": null,
     "recycle_by": null,
     "handover_file": "restart.md (top block kept current)",
@@ -143,5 +143,6 @@
   "no_private_repositories": {
     "rule": "I never create a private repository, and no licence grants that mandate (proposal section 8.1; .agent-setup.md 3b). Every repository listed here is public.",
     "basis": "Dinis Cruz, ~00:07 UTC 7 Dec 2026, in cl-3.maestro gen 9's session session_01Kw9UwCgmdRexWwkimB3Jqt: \"We should never create a private repo.\""
-  }
+  },
+  "signer_of_my_licence": "cl-1.maestro@dinis (account C security S3, 24 Dec 2026; cl-1.maestro 26 Dec). Dinis on 7 Dec allowed the issuer to sign its own licence; it no longer does"
 }
