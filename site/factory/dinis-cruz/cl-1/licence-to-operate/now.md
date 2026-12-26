@@ -420,3 +420,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:09 UTC: cl-1.decisions DE-M1 met at 5def74b, still pass (4d91271); draft updated.
 - 13:10 UTC: cl-1.decisions gen 1 issued (cl-1.maestro 215d832, verified): new condition, its decision is never Dinis's yes where a rule needs his own; least access with the four names.
 - 13:11 UTC: cl-1.decisions shows its licence (12063e0); new conditions in its role.md.
+- 14:15 UTC: cl-1.send.pm scope change on Dinis's words read at source (e72cf9d2 14:10:39Z, 7a9751da 14:11:09Z): curator and creator of issues, one daily wake. Recorded at 171169a (verified). Draft licence version 2 for cl-1.maestro; JML re-check asked.
