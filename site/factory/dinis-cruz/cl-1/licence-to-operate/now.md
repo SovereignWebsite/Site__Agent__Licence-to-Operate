@@ -429,3 +429,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 14:29 UTC: send.crm bases read at source: 66b5b8a5 (14:13:01Z, tests with throwaway tokens and vaults, 'let's create one to collaborate') answering cb4093f4; 19276e0b (14:16:34Z, mails to himself and people he knows; real contacts wait for the licence).
 - 15:14 UTC: send.crm forgetting rule agreed by Dinis (5bc240ec, 15:12:55Z, read at source; rule b3ead54). Open: account C reviews only (none yet). Dinis is asking people to try Send, so the vault is wanted now.
 - 15:24 UTC: send.crm forgetting rule corrected, Dinis 'I agree to the change' (9447741f, 15:23:55Z, read at source); rule at 15f65c1.
+- 15:38 UTC: observability OBS6/S1 decided by Dinis ('Keep 400 days', ~15:35Z, agent's report; event id asked). Open with Dinis: OBS7/S2, A2; sealed S5, S7.
