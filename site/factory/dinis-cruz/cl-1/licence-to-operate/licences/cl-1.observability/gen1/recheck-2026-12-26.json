@@ -18,7 +18,7 @@
     "S6",
     "A1",
     "A3",
-    "OBS6/S1 retention: Dinis typed 'Keep 400 days' in its session ~15:35Z 26 Dec, answering 'Keep notes 400 days and daily totals indefinitely?' (agent's report; event id asked); send.sgit.ai privacy page v0.2.12 states it; newsroom at its next release"
+    "OBS6/S1 retention: Dinis, its session, 2026-12-26T15:35:53Z, event 7de28e86-1c13-436d-a4f1-bd1f1c58a698, 'Keep 400 days' (the button it offered, sent as his message; read at source), answering its 13:03:19Z question 'Keep notes 400 days and daily totals indefinitely?' (event 8a655f91); send.sgit.ai privacy page v0.2.12 states it; newsroom at its next release"
   ],
   "open": [
     "OBS5 page wording with cl-1.send.conductor and the newsroom writer (next releases)",
