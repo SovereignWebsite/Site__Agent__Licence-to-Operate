@@ -434,3 +434,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 16:32 UTC: time correction: my two 16:3x messages to send.dev-ops and cl-1.maestro said 16:33; date -u was 16:32:23 when they went.
 - 16:34 UTC: cl-1.send.dev-ops JML conditions (a6d1ed5): DO1 basis not on server, DO2 setup.json title and wake; DO5 Website__Send push needs its own basis. Published.
 - 16:36 UTC: send.dev-ops basis read at source (b7bd1d24 by cl-1.jml; 66724ce3 also by me); JML update 0504c63: only DO2 blocks.
+- 16:37 UTC: send.dev-ops JML pass at re-check d7a3666 (17ae83a); request narrowed to Issues__Send work folder only (no Website__Send push). Waits on account C.
