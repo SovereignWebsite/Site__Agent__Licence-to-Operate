@@ -440,3 +440,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 17:07 UTC: per cl-1.maestro, removed from round.json and now.md a quotation about keys (it answered a report, not a new rule; no such words in public files). Least access, S1 and S7 unchanged.
 - 17:09 UTC: send.dev-ops request back to branch push on Website__Send (Dinis 8f88856d); role.md and setup.json changed at a7a1be6: JML re-check asked.
 - 17:09 UTC: send.dev-ops JML pass at a7a1be6, all met (b9a6766). Waits on account C.
+- 18:08 UTC: cl-1.maestro: no account C output since 24 Dec; send.crm and send.dev-ops reviews first in its note to cl-3.maestro, which only Dinis can open (he has been asked). Waiting; cl-1.maestro tells me when the four files arrive.
