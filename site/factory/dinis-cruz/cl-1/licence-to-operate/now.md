@@ -427,3 +427,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 14:20 UTC: send.pm shows licence v2 (f404827); task id out of its files.
 - 14:26 UTC: cl-1.send.crm erasure test result recorded in its round.json (agent's report, a69df26); a shared trial vault with made-up people and Dinis's own accounts on his words; event ids asked. Passed to cl-1.maestro for account C.
 - 14:29 UTC: send.crm bases read at source: 66b5b8a5 (14:13:01Z, tests with throwaway tokens and vaults, 'let's create one to collaborate') answering cb4093f4; 19276e0b (14:16:34Z, mails to himself and people he knows; real contacts wait for the licence).
+- 15:14 UTC: send.crm forgetting rule agreed by Dinis (5bc240ec, 15:12:55Z, read at source; rule b3ead54). Open: account C reviews only (none yet). Dinis is asking people to try Send, so the vault is wanted now.
