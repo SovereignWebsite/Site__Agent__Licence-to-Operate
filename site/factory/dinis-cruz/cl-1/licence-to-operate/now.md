@@ -443,3 +443,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 18:08 UTC: cl-1.maestro: no account C output since 24 Dec; send.crm and send.dev-ops reviews first in its note to cl-3.maestro, which only Dinis can open (he has been asked). Waiting; cl-1.maestro tells me when the four files arrive.
 - 10:55 UTC 28 Dec: cl-1.send.design gen 1 round opened (Site__Agent__Conductor send.design/ 6e80592, key 449ab03, verified; basis 1f1e468c read at source; Website__Send branch push not named in it).
 - 10:56 UTC: cl-1.send.design JML conditions (de8ab36): SD1 setup.json fields blocking; SD5 Website__Send push not named, scope Issues__Send only until Dinis names it. Published.
+- 10:58 UTC: send.design JML pass at 7097fde (e76b887); waits on account C; Website__Send push only after Dinis names it.
