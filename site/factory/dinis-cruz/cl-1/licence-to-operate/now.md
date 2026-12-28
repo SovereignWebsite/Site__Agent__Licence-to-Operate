@@ -470,3 +470,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:07 UTC: send.usage answers (6755efb, b1f4314) and send.design answers (9bca648) noted in their rounds; usage's no-end-date point sent to cl-1.maestro for account C security; cl-1.jml agrees DR1 (account C) stays open, renames its own JML-DR1.
 - 15:08 UTC: send.crm licence shown (93241c7, byte for byte); 4e85a925 read at source (outreach and mail sending given to the CRM): for CM1 and the amendment, sent to cl-1.maestro.
 - 15:10 UTC: cl-1.send.skill: account C reviews published (ABP 4299ba5 SS1-4; security a3d8d69 K1-6, A1-2; verified); licence draft written for cl-1.maestro (first push on Dinis's yes and semgrep's reading; lock/open per K3).
+- 15:11 UTC: send.design licence shown (52d10a9, byte for byte); send.skill answers 018cd9a noted, JML mover look asked.
