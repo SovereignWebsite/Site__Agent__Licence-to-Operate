@@ -474,3 +474,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:12 UTC: ISSUED cl-1.send.skill gen 1 (cl-1.maestro 0cad6a0, verified, copied byte for byte); SS1, SS2, SS4 re-checked met at 018cd9a. First push still on Dinis's yes and semgrep's reading.
 - 15:13 UTC: send.skill JML mover pass fe75d37 recorded.
 - 15:14 UTC: send.skill licence shown (bafa4fe, byte for byte); environment setting read as due before the first push, sent to cl-1.maestro.
+- 15:19 UTC: amendment recorded for send.conductor, send.dev, send.ambassador (cl-1.maestro 37a44c5, verified): one open task per agent, up to ten for account A (Dinis df9c0f49, 15:17:24Z, 'Raise it to ten', read at source).
