@@ -459,3 +459,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 14:40 UTC: cl-1.infra gen 5 JML mover pass (fe2ded2): narrower scope, no IaC push. Waits on sealed S1 only.
 - 14:41 UTC: new standing condition in ledger.json (send-dev-push-account-a-only, Dinis b3102796 14:38:58Z, read at source): only account A pushes to dev on the Send repositories; Issues__Send once the key is in roles.json; Send site dev is a release with his yes. send.design pre-licence pushes settled (ebe1f694).
 - 14:46 UTC: cl-1.infra gen 5 narrow-scope licence draft for cl-1.maestro (no IaC push or attach; home only; requests as files); account C now runs again and has crm, dev-ops, drive, design; account B only send.skill.
+- 14:49 UTC: send.design's account of its pre-licence branches recorded in its round (9 branches, PR 2 to 8; nothing merged or deployed by it; PR 3 and 4 content in send.conductor's v0.2.39).
