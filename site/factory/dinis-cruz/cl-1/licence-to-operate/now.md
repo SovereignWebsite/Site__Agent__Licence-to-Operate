@@ -471,3 +471,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:08 UTC: send.crm licence shown (93241c7, byte for byte); 4e85a925 read at source (outreach and mail sending given to the CRM): for CM1 and the amendment, sent to cl-1.maestro.
 - 15:10 UTC: cl-1.send.skill: account C reviews published (ABP 4299ba5 SS1-4; security a3d8d69 K1-6, A1-2; verified); licence draft written for cl-1.maestro (first push on Dinis's yes and semgrep's reading; lock/open per K3).
 - 15:11 UTC: send.design licence shown (52d10a9, byte for byte); send.skill answers 018cd9a noted, JML mover look asked.
+- 15:12 UTC: ISSUED cl-1.send.skill gen 1 (cl-1.maestro 0cad6a0, verified, copied byte for byte); SS1, SS2, SS4 re-checked met at 018cd9a. First push still on Dinis's yes and semgrep's reading.
