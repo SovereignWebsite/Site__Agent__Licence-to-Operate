@@ -445,3 +445,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 10:56 UTC: cl-1.send.design JML conditions (de8ab36): SD1 setup.json fields blocking; SD5 Website__Send push not named, scope Issues__Send only until Dinis names it. Published.
 - 10:58 UTC: send.design JML pass at 7097fde (e76b887); waits on account C; Website__Send push only after Dinis names it.
 - 11:00 UTC: send.design branch push named by Dinis: 'Allow repair branches' (4b12935c, 10:59:45Z, read at source). Waits only on account C.
+- 11:52 UTC 28 Dec: cl-1.send.drive gen 1 round opened (send.drive/ 0b5b80f, key 89a342e, verified; basis e08ecdb3 and branch push 1ce612ac read at source).
