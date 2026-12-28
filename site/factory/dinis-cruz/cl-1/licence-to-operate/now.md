@@ -441,3 +441,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 17:09 UTC: send.dev-ops request back to branch push on Website__Send (Dinis 8f88856d); role.md and setup.json changed at a7a1be6: JML re-check asked.
 - 17:09 UTC: send.dev-ops JML pass at a7a1be6, all met (b9a6766). Waits on account C.
 - 18:08 UTC: cl-1.maestro: no account C output since 24 Dec; send.crm and send.dev-ops reviews first in its note to cl-3.maestro, which only Dinis can open (he has been asked). Waiting; cl-1.maestro tells me when the four files arrive.
+- 10:55 UTC 28 Dec: cl-1.send.design gen 1 round opened (Site__Agent__Conductor send.design/ 6e80592, key 449ab03, verified; basis 1f1e468c read at source; Website__Send branch push not named in it).
