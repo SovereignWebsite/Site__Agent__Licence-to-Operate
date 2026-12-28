@@ -465,3 +465,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:01 UTC: draft for cl-1.send.crm (hard limit: made-up people only until P1 to P5 met; PD5 cards for real people removed now).
 - 15:02 UTC: compaction noted (context_usage 767246 before, cost_usd 213.26); signer set; account C outbox T-068 read; send.crm draft P3 (backups, key rotation) and P4 (no other agent reads its transcript) brought to account C's full wording.
 - 15:04 UTC: ISSUED (ledger.json): cl-1.send.drive and cl-1.send.design (cl-1.maestro 5e7b94b), cl-1.send.crm (2419c92, made-up people only); signatures verified, licence.json copied byte for byte. crm's P3/P4 full wording to come as an amendment.
+- 15:05 UTC: send.pm second look re-checked: all met (7b6dfb8, 4d0aca5, 6b17249); recheck-2026-12-28.json. send.dev-ops answers e8f5ec8 noted in its round; waits D1. send.crm told backups question is with cl-8.maestro; full P3/P4 goes into the one amendment (cl-1.maestro).
