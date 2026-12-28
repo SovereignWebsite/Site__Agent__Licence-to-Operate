@@ -448,3 +448,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:52 UTC 28 Dec: cl-1.send.drive gen 1 round opened (send.drive/ 0b5b80f, key 89a342e, verified; basis e08ecdb3 and branch push 1ce612ac read at source).
 - 11:53 UTC: send.drive JML pass at 0b5b80f (3f35e57). Waits on account C.
 - 11:55 UTC: send.conductor asked for a way round account C; answered: not within my rules (round needs another account's ABP and security-accountant; interim licences or other reviewers are Dinis's, via cl-1.decisions); gave the one-line question. Added ebe1f694 to send.design's round.
+- 11:55 UTC: time correction: my two messages to send.conductor and cl-1.maestro said 11:56; they went at about 11:55:45 (date -u 11:55:44 just before).
