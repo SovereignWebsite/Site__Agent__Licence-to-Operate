@@ -451,3 +451,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:55 UTC: time correction: my two messages to send.conductor and cl-1.maestro said 11:56; they went at about 11:55:45 (date -u 11:55:44 just before).
 - 14:26 UTC: Dinis 2fd9bc33 (14:23:34Z, cl-1.maestro's session, read at source): account B's reviewers may do account A licences; recorded in ledger.json 'reviewers'. cl-1.maestro asked b.maestro for cl-2.abp, cl-2.security, cl-2.accountant on crm, dev-ops, drive, design (Site__Agent__Maestro 2ea5e7fe).
 - 14:33 UTC: cl-1.infra gen 5 (session_018yvwtPq7mqf4SJn5RRkWAa) asks to carry gen 4's round; round opened at licences/cl-1.infra/gen5/round.json; waits on key swap by gen 4, carry-forward, JML, sealed S1.
+- 14:36 UTC: cl-1.send.skill gen 1 round opened (Site__Agent__Dev send.skill/ a9682bc, key fcb69d5, verified; basis b2b525fb read at source).
