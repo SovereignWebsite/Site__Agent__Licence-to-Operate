@@ -456,3 +456,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 14:38 UTC: cl-1.infra gen 5 carry-forward: key swap 3f7eb5e and d7628b6 verified; role unchanged; gen 4's reviews carry; start basis 3cc76826 read at source. Open: sealed S1, JML mover. Noted gen 4's two failing IaC commits (no apply).
 - 14:38 UTC: send.design pushed send-design-* branches to Website__Send before its licence (from 11:26Z, per cl-1.maestro); recorded in its round; details asked.
 - 14:39 UTC: send.skill JML pass at ba87209 (ecd23d1); repository created by Dinis by hand. infra gen 5 area a38c9f5 noted; its IaC key entry not yet there.
+- 14:40 UTC: cl-1.infra gen 5 JML mover pass (fe2ded2): narrower scope, no IaC push. Waits on sealed S1 only.
