@@ -495,3 +495,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 16:10 UTC: send.crm cards: Dinis 4b071f95 read at source; amendment proposal written (cards stay untouched; no new ones until P1 to P5), to cl-1.maestro.
 - 16:10 UTC: send.crm PD5 amendment signed by cl-1.maestro, recorded.
 - 16:18 UTC: send.crm P1/P2: Dinis 56a41480 read at source; P2 met, P1 needs his word on the named basis; P3 to P5 open.
+- 16:26 UTC: send.crm P1 met (Dinis 9fd15d7f read at source). Open: P3, P4 second half, then P5.
