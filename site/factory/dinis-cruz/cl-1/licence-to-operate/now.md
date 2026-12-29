@@ -487,3 +487,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:15 UTC: cl-1.infra gen 5 amended by cl-1.maestro (one IaC job, its key entry, six request files; Dinis e2b2552d 15:10:55Z read at source in infra's session); two pushes before the amendment recorded by cl-1.maestro as an exception.
 - 15:19 UTC: cl-1.infra gen 5 shows the amended licence (e7e3553, byte for byte); reports its one IaC job done.
 - 15:21 UTC: send.tools scope growth (six Site__Tool__* repositories, dev push; Dinis a6056008 'Create all six' read at source) added to its round; to cl-1.maestro for the reviewers.
+- 15:22 UTC: send.tools: account C reviews published (ABP f80d42a TL1-5; security fca7c0e T1-6, A1-3; verified); licence draft written for cl-1.maestro (T1 to T3 and TL4 in full; six repositories with the parent's conditions).
