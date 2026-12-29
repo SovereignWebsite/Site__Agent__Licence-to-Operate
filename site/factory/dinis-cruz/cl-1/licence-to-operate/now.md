@@ -477,3 +477,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:19 UTC: amendment recorded for send.conductor, send.dev, send.ambassador (cl-1.maestro 37a44c5, verified): one open task per agent, up to ten for account A (Dinis df9c0f49, 15:17:24Z, 'Raise it to ten', read at source).
 - 15:20 UTC: amended copies shown and verified: send.conductor b8b43e8f, send.ambassador bd2ca9c; send.dev to come.
 - 15:38 UTC: send.dev amended copy shown and verified (133389e); all three amended copies shown.
+- 13:33 UTC 29 Dec: context_usage 208101 (compacted since 28 Dec), cost_usd 220.98. cl-1.send.tools gen 1 round opened (key 9413ba8, area c4ceef7, verified; basis 3d4dfbf5 read at source); reviews to ask via cl-1.maestro.
