@@ -493,3 +493,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:25 UTC: send.tools: 435ce2f3 read at source; TL1 read as met for Site__Tool__* (to cl-1.maestro); T4 send-crypto out of v0.1.0; T1 amendment proposed (pinned Site__Tool__* origins).
 - 15:26 UTC: send.tools T1 amended by cl-1.maestro (pinned /v<version>/ Site__Tool__* origins with enforced integrity, never /latest/ cross-site); recorded.
 - 16:10 UTC: send.crm cards: Dinis 4b071f95 read at source; amendment proposal written (cards stay untouched; no new ones until P1 to P5), to cl-1.maestro.
+- 16:10 UTC: send.crm PD5 amendment signed by cl-1.maestro, recorded.
