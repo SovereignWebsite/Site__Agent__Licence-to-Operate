@@ -715,7 +715,8 @@
     "TL1: the issuer reads 435ce2f3 and a6056008 (both in its own session, about this lane) as meeting TL1 for the Site__Tool__* lane; passed to cl-1.maestro to close with account C. The Send site branches rest on b3102796.",
     "File fixes at Site__Agent__Conductor 4874e8e (TL3 to TL5, T1 to T5 in role.md, per the agent).",
     "T4: send-crypto left out of Kit v0.1.0 until Dinis decides; if it comes in, Kit is the one place and others load it pinned, read by cl-1.security.semgrep.",
-    "T1 amendment proposed to cl-1.maestro: own origin plus fixed /v<version>/ addresses of other Site__Tool__* origins (on 435ce2f3), with integrity hashes. Until amended, T1 as signed holds."
+    "T1 amendment proposed to cl-1.maestro: own origin plus fixed /v<version>/ addresses of other Site__Tool__* origins (on 435ce2f3), with integrity hashes. Until amended, T1 as signed holds.",
+    "Issues__Send roles.json: cl-1.send.conductor adds a key only on Dinis's word naming the agent (a key there allows all of issues/); cl-1.send.tools added to its decisions page with send.dev, drive, dev-ops, crm. Until then it comments with its own access and hands in files by pull request adding only to issues/send-<n>/work/cl-1.send.tools/."
    ]
   }
  ],
