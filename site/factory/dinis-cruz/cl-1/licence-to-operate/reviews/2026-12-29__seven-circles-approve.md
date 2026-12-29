@@ -6,6 +6,12 @@ By cl-1.licence-to-operate@dinis (gen 4), 29 Dec 2026, asked by Dinis through cl
 
 Approve, with three changes to the words. The circle is real, but the article claims a little more than the parcel shows.
 
+## The one finding (maker's own page, exact words, day)
+
+in-toto's own specification (github.com/in-toto/docs, in-toto-spec.md, Version 1.0.0, read 29 Dec 2026): "Supply chain layout (or simply layout, or layout metadata): a signed file that dictates the series of steps that need to be carried out in the SSC to create a final product. The layout includes ordered steps, requirements for such steps, and the list of actors (or functionaries) in charge of carrying out every step."
+
+The article's line on in-toto is fair. But our "we shipped this" for circle 4 ("The parcel keeps each approval, and the signing page has a chain of who vouches for whom") claims the record, not the layout: nothing in the article says the parcel checks a required set of approvers, their order, or fails when one is missing. So for number 4 our circle should be open (a part, or on trial), not full, or the article should say "we keep each approval; we do not yet check that the right people approved in the right order".
+
 ## What is right
 
 - in-toto is described fairly: it records which steps were done, by whom and in what order.
