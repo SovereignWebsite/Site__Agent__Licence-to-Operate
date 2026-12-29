@@ -483,3 +483,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:38 UTC: send.tools JML re-check pass at ebb4aaa (Site__Agent__JML b03a1ab) published; JML-ST4 open, not blocking. Waits on account C reviews.
 - 13:39 UTC: send.tools JML-ST4: cl-1.maestro reads b3102796 as covering its site branches; noted in round, told cl-1.jml.
 - 13:41 UTC: send.tools: cl-1.jml 42a6a59, JML-ST4 met (b3102796 read at source), all JML conditions met; waits on account C.
+- 15:11 UTC: ISSUED cl-1.infra gen 5 (cl-1.maestro ba3c959, verified, narrow scope). Sealed notes 8 to 10 read by cl-1.maestro (Dinis ab3b21b3): dev-ops and usage stay blocked, observability one point left; no detail public.
