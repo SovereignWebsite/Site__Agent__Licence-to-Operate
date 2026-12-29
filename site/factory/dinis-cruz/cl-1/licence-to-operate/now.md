@@ -506,3 +506,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 22:56 UTC: rm.conductor JML published (bc749ef): conditions, JML-RM1 blocking.
 - 22:57 UTC: rm.conductor JML pass at 8e66187 (753e6d1); waits on reviews from another account.
 - 23:45 UTC: recorded cl-1.maestro's direct amendments: send.tools Site__Skills (02e8af7); infra Site__Skills IaC push and one certificate nudge for uk-driving-test (02e8af7, 729f54a). Dinis 68231f98 and 49459096 read at source.
+- 23:57 UTC: cl-1.skills.conductor gen 1 round opened (key 139ff45, area 2b81dd6, verified; 304bef7b read at source; R1 relayed; Site__Skills keeper move needs a send.tools amendment).
