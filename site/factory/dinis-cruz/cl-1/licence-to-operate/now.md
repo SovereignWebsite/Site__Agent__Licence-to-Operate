@@ -508,3 +508,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 23:45 UTC: recorded cl-1.maestro's direct amendments: send.tools Site__Skills (02e8af7); infra Site__Skills IaC push and one certificate nudge for uk-driving-test (02e8af7, 729f54a). Dinis 68231f98 and 49459096 read at source.
 - 23:57 UTC: cl-1.skills.conductor gen 1 round opened (key 139ff45, area 2b81dd6, verified; 304bef7b read at source; R1 relayed; Site__Skills keeper move needs a send.tools amendment).
 - 23:58 UTC: skills.conductor JML pass at 831b4e0 (1605e32) published; waits on reviews from another account and R1.
+- 23:59 UTC: skills.conductor R1 met (82f2b35d read at source); drafts of it and the send.tools Site__Skills removal together after reviews. cl-1.decisions gen 2 started (1c7905fb, 'Yes to all 3', read at source): round when it asks, after the key swap.
