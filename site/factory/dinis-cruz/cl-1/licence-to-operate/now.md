@@ -480,3 +480,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:33 UTC 29 Dec: context_usage 208101 (compacted since 28 Dec), cost_usd 220.98. cl-1.send.tools gen 1 round opened (key 9413ba8, area c4ceef7, verified; basis 3d4dfbf5 read at source); reviews to ask via cl-1.maestro.
 - 13:34 UTC: send.tools JML published (Site__Agent__JML b226290, verified): conditions, JML-ST1 blocking (no title); JML-ST4 Issues__Send only until Dinis names the site push.
 - 13:38 UTC: send.tools round: JML-ST4 scope added for reviewers; ST1 to ST3 fixed at ebb4aaa per the agent, cl-1.jml re-check pending.
+- 13:38 UTC: send.tools JML re-check pass at ebb4aaa (Site__Agent__JML b03a1ab) published; JML-ST4 open, not blocking. Waits on account C reviews.
