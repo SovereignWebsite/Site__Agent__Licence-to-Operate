@@ -503,3 +503,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 22:45 UTC: send.tools asks to add Site__Tool; Dinis 48548c27 (infra's session) and 34d38862 read at source; amendment proposed to cl-1.maestro.
 - 22:49 UTC: amendments recorded: send.tools Site__Tool (1fc3eb0), infra second IaC job (a772e49); Site__Tool exists (IaC 722de2f). cl-1.rm.conductor gen 1 round to open when it asks.
 - 22:55 UTC: cl-1.rm.conductor gen 1 round opened (key da36617, area c691003, verified; bbd6c118, 639855c6, 4ac27a5e read at source; R1 met).
+- 22:56 UTC: rm.conductor JML published (bc749ef): conditions, JML-RM1 blocking.
