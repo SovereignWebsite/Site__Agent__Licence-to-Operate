@@ -497,3 +497,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 16:18 UTC: send.crm P1/P2: Dinis 56a41480 read at source; P2 met, P1 needs his word on the named basis; P3 to P5 open.
 - 16:26 UTC: send.crm P1 met (Dinis 9fd15d7f read at source). Open: P3, P4 second half, then P5.
 - 16:28 UTC: send.crm P4 second half read (50da3d2): met in design; one server run with the made-up vault asked before the amendment.
+- 16:45 UTC: send.crm P4 met (server run, only marks and fixed sentences). Only P3 left before the re-check.
