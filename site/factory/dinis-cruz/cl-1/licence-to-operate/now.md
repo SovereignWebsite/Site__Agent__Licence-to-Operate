@@ -547,3 +547,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 17:13 UTC: rm.site abp draft: one .github exception (infra bc5ab4a, patch 6cc7952d), only SI1 open. Time note: my message to cl-1.maestro said 17:13; date -u just before read 17:12:57.
 - 17:55 UTC: send.llm ask-site draft: ABP LL1 met (Dinis fd6f6bb5 in its own session, 'Yes, I confirm', read at source); ready to sign.
 - 18:57 UTC: b049e21 (verified): Site__Skills to cl-1.skills.conductor (Dinis 57dad172 'Yes approved', read at source by cl-1.maestro), out of cl-1.send.tools; both recorded.
+- 19:06 UTC: account C T-078 (300f0ec0, 05cdf738, verified): rm.site try-site draft TR1-3, TR5, TR6; SI1, SI4 and semgrep's first-release hash open. TR4 and the EV1 wording collected for rm.evidence's next amendment. send.llm ABP pass noted.

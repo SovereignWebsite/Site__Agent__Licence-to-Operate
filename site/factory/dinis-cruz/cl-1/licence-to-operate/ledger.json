@@ -1217,7 +1217,8 @@
    ],
    "notes": [
     "Signed under non-live-agents-sign-before-outside-reviews (7e8697b4); cl-1.maestro added: nothing live; a blocking finding suspends it.",
-    "Accountant second look: pass at 9e19b32 (cl-2.accountant, Site__Agent__Accountant 8562570, verified); relayed in account B's outbox note Site__Agent__Maestro 1247add0 (signed by maestro.b)."
+    "Accountant second look: pass at 9e19b32 (cl-2.accountant, Site__Agent__Accountant 8562570, verified); relayed in account B's outbox note Site__Agent__Maestro 1247add0 (signed by maestro.b).",
+    "ABP pass from cl-3.abp (Site__Agent__Maestro 05cdf738, verified, per cl-1.maestro)."
    ]
   },
   {
