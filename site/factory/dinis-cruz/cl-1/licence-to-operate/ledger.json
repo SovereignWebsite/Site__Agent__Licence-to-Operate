@@ -1341,13 +1341,14 @@
     "cl-1.security.semgrep reads the page that sends to the lane before it goes live (its yes on the lane's plan is given, with the condition that is kept here)",
     "behaviour policy and security reviews of another account: they follow"
    ],
-   "shown": null,
+   "shown": "Site__Agent__Dev dev dbbff0e (signature verified; sha256 equal to the record)",
    "owed": [
     "behaviour-policy (ABP) review of another account",
     "security review of another account"
    ],
    "notes": [
-    "Signed under non-live-agents-sign-before-outside-reviews; JML b347e1e, accountant cl-2.accountant 2f41705 (pass, verified). The lane part of cl-1.rm.conductor's amendment_evidence_vault ends in the same commit."
+    "Signed under non-live-agents-sign-before-outside-reviews; JML b347e1e, accountant cl-2.accountant 2f41705 (pass, verified). The lane part of cl-1.rm.conductor's amendment_evidence_vault ends in the same commit.",
+    "Agent reports (15:17Z) the lane made and tried with a made-up message, deleted again; semgrep's yes on the lane plan at 14:53Z per its now.md. Asked: the evidence that cl-1.rm.conductor's new vault existed and the conductor had said so before the lane was made (licence condition)."
    ]
   }
  ],
