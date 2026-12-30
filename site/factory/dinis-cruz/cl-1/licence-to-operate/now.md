@@ -526,3 +526,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:14 UTC: cl-2.accountant ae86146: rm.site and rm.picture pass, send.llm C2; drafts for rm.site and rm.picture ready to sign; send.llm draft updated (C2); rm.conductor step 2 counting condition per Dinis ad182815 (read at source).
 - 12:14 UTC: ISSUED cl-1.send.llm gen 1 (b456d8d, verified); outside reviews and accountant second look owed.
 - 12:15 UTC: time note: my two messages after c412933 said 12:15; date -u just before read 12:14:59.
+- 12:15 UTC: ISSUED cl-1.rm.site and cl-1.rm.picture gen 1 (7a42902, verified); outside reviews owed.
