@@ -524,3 +524,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:07 UTC: cl-1.rm.picture gen 1 round opened (key 2a9099b, area fecbb4d, verified; basis c35e02a5; non-live route).
 - 12:07 UTC: rm.picture JML pass (20a862e) published; R1 wording for rm.site and rm.picture per cl-1.maestro (names by the conductor, c238ccc). All three non-live drafts wait on cl-2.accountant.
 - 12:14 UTC: cl-2.accountant ae86146: rm.site and rm.picture pass, send.llm C2; drafts for rm.site and rm.picture ready to sign; send.llm draft updated (C2); rm.conductor step 2 counting condition per Dinis ad182815 (read at source).
+- 12:14 UTC: ISSUED cl-1.send.llm gen 1 (b456d8d, verified); outside reviews and accountant second look owed.
