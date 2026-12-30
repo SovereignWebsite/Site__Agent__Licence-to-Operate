@@ -522,3 +522,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:52 UTC: rm.conductor amended (290ddd8, verified): riskmandate.ai dev step 1 (admin pages, Gmail note), exception to 7e8697b4 on Dinis c35e02a5 (read at source). Outside reviews for both conductors marked needed.
 - 12:05 UTC: cl-1.rm.site gen 1 round opened (key 34a8ac9, area f2b98cc, verified; basis c35e02a5; non-live route; R1 relayed).
 - 12:07 UTC: cl-1.rm.picture gen 1 round opened (key 2a9099b, area fecbb4d, verified; basis c35e02a5; non-live route).
+- 12:07 UTC: rm.picture JML pass (20a862e) published; R1 wording for rm.site and rm.picture per cl-1.maestro (names by the conductor, c238ccc). All three non-live drafts wait on cl-2.accountant.
