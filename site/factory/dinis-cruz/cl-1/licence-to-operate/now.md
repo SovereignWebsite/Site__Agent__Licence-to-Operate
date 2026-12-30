@@ -551,3 +551,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 
 - 19:22 UTC 30 Dec: compaction reloaded (hook; restart.md top, now.md, get_session: 782,167 used before the boundary, cost_usd 311.66).
 - 19:23 UTC: rm.site try-site draft updated for cl-1.maestro (19:21Z): first release Site__Agent__Dev f1aba37 page.patch (SHA-256 3b3314ba… checked), policy.patch (2aee3ff0…, its own commit, only with Dinis's words), SI4 met (f1504b1, ed7e635; both signed, verified; note: rm.site's role does not name 'no cookie'). Open: SI1. abp-site draft (14e55c5) already carries infra's 517d4ced… (RS2 and the .github exception). Draft time corrected from 19:24Z to 19:23Z.
+- 19:24 UTC: try-site draft: first release written as semgrep's named hash (cl-1.maestro 19:23:51Z); known now Site__Agent__Dev 269ce01 page.patch d3353621… (signed by cl-1.rm.site, hash checked), tree 0b1b036c…; policy.patch semgrep yes 19:22Z, same bytes at 269ce01.
