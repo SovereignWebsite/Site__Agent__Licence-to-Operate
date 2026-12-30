@@ -1348,7 +1348,7 @@
    ],
    "notes": [
     "Signed under non-live-agents-sign-before-outside-reviews; JML b347e1e, accountant cl-2.accountant 2f41705 (pass, verified). The lane part of cl-1.rm.conductor's amendment_evidence_vault ends in the same commit.",
-    "Agent reports (15:17Z) the lane made and tried with a made-up message, deleted again; semgrep's yes on the lane plan at 14:53Z per its now.md. Asked: the evidence that cl-1.rm.conductor's new vault existed and the conductor had said so before the lane was made (licence condition)."
+    "Lane conditions met in order (per the agent, 15:21Z): cl-1.rm.conductor's message queued 14:57:01Z said the new vault exists with a key only it holds and the lane may go ahead; cl-1.security.semgrep's yes to the plan 14:52Z and to the changed text 14:54:57Z; licence signed 15:13Z; lane made between 15:14Z and 15:17Z and tried with a made-up message, deleted again."
    ]
   }
  ],
