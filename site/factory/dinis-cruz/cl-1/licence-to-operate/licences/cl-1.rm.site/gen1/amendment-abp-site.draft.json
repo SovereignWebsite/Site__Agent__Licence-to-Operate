@@ -12,7 +12,7 @@
   "No score on the site.",
   "Nobody named.",
   "No words of Dinis, or of an agent that he tried, without his yes to the exact words.",
-  "Nothing under .github/, with one exception: the one deploy workflow file of cl-1.infra's plan (Site__Agent__Infra bc5ab4a), at patch SHA-256 6cc7952d343ee3a95f1d76dfb178827be82633a5ee55c9c2d5d6b39853fee589, after cl-1.security.semgrep's yes and Dinis's yes; never main.",
+  "Nothing under .github/, with one exception: the one deploy workflow file of cl-1.infra's plan (Site__Agent__Infra 51e5d34), at patch SHA-256 517d4cedbac97a5e5a88872d8895cf9f02fee369c9331997cc5943be51026c1b (replaces the earlier 6cc7952d…), after cl-1.security.semgrep's yes and Dinis's yes; never main.",
   "The attach with push only after his yes in its session.",
   "Account C's behaviour-policy and security reviews for this scope come first.",
   "(Its own proposals) Work goes by a branch and a pull request to dev, merged only after cl-1.security.semgrep's yes to the exact commit and Dinis's yes in its session; never main, which puts the site live too, and without a tag.",
@@ -33,7 +33,7 @@
  "progress": {
   "SI2, RS1, RS3 to RS5": "in its role at Site__Agent__Dev 452bf0a and b4ba8cc (per cl-1.maestro)",
   "SI3": "two earlier sessions found: one on account A, idle since 4 October, Dinis told; the other is looked for by all maestros",
-  "RS2": "cl-1.infra's plan at Site__Agent__Infra bc5ab4a, patch SHA-256 6cc7952d343ee3a95f1d76dfb178827be82633a5ee55c9c2d5d6b39853fee589",
+  "RS2": "cl-1.infra's plan at Site__Agent__Infra 51e5d34, patch SHA-256 517d4cedbac97a5e5a88872d8895cf9f02fee369c9331997cc5943be51026c1b (corrected from 6cc7952d… at bc5ab4a)",
   "open": "SI1 only: Dinis's word naming the agent for the site"
  }
 }
