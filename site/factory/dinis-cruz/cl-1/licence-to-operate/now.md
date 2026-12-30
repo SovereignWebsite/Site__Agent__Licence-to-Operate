@@ -548,3 +548,6 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 17:55 UTC: send.llm ask-site draft: ABP LL1 met (Dinis fd6f6bb5 in its own session, 'Yes, I confirm', read at source); ready to sign.
 - 18:57 UTC: b049e21 (verified): Site__Skills to cl-1.skills.conductor (Dinis 57dad172 'Yes approved', read at source by cl-1.maestro), out of cl-1.send.tools; both recorded.
 - 19:06 UTC: account C T-078 (300f0ec0, 05cdf738, verified): rm.site try-site draft TR1-3, TR5, TR6; SI1, SI4 and semgrep's first-release hash open. TR4 and the EV1 wording collected for rm.evidence's next amendment. send.llm ABP pass noted.
+
+- 19:22 UTC 30 Dec: compaction reloaded (hook; restart.md top, now.md, get_session: 782,167 used before the boundary, cost_usd 311.66).
+- 19:23 UTC: rm.site try-site draft updated for cl-1.maestro (19:21Z): first release Site__Agent__Dev f1aba37 page.patch (SHA-256 3b3314ba… checked), policy.patch (2aee3ff0…, its own commit, only with Dinis's words), SI4 met (f1504b1, ed7e635; both signed, verified; note: rm.site's role does not name 'no cookie'). Open: SI1. abp-site draft (14e55c5) already carries infra's 517d4ced… (RS2 and the .github exception). Draft time corrected from 19:24Z to 19:23Z.

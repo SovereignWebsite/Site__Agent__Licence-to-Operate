@@ -26,7 +26,7 @@
  "before_signing": [
   "ABP SI1: Dinis names cl-1.rm.site as keeper of both sites (abp.sgit.ai and this one), in its own session or cl-1.maestro's (asked)."
  ],
- "updated_at": "2026-12-30T19:24Z",
+ "updated_at": "2026-12-30T19:23Z",
  "updated_for": "cl-1.maestro, 30 Dec 19:21Z: first release, policy.patch, SI4",
  "first_release": {
   "patch": "SovereignWebsite/Site__Agent__Dev f1aba37, drafts/rm.site/rm-102-try/page.patch",
