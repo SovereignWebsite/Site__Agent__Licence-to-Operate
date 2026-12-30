@@ -530,3 +530,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:16 UTC: send.llm licence shown (6fbaed4). Correction to my count today: cl-1.decisions gen 2 was a carry-forward, not under the non-live rule; new-rule licences today are rm.conductor, skills.conductor, send.llm, rm.site, rm.picture.
 - 12:20 UTC: rm.site and rm.picture licences shown (acb9fb4, bebd56d); all of today's new licences shown.
 - 13:26 UTC: rm.conductor side-page amendment signed (9ff4ceb, verified) and recorded; repairs draft 49cd845 waits for Dinis.
+- 14:41 UTC: drafts: rm.conductor evidence vault amendment; cl-1.rm.evidence licence (pending start, JML, accountant); send.tools amendment with account C TK1-TK6, A4, A5 (f0d6fe4, c814c62 verified). 1873ebb9 read at source.
