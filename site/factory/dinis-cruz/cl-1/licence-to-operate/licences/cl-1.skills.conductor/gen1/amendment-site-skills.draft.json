@@ -15,7 +15,9 @@
   "Security SK3: Each listing page says, above the install line: a skill runs with your permissions and can do what you can; what it asks for (tools, connectors, hosts, credentials); what was checked and what was not; and never 'safe', 'secure', 'verified' or 'approved'.",
   "Security SK4: Reading a skill: the reading covers every file it ships and every file it tells an agent to run or fetch; a skill that installs or calls code by a moving name (unpinned package, curl into a shell, 'latest') is not listed.",
   "Security SK5: Skills from outside: the licence allows redistribution, the maker is named as they ask, and a weakness found goes to the maker privately on Dinis's word, never on the listing page first.",
-  "Security SK6: Its own repositories are public: nothing under .github/ from it; the branch settings check already asked of account A applies to Site__Skills too."
+  "Security SK6: Its own repositories are public: nothing under .github/ from it; the branch settings check already asked of account A applies to Site__Skills too.",
+  "Until account C answers on a skill whose keeper wants no copy: such a skill is listed with a copy at its hash, or with no install line (cl-1.maestro, 30 Dec 15:00Z)."
  ],
- "note_for_signer": "Security SK2 asks that a listed skill be COPIED into Site__Skills at its hash; the issuer's earlier suggestion was 'a link to its home, not a copy'. Account C's condition replaces that suggestion here."
+ "note_for_signer": "Security SK2 asks that a listed skill be COPIED into Site__Skills at its hash; the issuer's earlier suggestion was 'a link to its home, not a copy'. Account C's condition replaces that suggestion here.",
+ "progress": "Conditions written into its role and set-up at 94b9f42; waits for Dinis's yes to the plan."
 }
