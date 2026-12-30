@@ -515,3 +515,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 07:53 UTC: account B accountant reviews published for rm.conductor and skills.conductor (cl-2.accountant e64cc0d, C1, C2). Both drafts written, marked pending ABP and security; send.tools Site__Skills removal proposal beside them.
 - 10:14 UTC: accountant pass for rm.conductor (de427f8) and skills.conductor (ee079fd), cl-2.accountant 4b9d993; drafts updated; ABP and security still pending (Dinis's yes in account B).
 - 10:15 UTC: send.ambassador demo sites: 691c11f9 and a1913f6e read at source; amendment proposal written (made up and said so, invented names, static, no visitor data, no contact); waits on Dinis's yes to infra and the repositories.
+- 11:32 UTC: cl-1.send.llm gen 1 round opened (key c96087b, area fd879d5, verified; a36ca0d9 read at source, R1 met).
