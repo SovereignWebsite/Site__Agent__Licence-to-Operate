@@ -527,3 +527,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:14 UTC: ISSUED cl-1.send.llm gen 1 (b456d8d, verified); outside reviews and accountant second look owed.
 - 12:15 UTC: time note: my two messages after c412933 said 12:15; date -u just before read 12:14:59.
 - 12:15 UTC: ISSUED cl-1.rm.site and cl-1.rm.picture gen 1 (7a42902, verified); outside reviews owed.
+- 12:16 UTC: send.llm licence shown (6fbaed4). Correction to my count today: cl-1.decisions gen 2 was a carry-forward, not under the non-live rule; new-rule licences today are rm.conductor, skills.conductor, send.llm, rm.site, rm.picture.
