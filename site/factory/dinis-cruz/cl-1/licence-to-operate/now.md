@@ -511,3 +511,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 23:59 UTC: skills.conductor R1 met (82f2b35d read at source); drafts of it and the send.tools Site__Skills removal together after reviews. cl-1.decisions gen 2 started (1c7905fb, 'Yes to all 3', read at source): round when it asks, after the key swap.
 - 00:01 UTC: cl-1.decisions gen 2: carry-forward decided (key swap 26a08a7 by gen 1 key, area d339ef2 verified; 1c7905fb and 75eb2c0a read at source); draft = gen 1 licence with session, generation and key; waits on JML mover.
 - 00:03 UTC: cl-1.decisions gen 2 JML mover pass (d2421c0) published; draft ready for cl-1.maestro.
+- 00:04 UTC: ISSUED cl-1.decisions gen 2 (cl-1.maestro c9490f4, verified); gen 1's licence marked ended. rm.conductor and skills.conductor wait on account B reviewers (Dinis's yes there) or account C.
