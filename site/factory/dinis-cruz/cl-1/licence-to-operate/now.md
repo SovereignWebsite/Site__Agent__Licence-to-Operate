@@ -520,3 +520,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:34 UTC: new standing rule (Dinis 7e8697b4, read at source): non-live agents signed on JML + accountant, outside reviews follow. ISSUED rm.conductor and skills.conductor (e3a0872, verified); ABP and security owed. Site__Skills stays with send.tools for now.
 - 11:35 UTC: time correction: my three messages of this turn (rm.conductor, skills.conductor, cl-1.maestro) said 11:35; date -u just before read 11:34:51.
 - 11:52 UTC: rm.conductor amended (290ddd8, verified): riskmandate.ai dev step 1 (admin pages, Gmail note), exception to 7e8697b4 on Dinis c35e02a5 (read at source). Outside reviews for both conductors marked needed.
+- 12:05 UTC: cl-1.rm.site gen 1 round opened (key 34a8ac9, area f2b98cc, verified; basis c35e02a5; non-live route; R1 relayed).
