@@ -540,3 +540,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 14:59 UTC: account C outside reviews for rm.conductor and skills.conductor published (d0857427, 9e99b4c8, verified). Drafts: rm.conductor step 2 (RM1-RM5; sign when RC1-RC4 met); skills.conductor Site__Skills (SK1-SK2 ABP, SK1-SK6 security). send.usage C1 met; US1, S1 open.
 - 15:06 UTC: rm.conductor step 2 signed (18a5287, verified) on cl-3.abp 9a9c5c07; repairs draft closed. Skills draft: SK2 link-only six conditions (6527c5fd, verified); waits for Dinis's yes to the plan.
 - 15:07 UTC: time note: my message to rm.conductor said 15:07; date -u just before read 15:06:58.
+- 15:14 UTC: ISSUED cl-1.rm.evidence gen 1 (d06aef7, verified; accountant 2f41705 verified); rm.conductor's lane part ends in the same commit (recorded). Outside reviews owed.
