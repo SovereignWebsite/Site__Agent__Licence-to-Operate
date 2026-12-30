@@ -531,3 +531,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:20 UTC: rm.site and rm.picture licences shown (acb9fb4, bebd56d); all of today's new licences shown.
 - 13:26 UTC: rm.conductor side-page amendment signed (9ff4ceb, verified) and recorded; repairs draft 49cd845 waits for Dinis.
 - 14:41 UTC: drafts: rm.conductor evidence vault amendment; cl-1.rm.evidence licence (pending start, JML, accountant); send.tools amendment with account C TK1-TK6, A4, A5 (f0d6fe4, c814c62 verified). 1873ebb9 read at source.
+- 14:43 UTC: send.tools amended (cdb27d8, verified): TK1-TK6, A4, A5; .github/ci exception ends. send.llm accountant second look pass (1247add0, verified). Evidence vault draft: write key held by rm.conductor until sealed to rm.evidence.
