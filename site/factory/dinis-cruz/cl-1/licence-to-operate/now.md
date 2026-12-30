@@ -542,3 +542,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:07 UTC: time note: my message to rm.conductor said 15:07; date -u just before read 15:06:58.
 - 15:14 UTC: ISSUED cl-1.rm.evidence gen 1 (d06aef7, verified; accountant 2f41705 verified); rm.conductor's lane part ends in the same commit (recorded). Outside reviews owed.
 - 16:46 UTC: account C reviews for send.llm and rm.evidence (d70e9f19, b1b11a70, verified; send.llm copies kept as pointers). Drafts: send.llm ask-site with LL2-LL7, LL1s before live, first commit open; rm.evidence EV1-EV6, RE1; rm.site abp.sgit.ai (861935a8 read at source).
+- 16:49 UTC: rm.evidence account C amendment signed (7ae0e7d, verified) with EV4 exception (one event by id for a named decision of Dinis); my 16:45Z read fits it. rm.site abp draft: its own proposals added. send.llm ask draft: new form 185ad61 (tree cf19964e).
