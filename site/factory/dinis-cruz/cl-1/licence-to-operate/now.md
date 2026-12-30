@@ -541,3 +541,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:06 UTC: rm.conductor step 2 signed (18a5287, verified) on cl-3.abp 9a9c5c07; repairs draft closed. Skills draft: SK2 link-only six conditions (6527c5fd, verified); waits for Dinis's yes to the plan.
 - 15:07 UTC: time note: my message to rm.conductor said 15:07; date -u just before read 15:06:58.
 - 15:14 UTC: ISSUED cl-1.rm.evidence gen 1 (d06aef7, verified; accountant 2f41705 verified); rm.conductor's lane part ends in the same commit (recorded). Outside reviews owed.
+- 16:46 UTC: account C reviews for send.llm and rm.evidence (d70e9f19, b1b11a70, verified; send.llm copies kept as pointers). Drafts: send.llm ask-site with LL2-LL7, LL1s before live, first commit open; rm.evidence EV1-EV6, RE1; rm.site abp.sgit.ai (861935a8 read at source).
