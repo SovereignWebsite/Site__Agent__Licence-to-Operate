@@ -509,3 +509,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 23:57 UTC: cl-1.skills.conductor gen 1 round opened (key 139ff45, area 2b81dd6, verified; 304bef7b read at source; R1 relayed; Site__Skills keeper move needs a send.tools amendment).
 - 23:58 UTC: skills.conductor JML pass at 831b4e0 (1605e32) published; waits on reviews from another account and R1.
 - 23:59 UTC: skills.conductor R1 met (82f2b35d read at source); drafts of it and the send.tools Site__Skills removal together after reviews. cl-1.decisions gen 2 started (1c7905fb, 'Yes to all 3', read at source): round when it asks, after the key swap.
+- 00:01 UTC: cl-1.decisions gen 2: carry-forward decided (key swap 26a08a7 by gen 1 key, area d339ef2 verified; 1c7905fb and 75eb2c0a read at source); draft = gen 1 licence with session, generation and key; waits on JML mover.
