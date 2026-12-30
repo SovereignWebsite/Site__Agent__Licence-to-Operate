@@ -536,3 +536,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 14:49 UTC: cl-1.rm.evidence gen 1 round opened (key 267b7e9, area aaef3c5 in Site__Agent__Dev, verified); draft updated; access key for the vault open (Dinis's word).
 - 14:50 UTC: rm.evidence JML pass (b347e1e); draft: keeps the existing vault, creates only the lane; access = this account's Send access added by the proxy, never seen. Waits on accountant.
 - 14:54 UTC: rm.evidence draft re-split (semgrep: lane reader holds no vault key): rm.conductor keeps and writes vault agqn1h1i; rm.evidence only the lane; nothing from the lane leaves without Dinis's yes to the exact words.
+- 14:55 UTC: rm.conductor evidence-vault change signed (68fc66a, verified): a new vault with a new writing key replaces the old one; rm.evidence draft: lane only after the new vault exists and rm.conductor says so.
