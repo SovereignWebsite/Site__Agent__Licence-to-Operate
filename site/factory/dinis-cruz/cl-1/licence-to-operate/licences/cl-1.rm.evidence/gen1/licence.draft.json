@@ -33,6 +33,7 @@
   "All conditions of amendment_evidence_vault (Site__Agent__Maestro__Claude__1 bc3f898) apply in full; this agent alone holds the keys.",
   "A public vault is something live: before the first run goes into the public vault, cl-1.security.semgrep looks at that first folder once; the outside reviews follow.",
   "Keys of the vault and the lane are held by this agent and handed over only encrypted to the recipient's published key.",
+  "Keys in use: this agent alone USES the writing key of agqn1h1i and the reading key of the lane. cl-1.maestro holds one sealed copy of each, as a spare for a new generation only, never opened, and never reads the lane; cl-1.rm.conductor deletes its copy of the writing key once this agent has written with its own (cl-1.maestro, 30 Dec 14:52Z).",
   "Access: the Send access that this account already uses for its vaults, added by the environment's proxy; for vault agqn1h1i and the one lane only; the agent never holds, sees or prints it (cl-1.maestro, 30 Dec 14:50Z; Dinis asked for this vault and lane himself, 1873ebb9, 6b6d312f; cl-1.maestro tells him, and ends it if he disagrees). No other credential is used.",
   "What Dinis writes in the lane stays private; it is copied to the public vault only with his yes, quoted with its event.",
   "No account connected, nothing paid, no model call that costs money without a quote and Dinis's yes; any paid or metered service present is a paid run.",
