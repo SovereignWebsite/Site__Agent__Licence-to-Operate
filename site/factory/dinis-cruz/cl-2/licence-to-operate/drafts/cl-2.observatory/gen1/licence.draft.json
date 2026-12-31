@@ -41,14 +41,16 @@
     "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
-    "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
+    "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
+    "Accountant: the only schedule is the publication workflow's two daily slots (not one of the agent's own); a manual run counts and goes on the cost line."
   ],
   "not_carried_from_cl1": [
     "The first-publication conditions of cl-1 (exact patches, one push, the reset rule): done or to be checked in the hand-over before anything is run."
   ],
   "open": [
     "Which workflow files this agent may change, if any, needs Dinis's words.",
-    "setup.json to agent.setup/1 before the round."
+    "setup.json to agent.setup/1 before the round.",
+    "The two daily slots are named from the workflow file before the round."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -56,5 +58,6 @@
   },
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observatory/gen1/licence.json"
-  ]
+  ],
+  "revised_at": "2026-12-31T13:52Z"
 }

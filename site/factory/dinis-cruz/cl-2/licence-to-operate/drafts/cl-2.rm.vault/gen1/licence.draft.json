@@ -56,7 +56,8 @@
   "open": [
     "How account B reaches the vault server, and Dinis's yes in this agent's session for that use.",
     "One yes per run or per group of runs: Dinis's to answer.",
-    "What happens to the old vault and account A's writing key when this licence is signed."
+    "What happens to the old vault and account A's writing key when this licence is signed.",
+    "Who runs and pays for the vault server, and any size limit (cl-2.accountant)."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -65,5 +66,6 @@
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.vault/gen1/licence.draft.json",
     "Site__Agent__Dev 0c8ff01c (hand-over)"
-  ]
+  ],
+  "revised_at": "2026-12-31T13:52Z"
 }
