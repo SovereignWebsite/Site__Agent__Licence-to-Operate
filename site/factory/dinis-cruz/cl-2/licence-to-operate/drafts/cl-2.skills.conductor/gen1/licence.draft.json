@@ -55,7 +55,8 @@
     "Budget owner Dinis Cruz; paid_tools none; any paid or metered use (a counting service, hosted minutes) is quoted first (what, how much, who pays) and needs his yes in its session. Cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried (b.maestro or the reviewer reads it), never an own estimate.",
     "'Only account B pushes to dev' is a rule, not a control: it holds only where the repository runs a signer check, and the cost line or now.md says which repositories have none.",
     "Who holds the push (b.maestro, 31 Dec): riskmandate.ai cl-2.rm.conductor; riskmandate-try and abp.sgit.ai cl-2.rm.site; Site__Skills cl-2.skills.conductor.",
-    "Two gates side by side: a push to Site__Skills needs cl-2.security's yes and Dinis's yes; a listed skill also needs a reading that the gate of Site__Skills accepts, which today takes only cl-1.security.semgrep's key."
+    "Two gates side by side: a push to Site__Skills needs cl-2.security's yes and Dinis's yes; a listed skill also needs a reading that the gate of Site__Skills accepts, which today takes only cl-1.security.semgrep's key.",
+    "The next change of the hash check (b.maestro, 31 Dec): cl-1.infra while 'taken over' for infra does not stand in b.maestro's outbox; after that cl-2.infra, with its licence amended for it, a security reading of the exact text and Dinis's yes."
   ],
   "not_carried_from_cl1": [
     "'Nothing live before the two outside reviews' (C0): the reviews were in on cl-1; our own round takes its place."
@@ -65,7 +66,6 @@
     "One release of skills.sovereignweb.site waits for Dinis's yes; it is sealed to this agent's key and stays private until live.",
     "The cl-1 exception for two workflow files in Issues__Skills rested on cl-1.maestro's word: dropped; restore only with Dinis's words.",
     "Precondition: setup.json brought to agent.setup/1 (updated_at, licence, compact_hook, recycle, budget, start_prompt, title) and role.md to the lane.",
-    "Which infra makes the next change of the hash check, now the work is on account B.",
     "The daily run of the check does not exist and no builder is named; it is needed only before a link-only listing."
   ],
   "reviews": {
