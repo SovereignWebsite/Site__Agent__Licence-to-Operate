@@ -103,7 +103,7 @@ if os.environ.get('LTO_DRAFT'):
     raw=open(os.environ['LTO_DRAFT'],'rb').read()
     assert hashlib.sha256(raw).hexdigest()==os.environ['LTO_DRAFT_SHA'],'draft is not the reviewed text'
     dr=json.loads(raw); assert dr['agent']==aid and dr['session'].endswith(sess) and dr['generation']==g
-    for x in ('lane','scope','conditions','valid_until','grant'):
+    for x in ('lane','scope','conditions','valid_until','grant','grant_dev'):
         if x in dr: lic[x]=dr[x]
     lic['r1']=os.environ['LTO_R1']; lic['draft']={"path":os.environ['LTO_DRAFT'],"sha256":os.environ['LTO_DRAFT_SHA']}
     dec['r1']=lic['r1']; dec['draft']=lic['draft']; json.dump(dec,open(out+'/decision.json','w'),indent=2,ensure_ascii=False)

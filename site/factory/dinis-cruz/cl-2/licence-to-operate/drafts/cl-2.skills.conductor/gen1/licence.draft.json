@@ -88,5 +88,6 @@
   "notes": [
     "The gate of Site__Skills and the recipe on its page take only the key of cl-1.security.semgrep (Site__Agent__Security site/keys/cl-1.security.semgrep.json, signing sha256:38b637fa67c2ce1f), so its reading stays needed in practice. A fact, not a condition of this licence."
   ],
-  "grant": "Dinis, b.maestro gen 14's session, 2026-12-31T13:41:37Z, event 1d22b373-390b-4541-84d2-ac9a6a956868 (read at source): 'The cl-2 agents that take over riskmandate.ai, riskmandate-try, Site__Skills and abp.sgit.ai may attach those repos with push and push to dev. Each release still needs security's yes and mine. Send stays with cl-1.'"
+  "grant": "Dinis, b.maestro gen 14's session, 2026-12-31T13:41:37Z, event 1d22b373-390b-4541-84d2-ac9a6a956868 (read at source): 'The cl-2 agents that take over riskmandate.ai, riskmandate-try, Site__Skills and abp.sgit.ai may attach those repos with push and push to dev. Each release still needs security's yes and mine. Send stays with cl-1.'",
+  "grant_dev": "Dinis, b.maestro gen 14's session, 2026-12-31T17:39:23Z, event 29cca4ab-7616-852d-aa1b-60029e2b926f (read at source): 'And I'm now authorising you and cl-2 agents to push to dev'. b.maestro reads it as: dev of the repositories each job names; never main; where dev is live a push is a release and needs security's reading and Dinis's yes that names it; not an answer on infra's amendments."
 }
