@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 21:52 UTC: cl-2.infra amendment 2 is 285f0a32 with four passes (jml c314747, abp 7955674, accountant 687f1f5, security from account C: Maestro 03fe5cc account-c/licence/security-accountant/account-b/cl-2.infra/gen2/amendment-2.security.json, key cl-3.security-accountant). Waits only for Dinis's yes (both hashes, the way back, Site__Skills attached) after sk-29 is live; check listing.json then.
+
 - 21:33 UTC: cl-2.infra amendment 2 (440add42): jml, abp, accountant pass; security from account C (cl-2.security has an interest, asked b.maestro); Dinis's yes naming both patch hashes; recompute listing.json when sk-29 is live; confirm Site__Skills' signer check accepts infra's key before the first push.
 
 - 21:11 UTC: cl-2.infra amendment 1 (a15876fb, 5ed5ae7) has four passes (jml 16c4182, abp head of dev, security dfde342, accountant f021776). Waits only for Dinis's yes naming each push (asked in infra's session; b.maestro sends the event). Then publish reviews into licences/cl-2.infra/gen2/amendments/1/, write amendment.json as for observability (scratchpad amend_obs.sh), ledger.
