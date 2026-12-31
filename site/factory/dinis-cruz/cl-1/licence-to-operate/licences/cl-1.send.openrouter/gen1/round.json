@@ -36,6 +36,10 @@
   {
    "at": "2026-12-31T15:44Z",
    "note": "Pushes to Site__Platform__Openrouter dev, per the agent: 966071a (~15:38Z, runs green; 0005 and its public signing key site/keys/cl-1.send.openrouter.json); b0422b2 (~15:40Z, its tests stopped the deploy, nothing of it live). Next: 2c593e3e (repair and Labs page), waiting for semgrep, named to cl-1.maestro. New words of Dinis, 15:39:00Z, event 05a97a8d (read at source): image manipulation in the browser, pay per image; giving somebody an image with an open key, or sending an open key to a person's public key; own disposable keys; a page to manage OpenRouter keys from our website."
+  },
+  {
+   "at": "2026-12-31T15:49Z",
+   "note": "Per the agent: 2c593e3e pushed to Site__Platform__Openrouter dev at 15:46Z, live as v0.1.9, run green; semgrep's yes at that hash 15:45:30Z; named to cl-1.maestro before; basis 501f54ea (cl-1.maestro's decision). The agent writes the short design for parts b and c, for semgrep at its hash."
   }
  ]
 }
