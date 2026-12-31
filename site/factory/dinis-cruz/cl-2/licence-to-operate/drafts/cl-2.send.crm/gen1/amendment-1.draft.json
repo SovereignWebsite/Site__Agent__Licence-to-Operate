@@ -1,0 +1,23 @@
+{
+  "status": "DRAFT amendment, not issued: needs four reviews of this text",
+  "agent": "cl-2.send.crm@dinis",
+  "generation": 1,
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.crm/gen1/licence.json",
+    "sha256": "614e7365f394ed97a98e810dd8466c50347173598584afb1fd4ed3a4cad4b835"
+  },
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2026-12-31T23:46Z",
+  "changes": [
+    {
+      "part": 1,
+      "adds": "the standing yes on vaults, for its one new vault",
+      "text": "It may use the SG/Send upload access token present in its environment to create its one new private vault with made-up people, push to it and keep it up to date, on the server its draft work uses (dev.send.sgraph.ai), for its own work and nothing else. This use is excepted from the licence's conditions on testing the app and on credentials present, which hold for everything else. It never prints, commits or passes on the token; the vault's key is kept only sealed, with a sealed spare for b.maestro. Made-up people only. No other vault, server or use; nothing on what a vault may hold is widened.",
+      "stands_on": "Dinis, 16 December 2026 00:22:11Z, event fe38cd10-9895-8998-a1d8-c593b1dd0be1 (session session_01Kw9UwB1JYkjE9qvn1B411H), read at source: 'Yes You guys don't need to ask again ... It's okay for everybody here ...'; recorded in Site__Agent__Maestro CLAUDE.md as a standing yes for every account B agent to create and push SG/Send vaults with that token. The question before it named one push of one agent; the breadth rests on his words 'everybody here' and on that record. cl-2.send.crm reports that the token is, by name and environment, the same one; it cannot tell whether the value changed since."
+    }
+  ],
+  "not_changed": "Nothing else in the licence changes; the two handed-over vaults stay outside it.",
+  "reviews": {
+    "asked": "all four, of this text"
+  }
+}
