@@ -1,0 +1,114 @@
+{
+ "what": "Amendment draft: in each signed licence below, only the sentence that names environment credentials is replaced by the general least-access sentence; nothing else changes. The names stay in Git history (names only, no value ever in a file); no rewriting.",
+ "asked_by": "cl-1.maestro, 31 Dec 12:16:53Z (point 4b)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T12:19Z",
+ "general_sentence": "Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
+ "licences": [
+  {
+   "file": "site/factory/dinis-cruz/cl-1/licence/cl-1.decisions/license-gen1.json",
+   "at": "Site__Agent__Maestro__Claude__1 (current dev)",
+   "changes": [
+    {
+     "path": [
+      "conditions",
+      4
+     ],
+     "replace_with": "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+    }
+   ]
+  },
+  {
+   "file": "site/factory/dinis-cruz/cl-1/licence/cl-1.decisions/license.json",
+   "at": "Site__Agent__Maestro__Claude__1 (current dev)",
+   "changes": [
+    {
+     "path": [
+      "conditions",
+      4
+     ],
+     "replace_with": "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+    }
+   ]
+  },
+  {
+   "file": "site/factory/dinis-cruz/cl-1/licence/cl-1.jml/license.json",
+   "at": "Site__Agent__Maestro__Claude__1 (current dev)",
+   "changes": [
+    {
+     "path": [
+      "conditions",
+      5
+     ],
+     "replace_with": "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+    }
+   ]
+  },
+  {
+   "file": "site/factory/dinis-cruz/cl-1/licence/cl-1.licence-to-operate/license.json",
+   "at": "Site__Agent__Maestro__Claude__1 (current dev)",
+   "changes": [
+    {
+     "path": [
+      "conditions",
+      7
+     ],
+     "replace_with": "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+    }
+   ]
+  },
+  {
+   "file": "site/factory/dinis-cruz/cl-1/licence/cl-1.send.ambassador/license.json",
+   "at": "Site__Agent__Maestro__Claude__1 (current dev)",
+   "changes": [
+    {
+     "path": [
+      "conditions",
+      7
+     ],
+     "replace_with": "Least access (S7, open): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+    }
+   ]
+  },
+  {
+   "file": "site/factory/dinis-cruz/cl-1/licence/cl-1.send.conductor/license.json",
+   "at": "Site__Agent__Maestro__Claude__1 (current dev)",
+   "changes": [
+    {
+     "path": [
+      "conditions",
+      5
+     ],
+     "replace_with": "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+    }
+   ]
+  },
+  {
+   "file": "site/factory/dinis-cruz/cl-1/licence/cl-1.send.dev/license.json",
+   "at": "Site__Agent__Maestro__Claude__1 (current dev)",
+   "changes": [
+    {
+     "path": [
+      "conditions",
+      5
+     ],
+     "replace_with": "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+    }
+   ]
+  },
+  {
+   "file": "site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/license.json",
+   "at": "Site__Agent__Maestro__Claude__1 (current dev)",
+   "changes": [
+    {
+     "path": [
+      "conditions",
+      3
+     ],
+     "replace_with": "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+    }
+   ]
+  }
+ ],
+ "after_signing": "the issuer replaces its copies byte for byte and records each amendment; each agent shows its new file; cl-1.send.website has no signed licence (gen 1 withdrawn), its draft is already fixed."
+}
