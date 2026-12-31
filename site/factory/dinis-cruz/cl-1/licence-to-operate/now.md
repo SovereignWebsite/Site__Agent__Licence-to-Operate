@@ -555,3 +555,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 
 ## 31 Dec 2026
 - 11:22 UTC: cl-1.send.conductor: Issues__Send #384 again (Dinis 8ca3a5d9, its session); asked which Send agents have a policy and licence. Table reviews/2026-12-31__send-licences-for-384.md (be8fd25; time corrected from 11:26 to 11:23), sent to it to post (I do not post on GitHub). cl-1.send.qa gen 1 starting; will ask for its round.
+- 11:25 UTC: send.conductor asked for yes/no lines for Dinis: sent DR1, DS1, CM1, TL1, US1 lines; told it confirmations count only in the agent's own session or cl-1.maestro's, and that dev-ops's security point and usage S1 are sealed (cl-1.maestro's to ask). Copied to cl-1.maestro.
