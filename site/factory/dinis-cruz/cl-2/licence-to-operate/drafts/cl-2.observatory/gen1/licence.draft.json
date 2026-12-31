@@ -32,7 +32,8 @@
     "ABP OT3: only public repositories are read, counted or named.",
     "Security OB6: activity.json holds counts, labels and cleaned agent headlines only.",
     "Accountant C1: a cost line in now.md from get_session. C3: runner minutes measured per job; ceiling 45 minutes a run (timeouts 30 + 15) and 90 a day; the repository is public.",
-    "Security OB1: a headline only for a commit whose Agent label is one of our published agents with an active key, and only in organisations where only our agents commit (SovereignWebsite, SovereignWeb-Site); in SGit-AI every commit is a count until the export can check signatures.",
+    "OB1 (cl-2.security), interim: a headline is taken only from a signed commit whose Agent label names one of our published agents with an active key, in SovereignWebsite or SovereignWeb-Site; an unsigned commit, and every commit in any other organisation, is only a count. The signature is not yet checked against the key, so the label is a claim: the page says so beside the headlines and calls none of them verified.",
+    "OB1a, task of cl-2.observatory: the collector verifies each commit's signature against that agent's active key before taking its headline, due 30 days after this licence is signed; if it is not done by then, headlines stop and counts continue until it is.",
     "Never starts or archives sessions.",
     "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
     "One hand pushes to one site: until its 'taken over' stands in b.maestro's outbox, the agent on account A holds the job and this agent pushes nothing to that site.",
@@ -45,7 +46,6 @@
     "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
     "Accountant: the only schedule is the publication workflow's two daily slots (not one of the agent's own); a manual run counts and goes on the cost line.",
     "OT1 (cl-2.security): every script the workflow runs with a write token (today the collector observatory.mjs) changes only after cl-2.security's yes to the exact hash, like the workflow itself.",
-    "OB1 (cl-2.security): a headline is taken only when the commit's signature verifies against that agent's active key; an Agent trailer alone is not enough.",
     "Before issue: setup.json is agent.setup/1 with licence, compact_hook, recycle and budget.",
     "Collector, first changes: cl-1.security.semgrep's yes to the two patches at their exact hashes, 78d8de1c... (scrubLog step) and 1fc573fa57982db7... (stop on a short repository list), recorded in Site__Agent__Security (its now.md, 08766f8). Later changes: cl-2.security."
   ],
@@ -56,7 +56,7 @@
     "The workflow still runs the collector from cl-1/observatory/; moving that path is a change under .github/ that needs Dinis's words.",
     "The workflow's two daily slots are 03:17 and 14:47 UTC (read from the file).",
     "b.maestro to say whether attaching a maestro's repository (cl-4.abp's draft rule R17) has been decided.",
-    "OB1 asks for signature verification, which the collector does not do today: cl-2.security asked for its word."
+    "Whether the collector can see that a commit is signed: cl-2.observatory to say; if not, cl-2.security rewords OB1."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -65,5 +65,5 @@
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observatory/gen1/licence.json"
   ],
-  "revised_at": "2026-12-31T15:11Z"
+  "revised_at": "2026-12-31T15:12Z"
 }
