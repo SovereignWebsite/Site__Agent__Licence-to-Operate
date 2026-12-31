@@ -665,3 +665,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:29 UTC: lane now send.* plus maestro, jml, decisions, semgrep, me (role.md). Marked 'moving': infra, rm.conductor, skills.conductor, rm.site, rm.picture, rm.evidence, observatory. rm.conductor vault-ends: signed when cl-2.rm.vault's vault is up. semgrep Site__Skills-for-cl-2 exception drafted.
 - 13:30 UTC: cl-1.observatory shown f504376 at Site__Agent__Maestro 089d283 (verified, byte for byte).
 - 13:30 UTC: observatory shown 089d283 (f504376); first publication 46c56f86 at 13:20:44Z (verified), after licence and semgrep's 13:19Z naming. Account C confirmation due within a day.
+- 13:32 UTC: SIGNED e7cc2df (verified): semgrep Site__Skills-for-cl-2 exception; recorded; shown owed.
