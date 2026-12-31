@@ -579,3 +579,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:53 UTC: send.feedback draft: holder cl-1.send.design (hand-over, deletion, design's amendment to follow), feedback-part files listed; own branches not covered. Note on send.design in the ledger.
 - 11:54 UTC: send.feedback JML pass at eef9b28 (58fe544, verified). jml's b3102796 note: not read as covering a site push (before the agent existed; does not name it).
 - 11:55 UTC: correction: b3102796 is in cl-1.maestro's session (cl-1.jml; matches our send.design review), not send.design's as I wrote in the feedback draft and to cl-1.jml at 11:54. Fixed.
+- 11:56 UTC: send.feedback b61f0b9 (verified), JML pass e80c71e (verified). Draft waits the accountant. Agent asks for feedback-only branch push on the site: not in this licence.
