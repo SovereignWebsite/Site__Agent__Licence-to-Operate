@@ -670,3 +670,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:34 UTC: cl-1.send.persona shown 0181a95 at Site__Agent__Conductor e17f319 (verified, byte for byte).
 - 13:36 UTC: drafted one repositories-condition amendment for all account A licences except infra (proposals/2026-12-31__repositories-condition-amendment.draft.json); 12 have only a yes-gate, 7 none, 7 an absolute Never.
 - 13:38 UTC: SIGNED cc30af6 (verified): repositories condition in 26 licences; recorded, copies replaced; shown owed by 25 (mine recorded). Open: infra's own licence (draft), cl-1.maestro's own (via account C's issuer or Dinis), condition wording to cl-2's issuer.
+- 13:40 UTC: 25 agents asked to show cc30af6 (skills.conductor's session could not be started; message stored). infra repositories amendment drafted.
