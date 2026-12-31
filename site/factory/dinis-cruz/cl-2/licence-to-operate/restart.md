@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 22:11 UTC: Dinis's yes (b.maestro's session, 22:09:33Z, event e0ba932a): b.maestro's job, feedback's vault keys, commits name and are signed by their agent (co-author plain Claude; answers the trailer question). In review: b.maestro gen14 licence (7da61eac; I sign it after four passes, security from account C) and cl-2.send.feedback amendment 1 (152d9838). issue.py cannot issue b.maestro (mover, outside its R1 event list only if record made): use the tool with a new R1 record for e0ba932a.
+
 - 21:52 UTC: cl-2.infra amendment 2 is 285f0a32 with four passes (jml c314747, abp 7955674, accountant 687f1f5, security from account C: Maestro 03fe5cc account-c/licence/security-accountant/account-b/cl-2.infra/gen2/amendment-2.security.json, key cl-3.security-accountant). Waits only for Dinis's yes (both hashes, the way back, Site__Skills attached) after sk-29 is live; check listing.json then.
 
 - 21:33 UTC: cl-2.infra amendment 2 (440add42): jml, abp, accountant pass; security from account C (cl-2.security has an interest, asked b.maestro); Dinis's yes naming both patch hashes; recompute listing.json when sk-29 is live; confirm Site__Skills' signer check accepts infra's key before the first push.
