@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 21:10 UTC: cl-2.infra amendment 1 (two hook pushes, drafts/cl-2.infra/gen2, 3a1d8d77) in review; Dinis asked in infra's session. Amendment 2 later: the Skills gate, Site__Agent__Infra 0f9fab1 release-one.patch (63e43e8d...), four files (.github/ci/skill_check.py, skills-gate.sh, skills-keys/readers.json, site/skills/sgit/0.2.1/listing.json), one commit, after sk-29 is live + cl-2.security yes + Dinis by name; cl-2.skills.conductor checks.
+
 - 20:42 UTC: (lifted 20:46: account C T-110, Maestro 67d675d, the tool may run; neither repaired hook is live yet, Conductor 29838d01, Programme-Manager c9e4530f) DO NOT RUN was for ab3a48b. Then send.pm once its hook is live in Programme-Manager (b.maestro tells).
 
 - 20:20 UTC: tool may run again (account C T-106). Send 15 of 17 issued. Waiting: send.conductor (repaired hook live in Conductor repo), send.pm (cl-2.infra repairs Programme-Manager/ABP hook; NOT to be pinned as is), b.maestro's lane yes. Later amendments: crm spare key, llm model names, how_to_show --state.
