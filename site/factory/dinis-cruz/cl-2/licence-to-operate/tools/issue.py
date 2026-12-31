@@ -14,37 +14,43 @@ if not re.fullmatch(r'session_[A-Za-z0-9]{20,}',sess): sys.exit(f'bad session id
 kfull=subprocess.check_output(['git','-C',K,'rev-parse',kcommit+'^{commit}']).decode().strip()
 if not re.fullmatch(r'[0-9a-f]{40}',kfull): sys.exit(f'key commit not a full sha: {kfull!r}')
 kj=json.loads(subprocess.check_output(['git','-C',K,'show',f'{kfull}:{kpath}']))
+if os.environ.get('LTO_KEY_ENTRY'):  # a key listed in a shared keys file (the IaC team/keys.json): take that agent's one entry
+    hit=[x for x in kj['keys'] if x.get('agent')==os.environ['LTO_KEY_ENTRY'] and x.get('status')=='active']
+    assert len(hit)==1,'key entry'; kj=hit[0]
 if kj.get('session','').rsplit('/',1)[-1]!=sess: sys.exit(f"key file names another session: {kj.get('session')!r}")
 if kj.get('agent')!=aid: sys.exit(f"key file names another agent: {kj.get('agent')!r} (expected {aid!r})")
 # Compaction hook (Dinis Cruz, ~00:56 UTC 8 Dec 2026, in cl-2.aws.dev's session: "add the hook and let the ABP , JMP and LtO that this hook
 # is now one of the checks and capabilities that needs to happen for all new sessions"): the agent's home repository, at dev head, runs a
 # SessionStart hook whose matcher covers "compact", and the script it calls names this agent (its key file or key label), so its area is mapped.
-hc=subprocess.check_output(['git','-C',K,'rev-parse','origin/dev']).decode().strip()
-try: st=json.loads(subprocess.check_output(['git','-C',K,'show',f'{hc}:.claude/settings.json'],stderr=subprocess.DEVNULL))
-except Exception: sys.exit(f'compact hook: {krepo} has no .claude/settings.json at dev {hc[:7]}')
-cmds=[h.get('command','') for e in st.get('hooks',{}).get('SessionStart',[]) if 'compact' in str(e.get('matcher','')) for h in e.get('hooks',[])]
-if not cmds: sys.exit(f'compact hook: {krepo} .claude/settings.json has no SessionStart hook matching "compact"')
-scripts=sorted({m for c in cmds for m in re.findall(r'(?:\$CLAUDE_PROJECT_DIR/|\./)?((?:tools|\.claude)/[\w./-]+\.(?:sh|mjs|js|py))',c)})
-names={kpath.rsplit('/',1)[-1][:-5],str(kj.get('bundle',{}).get('label','')),aid.split('@')[0]}-{''}
-mapped=[]
-for s_ in scripts:
-    try: body=subprocess.check_output(['git','-C',K,'show',f'{hc}:{s_}'],stderr=subprocess.DEVNULL).decode('utf-8','replace')
-    except Exception: continue
-    if any(n.split('-sovereignwebsite')[0] in body for n in names): mapped.append(s_)
-    # Content, not only presence (cl-2.abp gen 4, 01:19 UTC 8 Dec; cl-2.security gen 6 150db03): the hook prints paths and public
-    # fingerprints only, so it must never open the private key folders.
-    bad=[p for p in ('.sw-secret','.sg-send','signing_private','private.pem') if p in body]
-    # Paths only: no printing of state-file text (cl-2.abp gen 4, 4b2fc08, 01:27 UTC 8 Dec).
-    bad+=[m.group(0)[:60] for m in re.finditer(r'\b(?:cat|head|tail|sed|awk|less|more|open\()[^\n]*\b(?:restart|now)\.md',body)]
-    if bad: sys.exit(f'compact hook: {s_} in {krepo} at {hc[:7]} opens private key material or prints state-file text ({"; ".join(bad)}); paths and public fingerprints only')
-# A hook kept by infra names no agent: it finds the area by session id in the public setup.json files (31 Dec 2026). That counts
-# as mapped only if the script does so and exactly one area's setup.json at dev head names this session (the key file does, above).
-if not mapped:
-    hit=subprocess.run(['git','-C',K,'grep','-l',sess,hc,'--','site/factory/*setup.json'],capture_output=True,text=True).stdout.split()
-    gen_=[s_ for s_ in scripts if all(x in subprocess.run(['git','-C',K,'show',f'{hc}:{s_}'],capture_output=True,text=True).stdout for x in ('CLAUDE_CODE_REMOTE_SESSION_ID','setup.json'))]
-    if len(hit)==1 and gen_: mapped=gen_
-if not mapped: sys.exit(f'compact hook: none of {scripts} in {krepo} at {hc[:7]} names {sorted(names)} (area not mapped)')
-compact_hook={"repository":krepo,"commit":hc,"settings":".claude/settings.json","scripts":mapped,"matcher":"compact"}
+if os.environ.get('LTO_HOOK_PENDING'):
+    compact_hook={"state":os.environ['LTO_HOOK_PENDING'],"checked":False}
+else:
+    hc=subprocess.check_output(['git','-C',K,'rev-parse','origin/dev']).decode().strip()
+    try: st=json.loads(subprocess.check_output(['git','-C',K,'show',f'{hc}:.claude/settings.json'],stderr=subprocess.DEVNULL))
+    except Exception: sys.exit(f'compact hook: {krepo} has no .claude/settings.json at dev {hc[:7]}')
+    cmds=[h.get('command','') for e in st.get('hooks',{}).get('SessionStart',[]) if 'compact' in str(e.get('matcher','')) for h in e.get('hooks',[])]
+    if not cmds: sys.exit(f'compact hook: {krepo} .claude/settings.json has no SessionStart hook matching "compact"')
+    scripts=sorted({m for c in cmds for m in re.findall(r'(?:\$CLAUDE_PROJECT_DIR/|\./)?((?:tools|\.claude)/[\w./-]+\.(?:sh|mjs|js|py))',c)})
+    names={kpath.rsplit('/',1)[-1][:-5],str(kj.get('bundle',{}).get('label','')),aid.split('@')[0]}-{''}
+    mapped=[]
+    for s_ in scripts:
+        try: body=subprocess.check_output(['git','-C',K,'show',f'{hc}:{s_}'],stderr=subprocess.DEVNULL).decode('utf-8','replace')
+        except Exception: continue
+        if any(n.split('-sovereignwebsite')[0] in body for n in names): mapped.append(s_)
+        # Content, not only presence (cl-2.abp gen 4, 01:19 UTC 8 Dec; cl-2.security gen 6 150db03): the hook prints paths and public
+        # fingerprints only, so it must never open the private key folders.
+        bad=[p for p in ('.sw-secret','.sg-send','signing_private','private.pem') if p in body]
+        # Paths only: no printing of state-file text (cl-2.abp gen 4, 4b2fc08, 01:27 UTC 8 Dec).
+        bad+=[m.group(0)[:60] for m in re.finditer(r'\b(?:cat|head|tail|sed|awk|less|more|open\()[^\n]*\b(?:restart|now)\.md',body)]
+        if bad: sys.exit(f'compact hook: {s_} in {krepo} at {hc[:7]} opens private key material or prints state-file text ({"; ".join(bad)}); paths and public fingerprints only')
+    # A hook kept by infra names no agent: it finds the area by session id in the public setup.json files (31 Dec 2026). That counts
+    # as mapped only if the script does so and exactly one area's setup.json at dev head names this session (the key file does, above).
+    if not mapped:
+        hit=subprocess.run(['git','-C',K,'grep','-l',sess,hc,'--','site/factory/*setup.json'],capture_output=True,text=True).stdout.split()
+        gen_=[s_ for s_ in scripts if all(x in subprocess.run(['git','-C',K,'show',f'{hc}:{s_}'],capture_output=True,text=True).stdout for x in ('CLAUDE_CODE_REMOTE_SESSION_ID','setup.json'))]
+        if len(hit)==1 and gen_: mapped=gen_
+    if not mapped: sys.exit(f'compact hook: none of {scripts} in {krepo} at {hc[:7]} names {sorted(names)} (area not mapped)')
+    compact_hook={"repository":krepo,"commit":hc,"settings":".claude/settings.json","scripts":mapped,"matcher":"compact"}
 if os.environ.get('LTO_CHECK_ONLY'): print('compact hook ok', compact_hook); sys.exit(0)
 agent_key={"repository":krepo,"file":kpath,"commit":kfull,"signing_fingerprint":kj['signing_fingerprint'],"encryption_fingerprint":kj.get('fingerprint')}
 S=os.environ.get('LTO_SCRATCH','/tmp/lto')+'/src-Site__Agent__Security'
