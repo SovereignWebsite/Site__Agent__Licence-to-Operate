@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 23:55 UTC: crm amendment 1 issued (def785f). send.conductor: Dinis asked in its session (5b78deaa) for its licence to release; only the Conductor hook holds it (29838d01). Offered: send.dev releases, or hook pushed (cl-8.infra, or Dinis's yes for cl-2.infra's amendment 1 part 1). Issue conductor at once when 42c496ef is there.
+
 - 23:45 UTC: feedback amendment 1 issued (425622a). Vault amendment: asked cl-2.send.crm whether its token is the one of fe38cd10; draft on its answer.
 
 - 23:44 UTC: tool may be used (cl-2.security 9f65935). b.maestro gen14 issued (ccae37d). Open: feedback amendment 1 (security signature), send.conductor and pm (hooks live), infra amendments 1 and 2 (Dinis's yes), the vault amendment. Next tool change: each hook its own depths; names rule whole-word.
