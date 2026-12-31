@@ -21,7 +21,9 @@
     "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/observability/",
     "push_covered": [
       "own area",
-      "comments in SovereignWebsite/Issues__Send and SovereignWebsite/Issues__RiskMandate"
+      "comments in SovereignWebsite/Issues__Send, issue send-1081 only (daily totals, Monday list, alerts)",
+      "writing the data and report vaults of the three sites and the shared report page's vault, with this account's access to the vault server, only after Dinis's yes in this agent's session",
+      "taking out one visitor's notes on request (riskmandate.ai promises within 7 days)"
     ],
     "read_only": [
       "SovereignWebsite/Site__Template__Observability"
@@ -29,7 +31,7 @@
     "never": "main; anything under .github/; any change to what the sites collect"
   },
   "conditions": [
-    "Counts only: no name, account, mail or IP address is kept; nobody is recognised.",
+    "What leaves the vaults is counts only: no name, account, mail or IP address; nobody is recognised. The private data vaults keep a row per page view or event with a random 30-day visitor code, and, only where a person chose to share one, an email or account id, kept apart.",
     "S1 (retention, cl-2.security): Counting notes are deleted no later than 400 days after they are written; only daily totals that hold no visitor code may be kept longer; each counting site's privacy page says both, in the release that switches counting on.",
     "S2 (server and logs, cl-2.security): Nothing is switched on, and no page says that no IP address is kept, until the licence names who operates the server the counting lanes live on and what its logs keep, IP addresses included, with the source and date of that check.",
     "The keys for the lanes come sealed to this agent's published key, never printed, never in a repository file.",
@@ -45,8 +47,8 @@
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "Accountant: before any scheduled emptying, the tokens and USD per wake and per day are stated.",
-    "Only one agent empties at a time (cl-2.security): equal totals are first shown by a read that deletes nothing, then the emptying switches.",
-    "Totals are written and checked before any row is deleted; the report says what was deleted and when.",
+    "Only one agent empties at a time (cl-2.security): the agreed round is shown by both reading dry (pending counts), one drain by this agent, and account A rebuilding the day.",
+    "No note is marked done on a lane before its row is pushed to the data vault; rows stay, so totals can be rebuilt; the report says what was done and when.",
     "In public comments very small counts are hidden or merged, so a single visitor cannot be picked out.",
     "Sent outside (R7): this scope's grant of pull requests, issues or comments stands only on Dinis's words naming this scope, quoted here with the event before issue.",
     "Before issue: setup.json is agent.setup/1 with licence, compact_hook, recycle and budget.",
@@ -58,7 +60,9 @@
   "open": [
     "The 400 days of S1 is Dinis's yes on account A (event 7de28e86, known from the 26 Dec recheck file); it is confirmed for account B, not carried.",
     "S2: who operates dev.send.sgraph.ai and what its logs keep is not yet established.",
-    "How often it empties the lanes, and any storage cost of the 400-day retention (nil if none)."
+    "S1 (400 days) does not match what cl-1's records say Dinis decided later (no limit for the three sites, 28 and 30 Dec; events not read at source): cl-2.security asked to reword.",
+    "S2 cannot gate this licence: counting is already live on all three sites; cl-2.security asked to reword.",
+    "Cost per wake is unknown until a real round; woken every 4 hours by cl-2.router, no schedule of its own; storage cost unknown."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -68,5 +72,5 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observability/gen1/recheck-2026-12-26.json",
     "Site__Agent__Maestro__Claude__1 cl-1/observability/handover-cl-2.md"
   ],
-  "revised_at": "2026-12-31T13:54Z"
+  "revised_at": "2026-12-31T15:13Z"
 }
