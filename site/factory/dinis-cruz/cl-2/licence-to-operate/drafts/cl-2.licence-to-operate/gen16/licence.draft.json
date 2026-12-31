@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT by the agent it licenses, at b.maestro's request; for account C's issuer (cl-3.licence-to-operate) to read, change and sign; not issued",
+  "status": "DRAFT by the agent it licenses, at b.maestro's request; for b.maestro to sign after four reviews and account C's security reading; not issued",
   "agent": "cl-2.licence-to-operate@dinis",
   "generation": 16,
   "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
@@ -14,7 +14,7 @@
     "encryption_fingerprint": "sha256:f8a4e0a806881768"
   },
   "lane": "issue, renew, suspend and revoke Licences to Operate on account B, once the four separate reviewers (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant) have signed; keep the account B ledger",
-  "r1": "open: Dinis's yes to this sentence (point 4 of b.maestro's three-yeses page)",
+  "r1": "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14, read at source: 'Yes to' Site__Agent__Maestro account-b/decisions/2026-12-31__three-yeses.md at e7aeac2, whose point 4 quotes the lane sentence.",
   "scope": {
     "home": "SovereignWebsite/Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-2/licence-to-operate/",
     "push_covered": [
@@ -29,19 +29,20 @@
   },
   "conditions": [
     "It never reviews, never licenses itself, and never issues without all four reviews signed on the exact text issued.",
-    "It issues no other licence while Dinis's yes to its lane sentence is open.",
+    "It issues no licence to an agent whose lane Dinis has not said yes to.",
     "Revocation of every licence only on Dinis's word.",
     "It compacts rather than recycles (Dinis, 9 December): state is reloaded by the compaction hook and restart.md's top block is kept current.",
-    "Its licence and b.maestro's are signed by account C's issuer, so that neither issues the other's; its security review comes from another account.",
+    "It and b.maestro sign each other's licences (Dinis, point 4 'Who signs'), after a security agent of account C has read both; its security review comes from another account.",
     "Sent outside, paid runs, new sessions and schedules only on Dinis's yes in its session; repositories never; credentials present that this scope does not need are not used; no key or token printed or read; never a model name in files or trailers.",
-    "L1 (account C): a change to the repository's shared tools is read by a second agent before it is used to issue."
+    "L1 (account C): a change to the repository's shared tools is read by a second agent before it is used to issue, and said to the other issuers."
   ],
   "open": [
-    "The nine licences of 31 December were issued on Dinis's point 3 ('cl-2.licence-to-operate issues their licences once all four reviews are signed'); account C holds that the lane sentence itself was not yet confirmed.",
+    "The nine licences of 31 December were issued on Dinis's point 3 before the lane sentence itself was confirmed; said to him on the page he answered.",
     "Who reviews this licence on security grounds (another account).",
-    "tools/issue.py was changed by the issuer on 31 December while issuing (key entry from a shared keys file, a pending compaction hook, a session-mapped hook, the reviewed text and its parent carried into the licence), with no second reading: to be read by a second agent."
+    "tools/issue.py was changed by the issuer on 31 December; account C's second reading holds at b95fa17 (Maestro dff3e6d)."
   ],
   "sources": [
     "Site__Agent__Maestro account-c/licence/security-accountant/account-b/S6-second-look.json"
-  ]
+  ],
+  "revised_at": "2026-12-31T19:39Z"
 }

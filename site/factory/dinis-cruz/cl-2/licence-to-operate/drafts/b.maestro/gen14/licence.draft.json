@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT mover review, not issued; for account C's issuer to sign",
+  "status": "DRAFT mover review, not issued; for cl-2.licence-to-operate to sign",
   "agent": "maestro.b@account-b.dinis",
   "generation": 14,
   "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
@@ -34,7 +34,9 @@
     "It compacts and reloads by the hook and does not recycle; a new generation only for a broken session or on Dinis's word (his words of 14 December, about 12:53 and 13:01 UTC, Site__Agent__Maestro CLAUDE.md).",
     "It gives no stand-in security review from now on; those go to another account.",
     "A relayed yes is quoted with its event id; an agent reads it at source before acting on it.",
-    "Its own licence is signed by account C's issuer, with its security review from another account."
+    "It and cl-2.licence-to-operate sign each other's licences (Dinis, 31 December 19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14, point 4 'Who signs'), after a security agent of account C has read both; its security review comes from another account.",
+    "The list of credentials present in its environment goes to Dinis by message before issue, and the licence records that it went (account C, M1).",
+    "Its ten past stand-in security reviews stay recorded as such; those that still back a live licence get a later second look from another account (account C, M2)."
   ],
   "open": [
     "The credentials present on the shared environment and which of them it may use (to be listed to Dinis by message, not in a public file).",
@@ -43,5 +45,5 @@
   "sources": [
     "Site__Agent__Maestro account-c/licence/security-accountant/account-b/S6-second-look.json"
   ],
-  "revised_at": "2026-12-31T18:12Z"
+  "revised_at": "2026-12-31T19:39Z"
 }
