@@ -5,6 +5,9 @@
 # The licence names the agent's own key (agent_key: repository, file, full publishing commit, signing_fingerprint), so a checker can
 # require the key it verifies to be the one licensed; a key swap needs a new licence (cl-2.aws.iam gen 2 and cl-2.security gen 4, 7 Dec 2026 ~23:06 UTC).
 import json,hashlib,subprocess,os,sys
+def need(ok,msg):  # explicit: an assert vanishes under python -O and PYTHONOPTIMIZE
+    if not ok: sys.exit(f'refused: {msg}')
+# Every check runs before the first write into the licence folder or the ledger.
 a,gen,aid,sess,parent,T,krepo,kpath,kcommit=sys.argv[1:10]; g=int(gen[3:])
 K=os.environ.get('LTO_SCRATCH','/tmp/lto')+'/src-'+krepo.split('/')[1]
 if not os.path.isdir(K): subprocess.run(['git','clone','-q','--depth','200','-b','dev',f'https://github.com/{krepo}',K],check=True)
@@ -16,7 +19,7 @@ if not re.fullmatch(r'[0-9a-f]{40}',kfull): sys.exit(f'key commit not a full sha
 kj=json.loads(subprocess.check_output(['git','-C',K,'show',f'{kfull}:{kpath}']))
 if os.environ.get('LTO_KEY_ENTRY'):  # a key listed in a shared keys file (the IaC team/keys.json): take that agent's one entry
     hit=[x for x in kj['keys'] if x.get('agent')==os.environ['LTO_KEY_ENTRY'] and x.get('status')=='active']
-    assert len(hit)==1,'key entry'; kj=hit[0]
+    need(len(hit)==1,'key entry: exactly one active entry for this agent'); kj=hit[0]
 if kj.get('session','').rsplit('/',1)[-1]!=sess: sys.exit(f"key file names another session: {kj.get('session')!r}")
 if kj.get('agent')!=aid: sys.exit(f"key file names another agent: {kj.get('agent')!r} (expected {aid!r})")
 # Compaction hook (Dinis Cruz, ~00:56 UTC 8 Dec 2026, in cl-2.aws.dev's session: "add the hook and let the ABP , JMP and LtO that this hook
@@ -63,9 +66,6 @@ out=f'{D}/licences/{a}/{gen}'; m=json.load(open(out+'/manifest.json'))
 # ABP R13 (Site__Agent__ABP 2c625db, 8 Dec 2026): at most 500 KB per file in Git; a larger file in the folder stops the issue (vault it, R12).
 big=[f'{r}/{n}' for r,_,fs in os.walk(out) for n in fs if os.path.getsize(f'{r}/{n}')>500*1024]
 if big: sys.exit(f'R13: files over 500 KB in {out}: {big}')
-os.makedirs(out+'/evidence',exist_ok=True); open(out+'/evidence/security-environment.json','wb').write(env)
-m['files']=[x for x in m['files'] if x['path']!='evidence/security-environment.json']
-m['files'].append({"path":"evidence/security-environment.json","sha256":hashlib.sha256(env).hexdigest(),"source_repository":"SovereignWebsite/Site__Agent__Security","source_commit":envc,"source_path":"site/factory/dinis-cruz/cl-2/security/licence/environment.json","signed_by":"cl-2.security@dinis","copied_at":T})
 revs={}
 for r in ["jml","abp","security","accountant"]:
     f=[x for x in m['files'] if x['path']==f'reviews/{r}.json'][0]; d=json.load(open(f'{out}/reviews/{r}.json'))
@@ -76,7 +76,8 @@ for r,v in revs.items():  # keep both steps when a review passed only after a fo
     v['shown']=f"conditions, then {fu}" if (fu and 'condition' in first.lower()) else ('conditions, then pass' if v['result']=='pass after follow-up' else v['result'])
 PASS={'pass','pass after follow-up'}  # the second literal: cl-2.security gen 5's form (8 Dec), same meaning as result_after_follow_up=pass
 import re  # cl-2.accountant gen 7's re-check form, e.g. 'pass (conditions met a1f72f5)' (gen 11 issuer, 8 Dec)
-assert all(v['result'] in PASS or re.fullmatch(r'pass[ ,]+\(?conditions? met [0-9a-f]{7,40}(?:, [0-9a-f]{7,40})*\)?',v['result']) for v in revs.values()),revs
+need(all(v['result'] in PASS or re.fullmatch(r'pass[ ,]+\(?conditions? met [0-9a-f]{7,40}(?:, [0-9a-f]{7,40})*\)?',str(v['result'])) for v in revs.values()),f'not four passes: { {r:v["result"] for r,v in revs.items()} }')
+for r,v in revs.items(): need(hashlib.sha256(open(f'{out}/{v["file"]}','rb').read()).hexdigest()==v['sha256'],f'review {r} is not the file in the manifest')
 # ABP denials (Dinis ~00:30 UTC 8 Dec, via b.maestro gen 12; shape by cl-2.abp gen 3, Site__Agent__ABP c0669ed, agreed by gen 5):
 # what the agent can reach but must not use, grouped by area, copied unchanged from the ABP review; never edited here.
 ab=json.load(open(f'{out}/reviews/abp.json')); den=(ab.get('generations',{}).get(gen) or {}).get('denials',ab.get('denials'))
@@ -90,7 +91,6 @@ if den is not None:
 dec={"agent":aid,"generation":g,"session":f"https://claude.ai/code/{sess}","decision":"issue","decided_by":me,"decided_at":T,"reviews":revs,
      "standing_notes":["Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's"],
      "basis":"all four reviewers signed pass"}
-json.dump(dec,open(out+'/decision.json','w'),indent=2,ensure_ascii=False)
 lic={"agent":aid,"session":f"https://claude.ai/code/{sess}","generation":g,"account":"cl-2 (account B)","parent":parent,
      "agent_key":agent_key,"compact_hook":compact_hook,"issued_by":me,"issued_at":T,"valid_until":f"end of this session (gen {g})","state":"issued","result":"licensed",
      "reviews":{r:f"{v['source_commit'][:7]} ({v['shown']})" for r,v in revs.items()},
@@ -103,24 +103,43 @@ lic={"agent":aid,"session":f"https://claude.ai/code/{sess}","generation":g,"acco
 if den is not None:
     lic['denials']=den
     lic['denials_source']={"review":"reviews/abp.json","sha256":revs['abp']['sha256'],"repository":"SovereignWebsite/Site__Agent__ABP","commit":revs['abp']['source_commit']}
-# A licence from a reviewed draft carries that exact text: LTO_DRAFT (path), LTO_DRAFT_SHA (its sha256, as reviewed), LTO_R1 (Dinis's words).
-if os.environ.get('LTO_DRAFT'):
-    raw=open(os.environ['LTO_DRAFT'],'rb').read()
-    assert hashlib.sha256(raw).hexdigest()==os.environ['LTO_DRAFT_SHA'],'draft is not the reviewed text'
-    dr=json.loads(raw); assert dr['agent']==aid and dr['session'].endswith(sess) and dr['generation']==g
-    for x in ('parent','lane','scope','conditions','valid_until','grant','grant_dev'):
-        if x in dr: lic[x]=dr[x]
-    r1=os.environ.get('LTO_R1','')
-    if not (re.search(r'session_[A-Za-z0-9]{20,}',r1) and re.search(r'\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b',r1)):
-        sys.exit("LTO_R1 must name the session (session_...) and the full event id of Dinis's words")
-    lic['r1']=r1; lic['draft']={"path":os.environ['LTO_DRAFT'],"sha256":os.environ['LTO_DRAFT_SHA']}
-    dec['r1']=lic['r1']; dec['draft']=lic['draft']; json.dump(dec,open(out+'/decision.json','w'),indent=2,ensure_ascii=False)
+# Every licence is a reviewed draft's exact text, and rests on Dinis's words. LTO_DRAFT (path), LTO_DRAFT_SHA (its sha256, as
+# reviewed), LTO_R1 (the sentence), LTO_R1_RECORD (path). The tool cannot know what an event says: the issuer reads each one at its
+# source with get_event and writes the record {"events":[{session, event_id, role, client_platform, text_sha256, read_at}]},
+# which is kept beside the licence as evidence/r1.json.
+for v in ('LTO_DRAFT','LTO_DRAFT_SHA','LTO_R1','LTO_R1_RECORD'): need(os.environ.get(v),f'{v} is not set')
+raw=open(os.environ['LTO_DRAFT'],'rb').read()
+need(hashlib.sha256(raw).hexdigest()==os.environ['LTO_DRAFT_SHA'],'draft is not the reviewed text')
+dr=json.loads(raw); need(dr.get('agent')==aid and str(dr.get('session','')).endswith(sess) and dr.get('generation')==g,'draft is for another agent, session or generation')
+for x in ('parent','lane','scope','conditions','valid_until','grant','grant_dev'):
+    if x in dr: lic[x]=dr[x]
+r1=os.environ['LTO_R1']; rec_raw=open(os.environ['LTO_R1_RECORD'],'rb').read(); ev=json.loads(rec_raw).get('events')
+need(isinstance(ev,list) and ev,'R1 record: no events')
+for e in ev:
+    es,ei=str(e.get('session','')),str(e.get('event_id',''))
+    need(re.fullmatch(r'session_[A-Za-z0-9]{20,}',es),'R1 record: session id')
+    need(re.fullmatch(r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}',ei) and set(ei)-set('0-'),'R1 record: full event id')
+    need(e.get('role')=='user','R1 record: the event is not a user turn')
+    need(e.get('client_platform'),'R1 record: no client_platform (a typed turn names the app it came from)')
+    need(re.fullmatch(r'[0-9a-f]{64}',str(e.get('text_sha256',''))),'R1 record: sha256 of the text')
+    need(re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?Z',str(e.get('read_at',''))),'R1 record: read_at')
+    need(es in r1 and ei in r1,'LTO_R1 must name the session and the full event id of each recorded event')
+lic['r1']=r1; lic['r1_record']={"path":"evidence/r1.json","sha256":hashlib.sha256(rec_raw).hexdigest()}
+lic['draft']={"path":os.environ['LTO_DRAFT'],"sha256":os.environ['LTO_DRAFT_SHA']}
+dec['r1']=r1; dec['r1_record']=lic['r1_record']; dec['draft']=lic['draft']
+L=json.load(open(D+'/ledger.json'))
+# Writes start here.
+os.makedirs(out+'/evidence',exist_ok=True)
+for fn,body,extra in [('evidence/security-environment.json',env,{"source_repository":"SovereignWebsite/Site__Agent__Security","source_commit":envc,"source_path":"site/factory/dinis-cruz/cl-2/security/licence/environment.json","signed_by":"cl-2.security@dinis","copied_at":T}),
+                      ('evidence/r1.json',rec_raw,{"written_by":"cl-2.licence-to-operate@dinis","written_at":T})]:
+    open(f'{out}/{fn}','wb').write(body); m['files']=[x for x in m['files'] if x['path']!=fn]
+    m['files'].append({"path":fn,"sha256":hashlib.sha256(body).hexdigest(),**extra})
+json.dump(dec,open(out+'/decision.json','w'),indent=2,ensure_ascii=False)
 json.dump(lic,open(out+'/licence.json','w'),indent=2,ensure_ascii=False)
 for fn in ['decision.json','licence.json']:
     b=open(f'{out}/{fn}','rb').read(); m['files']=[x for x in m['files'] if x['path']!=fn]
     m['files'].append({"path":fn,"sha256":hashlib.sha256(b).hexdigest(),"written_by":"cl-2.licence-to-operate@dinis","written_at":T})
 json.dump(m,open(out+'/manifest.json','w'),indent=2,ensure_ascii=False)
-L=json.load(open(D+'/ledger.json'))
 L['licences'].append({"agent":aid,"generation":g,"session":f"https://claude.ai/code/{sess}","state":"issued","state_at":T,"by":"cl-2.licence-to-operate@dinis","folder":f"licences/{a}/{gen}/","licence":f"licences/{a}/{gen}/licence.json"})
 json.dump(L,open(D+'/ledger.json','w'),indent=2,ensure_ascii=False); open(D+'/ledger.json','a').write('\n')
 print('issued',aid)
