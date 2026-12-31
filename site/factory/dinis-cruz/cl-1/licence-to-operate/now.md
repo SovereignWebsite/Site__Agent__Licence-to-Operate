@@ -590,3 +590,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:04 UTC: semgrep confirmed its yes to ecd4b85 at ~11:59Z, before the merge: order kept, message late; ledger updated.
 - 12:05 UTC: openrouter clean at 815233d (verified); Dinis 9466aecf (11:58:58Z, its session, read at source): code for sgit.ai and core API, easy OpenRouter key creation and sharing. Draft written; waits accountant, jml word on 815233d.
 - 12:07 UTC: openrouter JML 03b3766 (verified): pass for set-up; OR4: widened focus (9466aecf) by amendment later. Draft narrowed to the documentation lane.
+- 12:08 UTC: openrouter: page kept in the draft (cl-1.maestro); JML pass at 7b8e7df (3271edf, verified); keys work by amendment after semgrep reads the design.
