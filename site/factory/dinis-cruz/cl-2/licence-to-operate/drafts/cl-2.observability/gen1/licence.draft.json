@@ -30,8 +30,8 @@
   },
   "conditions": [
     "Counts only: no name, account, mail or IP address is kept; nobody is recognised.",
-    "S1 (retention): to be worded by cl-2.security. Material: Dinis, 26 Dec 15:35:53Z, event 7de28e86, 'Keep 400 days', answering 'keep notes 400 days and daily totals indefinitely?' on account A.",
-    "S2 (who operates the server the lanes live on and what its logs keep): to be worded by cl-2.security; Dinis's to answer.",
+    "S1 (retention, cl-2.security): Counting notes are deleted no later than 400 days after they are written; only daily totals that hold no visitor code may be kept longer; each counting site's privacy page says both, in the release that switches counting on.",
+    "S2 (server and logs, cl-2.security): Nothing is switched on, and no page says that no IP address is kept, until the licence names who operates the server the counting lanes live on and what its logs keep, IP addresses included, with the source and date of that check.",
     "The keys for the lanes come sealed to this agent's published key, never printed, never in a repository file.",
     "No paid service; no push to any live site.",
     "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
@@ -50,7 +50,9 @@
   ],
   "open": [
     "cl-1 keeps emptying until this agent has shown one round with the same totals.",
-    "setup.json to agent.setup/1 before the round."
+    "setup.json to agent.setup/1 before the round.",
+    "The 400 days of S1 is Dinis's yes on account A (event 7de28e86, known from the 26 Dec recheck file); it is confirmed for account B, not carried.",
+    "S2: who operates dev.send.sgraph.ai and what its logs keep is not yet established."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -59,5 +61,6 @@
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observability/gen1/recheck-2026-12-26.json",
     "Site__Agent__Maestro__Claude__1 cl-1/observability/handover-cl-2.md"
-  ]
+  ],
+  "revised_at": "2026-12-31T13:52Z"
 }

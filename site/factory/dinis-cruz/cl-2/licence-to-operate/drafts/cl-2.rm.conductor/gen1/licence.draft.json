@@ -45,7 +45,9 @@
     "A yes that Dinis gave to an agent on account A does not carry over; each release or publication needs his yes in this agent's session, with its event id to the issuer.",
     "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
     "Releases, one rule: every release of a public page needs cl-2.security's yes to the exact files at the full commit hash, and Dinis's yes for that release in this session, with its event id to the issuer; the site's own rules are kept, its whole `npm run check` is green on that commit, Dinis sees the words or the page first, the live page is compared with the commit after the push, and the way back is written down.",
-    "Counting visits or use on riskmandate.ai, one rule: not switched on until released as above; random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept (kept in the promise only if the collector's logs are checked and the check is named), totals only, the privacy page changed in the same commit saying what is counted and how long, and cl-2.security reads it first; the observability conditions S1 and S2 of cl-1.observability are spelt out here by the round before it issues.",
+    "Counting visits or use on riskmandate.ai, one rule: not switched on until released as above; random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept (kept in the promise only if the collector's logs are checked and the check is named), totals only, the privacy page changed in the same commit saying what is counted and how long, and cl-2.security reads it first; conditions S1 and S2 below apply.",
+    "S1 (retention, cl-2.security): Counting notes are deleted no later than 400 days after they are written; only daily totals that hold no visitor code may be kept longer; each counting site's privacy page says both, in the release that switches counting on.",
+    "S2 (server and logs, cl-2.security): Nothing is switched on, and no page says that no IP address is kept, until the licence names who operates the server the counting lanes live on and what its logs keep, IP addresses included, with the source and date of that check.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "No schedule of its own; any schedule needs its tokens and USD per wake and per day stated, and Dinis's yes first. Compaction or recycling follows this account's rule, and each compaction is noted in now.md.",
     "Budget owner Dinis Cruz; paid_tools none; any paid or metered use (a counting service, hosted minutes) is quoted first (what, how much, who pays) and needs his yes in its session. Cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried (b.maestro or the reviewer reads it), never an own estimate.",
@@ -62,9 +64,10 @@
     "setup.json and role.md still give the lane as 'RiskMandate on account B' with read-only working repositories: bring them to this lane before the round.",
     "Three releases of riskmandate.ai (1.41.33 to 1.41.35) are read on cl-1 and wait for Dinis's yes; they need cl-2.security's yes to the exact files and his yes here.",
     "The cl-1 exception allowing two workflow files in Issues__RiskMandate rested on cl-1.maestro's word, not Dinis's: dropped; restore only with Dinis's words and event id.",
-    "Observability conditions S1 and S2 to be copied in from the cl-1 text.",
     "The lane sentence for Dinis's yes is final only when setup.json and role.md match it.",
-    "Precondition: setup.json brought to agent.setup/1 (updated_at, licence, compact_hook, recycle, budget, start_prompt, title) and role.md to the lane."
+    "Precondition: setup.json brought to agent.setup/1 (updated_at, licence, compact_hook, recycle, budget, start_prompt, title) and role.md to the lane.",
+    "The 400 days of S1 is Dinis's yes on account A (event 7de28e86, known from the 26 Dec recheck file); it is confirmed for account B, not carried.",
+    "S2: who operates dev.send.sgraph.ai and what its logs keep is not yet established."
   ],
   "reviews": {
     "jml": "asked after the hold is lifted",
@@ -78,7 +81,7 @@
     "Site__Agent__Maestro dev 5145d28 account-b/starts/2026-12-31__taking-over-cl-1.md",
     "cl-1/outbox/2026-12-31__to-b-maestro__everything-but-send-moves-to-cl-2.md"
   ],
-  "revised_at": "2026-12-31T13:49Z",
+  "revised_at": "2026-12-31T13:52Z",
   "agent_key": {
     "repository": "SovereignWebsite/Site__Agent__Conductor",
     "file": "site/keys/cl-2.rm.conductor.json",
