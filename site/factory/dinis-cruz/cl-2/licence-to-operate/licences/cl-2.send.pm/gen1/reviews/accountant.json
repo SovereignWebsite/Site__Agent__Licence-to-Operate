@@ -1,0 +1,39 @@
+{
+ "agent": "cl-2.send.pm@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:58Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "bdbec42",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.pm/gen1/licence.draft.json",
+  "sha256_prefix": "d2e4f5fc",
+  "sha256": "2c160b06d46f6768464c3f2d78db9f7d6f232f3188fabe91631e3845b21d685b"
+ },
+ "hold": "Lifted (057cbe42); Send jobs: d9330e20 point 2",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Programme-Manager dev: cl-2/send-pm/",
+ "result": "pass",
+ "evidence": [
+  "setup.json budget: owner, paid_tools, cost_line; no quote_rule, model or paid-services line. Wake: cl-2.send.conductor, including a daily pass at about 06:13 UTC.",
+  "The text carries the budget, schedule and compaction rules (hash prefix checked). get_session not read by me in this pass."
+ ],
+ "conditions": [],
+ "guidance": [
+  "C3 met by the second way: no schedule of its own, woken by a task message from cl-2.send.conductor (the daily pass Dinis approved, d9330e20 point 2). No price per pass is known yet; send the first pass's get_session figure to the issuer. The conductor's own wake price is the conductor's open item."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T20:01Z",
+  "repository_checked": "pm/site/factory/dinis-cruz/cl-2/send-pm (clone)",
+  "met": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "cost_line": "**Cost, from get_session at 19:58 UTC, 31 December 2026: 7.03 USD since 17:39 UTC (an estimate of the platform, not a bill), 216,113 tokens of context. Pushes today: 9 to this repository, this one included; none to Issue",
+  "wake": "\"none of my own, no schedule: only a message with a task from cl-2.send.conductor. It has said that it writes on 1 January at about 06:09 UTC for the first pass\"",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2, C3"
+}
