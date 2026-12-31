@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 20:42 UTC: DO NOT RUN tools/issue.py until account C has given its word on ab3a48b (fourth pin). Then send.pm once its hook is live in Programme-Manager (b.maestro tells).
+
 - 20:20 UTC: tool may run again (account C T-106). Send 15 of 17 issued. Waiting: send.conductor (repaired hook live in Conductor repo), send.pm (cl-2.infra repairs Programme-Manager/ABP hook; NOT to be pinned as is), b.maestro's lane yes. Later amendments: crm spare key, llm model names, how_to_show --state.
 
 - 20:08 UTC: DO NOT RUN tools/issue.py until account C has given its word on the third pin (commit 1f46c77) — b.maestro asks. My licence is signed (Maestro 9ce0f73) and in the ledger. Then: conductor, pm (hook), design, openrouter; later amendments: crm (spare key to b.maestro), llm (model names, as b.maestro agreed).
