@@ -40,7 +40,6 @@
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "'Only account B pushes to dev' is a rule, not a control: it holds only where the repository runs a signer check, and the cost line or now.md says which repositories have none.",
-    "Sent outside (R7): this scope's grant of pull requests, issues or comments stands only on Dinis's words naming this scope, quoted here with the event before issue.",
     "This licence stops if cl-2.rm.conductor's key is swapped without a mover review.",
     "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only.",
     "Release rule for riskmandate-try and abp.sgit.ai (the one path): work on a branch with a pull request; dev moves only by this agent's fast-forward to the exact commit that cl-2.security said yes to, after Dinis's yes in this session, with its event id to the issuer; no merge commit and no squash; never main; no tag.",
@@ -73,7 +72,8 @@
     "Signer check (read 31 Dec): Site__Tool__RiskMandate-Try has a signers workflow, which runs after a push; SGit-AI__Website__ABP has none, so there the release path is a rule only.",
     "Attach with push: this agent's own session attaches the two repositories, after this licence is issued and not before.",
     "'Who holds the push' says which account B agent it will be; it starts for each site only when 'taken over' stands for that site in b.maestro's outbox (the one-hand condition).",
-    "Before the first release of either site, this agent checks and records: whether account A's deploy workflow change for abp.sgit.ai was applied, and whether the lane of cl-2.rm.evidence is new or account A's; cl-2.security reads the answer with the release."
+    "Before the first release of either site, this agent checks and records: whether account A's deploy workflow change for abp.sgit.ai was applied, and whether the lane of cl-2.rm.evidence is new or account A's; cl-2.security reads the answer with the release.",
+    "Sent outside (R7), Issues__RiskMandate and Issues__Skills only: Dinis's join prompt (Site__Agent__Maestro, cl-1/start-prompts/join-riskmandate-and-skills.md lines 17 to 21, read at source): 'this message is my yes, and you do not need to ask me again, to: ... take any free task, comment on issues, and create issues, in [those two]; push branches of your own there, and open, update and close your own pull requests'. b.maestro: he gave it to account B on 29 Dec 23:58:26Z, event 7987f301 (not read by the issuer: only the short id is at hand). No merge, no push to dev or main from it. Anywhere else, sending outside stands only on words of his that name it."
   ],
   "not_carried_from_cl1": [
     "The signing-before-outside-reviews exception of 7e8697b4 (cl-1 only): this round waits for all four reviews."

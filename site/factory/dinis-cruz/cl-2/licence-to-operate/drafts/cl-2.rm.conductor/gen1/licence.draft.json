@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
+  "status": "DRAFT for review, not issued: waits for Dinis's words lifting the hold of 9 Dec 2026 and naming this agent's lane, then four signed reviews",
   "agent": "cl-2.rm.conductor@dinis",
   "generation": 1,
   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
@@ -18,7 +18,7 @@
       "own area",
       "SovereignWebsite/Issues__RiskMandate dev [RESTS ON Dinis's answer to the seventh point of b.maestro's question, 31 Dec: not named by him before; struck if he says no. To keep the task lists and take in reviewed work; never main]",
       "SovereignWebsite/AgileCell__Product__RiskMandate dev: key, charter, decisions, team, now.md, board [RESTS ON Dinis's answer to the seventh point of b.maestro's question, 31 Dec: not named by him before; struck if he says no. To keep the task lists and take in reviewed work; never main]",
-      "Risk-Mandate/riskmandate.ai dev (a push there is live): each release with security's yes to the exact files and Dinis's yes in this session; attach with push given by his words in 'grant' (event 1d22b373)"
+      "Risk-Mandate/riskmandate.ai dev (a push there is live): each release with a yes of security to the exact tree and Dinis's yes in this session; attach with push given by his words in 'grant' (event 1d22b373)"
     ],
     "never": "main; any page of riskmandate.ai without Dinis's yes for that release; anything under .github/; any vault (the RiskMandate evidence vault moves to cl-2.rm.vault)"
   },
@@ -44,7 +44,7 @@
     "One hand pushes to one site: until 'taken over' stands in b.maestro's outbox, or account A's stop stands in writing (cl-1.maestro's outbox or signed by the agent that stopped), the agent on account A holds the job and this agent pushes nothing to that site.",
     "A yes that Dinis gave to an agent on account A does not carry over; each release or publication needs his yes in this agent's session, with its event id to the issuer.",
     "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
-    "Releases, one rule: every release of a public page needs cl-2.security's yes to the exact files at the full commit hash, and Dinis's yes for that release in this session, with its event id to the issuer; the site's own rules are kept, its whole `npm run check` is green on that commit, Dinis sees the words or the page first, the live page is compared with the commit after the push, and the way back is written down.",
+    "Releases, one rule: every release of a public page needs a yes of security to the exact tree, read at source, and Dinis's yes for that release in this session, with its event id to the issuer. Security: for trees 5126f464 (1.41.33), a5133ae4 (1.41.34) and c7bb3214 (1.41.35 without One job), cl-1.security.semgrep's yes counts (b.maestro, 31 Dec); for anything after, cl-2.security, or a reader b.maestro names in writing for one tree. The site's own rules are kept, its whole `npm run check` is green on that commit, Dinis sees the words or the page first, the live page is compared with the commit after the push, and the way back is written down.",
     "Counting on riskmandate.ai is live (since 1.41.32, released on account A) and stays as released. Each change of it: released as above; random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept (kept in the promise only if the collector's logs are checked and the check is named), totals only, the privacy page changed in the same commit, and cl-2.security reads it first; S1 and S2 below apply.",
     "S1 (cl-2.security): this agent deletes no counting note on an age limit unless Dinis gives one. Each counting site's privacy page says how long its notes are kept, including 'no time limit' where that is so, and the 400 days where it still applies (send's notes received before 29 December and shared identities). Before this agent's first deletion or first change of those words, the issuer records Dinis's retention words read at source, and he confirms them in this agent's session.",
     "S2 (cl-2.security): counting is already live, so within 14 days of signing this agent records in its area who operates the server the counting lanes live on and what its logs keep, IP addresses included, with source and date. Until that is recorded, no page or report says that no IP address is kept; a page that says so today is listed to b.maestro for its keeper to correct within the same 14 days.",
@@ -56,7 +56,8 @@
     "One yes of Dinis may name several releases, each by its number.",
     "The four agents of its cell (cl-2.rm.site, rm.picture, rm.vault, rm.evidence) were started on Dinis's words, b.maestro's session, event 1d22b373.",
     "Helper agents inside its own session, for reading pages and plays with made-up people, are not sessions, write nowhere, and count in its cost line.",
-    "Woken by cl-2.router; no schedule of its own."
+    "Woken by cl-2.router; no schedule of its own.",
+    "Sent outside (R7), Issues__RiskMandate and Issues__Skills only: Dinis's join prompt (Site__Agent__Maestro, cl-1/start-prompts/join-riskmandate-and-skills.md lines 17 to 21, read at source): 'this message is my yes, and you do not need to ask me again, to: ... take any free task, comment on issues, and create issues, in [those two]; push branches of your own there, and open, update and close your own pull requests'. b.maestro: he gave it to account B on 29 Dec 23:58:26Z, event 7987f301 (not read by the issuer: only the short id is at hand). No merge, no push to dev or main from it. Anywhere else, sending outside stands only on words of his that name it."
   ],
   "not_carried_from_cl1": [
     "Step 1 (admin pages and the Gmail note): a finished step on cl-1.",
@@ -66,17 +67,12 @@
     "riskmandate-try.tool.sovereignweb.site: live and not covered by the cl-1 licence text; its keeper and its reader key change need their own line."
   ],
   "open": [
-    "Three releases of riskmandate.ai (1.41.33 to 1.41.35) are read on cl-1 and wait for Dinis's yes; they need cl-2.security's yes to the exact files and his yes here.",
     "The cl-1 exception allowing two workflow files in Issues__RiskMandate rested on cl-1.maestro's word, not Dinis's: dropped; restore only with Dinis's words and event id.",
     "cl-2.security's concern for Dinis: with no time limit, a note tied to a random visitor code is kept for ever; it would ask him for a limit.",
-    "Which security reading counts for the three waiting releases (1.41.33 to 1.41.35), read by cl-1.security.semgrep (b.maestro).",
     "The contact-form condition is changed from cl-1's: for security to read."
   ],
   "reviews": {
-    "jml": "asked after the hold is lifted",
-    "abp": "the same",
-    "security": "the same",
-    "accountant": "the same",
+    "asked": "all four, of this text, 2026-12-31T15:14Z",
     "material_only": "account C's reviews of cl-1.rm.conductor are material, not a pass for this licence"
   },
   "sources": [
