@@ -2,7 +2,7 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
-- 20:42 UTC: DO NOT RUN tools/issue.py until account C has given its word on ab3a48b (fourth pin). Then send.pm once its hook is live in Programme-Manager (b.maestro tells).
+- 20:42 UTC: (lifted 20:46: account C T-110, Maestro 67d675d, the tool may run; neither repaired hook is live yet, Conductor 29838d01, Programme-Manager c9e4530f) DO NOT RUN was for ab3a48b. Then send.pm once its hook is live in Programme-Manager (b.maestro tells).
 
 - 20:20 UTC: tool may run again (account C T-106). Send 15 of 17 issued. Waiting: send.conductor (repaired hook live in Conductor repo), send.pm (cl-2.infra repairs Programme-Manager/ABP hook; NOT to be pinned as is), b.maestro's lane yes. Later amendments: crm spare key, llm model names, how_to_show --state.
 
