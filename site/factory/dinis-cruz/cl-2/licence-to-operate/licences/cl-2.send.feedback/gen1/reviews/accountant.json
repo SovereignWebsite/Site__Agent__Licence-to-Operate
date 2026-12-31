@@ -1,0 +1,40 @@
+{
+ "agent": "cl-2.send.feedback@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:57Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "bdbec42",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.feedback/gen1/licence.draft.json",
+  "sha256": "03fe925c8b14c24c0ea904c0efa0d8f06941fa85cabcac5c7c27acd201212642"
+ },
+ "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Conductor dev: site/factory/dinis-cruz/cl-2/send.feedback",
+ "result": "pass",
+ "evidence": [
+  "The text carries the budget, schedule and compaction rules (hash checked).",
+  "setup.json wake: \"by cl-2.send.conductor; no schedule of its own\". now.md cost line: none found",
+  "get_session not read by me for this agent in this pass."
+ ],
+ "conditions": [],
+ "guidance": [],
+ "follow_up": {
+  "checked_at": "2026-12-31T19:59Z",
+  "repository_checked": "cond/site/factory/dinis-cruz/cl-2/send.feedback (clone)",
+  "met": [
+   "C1",
+   "C2"
+  ],
+  "cost_line": "**Cost, get_session read at 2026-12-31T19:57Z:** 5.60 USD for this session so far (an estimate, not a bill), 326,730 tokens of context in use. Pushes on 31 December, this one included: 10 to Site__Agent__Conductor, 4 to ",
+  "wake": "\"by cl-2.send.conductor; no schedule of its own\"",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2",
+ "text_update": {
+  "checked_at": "2026-12-31T20:00Z",
+  "change": "one line on commit trailers (bdbec42: whether a trailer may name the model is open with Dinis, no condition meanwhile); nothing in my scope changed; result stands"
+ }
+}
