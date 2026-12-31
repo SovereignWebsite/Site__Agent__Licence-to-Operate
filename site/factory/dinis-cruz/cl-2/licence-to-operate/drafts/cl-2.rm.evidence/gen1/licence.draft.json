@@ -20,7 +20,7 @@
   "scope": {
     "push_covered": [
       "own area",
-      "creates and reads ONE private append lane for Dinis's feedback, only after cl-2.security has said yes to its plan; it holds no key of the public vault and never writes it (only the lane part of cl-2.rm.conductor's amendment bc3f898 ends in the same commit as this licence)",
+      "creates and reads ONE private append lane for Dinis's feedback, only after cl-2.security has said yes to its plan; it holds no key of the public vault and never writes it",
       "Issues__RiskMandate: branches cl-2/rm-<number> only, files in issues/rm-<number>/work/, comments, pull requests"
     ],
     "read_only": [
