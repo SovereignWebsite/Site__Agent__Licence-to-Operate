@@ -667,3 +667,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:30 UTC: observatory shown 089d283 (f504376); first publication 46c56f86 at 13:20:44Z (verified), after licence and semgrep's 13:19Z naming. Account C confirmation due within a day.
 - 13:32 UTC: SIGNED e7cc2df (verified): semgrep Site__Skills-for-cl-2 exception; recorded; shown owed.
 - 13:33 UTC: cl-1.security.semgrep shown e7cc2df at Site__Agent__Security 122dda7 (verified, byte for byte).
+- 13:34 UTC: cl-1.send.persona shown 0181a95 at Site__Agent__Conductor e17f319 (verified, byte for byte).

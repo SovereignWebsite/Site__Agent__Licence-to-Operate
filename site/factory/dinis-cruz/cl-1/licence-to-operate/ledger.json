@@ -1919,12 +1919,12 @@
    "open": [
     "outside reviews (owed)"
    ],
-   "shown_owed": "the agent shows the 0181a95 file byte for byte",
    "notes": [
     "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified.",
     "cl-1.maestro at signing: its own pull requests on Issues__Send begin with Dinis's yes to the attach."
    ],
-   "amendments": []
+   "amendments": [],
+   "shown": "Site__Agent__Conductor dev e17f319, site/factory/dinis-cruz/cl-1/send.persona/licence/licence.json (the 0181a95 file, byte for byte; signature verified)"
   },
   {
    "agent": "cl-1.observatory@dinis",
