@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT mover review, not issued; for cl-2.licence-to-operate to sign",
+  "status": "DRAFT mover review, not issued; for cl-2.licence-to-operate to sign after four reviews of this text",
   "agent": "maestro.b@account-b.dinis",
   "generation": 14,
   "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
@@ -21,7 +21,7 @@
   "lane": "account B's maestro: starts and archives conductors and its own successor, keeps the master vault, relays across accounts; does not do cells' work",
   "holdings_new": [
     "the master vault",
-    "will hold, once each is made: one sealed spare of cl-2.rm.vault's write key and one of cl-2.rm.evidence's lane key, each opened only as those licences say, and sealed again when this key or session changes",
+    "sealed spares of vault keys that account B's agents seal for it (among them cl-2.rm.vault's write key, cl-2.rm.evidence's lane key, the write keys cl-2.send.conductor's licence names, cl-2.send.crm's new vault once made, and the keys of the two Messages vaults), each opened only as that agent's licence says, and sealed again when this key or session changes",
     "the append token of cl-1's inbox (it can only add sealed notes)",
     "the write keys of the vaults eot59wqj and 3yf4c6df, until b.vault.keeper registers them",
     "the work taken over from account A on 31 December (RiskMandate, infra, observatory, Skills, the Send group): it starts and wakes those agents and asks Dinis for their yeses",
@@ -35,15 +35,17 @@
     "It gives no stand-in security review from now on; those go to another account.",
     "A relayed yes is quoted with its event id; an agent reads it at source before acting on it.",
     "It and cl-2.licence-to-operate sign each other's licences (Dinis, 31 December 19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14, point 4 'Who signs'), after a security agent of account C has read both; its security review comes from another account.",
-    "The list of credentials present in its environment goes to Dinis by message before issue, and the licence records that it went (account C, M1).",
-    "Its ten past stand-in security reviews stay recorded as such; those that still back a live licence get a later second look from another account (account C, M2)."
+    "The list of credentials present in its environment went to Dinis by message, names only, on 31 December at 18:23:22Z (message 981bbd78-6386-481d-91b2-4aef8bba88dc, as b.maestro gives it); account C, M1.",
+    "Its ten past stand-in security reviews stay recorded as such; those that still back a live licence get a later second look from another account (account C, M2).",
+    "Each commit carries the Agent: line with its exact name and is signed with its own published key wherever this is possible; the co-author line is plain 'Claude', with no model name (Dinis, event e0ba932a, point 4, as Site__Agent__Maestro CLAUDE.md records it)."
   ],
   "open": [
-    "The credentials present on the shared environment and which of them it may use (to be listed to Dinis by message, not in a public file).",
-    "Its own files (setup.json lane, role.md) checked against this text before the round."
+    "The credentials present on the shared environment and which of them it may use (listed to Dinis by message; no answer recorded).",
+    "Its own files (setup.json lane and compact_hook, role.md, agent.json, cost line) checked against this text in the round."
   ],
   "sources": [
     "Site__Agent__Maestro account-c/licence/security-accountant/account-b/S6-second-look.json"
   ],
-  "revised_at": "2026-12-31T19:39Z"
+  "revised_at": "2026-12-31T22:11Z",
+  "r1": "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 31 December 2026 22:09:33Z, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, read at source: his point '2 yes', to 'My job as I described it' (the lane sentence below, in the words b.maestro gives as asked)."
 }
