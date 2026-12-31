@@ -573,12 +573,12 @@
       "agent": "cl-2.infra@dinis",
       "generation": 2,
       "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
-      "state": "issued",
-      "state_at": "2026-12-31T17:47Z",
+      "state": "suspended",
+      "state_at": "2026-12-31T19:11Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.infra/gen2/",
       "licence": "licences/cl-2.infra/gen2/licence.json",
-      "note": "Issued before its area is published, as its own condition says (within the hour; the compaction hook is checked then). The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile. 31 Dec 18:32 UTC: area not yet published (its permission check refused the push; it has asked Dinis, no answer). The condition 'within the hour after issue' (by 18:47 UTC) is not met and is recorded as open, not changed: changing it is an amendment, which waits. The agent does nothing under A1 to A6 until its area is published."
+      "note": "Issued before its area is published, as its own condition says (within the hour; the compaction hook is checked then). The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile. 31 Dec 18:32 UTC: area not yet published (its permission check refused the push; it has asked Dinis, no answer). The condition 'within the hour after issue' (by 18:47 UTC) is not met and is recorded as open, not changed: changing it is an amendment, which waits. The agent does nothing under A1 to A6 until its area is published. Suspended until its area is published and its compaction hook is checked (account C, 31 Dec 2026, relayed and agreed by b.maestro): issued at 17:47 UTC with that check skipped; its own deadline of 18:47 UTC passed. Nothing under A1 to A6 while suspended."
     },
     {
       "agent": "cl-2.observatory@dinis",

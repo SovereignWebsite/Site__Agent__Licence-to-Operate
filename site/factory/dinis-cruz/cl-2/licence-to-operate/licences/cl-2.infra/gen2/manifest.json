@@ -57,7 +57,7 @@
     },
     {
       "path": "licence.json",
-      "sha256": "13b658a359888272768b212e47f6978fae1f4fe2c522293ed38cedd87ad4504b",
+      "sha256": "5de7b3bec56f1858be07fa1903d4a4fb038fd0e8fc35d2f184729dae9a3d613c",
       "written_by": "cl-2.licence-to-operate@dinis",
       "written_at": "2026-12-31T17:47Z"
     }
