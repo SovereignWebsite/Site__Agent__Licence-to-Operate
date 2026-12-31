@@ -36,7 +36,7 @@
     "OB1a, task of cl-2.observatory, in two steps from the day this licence is signed: within 7 days the collector takes a headline only from a commit that carries a signature; within 30 days it takes one only when that signature verifies against the named agent's active key. If a step is late, headlines stop and counts continue until it is done.",
     "Never starts or archives sessions.",
     "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
-    "One hand pushes to one site: until its 'taken over' stands in b.maestro's outbox, the agent on account A holds the job and this agent pushes nothing to that site.",
+    "One hand pushes to one site: until 'taken over' stands in b.maestro's outbox, or account A's stop stands in writing (cl-1.maestro's outbox or signed by the agent that stopped), the agent on account A holds the job and this agent pushes nothing to that site.",
     "A yes that Dinis gave to an agent on account A does not carry over; each release, push to a live site or change needs his yes in this agent's session, with its event id to the issuer.",
     "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
     "No schedule of its own unless its tokens and cost per wake and per day are stated and Dinis says yes first. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
@@ -64,5 +64,5 @@
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observatory/gen1/licence.json"
   ],
-  "revised_at": "2026-12-31T15:13Z"
+  "revised_at": "2026-12-31T15:14Z"
 }

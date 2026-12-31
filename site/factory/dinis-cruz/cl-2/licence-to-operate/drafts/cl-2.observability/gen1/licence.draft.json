@@ -32,8 +32,8 @@
   },
   "conditions": [
     "What leaves the vaults is counts only: no name, account, mail or IP address; nobody is recognised. The private data vaults keep a row per page view or event with a random 30-day visitor code, and, only where a person chose to share one, an email or account id, kept apart.",
-    "S1 (retention, cl-2.security): Counting notes are deleted no later than 400 days after they are written; only daily totals that hold no visitor code may be kept longer; each counting site's privacy page says both, in the release that switches counting on.",
-    "S2 (server and logs, cl-2.security): Nothing is switched on, and no page says that no IP address is kept, until the licence names who operates the server the counting lanes live on and what its logs keep, IP addresses included, with the source and date of that check.",
+    "S1 (cl-2.security): this agent deletes no counting note on an age limit unless Dinis gives one. Each counting site's privacy page says how long its notes are kept, including 'no time limit' where that is so, and the 400 days where it still applies (send's notes received before 29 December and shared identities). Before this agent's first deletion or first change of those words, the issuer records Dinis's retention words read at source, and he confirms them in this agent's session.",
+    "S2 (cl-2.security): counting is already live, so within 14 days of signing this agent records in its area who operates the server the counting lanes live on and what its logs keep, IP addresses included, with source and date. Until that is recorded, no page or report says that no IP address is kept; a page that says so today is listed to b.maestro for its keeper to correct within the same 14 days.",
     "The keys for the lanes come sealed to this agent's published key, never printed, never in a repository file.",
     "No paid service; no push to any live site.",
     "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
@@ -58,11 +58,8 @@
     "cl-1.observability was never issued a licence (round and recheck only): there is no cl-1 licence text to carry."
   ],
   "open": [
-    "The 400 days of S1 is Dinis's yes on account A (event 7de28e86, known from the 26 Dec recheck file); it is confirmed for account B, not carried.",
-    "S2: who operates dev.send.sgraph.ai and what its logs keep is not yet established.",
-    "S1 (400 days) does not match what cl-1's records say Dinis decided later (no limit for the three sites, 28 and 30 Dec; events not read at source): cl-2.security asked to reword.",
-    "S2 cannot gate this licence: counting is already live on all three sites; cl-2.security asked to reword.",
-    "Cost per wake is unknown until a real round; woken every 4 hours by cl-2.router, no schedule of its own; storage cost unknown."
+    "Cost per wake is unknown until a real round; woken every 4 hours by cl-2.router, no schedule of its own; storage cost unknown.",
+    "cl-2.security's concern for Dinis: with no time limit, a note tied to a random visitor code is kept for ever; it would ask him for a limit."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -72,5 +69,5 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observability/gen1/recheck-2026-12-26.json",
     "Site__Agent__Maestro__Claude__1 cl-1/observability/handover-cl-2.md"
   ],
-  "revised_at": "2026-12-31T15:13Z"
+  "revised_at": "2026-12-31T15:14Z"
 }

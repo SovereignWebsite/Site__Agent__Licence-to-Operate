@@ -39,7 +39,7 @@
     "Per-run yes: one yes of Dinis for each group of runs until he answers otherwise in this agent's session; runs already in the old vault count as one group and are copied in only at cl-3.security-accountant (account C)'s hashes.",
     "Never starts or archives sessions.",
     "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
-    "One hand pushes to one site: until its 'taken over' stands in b.maestro's outbox, the agent on account A holds the job and this agent pushes nothing to that site.",
+    "One hand pushes to one site: until 'taken over' stands in b.maestro's outbox, or account A's stop stands in writing (cl-1.maestro's outbox or signed by the agent that stopped), the agent on account A holds the job and this agent pushes nothing to that site.",
     "A yes that Dinis gave to an agent on account A does not carry over; each release, push to a live site or change needs his yes in this agent's session, with its event id to the issuer.",
     "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
     "No schedule of its own unless its tokens and cost per wake and per day are stated and Dinis says yes first. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
@@ -77,5 +77,5 @@
     "Site__Agent__Dev 0c8ff01c (hand-over)",
     "Site__Agent__Dev 0851a7f, cl-2/rm.vault/plan.md (version 11, parts 4 and 10)"
   ],
-  "revised_at": "2026-12-31T14:16Z"
+  "revised_at": "2026-12-31T15:14Z"
 }
