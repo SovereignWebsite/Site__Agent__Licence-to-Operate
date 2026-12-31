@@ -1954,7 +1954,8 @@
    ],
    "notes": [
     "Signed 2026-12-31 on the live route with every review first; signature verified.",
-    "cl-1.maestro at signing: the files of the first publication beside the two patches (built page, the page that leads on, links, activity_export); cl-1.security.semgrep's reading of the page's own files before the push (named to cl-1.maestro 13:19Z, e35df5c08161); no reset run (it would drop the log before mid December), the old headlines go out in place."
+    "cl-1.maestro at signing: the files of the first publication beside the two patches (built page, the page that leads on, links, activity_export); cl-1.security.semgrep's reading of the page's own files before the push (named to cl-1.maestro 13:19Z, e35df5c08161); no reset run (it would drop the log before mid December), the old headlines go out in place.",
+    "First publication: Site__Agent__Maestro 46c56f86 (2026-12-31T13:20:44Z, signed by cl-1.observatory@dinis, verified): Agent Activity at /activity/, both patches as passed, the built page identical to the files semgrep read (e35df5c, named to cl-1.maestro 13:19Z), per the agent; after the licence (f504376). Account C's confirmation of the second-look repairs is due within a day."
    ],
    "amendments": [],
    "move": {
