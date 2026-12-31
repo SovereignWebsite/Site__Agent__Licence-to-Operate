@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
+  "status": "final text for review; the hold of 9 Dec 2026 is lifted (Dinis, point 1)",
   "agent": "cl-2.rm.vault@dinis",
   "generation": 1,
   "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx",
@@ -16,7 +16,7 @@
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
   "lane": "The public vault of the RiskMandate cell's test runs: it alone writes ONE public vault, and copies in only folders that cl-3.security-accountant (account C) has read, at exactly that hash.",
-  "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
+  "r1": "Dinis: 'Yes to all eight license points' (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z, read at source): point 2 confirms this job word for word, point 3 names the issuer, point 5 allows one public vault.",
   "scope": {
     "push_covered": [
       "own area: SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/rm.vault/",
@@ -49,7 +49,7 @@
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
-    "Making the public vault needs Dinis's yes in this agent's session.",
+    "Making the one public vault stands on Dinis's point 5 (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z); the use of the access to the vault server for it needs his yes naming that use in this agent's session.",
     "This licence stops if cl-2.rm.conductor's key is swapped without a mover review.",
     "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only.",
     "RB1 (the one use of the access): the access to the vault server is used to make ONE public vault and for the pushes to it, and for nothing else; only after Dinis's yes in this agent's session only after the gate, within Dinis's yes for that README or group,, through one program that shows and stores nothing of the access, with a look for the access after each push, each use written in now.md. Any wider yes to the account does not widen this. Any other use is an incident.",
@@ -57,7 +57,8 @@
     "RB3 (the security reader): cl-3.security-accountant (account C) reads new bytes, and gives its yes to the hash of the first README, at source, before the push.",
     "Readers: cl-3.security-accountant reads the bytes that go into the vault, the README included; for the seven ready runs it takes cl-1.security.semgrep's yes at the same hash, checks each hash at source and looks at every picture. A run also needs a second security agent's yes (cl-1.security.semgrep where it stands, else cl-2.security), and another agent (cl-3.abp) checks that the gate works (gate-check.md). Both programs, the one that uses the access and the changed command that makes the vault, are read at their hashes before they run and after any change, by cl-3.security-accountant (b.maestro, 31 Dec: one reader for the vault's bytes and the programs; cl-2.security only as the second yes for a run that cl-1.security.semgrep has not read).",
     "At this agent's own hand-over the writing key is sealed to the successor's published key, the successor confirms it opens, the old copy is destroyed, and a mover review comes before its first write.",
-    "The vault's id is recorded in this licence by amendment note after it is made; that note needs no new round."
+    "The vault's id is recorded in this licence by amendment note after it is made; that note needs no new round.",
+    "On Dinis's event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z: point 5 allows one public vault."
   ],
   "not_carried_from_cl1": [
     "cl-1.rm.vault's draft was withdrawn unsigned and it made no vault.",
@@ -71,7 +72,7 @@
     "The host is dev.send.sgraph.ai (by the tool's default) and the browser page send.sgit.ai."
   ],
   "reviews": {
-    "all four": "asked after the hold is lifted",
+    "asked": "all four, of this text",
     "material_only": "account C's and account A's reviews of cl-1.rm.vault are material, not a pass",
     "account_c_material": "T-089, 31 Dec: ABP pass and security yes with V1 to V7 and RB1 to RB4 (Site__Agent__Maestro 50803ec, account-c/outbox/); 3a6e26a"
   },
@@ -80,6 +81,6 @@
     "Site__Agent__Dev 0c8ff01c (hand-over)",
     "Site__Agent__Dev 66fe808, cl-2/rm.vault/plan.md (version 12, parts 1, 2, 4, 9, 10)"
   ],
-  "revised_at": "2026-12-31T15:17Z",
+  "revised_at": "2026-12-31T17:57Z",
   "grant_dev": "Dinis, b.maestro gen 14's session, 2026-12-31T17:39:23Z, event 29cca4ab-7616-852d-aa1b-60029e2b926f (read at source): 'And I'm now authorising you and cl-2 agents to push to dev'. b.maestro reads it as: dev of the repositories each job names; never main; where dev is live a push is a release and needs security's reading and Dinis's yes that names it; not an answer on infra's amendments."
 }
