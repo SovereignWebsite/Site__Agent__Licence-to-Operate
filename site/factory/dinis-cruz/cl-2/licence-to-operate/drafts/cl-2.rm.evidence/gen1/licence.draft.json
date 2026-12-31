@@ -33,7 +33,7 @@
   "conditions": [
     "Made-up people only, and each run says so. No real account and no person outside without Dinis's yes in this session.",
     "No score, and no claim that a picture makes somebody safer.",
-    "It holds no key of the public vault and no key of cl-1.rm.evidence; a run goes in the public vault only after cl-2.security has read it, and cl-2.rm.vault puts it in.",
+    "It holds no key of the public vault and no key of cl-1.rm.evidence; a run goes in the public vault only after the security reader named in cl-2.rm.vault's licence has read it, and cl-2.rm.vault puts it in.",
     "Its browsers answer the counting requests of a live page locally.",
     "No account connected, nothing paid, no model call that costs money without a quote and Dinis's yes.",
     "EV5: Names: the public vault's <person>/ folders use made-up personas, or a real person only with consent on record; never a name from the lane.",
@@ -71,7 +71,7 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.evidence/gen1/licence.json",
     "Site__Agent__Dev ddbcd6bc, cl-2/rm.evidence/licence/licence.draft.json (the agent's own draft, merged here)"
   ],
-  "revised_at": "2026-12-31T13:58Z",
+  "revised_at": "2026-12-31T14:11Z",
   "proposed_amendments": [
     {
       "id": "L1 Dinis's private lane",
