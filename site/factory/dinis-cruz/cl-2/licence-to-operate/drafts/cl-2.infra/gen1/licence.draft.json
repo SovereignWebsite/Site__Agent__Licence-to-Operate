@@ -37,7 +37,8 @@
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "In SovereignWebsite__IaC, .github/, build/ and policy/ are on hold: nothing there is changed under this licence or any amendment unless Dinis names that path in this session.",
     "Accountant: every infrastructure request states the expected monthly cost and who pays (nil is a figure); IaC workflow runs on private repositories count minutes.",
-    "Its scope is what this licence says and nothing wider, whatever a policy file in any repository would allow it (b.maestro, 31 Dec): requests as files in its own area."
+    "Its scope is what this licence says and nothing wider, whatever a policy file in any repository would allow it (b.maestro, 31 Dec): requests as files in its own area.",
+    "Before issue (cl-2.jml, 31 Dec): Dinis's word on the key entry and the policy entry for cl-2.infra; the factory.b key entry retired; setup.json, agent.json, role.md, now.md and restart.md published in its area; a compaction reload hook."
   ],
   "not_carried_from_cl1": [
     "The recycle mark of cl-1 (600000): replaced by the account's rule."
@@ -46,7 +47,8 @@
     "cl-1.infra was watching one push of 31 Dec until about 15:00Z; the hand-over (Site__Agent__Infra cl-1/handover-cl-2.md) is to be read before 'taken over'.",
     "The 'open security point' named in not_covered is not written out anywhere read so far; nothing is amended until it is put in words here.",
     "cl-2.infra has no area in Site__Agent__Infra yet; it asks Dinis for that push.",
-    "Key chain checked by cl-2.jml (31 Dec): ok for gen 2; the gen 1 entry is still active; other points go to b.maestro by message and cl-2.jml's record follows."
+    "Key chain checked by cl-2.jml (31 Dec): ok for gen 2; the gen 1 entry is still active; other points go to b.maestro by message and cl-2.jml's record follows.",
+    "Gap on record (cl-2.jml): no gen 1 signature on the hand-over to gen 2."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -94,7 +96,7 @@
       "yes": "open: Dinis, in cl-2.infra's session"
     }
   ],
-  "revised_at": "2026-12-31T13:57Z",
+  "revised_at": "2026-12-31T13:59Z",
   "agent_key": {
     "repository": "SovereignWebsite/SovereignWebsite__IaC",
     "file": "team/keys.json",
