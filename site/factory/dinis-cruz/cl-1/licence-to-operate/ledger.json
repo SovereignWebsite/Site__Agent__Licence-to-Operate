@@ -417,7 +417,7 @@
    ],
    "recorded_at": "2026-12-26T13:02Z",
    "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-   "shown": "Site__Agent__JML bde89ed, site/factory/dinis-cruz/cl-1/licence/licence.json (agent's report)",
+   "shown": "Site__Agent__JML dev 91b0a5a, site/factory/dinis-cruz/cl-1/licence/licence.json (the 31d259c file, byte for byte; signature verified)",
    "amendments": [
     {
      "record_commit_before": "3bc3dd4",
@@ -428,8 +428,7 @@
      "signed_by": "cl-1.maestro@dinis (verified)",
      "recorded_at": "2026-12-31T12:24Z"
     }
-   ],
-   "shown_owed": "the agent shows the 31d259c file byte for byte"
+   ]
   },
   {
    "agent": "cl-1.decisions@dinis",
