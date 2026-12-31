@@ -643,3 +643,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:54 UTC: rm.vault JML pass dc6d604, plan v2 e3c1fe8 (verified); draft written on cl-1.maestro's five points plus the README first push. semgrep: feedback lane closed from its side; push_issues.py read after v0.2.74.
 - 12:55 UTC: rm.vault JML pass at 13035fd (c4bbcd8); one vault one writer: rm.conductor vault-ends draft; basis of access use asked of cl-1.maestro. Feedback overlap extended to v0.2.75 / 3 Jan 18:00Z (draft; holds on cl-1.maestro's word).
 - 12:56 UTC: rm.vault README 7c34c59 (verified, 6d90c0d4…); basis: the agent asks Dinis one line (cl-1.maestro); the first five runs count as a group until his answer.
+- 12:59 UTC: send.issues border.md 7be1878 (verified): border change and B1 per border drafted; PR intake later; skills/ still out. Standing condition 'decisions-page-answers-count' drafted, not in force; event f6d22a5f not found in cl-1.maestro's session: asked.
