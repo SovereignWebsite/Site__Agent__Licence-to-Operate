@@ -33,7 +33,9 @@
     "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
     "No schedule of its own unless its tokens and cost per wake and per day are stated and Dinis says yes first. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
     "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
-    "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact."
+    "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
+    "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
+    "In SovereignWebsite__IaC, .github/, build/ and policy/ are on hold: nothing there is changed under this licence or any amendment unless Dinis names that path in this session."
   ],
   "not_carried_from_cl1": [
     "The recycle mark of cl-1 (600000): replaced by the account's rule."
@@ -50,5 +52,44 @@
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.infra/gen5/licence.json",
     "Site__Agent__Maestro dev 5145d28 account-b/starts/2026-12-31__taking-over-cl-1.md"
-  ]
+  ],
+  "proposed_amendments": [
+    {
+      "id": "A1 IaC push",
+      "allows": "push to SovereignWebsite__IaC on a branch, for a change Dinis has named",
+      "stays_forbidden": "main; merging; .github/, build/ and policy/ unless he names the path; force pushes",
+      "yes": "open: Dinis, in cl-2.infra's session"
+    },
+    {
+      "id": "A2 repositories (R14)",
+      "allows": "create a repository Dinis names in answer to one complete question (name, public, address, keeper), through the IaC workflow only, public",
+      "stays_forbidden": "private repositories; delete, rename or visibility change without his words naming that change; any other route",
+      "yes": "open: Dinis, in cl-2.infra's session"
+    },
+    {
+      "id": "A3 DNS",
+      "allows": "the DNS record changes he names, through the IaC route",
+      "stays_forbidden": "any other record, zone or registrar change",
+      "yes": "open: Dinis, in cl-2.infra's session"
+    },
+    {
+      "id": "A4 certificates",
+      "allows": "issue or renew certificates for names he has named",
+      "stays_forbidden": "other names; private keys read or printed",
+      "yes": "open: Dinis, in cl-2.infra's session"
+    },
+    {
+      "id": "A5 Pages",
+      "allows": "turn Pages on or change its settings for a repository he names",
+      "stays_forbidden": "other repositories; changing what is published by hand",
+      "yes": "open: Dinis, in cl-2.infra's session"
+    },
+    {
+      "id": "A6 grants",
+      "allows": "one grant or access change he names, to the agent and repository named",
+      "stays_forbidden": "a grant to itself; wider scope than named; removing a grant without his words",
+      "yes": "open: Dinis, in cl-2.infra's session"
+    }
+  ],
+  "revised_at": "2026-12-31T13:49Z"
 }
