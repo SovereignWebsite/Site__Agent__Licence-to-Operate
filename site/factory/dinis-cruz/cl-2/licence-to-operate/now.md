@@ -629,7 +629,7 @@ Reviewers message me repository, commit and paths; I verify each commit against 
 
 ## Open
 0. Dinis: confirm my lane in this session (my ABP condition, 5faf163): issue, renew, suspend and revoke account B licences once cl-2.jml, cl-2.abp, cl-2.security and cl-2.accountant have signed.
-0b. Security's environment-level least access item (account B's environment gives every session AWS, gcloud and GitHub tokens and paid connectors): no candidate can meet it alone; Dinis's.
+0b. Security's environment-level least access item: "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer." No candidate can meet it alone; Dinis's.
 1. The four reviews per candidate.
 2. Switch-over line: at my first issue (b.maestro's word, 14:02 UTC).
 3. How cl-2 records reach the public mirror: my send_message to cl-1.licence-to-operate gen 2 (session_018yvwtPYMTipb9K5LxSj2WU, account A) returned not found (~14:07 UTC); asked b.maestro to route it.
