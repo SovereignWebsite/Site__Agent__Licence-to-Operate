@@ -43,17 +43,32 @@ for s_ in scripts:
     # Paths only: no printing of state-file text (cl-2.abp gen 4, 4b2fc08, 01:27 UTC 8 Dec).
     bad+=[m.group(0)[:60] for m in re.finditer(r'\b(?:cat|head|tail|sed|awk|less|more|open\()[^\n]*\b(?:restart|now)\.md',body)]
     if bad: sys.exit(f'compact hook: {s_} in {krepo} at {hc[:7]} opens private key material or prints state-file text ({"; ".join(bad)}); paths and public fingerprints only')
-# A hook kept by infra names no agent: it finds the area by the session id in the public setup.json files. That counts as mapped
-# only if the script is byte for byte one that has been read (its SHA-256 below; a changed hook needs a reading and a new line here)
-# and exactly one area's setup.json at dev head names this session (the key file does, above).
-READ_HOOKS={'29838d010e9233a970fc594d23fff799bcbfb6d81a2dec2200830d0f9204506e'}  # Infra, Conductor, Maestro tools/after-compact.sh, 31 Dec 2026
-READ_HOOKS.add('dd8c736dffb3f8da1a7681a1579ac736fc39f81a456cf25870e146f1157ffb86')  # Dev tools/after-compact.sh; read by account C's security agent (T-103, 19:15 UTC 31 Dec: paths and public fingerprints only, no secret folder)
-READ_HOOKS.add('42c496ef4242e51d6f2a0b6333edbd7881dd7b1f71be4a7f3d11cbc24b789719')  # the repair that takes the setup.json's own session field, not any mention; read by account C (yes, ten of ten; b.maestro 20:03 UTC 31 Dec)
-READ_HOOKS.add('f0541d64603bdf61520cc1a8ea7c18dc44400db5154e9ef6f2f15d08f6bbf857')  # Site__Agent__Programme-Manager's repair (Infra fbc8764); read by account C, yes (T-109.1, Maestro 86c48f0)
+# A hook kept by infra names no agent: it finds the area from the public setup.json files. That counts as mapped only if the script
+# is byte for byte one that has been read (its SHA-256 below; a changed hook needs a reading and a new line here) AND the area that
+# this very script would load for this session is the agent's own (its setup.json has this session as its top-level "session").
+# 'first': the older script takes the first setup.json that mentions the session, two folders below site/factory before three;
+# to be independent of how a shell sorts, the first group that mentions it must hold exactly one file, the agent's own.
+# 'own': the repaired scripts take the one setup.json whose own session this is; none or several load nothing.
+READ_HOOKS={'29838d010e9233a970fc594d23fff799bcbfb6d81a2dec2200830d0f9204506e':'first'}  # Infra, Conductor, Maestro tools/after-compact.sh, 31 Dec 2026
+READ_HOOKS['42c496ef4242e51d6f2a0b6333edbd7881dd7b1f71be4a7f3d11cbc24b789719']='own'  # the repair; read by account C, ten of ten
+READ_HOOKS['f0541d64603bdf61520cc1a8ea7c18dc44400db5154e9ef6f2f15d08f6bbf857']='own'  # Programme-Manager's repair (Infra fbc8764); account C T-109.1
+# (The Dev hook, dd8c736d..., names its areas itself and is covered by the rule above.)
+def shown(f): return subprocess.run(['git','-C',K,'show',f'{hc}:{f}'],capture_output=True).stdout
+def own(f):
+    try: v=json.loads(shown(f)).get('session')
+    except Exception: return False
+    return isinstance(v,str) and v.rstrip('/').split('/')[-1]==sess
 if not mapped:
-    hit=subprocess.run(['git','-C',K,'grep','-l',sess,hc,'--','site/factory/*setup.json'],capture_output=True,text=True).stdout.split()
-    read_=[s_ for s_ in scripts if hashlib.sha256(subprocess.run(['git','-C',K,'show',f'{hc}:{s_}'],capture_output=True).stdout).hexdigest() in READ_HOOKS]
-    if len(hit)==1 and read_: mapped=read_
+    files=[f for f in subprocess.check_output(['git','-C',K,'ls-tree','-r','--name-only',hc,'--','site/factory']).decode().split('\n') if f.endswith('/setup.json')]
+    for s_ in scripts:
+        kind=READ_HOOKS.get(hashlib.sha256(shown(s_)).hexdigest())
+        if kind=='first':
+            for depth in (5,6):
+                hit=[f for f in files if len(f.split('/'))==depth and sess.encode() in shown(f)]
+                if hit: break
+            if len(hit)==1 and own(hit[0]): mapped.append(s_)
+        elif kind=='own':
+            if len([f for f in files if len(f.split('/'))<=7 and own(f)])==1: mapped.append(s_)
 if not mapped: sys.exit(f'compact hook: none of {scripts} in {krepo} at {hc[:7]} names {sorted(names)} (area not mapped)')
 compact_hook={"repository":krepo,"commit":hc,"settings":".claude/settings.json","scripts":mapped,"matcher":"compact"}
 if os.environ.get('LTO_CHECK_ONLY'): print('compact hook ok', compact_hook); sys.exit(0)
