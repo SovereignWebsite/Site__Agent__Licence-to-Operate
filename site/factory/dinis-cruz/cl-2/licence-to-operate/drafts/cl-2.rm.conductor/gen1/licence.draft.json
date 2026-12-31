@@ -8,7 +8,7 @@
   "follows": "cl-1.rm.conductor@dinis",
   "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
   "drafted_at": "2026-12-31T13:47Z",
-  "valid_until": "end of this session (gen 1)",
+  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
   "lane": "Conductor of the RiskMandate cell on account B: redo RiskMandate in line with the newsroom's latest thinking and policies inside pictures, and lead the refactoring of riskmandate.ai. Not: the picture skill and its format; tool pages.",
   "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
@@ -20,7 +20,7 @@
       "SovereignWebsite/AgileCell__Product__RiskMandate dev: key, charter, decisions, team, now.md, board",
       "Risk-Mandate/riskmandate.ai dev (a push there is live): each release with security's yes to the exact files and Dinis's yes in this session; attach with push asked in this session"
     ],
-    "never": "main; any page of riskmandate.ai without Dinis's yes for that release; anything under .github/ except as in the conditions; any vault (the RiskMandate evidence vault moves to cl-2.rm.vault)"
+    "never": "main; any page of riskmandate.ai without Dinis's yes for that release; anything under .github/; any vault (the RiskMandate evidence vault moves to cl-2.rm.vault)"
   },
   "conditions": [
     "riskmandate.ai, each push: that site's own rules (its CLAUDE.md and .claude/onboarding/) are read first and kept; its whole `npm run check` is green on the exact commit, and the run is noted in now.md; what the push changes for a visitor is looked at before and after; the way back (the commit before) is written down. The admin pages are public and stay: no customer, partner or private person is named, no unfixed weakness, nothing about what our own environments hold.",
@@ -63,7 +63,8 @@
     "Three releases of riskmandate.ai (1.41.33 to 1.41.35) are read on cl-1 and wait for Dinis's yes; they need cl-2.security's yes to the exact files and his yes here.",
     "The cl-1 exception allowing two workflow files in Issues__RiskMandate rested on cl-1.maestro's word, not Dinis's: dropped; restore only with Dinis's words and event id.",
     "Observability conditions S1 and S2 to be copied in from the cl-1 text.",
-    "The lane sentence for Dinis's yes is final only when setup.json and role.md match it."
+    "The lane sentence for Dinis's yes is final only when setup.json and role.md match it.",
+    "Precondition: setup.json brought to agent.setup/1 (updated_at, licence, compact_hook, recycle, budget, start_prompt, title) and role.md to the lane."
   ],
   "reviews": {
     "jml": "asked after the hold is lifted",
@@ -77,5 +78,10 @@
     "Site__Agent__Maestro dev 5145d28 account-b/starts/2026-12-31__taking-over-cl-1.md",
     "cl-1/outbox/2026-12-31__to-b-maestro__everything-but-send-moves-to-cl-2.md"
   ],
-  "revised_at": "2026-12-31T13:49Z"
+  "revised_at": "2026-12-31T13:49Z",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Conductor",
+    "file": "site/keys/cl-2.rm.conductor.json",
+    "signing_fingerprint": "sha256:11fadc006af53b85"
+  }
 }

@@ -8,7 +8,7 @@
   "follows": "cl-1.skills.conductor@dinis",
   "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
   "drafted_at": "2026-12-31T13:47Z",
-  "valid_until": "end of this session (gen 1)",
+  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
   "lane": "Conductor of the Skills cell on account B, which prepares the general home of skills for agents (skills.sovereignweb.site); keeper of Site__Skills. Not: Send-as-Picture and its format (listed by link); tool pages.",
   "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
@@ -48,7 +48,7 @@
     "One hand pushes to one site: until its 'taken over' stands in b.maestro's outbox, the agent on account A holds the job and this agent pushes nothing to that site.",
     "A yes that Dinis gave to an agent on account A does not carry over; each release or publication needs his yes in this agent's session, with its event id to the issuer.",
     "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
-    "Skill reading: the gate of Site__Skills and the recipe on its page take only the key of cl-1.security.semgrep (account A); it goes on reading skills, asked through the outbox. If that reader is stopped or unavailable, nothing new is listed; no substitute key without Dinis's yes.",
+    "Skill reading: the gate of Site__Skills and the recipe on its page take only the key of cl-1.security.semgrep (account A; Site__Agent__Security site/keys/cl-1.security.semgrep.json, signing sha256:38b637fa67c2ce1f); it goes on reading skills, asked through the outbox. If that reader is stopped or unavailable, or its key is reset, nothing new is listed until a reader is named; no substitute key without Dinis's yes.",
     "Pushes to Site__Skills are live: Dinis's yes per push. A standing yes counts only if typed in this session, quoted with its event id and scoped (what it covers, how it ends).",
     "No publish without the hash check, and no link-only listing, until the check on every push and the daily run exist, with their builder, place (not this agent's .github/) and write access named.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
@@ -64,7 +64,8 @@
     "One release of skills.sovereignweb.site waits for Dinis's yes; it is sealed to this agent's key and stays private until live.",
     "The cl-1 exception for two workflow files in Issues__Skills rested on cl-1.maestro's word: dropped; restore only with Dinis's words.",
     "Dinis's words are needed for account A's cl-1.security.semgrep to be a condition of this account B licence.",
-    "Who builds and runs the hash check, and where."
+    "Who builds and runs the hash check, and where.",
+    "Precondition: setup.json brought to agent.setup/1 (updated_at, licence, compact_hook, recycle, budget, start_prompt, title) and role.md to the lane."
   ],
   "reviews": {
     "jml": "asked after the hold is lifted",
@@ -77,5 +78,10 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.skills.conductor/gen1/licence.json",
     "cl-1/outbox/2026-12-31__to-b-maestro__everything-but-send-moves-to-cl-2.md"
   ],
-  "revised_at": "2026-12-31T13:49Z"
+  "revised_at": "2026-12-31T13:49Z",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Conductor",
+    "file": "site/keys/cl-2.skills.conductor.json",
+    "signing_fingerprint": "sha256:35a604706cb5b938"
+  }
 }
