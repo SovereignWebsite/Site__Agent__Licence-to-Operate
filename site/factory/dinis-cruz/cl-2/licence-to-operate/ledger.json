@@ -567,7 +567,15 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.observability/gen1/",
       "licence": "licences/cl-2.observability/gen1/licence.json",
-      "note": "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile. S1: Dinis's later 'Yes' (b.maestro's session, event 784415ad) keeps visit notes while the sites run; an amendment follows."
+      "note": "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile. S1: Dinis's later 'Yes' (b.maestro's session, event 784415ad) keeps visit notes while the sites run; an amendment follows.",
+      "amendments": [
+        {
+          "amendment": 1,
+          "state": "issued",
+          "state_at": "2026-12-31T19:42Z",
+          "file": "licences/cl-2.observability/gen1/amendments/1/amendment.json"
+        }
+      ]
     },
     {
       "agent": "cl-2.infra@dinis",

@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.observability@dinis gen 1",
+ "subject": "amendment 1 (four-hourly router wake; retention)",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:40Z",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "dinis": "Yes to account-b/decisions/2026-12-31__three-yeses.md, b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14 (read by me at source)",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "7495ef6",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observability/gen1/amendment-1.draft.json",
+  "sha256": "88e3dddb31caeab798abda4b07185b46d3c29785f96fb0ed8e8464207f672777"
+ },
+ "result": "pass",
+ "evidence": [
+  "Wake priced before the yes: about 0.50 USD and 1.3 million tokens a wake, six a day, about 3 USD a day (the agent's average of earlier wakes); Dinis's yes is point 3. Text stops the schedule if a day is well over 3 USD.",
+  "get_session at 19:40 UTC: 11.82 USD (estimate), 188,026 tokens."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Put the measured figures in now.md after the first day, and a current cost line with them.",
+  "Storage cost of the longer retention is not known."
+ ]
+}
