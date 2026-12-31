@@ -570,3 +570,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:44 UTC: cl-1.send.feedback gen 1 round opened (key 087ec3f, area 4c9eb10, verified). Basis 0dc38883 read at source: relayed, does not name it; lane confirmation needed. Same setup.json fixes as send.qa.
 - 11:45 UTC: send.feedback JML conditions, FB1 blocking (b585403, verified; pointer).
 - 11:46 UTC: send.qa clean at ddb6243 (verified); sent to cl-1.maestro for account C. Waits the accountant.
+- 11:46 UTC: cl-1.send.design shown 0d1b146 at Site__Agent__Conductor a4a33df (verified, byte for byte).
