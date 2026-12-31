@@ -44,7 +44,8 @@
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "In SovereignWebsite__IaC, .github/, build/ and policy/ are on hold: nothing there is changed under this licence or any amendment unless Dinis names that path in this session.",
     "Accountant: every infrastructure request states the expected monthly cost and who pays (nil is a figure); IaC workflow runs on private repositories count minutes.",
-    "Before issue (cl-2.jml, 31 Dec): Dinis's word on the key entry and the policy entry for cl-2.infra; the factory.b key entry retired; setup.json, agent.json, role.md, now.md and restart.md published in its area; a compaction reload hook.",
+    "Within the hour after issue its area is published, key file first: site/keys/cl-2.infra.json, then setup.json, agent.json, role.md, now.md, restart.md, and a compaction reload for that area; until then it does nothing under A1 to A6.",
+    "Until Dinis has answered about the policy entry for cl-2.infra and the factory.b key entry (asked in this agent's session), it relies on neither and changes nothing under policy/.",
     "Until 'taken over' for infra stands in b.maestro's outbox, or account A's stop stands in writing, cl-1.infra does this work on Dinis's yes in its session.",
     "Its scope is what this licence says and nothing wider, whatever a policy file in any repository would allow it (b.maestro, 31 Dec)."
   ],
@@ -54,9 +55,8 @@
   "open": [
     "cl-1.infra's last push of 31 Dec and its hand-over are to be read before 'taken over'.",
     "The security point of the cl-1 scope is in words, sealed, with b.maestro: the security reviewer asks b.maestro for it.",
-    "Whether Dinis has given his word on the key and policy entries, and retired the factory.b entry (b.maestro).",
     "Landings on other repositories, running pipelines, signer overrides and Send's requests are not covered.",
-    "No area published yet in Site__Agent__Infra: its first push rests on Dinis's line in its session."
+    "The area is written but unpublished, because it may push there only with the licence (b.maestro, 31 Dec)."
   ],
   "reviews": {
     "asked": "all four, of this text",
