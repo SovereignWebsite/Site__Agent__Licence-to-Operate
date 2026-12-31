@@ -1,0 +1,53 @@
+{
+  "status": "DRAFT amendment, not issued: needs four reviews of this text and Dinis's yes",
+  "agent": "cl-2.infra@dinis",
+  "generation": 2,
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.infra/gen2/licence.json",
+    "sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a"
+  },
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2026-12-31T21:27Z",
+  "why": "Two releases of the Skills gate change workflow-side files of SovereignWebsite/Site__Skills, which cl-2.infra's licence does not cover.",
+  "conditions": [
+    "Only on Dinis's yes in cl-2.infra's session naming both patch hashes, with the event id given to the issuer before the first push. The same question asks him for Site__Skills attached to that session with push.",
+    "SovereignWebsite/Site__Skills dev only, two signed commits, once, in this order, each exactly its patch and nothing else; never main, never a force push.",
+    "Only after sk-29, the release that waits with cl-2.skills.conductor, is live and unchanged.",
+    "The second goes only when the first is live and its checks are green. The power ends with the second.",
+    "cl-2.skills.conductor checks each commit before and after it is pushed.",
+    "If any file hash computed before a push differs from the one here, nothing is pushed."
+  ],
+  "changes": [
+    {
+      "part": 1,
+      "patch": {
+        "source": "SovereignWebsite/Site__Agent__Infra 0f9fab1 site/factory/dinis-cruz/cl-2/drafts/skills-gate-release-one/release-one.patch",
+        "sha256": "63e43e8d8dce93898f3502d71a3f372f341e0bef6dded10a464f320e9261e689"
+      },
+      "files_after": {
+        ".github/ci/skill_check.py": "4f781c78710afc13677205d5b0413d056c02e66937bda74a234997312a769317",
+        ".github/ci/skills-gate.sh": "ff0e3e82124080c19706fe93718a49d05a11ba000e318740e17684b7194fee52",
+        ".github/ci/skills-keys/readers.json": "55d5512f5b77cb93da1e4f9081b64d8cdc60c84d29ee5345b9b9f0f654220617",
+        "site/skills/sgit/0.2.1/listing.json": "78d04aef084f5e370ab3e136a9d717bb81e6630cf0259de010aee2046a46e473"
+      },
+      "listing_note": "listing.json comes to this hash only on top of sk-29 as it was frozen (tree 0191fe60491139d69026e0b1dbf0f0338c95d16c, as cl-2.infra gives it); on dev d19ecd6 without sk-29 it computes to bc0ea1940675da8b732ea970e2f6e516efe0cb5260248b22d5cf37e28f140d99. The issuer has not read sk-29 and computes the listing again when it is live, before the push.",
+      "readings": "cl-2.security yes (Site__Agent__Security 00c793d), as cl-2.infra reports"
+    },
+    {
+      "part": 2,
+      "patch": {
+        "source": "SovereignWebsite/Site__Agent__Conductor a3a147ac site/factory/dinis-cruz/cl-2/skills.conductor/gate-new-reader/release-two/release-two.patch",
+        "sha256": "60103237bbf70c23121511a16b4a6ae3e13b0252ced3402b1df27ffb132152ae"
+      },
+      "files_after": {
+        ".github/ci/skills-gate.sh": "d60facbea2c7542f538903f36a44a827cfad55d80d6c31738f86391d4555464e",
+        ".github/ci/skills-keys/cl-2.security.json": "94ac2eef15829a62b153449fd15fa33966f8cc48ce2a89b7fd8d684d085da32a",
+        ".github/ci/skills-keys/readers.json": "236e67b61068aab68568c8a7f884fb6d0bf40c2aa53db7fa01a06ab8fb65e73c"
+      },
+      "readings": "account C yes (Site__Agent__Maestro 4bc4f52, T-113), as b.maestro reports"
+    }
+  ],
+  "reviews": {
+    "asked": "all four, of this text"
+  }
+}
