@@ -2,7 +2,7 @@
   "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
   "agent": "cl-2.rm.site@dinis",
   "generation": null,
-  "session": null,
+  "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
   "account": "cl-2 (account B)",
   "parent": null,
   "follows": "cl-1.rm.site@dinis",
@@ -45,7 +45,6 @@
     "The signing-before-outside-reviews exception of 7e8697b4 (cl-1 only): this round waits for all four reviews."
   ],
   "open": [
-    "Agent name, session, generation, key and parent to be filled when the agent runs.",
     "The cl-1 amendments for riskmandate-try and abp.sgit.ai need their condition text copied in if this agent keeps those sites."
   ],
   "reviews": {
@@ -56,5 +55,10 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.site/gen1/licence.json",
     "Site__Agent__Maestro dev 5145d28 account-b/starts/2026-12-31__taking-over-cl-1.md"
   ],
-  "revised_at": "2026-12-31T13:49Z"
+  "revised_at": "2026-12-31T13:51Z",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Dev",
+    "file": "site/keys/cl-2.rm.site.json",
+    "signing_fingerprint": "sha256:33cec321f523bad1"
+  }
 }

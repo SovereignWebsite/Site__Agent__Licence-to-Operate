@@ -639,3 +639,4 @@ Reviewers message me repository, commit and paths; I verify each commit against 
 ## Cost line
 - 14:50 UTC (get_session): 287,514 context tokens, cost_usd 8.93; past the 250k mark, ♻️ set, hand-over in restart.md, b.maestro gen 10 asked for gen 2.
 - Gen 1: model read from get_session on Dinis's account B plan; no paid tools or runs, no new sessions.
+- 31 Dec 13:50 UTC: context compacted (get_session after it: 709,942 tokens shown, threshold 784k); reloaded restart.md, now.md, setup.json, role.md. Drafts so far: cl-2.rm.conductor, cl-2.skills.conductor, cl-2.rm.site, cl-2.infra, cl-2.observatory, cl-2.observability (none issued).

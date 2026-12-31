@@ -1,0 +1,69 @@
+{
+  "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
+  "agent": "cl-2.rm.vault@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx",
+  "account": "cl-2 (account B)",
+  "parent": "b.maestro gen 14 (cell: cl-2.rm.conductor)",
+  "follows": "cl-1.rm.vault@dinis",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Dev",
+    "file": "site/keys/cl-2.rm.vault.json",
+    "signing_fingerprint": "sha256:4f896459461c55c6"
+  },
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2026-12-31T13:51Z",
+  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
+  "result": "draft",
+  "lane": "The public vault of the RiskMandate cell's test runs: it alone writes ONE public vault, and copies in only folders that cl-2.security has read, at exactly that hash.",
+  "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
+  "scope": {
+    "push_covered": [
+      "own area: SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/rm.vault/",
+      "ONE public vault, named by its id once made: make it and write it, alone"
+    ],
+    "read_only": [
+      "the vault server, through the read-only key, for checks"
+    ],
+    "never": "any other vault; deleting the vault on the server (Dinis's word); main; anything under .github/"
+  },
+  "conditions": [
+    "Security V2: the spare is sealed to b.maestro and confirmed to open before the first run; nobody else holds a copy.",
+    "Security V4 / ABP RV2: two hands on every run, every index version and runs.json: cl-2.security's yes at the exact hash and a recorded machine scan of the same bytes (names outside the made-up list, addresses, phones, mail, key and token shapes, session links, account names; pictures read by security).",
+    "Security V5: a failed scan, a failed read or one changed byte stops the whole group; the run goes back to cl-2.rm.evidence; a bad run already pushed is a leak and means a new vault.",
+    "Security V3: the old vault is marked superseded in the new index.",
+    "Accountant C3: record the tokens and USD of the first run copied in.",
+    "Spare: one spare of the writing key, sealed to b.maestro, opened only on Dinis's yes.",
+    "A run goes in only at the exact hash of cl-2.security's yes, read in its own words; the index and the README too. Runs hold made-up people only.",
+    "A run taken out stays in the history; deleting the vault on the server is Dinis's word.",
+    "First push: the vault with only a README that cl-2.security has read; with it three checks on the real server: a clone back with the read-only key; a write with that key, which must be refused; the browser page at send.sgit.ai, its counting requests answered locally (plan v2, Site__Agent__Dev e3c1fe8).",
+    "Per-run yes: one yes of Dinis for each group of runs until he answers otherwise in this agent's session; runs already in the old vault count as one group and are copied in only at cl-2.security's hashes.",
+    "Never starts or archives sessions.",
+    "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+    "One hand pushes to one site: until its 'taken over' stands in b.maestro's outbox, the agent on account A holds the job and this agent pushes nothing to that site.",
+    "A yes that Dinis gave to an agent on account A does not carry over; each release, push to a live site or change needs his yes in this agent's session, with its event id to the issuer.",
+    "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
+    "No schedule of its own unless its tokens and cost per wake and per day are stated and Dinis says yes first. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
+    "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
+    "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
+    "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
+    "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
+  ],
+  "not_carried_from_cl1": [
+    "cl-1.rm.vault's draft was withdrawn unsigned and it made no vault.",
+    "Its two conditions on making the vault with access that account A's environment adds (access use, V1/RV1): account B has its own environment, so the access has to be checked there and named by Dinis."
+  ],
+  "open": [
+    "How account B reaches the vault server, and Dinis's yes in this agent's session for that use.",
+    "One yes per run or per group of runs: Dinis's to answer.",
+    "What happens to the old vault and account A's writing key when this licence is signed."
+  ],
+  "reviews": {
+    "all four": "asked after the hold is lifted",
+    "material_only": "account C's and account A's reviews of cl-1.rm.vault are material, not a pass"
+  },
+  "sources": [
+    "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.vault/gen1/licence.draft.json",
+    "Site__Agent__Dev 0c8ff01c (hand-over)"
+  ]
+}
