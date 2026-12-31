@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 20:08 UTC: cl-2.security licensed; Send 14 of 17. My licence file (drafts/.../gen16/licence.for-signature.json, 0c341bd4) is with b.maestro to sign: add the ledger line after its commit. Waiting: send.conductor (repaired hook 42c496ef live in Conductor repo), pm (Programme-Manager hook unread), design (security), openrouter (17e9c0da, four re-signs); b.maestro (lane yes); llm model-names amendment if b.maestro agrees.
+
 - 20:04 UTC: Send 10 of 17 issued (dev, dev-ops, drive, persona, qa, llm, tools, skill, billing, ambassador). Waiting: conductor (hook fix), pm (Programme-Manager hook c9e4530f unread), feedback (security form), issues (accountant), design, openrouter (files), crm (what Dinis's 'accounts' are; b.maestro: the private trial vault is the page's vault; redraft if they are entries only, stop and tell b.maestro if a key, password or real person).
 
 - 19:57 UTC: ask Dinis nothing here; questions go to b.maestro. Issue with scratchpad issue2.sh (R1 record for d9330e20; publish four then issue). Waiting: send.conductor (hook in Site__Agent__Conductor takes first mention; infra to fix, account C reads, pin hash); send.dev (cl-2.jml); 13 more Send drafts at 3fbb2f2 in review (pm, ambassador: no session); cl-2.security and my own (account C's signed 'pass' files; cl-2.security's other three published 35b2789); b.maestro (his lane yes).
