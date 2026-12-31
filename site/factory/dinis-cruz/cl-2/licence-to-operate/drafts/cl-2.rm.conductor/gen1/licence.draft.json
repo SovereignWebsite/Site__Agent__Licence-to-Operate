@@ -18,7 +18,7 @@
       "own area",
       "SovereignWebsite/Issues__RiskMandate dev",
       "SovereignWebsite/AgileCell__Product__RiskMandate dev: key, charter, decisions, team, now.md, board",
-      "Risk-Mandate/riskmandate.ai dev (a push there is live): each release with security's yes to the exact files and Dinis's yes in this session; attach with push asked in this session"
+      "Risk-Mandate/riskmandate.ai dev (a push there is live): each release with security's yes to the exact files and Dinis's yes in this session; attach with push given by his words in 'grant' (event 1d22b373)"
     ],
     "never": "main; any page of riskmandate.ai without Dinis's yes for that release; anything under .github/; any vault (the RiskMandate evidence vault moves to cl-2.rm.vault)"
   },
