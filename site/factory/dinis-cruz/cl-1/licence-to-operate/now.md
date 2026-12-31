@@ -659,3 +659,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:18 UTC: pronouns: Dinis named, not 'he', in my living files (role.md, setup.json, now.md) and the open rm.vault draft, as cl-1.maestro did at signing; records and copies of signed text left as they are (signed licences still say 'his'; for cl-1.maestro).
 - 13:20 UTC: SIGNED f504376 (verified): cl-1.observatory, live route, three changes by cl-1.maestro; recorded; shown owed. rm.vault at 92d55fe (verified): V1 now 'output shown nowhere and kept nowhere'. Older licences' pronoun: changed at their next amendment (cl-1.maestro).
 - 13:21 UTC: cl-1.send.billing shown 0181a95 at Site__Agent__Conductor 3a68e20 (verified, byte for byte).
+- 13:23 UTC: openrouter part (a): picture page and guide named (one sign-in for both pages); patch 6aaf18df… in its area; frame counting and hand-over to send.sgit.ai not covered.
