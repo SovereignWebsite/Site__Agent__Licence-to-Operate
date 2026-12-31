@@ -1988,8 +1988,8 @@
    "version": 1,
    "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
    "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.openrouter/license.json",
-   "record_commit": "cc30af6",
-   "record_sha256": "d85e946ef830ad23cd0f9f82fec220a15646aa7100f16cd39e8aeeeee6737367",
+   "record_commit": "935cae6",
+   "record_sha256": "d4e1bbb0fe323db13c5f5ffeba46173067bec63a3dd6befc4f9a6a82ee5167f7",
    "copy": "licences/cl-1.send.openrouter/gen1/licence.json",
    "result": "licensed with conditions",
    "reviews": {
@@ -2031,9 +2031,19 @@
      "amended": "Repositories condition (same words in 26 licences): never creates, deletes, renames or changes the visibility of a repository by any route; a yes of Dinis is a request passed to infra; every repository public (8.1); yes-gates no longer name repositories",
      "signed_by": "cl-1.maestro@dinis (verified)",
      "recorded_at": "2026-12-31T13:38Z"
+    },
+    {
+     "record_commit_before": "cc30af6",
+     "record_sha256_before": "d85e946ef830ad23cd0f9f82fec220a15646aa7100f16cd39e8aeeeee6737367",
+     "record_commit": "935cae6",
+     "record_sha256": "d4e1bbb0fe323db13c5f5ffeba46173067bec63a3dd6befc4f9a6a82ee5167f7",
+     "amended": "amendment_platform, part (a) only: keeper of Site__Platform__Openrouter dev with chat and picture pages; push_covered and never updated; parts b and c unsigned",
+     "signed_by": "cl-1.maestro@dinis (verified)",
+     "recorded_at": "2026-12-31T14:00Z"
     }
    ],
-   "shown": "Site__Agent__Conductor dev c5b9ce0, site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json (the cc30af6 file, byte for byte; signature verified)"
+   "shown": "Site__Agent__Conductor dev c5b9ce0, site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json (the cc30af6 file, byte for byte; signature verified)",
+   "shown_owed": "the agent shows the 935cae6 file byte for byte"
   },
   {
    "agent": "cl-1.send.issues@dinis",
