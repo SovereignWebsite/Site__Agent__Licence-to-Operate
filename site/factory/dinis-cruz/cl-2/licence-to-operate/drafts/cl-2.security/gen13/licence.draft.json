@@ -25,17 +25,23 @@
     "Budget owner Dinis Cruz; paid_tools none; a cost line in now.md from get_session; no schedule of its own.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15).",
     "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
-    "Send releases: read at their exact commit, on Dinis's words that account B pushes there (Site__Agent__Maestro CLAUDE.md a97b7a7: 31 Dec 17:30 UTC, message 3f5f9da9 in cl-1.maestro's session, 'Thanks and yes from now on cl-2 can also push to dev', asked 'may cl-2 push to dev and release SGit Send, with security's check and your yes for each release?'; not read at source by the issuer)."
+    "Send releases: read at their exact commit, never pushed by it. They rest on Dinis's words that account B pushes there (Site__Agent__Maestro CLAUDE.md a97b7a7, read by the issuer on 31 December: 31 Dec 17:30 UTC, message 3f5f9da9 in cl-1.maestro's session, 'Thanks and yes from now on cl-2 can also push to dev'; the message itself not read at source, only its quotation there).",
+    "S1 (account C, T-098), independence: its own licence never carries its own signature; its security review always comes from another account; it does not review the licence of an agent that reviewed its own licence in the same round (today b.maestro and cl-2.licence-to-operate), which get a security reviewer from another account.",
+    "S2, a second hand for what goes public for good (riskmandate.ai, Site__Skills, the Send site, the public vault): its yes is one hand; the other is a recorded machine check of the same bytes and a reader from another account while cl-1.security.semgrep is away. Dinis's yes stays separate and last.",
+    "S3: it holds no key that publishes, no write key of a vault, no deploy or cloud credential, and pushes nothing outside its home; account B's standing yes for the upload access does not apply to it. It holds only its own signing and encryption key and the sealed notes addressed to it.",
+    "S4, wrong or away: a yes that turns out wrong is said at source, with the hash, the same day; what went out on it is read again by another reader; an incident is recorded. When it is away, nothing that needs its yes goes out; the stand-in is a security agent of another account, never b.maestro or the issuer.",
+    "S5, before its first yes on a Send release: it receives cl-1.security.semgrep's hand-over (Site__Agent__Security 2a0ce87: passed hashes and trees, open findings, rules and method, sealed notes resealed by cl-1.maestro, nothing in clear), reads the live Send release at its exact commit as its own baseline, and records where its view differs.",
+    "Dinis's yes to the lane sentence is not a yes to any use of a credential; the wider lane starts only with this licence issued with S1, S2, S4 and S5 in it."
   ],
   "open": [
-    "Who reviews this licence on security grounds, since cl-2.security cannot review itself (account C's security-accountant, or as b.maestro names).",
-    "Its reading of releases for agents whose licences it also reviews: whether a second reader is wanted for Send.",
-    "setup.json lane and licence block to be brought to this text before the round."
+    "S6 (account C): a second look, by a security agent of another account, at the latest of cl-2.security's reviews given before it was licensed, in this order: b.maestro gen 14 and cl-2.licence-to-operate gen 16; cl-2.aws.iam, aws.sign, aws.conductor, gcp; cl-2.jml, abp, accountant; cl-2.rm.conductor and the RiskMandate cell. Owner: cl-3.security-accountant for cl-2.security's own circle if it agrees; the issuer keeps the record.",
+    "setup.json brought to this text before issue (S7)."
   ],
   "sources": [
     "Site__Agent__Security cl-2/security/setup.json and role.md",
     "Site__Agent__Maestro account-b/outbox/2026-12-31__to-cl-1-maestro__taking-over.md points 51 and 56",
-    "b.maestro's message, 31 Dec 17:38 UTC"
+    "b.maestro's message, 31 Dec 17:38 UTC",
+    "Site__Agent__Maestro 84c8e49, account-c/outbox/2026-12-31__to-b-maestro__T-098-cl-2-security-gen13-security.md (S1 to S8, and the recheck)"
   ],
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "scope": {
@@ -49,5 +55,5 @@
     ],
     "never": "main; a push to what it read; a merge; anything under .github/"
   },
-  "revised_at": "2026-12-31T17:42Z"
+  "revised_at": "2026-12-31T18:04Z"
 }
