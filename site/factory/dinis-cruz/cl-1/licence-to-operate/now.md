@@ -707,3 +707,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 2026-12-31T17:32Z: handover-cl-2.md written for cl-2.licence-to-operate.
 - 31 Dec 17:33 UTC: standing condition send-dev-push-accounts-a-and-b replaces send-dev-push-account-a-only (Dinis dfb8cf97); send.issues marked moving (paused 3197909); infra cf733ac (maestro 16:40Z, verified) recorded late; infra push and runs recorded; debrief and RK5 updated.
 - 31 Dec 17:34 UTC: 05c1e4e (cl-1.maestro, verified) signs send.conductor release keeper (RK1-6, RK7); recorded; shown owed. Marked moving: send.feedback, tools, openrouter, decisions, jml, infra (paused per cl-1.maestro 17:33Z).
+- 31 Dec 18:23 UTC: cl-1.maestro relayed accounts B and C asking me to sign b.maestro gen 14, cl-2.licence-to-operate gen 16 and perhaps cl-3.maestro gen 13: answered no (my licence lets me sign only cl-1.maestro's); signed nothing; cl-1.maestro takes it to Dinis.
