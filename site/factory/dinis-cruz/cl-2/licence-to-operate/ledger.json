@@ -623,6 +623,28 @@
       "folder": "licences/cl-2.rm.picture/gen1/",
       "licence": "licences/cl-2.rm.picture/gen1/licence.json",
       "note": "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile."
+    },
+    {
+      "agent": "cl-2.rm.vault@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx",
+      "state": "issued",
+      "state_at": "2026-12-31T18:01Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.rm.vault/gen1/",
+      "licence": "licences/cl-2.rm.vault/gen1/licence.json",
+      "note": "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile. Slips in the reviewed text, to be tidied at the first amendment: RB1's sentence is garbled (read: only after Dinis's yes in the agent's session, each push only after the gate and within his yes for that README or group); the gate test is with cl-2.security, not cl-3.abp, which declined (f95bbc3); the plan is at version 16 (41134bc)."
+    },
+    {
+      "agent": "cl-2.rm.evidence@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu",
+      "state": "issued",
+      "state_at": "2026-12-31T18:01Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.rm.evidence/gen1/",
+      "licence": "licences/cl-2.rm.evidence/gen1/licence.json",
+      "note": "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile."
     }
   ],
   "standing_notes": [
