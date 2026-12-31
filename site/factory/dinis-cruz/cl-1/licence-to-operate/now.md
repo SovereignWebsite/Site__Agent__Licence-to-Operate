@@ -607,3 +607,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:24 UTC: SIGNED 31d259c (verified): eight licences' least-access condition in general words (exception kept). Copies replaced byte for byte, ledger amendments recorded; send.pm v1-superseded copy now a pointer; no credential names left in my area. My own copy (gen4/licence.json) is my shown file. Shown owed: decisions, jml, send.ambassador, conductor, dev, pm.
 - 12:25 UTC: cl-1.send.openrouter shown 3898b41 at Site__Agent__Conductor a983846 (verified, byte for byte).
 - 12:26 UTC: SIGNED 7895147 (verified): send.skill agent pages; send.issues admin activity (activity.json). Recorded, copies replaced, shown owed. openrouter shown a983846 (3afd553), OR5 met 04963fa. observatory at c1ee9ab (verified, clean).
+- 12:26 UTC: (the 12:26 ledger write failed on a missing key and was redone in this commit.)
