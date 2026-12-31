@@ -643,3 +643,4 @@ Reviewers message me repository, commit and paths; I verify each commit against 
 - 31 Dec: drafts added for cl-2.rm.picture, cl-2.rm.vault, cl-2.rm.evidence; keys and sessions in them and cl-2.rm.site read from Site__Agent__Dev site/keys (none issued).
 - 31 Dec 17:34 UTC: Dinis, b.maestro's session, 17:32:06Z, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source: 'Yes to all eight license points' (decisions file, Maestro dev 12d01e6). Hold of 9 Dec lifted; nine jobs confirmed; point 3 names this agent as issuer (my R1 for issuing). Signed reviews asked for cl-2.rm.conductor (bed1b39, 8322973a...).
 - 31 Dec 17:53 UTC: five licences issued today (rm.conductor, observability, infra, observatory, rm.site); state block at the top of restart.md.
+- 31 Dec 18:02 UTC: all nine licences issued; points on the Send page sent to b.maestro.
