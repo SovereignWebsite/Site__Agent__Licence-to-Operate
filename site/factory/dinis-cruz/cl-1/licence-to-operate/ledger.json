@@ -376,7 +376,7 @@
    ],
    "recorded_at": "2026-12-26T13:02Z",
    "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-   "shown": "this file is the issuer's own copy (licences/cl-1.licence-to-operate/gen4/licence.json); 🪪 in its title",
+   "shown": "licences/cl-1.licence-to-operate/gen4/licence.json in this repository, the 31d259c file byte for byte (4dfcd6c)",
    "amendments": [
     {
      "record_commit_before": "18cbeae",
@@ -387,8 +387,7 @@
      "signed_by": "cl-1.maestro@dinis (verified)",
      "recorded_at": "2026-12-31T12:24Z"
     }
-   ],
-   "shown_owed": "the agent shows the 31d259c file byte for byte"
+   ]
   },
   {
    "agent": "cl-1.jml@dinis",
