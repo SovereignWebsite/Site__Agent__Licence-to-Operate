@@ -600,3 +600,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:17 UTC: SIGNED 3898b41 (verified): send.qa, feedback, openrouter (key condition changed by cl-1.maestro: page's own sign-in only), issues; send.conductor preview-tags one-off. Recorded; shown owed. send.billing JML pass a61693a (verified). cl-1.maestro: yes to (a) and (b) on credential names.
 - 12:20 UTC: (a) done: credential names removed from unsigned files in my area (ledger text, drafts, now.md; 16 review copies turned into pointers, manifests note it). (b) drafted: proposals/2026-12-31__least-access-sentence-amendment.draft.json for the 8 signed files. cl-2's area also has such review copies: for account B.
 - 12:20 UTC: correction: 3898b41 recorded_at 12:18Z changed to 12:17Z (clock was 12:17:56).
+- 12:21 UTC: cl-1.send.qa shown 3898b41 at Site__Agent__Conductor 46f1db6 (verified, byte for byte).

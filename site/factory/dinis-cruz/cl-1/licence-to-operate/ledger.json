@@ -1507,11 +1507,11 @@
    "open": [
     "outside reviews (owed, account C)"
    ],
-   "shown_owed": "the agent shows the 3898b41 file byte for byte",
    "notes": [
     "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent."
    ],
-   "amendments": []
+   "amendments": [],
+   "shown": "Site__Agent__Conductor dev 46f1db6, site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
   },
   {
    "agent": "cl-1.send.feedback@dinis",
