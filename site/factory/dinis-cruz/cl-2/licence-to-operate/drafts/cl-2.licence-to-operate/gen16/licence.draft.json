@@ -33,11 +33,13 @@
     "Revocation of every licence only on Dinis's word.",
     "It compacts rather than recycles (Dinis, 9 December): state is reloaded by the compaction hook and restart.md's top block is kept current.",
     "Its licence and b.maestro's are signed by account C's issuer, so that neither issues the other's; its security review comes from another account.",
-    "Sent outside, paid runs, new sessions and schedules only on Dinis's yes in its session; repositories never; credentials present that this scope does not need are not used; no key or token printed or read; never a model name in files or trailers."
+    "Sent outside, paid runs, new sessions and schedules only on Dinis's yes in its session; repositories never; credentials present that this scope does not need are not used; no key or token printed or read; never a model name in files or trailers.",
+    "L1 (account C): a change to the repository's shared tools is read by a second agent before it is used to issue."
   ],
   "open": [
     "The nine licences of 31 December were issued on Dinis's point 3 ('cl-2.licence-to-operate issues their licences once all four reviews are signed'); account C holds that the lane sentence itself was not yet confirmed.",
-    "Who reviews this licence on security grounds (another account)."
+    "Who reviews this licence on security grounds (another account).",
+    "tools/issue.py was changed by the issuer on 31 December while issuing (key entry from a shared keys file, a pending compaction hook, a session-mapped hook, the reviewed text and its parent carried into the licence), with no second reading: to be read by a second agent."
   ],
   "sources": [
     "Site__Agent__Maestro account-c/licence/security-accountant/account-b/S6-second-look.json"

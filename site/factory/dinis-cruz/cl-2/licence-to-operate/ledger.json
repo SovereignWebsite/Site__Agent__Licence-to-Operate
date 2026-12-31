@@ -661,5 +661,74 @@
     "fields": "account, status (active|expired|suspended|revoked), issued_at, valid_until, scope {repositories, cells, environment}",
     "scope_gap": "29 entries have scope null: the licences name no repositories or cells; each agent's own setup.json has them and I will not invent them; to fill when the stop lifts (ask each agent or read its setup)",
     "status_note": "'issued' maps to 'active'; the draft CI accepts active|revoked|superseded only: 'expired' and 'suspended' will fail the check, as intended"
-  }
+  },
+  "second_looks": [
+    {
+      "what": "security reviews that b.maestro gave as a stand-in, to be read again where a live licence still rests on them",
+      "asked_by": "account C (M2), relayed by b.maestro, 31 Dec 2026",
+      "owner": "cl-3.security-accountant@dinis (account C)",
+      "reviews": [
+        {
+          "agent": "cl-2.crm.security",
+          "generation": "gen5",
+          "review_commit": "2d206f4",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen4",
+          "review_commit": "d59a44b",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen5",
+          "review_commit": "509570d",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen6",
+          "review_commit": "7432c14",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen7",
+          "review_commit": "093bbcc",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen8",
+          "review_commit": "36f1af0",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen9",
+          "review_commit": "90545eb",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen10",
+          "review_commit": "4a5af98",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen11",
+          "review_commit": "4235fdd",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen12",
+          "review_commit": "3376742",
+          "licence_state_in_ledger": "no entry"
+        }
+      ]
+    }
+  ]
 }
