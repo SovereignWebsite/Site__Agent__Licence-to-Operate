@@ -1,10 +1,10 @@
 {
   "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
   "agent": "cl-2.infra@dinis",
-  "generation": null,
-  "session": null,
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
   "account": "cl-2 (account B)",
-  "parent": null,
+  "parent": "b.maestro gen 14",
   "follows": "cl-1.infra@dinis",
   "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
   "drafted_at": "2026-12-31T13:48Z",
@@ -42,10 +42,10 @@
     "The recycle mark of cl-1 (600000): replaced by the account's rule."
   ],
   "open": [
-    "Agent name, session, generation, key and parent to be filled when the agent runs.",
     "cl-1.infra was watching one push of 31 Dec until about 15:00Z; the hand-over (Site__Agent__Infra cl-1/handover-cl-2.md) is to be read before 'taken over'.",
     "The 'open security point' named in not_covered is not written out anywhere read so far; nothing is amended until it is put in words here.",
-    "Whether this is a new cl-2.infra or the one that acted on 15 Dec, moved; where its key chain is. JML needs the key file and the first or swap commit before any pass."
+    "cl-2.infra has no area in Site__Agent__Infra yet; it asks Dinis for that push.",
+    "The key file and its history, gen 1 to gen 2, checked by cl-2.jml."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -93,5 +93,13 @@
       "yes": "open: Dinis, in cl-2.infra's session"
     }
   ],
-  "revised_at": "2026-12-31T13:53Z"
+  "revised_at": "2026-12-31T13:54Z",
+  "agent_key": {
+    "repository": "SovereignWebsite/SovereignWebsite__IaC",
+    "file": "team/keys.json",
+    "entry": "cl-2.infra@dinis",
+    "signing_fingerprint": "sha256:a519076ced252b5e",
+    "encryption_fingerprint": "sha256:08d2a486363b61e7",
+    "source": "cl-2.infra's own message, relayed by b.maestro; cl-2.jml to check the file and its history"
+  }
 }

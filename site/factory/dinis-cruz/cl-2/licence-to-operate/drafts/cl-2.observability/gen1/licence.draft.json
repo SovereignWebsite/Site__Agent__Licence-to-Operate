@@ -49,13 +49,13 @@
     "Totals are written and checked before any row is deleted; the report says what was deleted and when.",
     "In public comments very small counts are hidden or merged, so a single visitor cannot be picked out.",
     "Sent outside (R7): this scope's grant of pull requests, issues or comments stands only on Dinis's words naming this scope, quoted here with the event before issue.",
-    "Before issue: setup.json is agent.setup/1 with licence, compact_hook, recycle and budget."
+    "Before issue: setup.json is agent.setup/1 with licence, compact_hook, recycle and budget.",
+    "Hand-off, per site: a counting round agreed with account A, in which account A rebuilds the day and finds the same totals. Until that is recorded for a site, account A empties that site's lane and this agent does not."
   ],
   "not_carried_from_cl1": [
     "cl-1.observability was never issued a licence (round and recheck only): there is no cl-1 licence text to carry."
   ],
   "open": [
-    "cl-1 keeps emptying until this agent has shown one round with the same totals; b.maestro to give the date or event by which that round is shown.",
     "The 400 days of S1 is Dinis's yes on account A (event 7de28e86, known from the 26 Dec recheck file); it is confirmed for account B, not carried.",
     "S2: who operates dev.send.sgraph.ai and what its logs keep is not yet established.",
     "How often it empties the lanes, and any storage cost of the 400-day retention (nil if none)."
@@ -68,5 +68,5 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observability/gen1/recheck-2026-12-26.json",
     "Site__Agent__Maestro__Claude__1 cl-1/observability/handover-cl-2.md"
   ],
-  "revised_at": "2026-12-31T13:53Z"
+  "revised_at": "2026-12-31T13:54Z"
 }
