@@ -663,3 +663,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:27 UTC: Dinis 1d081f12 (13:22:59Z, cl-1.maestro's session, read at source): 'ok, now can we move all work apart from send.* into the cl-2 account?'. rm.vault round closed without a licence; rm.conductor vault-ends parked. Asked cl-1.maestro what this means for account A licences outside send.*.
 - 13:28 UTC: correction: message to cl-1.maestro stamped 13:28 was sent about 13:27:45.
 - 13:29 UTC: lane now send.* plus maestro, jml, decisions, semgrep, me (role.md). Marked 'moving': infra, rm.conductor, skills.conductor, rm.site, rm.picture, rm.evidence, observatory. rm.conductor vault-ends: signed when cl-2.rm.vault's vault is up. semgrep Site__Skills-for-cl-2 exception drafted.
+- 13:30 UTC: cl-1.observatory shown f504376 at Site__Agent__Maestro 089d283 (verified, byte for byte).
