@@ -1,0 +1,32 @@
+{
+ "agent": "cl-2.send.feedback@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFHgQJEgNyzqfhmtxU",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T22:34Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "87e7992",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.feedback/gen1/amendment-1.draft.json",
+  "sha256": "efcc0830ca65c6791bc43a8b9aa7df25c898de74dc71c9d94cba424c6d47c367"
+ },
+ "amends": {
+  "licence_sha256": "dd45b2359670723aa9f0cb69460aa27a9a8b79feee0e43ce92ab2f8c3aab60ad",
+  "checked": "matches licences/cl-2.send.feedback/gen1/licence.json"
+ },
+ "dinis": "Dinis Cruz, b.maestro's session, 2026-12-31T22:09:33Z, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a; the event and the five-point question before it read by me at source (point 3, to 'feedback's two vault keys')",
+ "result": "pass",
+ "evidence": [
+  "Adds only the use of two vault keys for the lane Messages. No new wake, schedule, paid tool, session or cost beyond the turns it is woken for."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Reading the two vaults on a timer would need a priced yes first; it is woken by message only."
+ ],
+ "previous_text": {
+  "commit": "4bb8475",
+  "sha256": "152d983836d5432316c641a704e174fc7eee80408b27e62b0b4b3a922b0faa2a",
+  "result": "pass"
+ },
+ "text_update": "names the two vaults and cites the question that named them (event b544a841-39fb-4e98-9981-08bdd3550628, read by me); no cost, wake or paid tool added; result stands"
+}

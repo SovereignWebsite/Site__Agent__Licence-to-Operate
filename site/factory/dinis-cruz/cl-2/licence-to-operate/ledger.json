@@ -784,7 +784,15 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.send.feedback/gen1/",
       "licence": "licences/cl-2.send.feedback/gen1/licence.json",
-      "note": "Issued after the issue tool gained one accepted hook hash and before that line had its second reading (L1). The line does not touch this licence: its hook is the one pinned earlier (29838d01)."
+      "note": "Issued after the issue tool gained one accepted hook hash and before that line had its second reading (L1). The line does not touch this licence: its hook is the one pinned earlier (29838d01).",
+      "amendments": [
+        {
+          "amendment": 1,
+          "state": "issued",
+          "state_at": "2026-12-31T23:45Z",
+          "file": "licences/cl-2.send.feedback/gen1/amendments/1/amendment.json"
+        }
+      ]
     },
     {
       "agent": "cl-2.send.issues@dinis",
