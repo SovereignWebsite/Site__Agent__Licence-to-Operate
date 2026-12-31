@@ -16,14 +16,17 @@
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
   "lane": "The code of the Send site and its API; makes each version ready; may put a new version of send.sgit.ai live, under the release rule.",
-  "r1": "Pending: Dinis's yes to the page 'What each Send agent of cl-2 may do' (Site__Agent__Conductor 9b4f8ba4, SHA-256 4058686139e4a6750933c6cd48f9083f46526c4ba6783ecbd3b4e45a68da156e). His word that account B pushes there: 31 Dec 17:30Z, message 3f5f9da9 in cl-1.maestro's session, as quoted in CLAUDE.md a97b7a7 (not read at source).",
+  "r1": "Pending: Dinis's yes to the page 'What each Send agent of cl-2 may do' (Site__Agent__Conductor 2f7602d693adcfe6b10269b825c198eb5876e341, SHA-256 49341da2242c292c2a7921428040efcf05d006a28cf82408ed7b027a3dc31ee1). His word that account B pushes there: 31 Dec 17:30Z, message 3f5f9da9 in cl-1.maestro's session, as quoted in CLAUDE.md a97b7a7 (not read at source).",
   "scope": {
     "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/send.dev/",
     "push_covered": [
       "own area",
-      "SovereignWebsite/Issues__Send",
-      "own branches of SGit-AI/SGit-AI__Website__Send and of its API repository",
-      "SGit-AI/SGit-AI__Website__Send dev, only under the release rule"
+      "SovereignWebsite/Issues__Send (comments, new issues, own files by pull request)",
+      "own branches of SGit-AI/SGit-AI__Website__Send",
+      "the cell record, SovereignWebsite/AgileCell__App__SGit-Send",
+      "own branches of SGit-AI/SGit-AI__Website__Send__API",
+      "the test server, SovereignWebsite/AgileCell__Backend__SGit-Send",
+      "SGit-AI/SGit-AI__Website__Send dev (send.sgit.ai) and SGit-AI/SGit-AI__Website__Send__API dev (api.send.sgit.ai), only under the release rule"
     ],
     "never": "main of any repository; anything under .github/ without Dinis's yes"
   },
@@ -33,7 +36,7 @@
     "Testing the app: no upload, token mint or authenticated call on send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in this session on that use; made-up files only; each use noted in now.md.",
     "Takes only tasks labelled ready and handed to it by cl-2.send.conductor.",
     "AWS variables present in the environment are hidden in every test run.",
-    "Release rule for send.sgit.ai: a push to dev of the Send site is a release: a security agent's yes to the exact commit, all tests green, then Dinis's yes for that one version in this session, with its event id to the issuer; dev moves by fast-forward to that exact commit; never main. One release at a time, and cl-1.send.conductor says whose turn it is (Site__Agent__Maestro CLAUDE.md a97b7a7). Only cl-2.send.conductor and cl-2.send.dev may do it, never both at once.",
+    "Release rule for send.sgit.ai and api.send.sgit.ai: a push to dev of either is a release: a security agent's yes to the exact commit, all tests green, then Dinis's yes for that one version in this session, with its event id to the issuer; dev moves by fast-forward to that exact commit; never main. One release of Send at a time; cl-1.send.conductor says whose turn it is, and two accounts never push in the same hour (Site__Agent__Maestro CLAUDE.md a97b7a7). Only cl-2.send.conductor and cl-2.send.dev may do it, never both at once.",
     "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent.",
     "Never pushes to main, reads or prints a key or token, or invents a fact.",
@@ -46,13 +49,13 @@
     "Never names a private person without consent; never a real person in a test without Dinis's yes in this session."
   ],
   "open": [
-    "The API repository and the backend repository (cl-1's scope names them) are to be named exactly before the round.",
-    "Access to attach the Send repositories with push for this account's GitHub user is not shown yet."
+    "Access to attach the Send repositories with push is shown for SGit-AI__Website__Send only (b.maestro's session list); the others are tried once licensed."
   ],
   "reviews": {
     "asked": "after Dinis's yes to the page"
   },
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.send.dev/gen1/licence.json"
-  ]
+  ],
+  "revised_at": "2026-12-31T18:09Z"
 }
