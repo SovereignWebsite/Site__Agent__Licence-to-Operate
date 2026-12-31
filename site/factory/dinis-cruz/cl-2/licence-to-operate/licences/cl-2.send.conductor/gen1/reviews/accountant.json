@@ -9,9 +9,9 @@
  "result": "pass",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "009d91a",
+  "commit": "bdbec42",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
-  "sha256": "e6419580868e84e71d7c34316a3733eae5990471ea7af3b30d7647b1d9361cef"
+  "sha256": "cfb7158854d243c5f5f4b3268c8d44c7c4a6e4898322fee65a1c42f900eace79"
  },
  "repository_checked": "Site__Agent__Conductor dev: cl-2/send.conductor/",
  "evidence": [
@@ -42,5 +42,9 @@
  "resigned": {
   "at": "2026-12-31T19:52Z",
   "note": "the hourly (faster) wake is struck: two-hourly only unless Dinis names a faster one; narrower and cheaper; cost figures and his-no rule kept. Pass stands (hash checked)."
+ },
+ "text_update": {
+  "checked_at": "2026-12-31T20:00Z",
+  "change": "one line on commit trailers (bdbec42: whether a trailer may name the model is open with Dinis, no condition meanwhile); nothing in my scope changed; result stands"
  }
 }
