@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 20:06 UTC: Send 10 of 17 issued (dev, dev-ops, drive, persona, qa, llm, tools, skill, billing, ambassador). Waiting: conductor (hook fix), pm (Programme-Manager hook c9e4530f unread), feedback (security form), issues (accountant), design, openrouter (files), crm (what Dinis's 'accounts' are; b.maestro: the private trial vault is the page's vault; redraft if they are entries only, stop and tell b.maestro if a key, password or real person).
+
 - 19:57 UTC: ask Dinis nothing here; questions go to b.maestro. Issue with scratchpad issue2.sh (R1 record for d9330e20; publish four then issue). Waiting: send.conductor (hook in Site__Agent__Conductor takes first mention; infra to fix, account C reads, pin hash); send.dev (cl-2.jml); 13 more Send drafts at 3fbb2f2 in review (pm, ambassador: no session); cl-2.security and my own (account C's signed 'pass' files; cl-2.security's other three published 35b2789); b.maestro (his lane yes).
 
 - 19:41 UTC: Dev hook hash in (cc96cd2). Infra hook check passes at Site__Agent__Infra 1c0cc5c; lift its suspension after jml's look, after my own licence (lifting: state 'issued' in licence, manifest, ledger; say its hook does not run by itself in this session; tell infra and b.maestro). Send agents: send each its licence with the event id; do not wake them otherwise. Waiting: reviews (observability amendment first), account C on both issuer drafts, b.maestro's lane event and M1, security setup.json (S7).
