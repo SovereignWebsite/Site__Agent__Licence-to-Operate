@@ -24,6 +24,10 @@
   {
    "at": "2026-12-31T12:05Z",
    "note": "Clean at Site__Agent__Conductor 815233d (signature verified). Licence draft written; hash to cl-1.maestro for account B."
+  },
+  {
+   "at": "2026-12-31T14:04Z",
+   "note": "cl-1.security.semgrep (14:03:51Z, to the issuer): Site__Platform__Openrouter's pages.yml does not run site-tests.sh, so the site gate is not enforced in CI, and its actions are pinned by tag, not commit (OR7). Its yes to the part (a) patches and plan is a reading of code only; no yes to any release there until one patch, read by semgrep, makes pages.yml run the tests before deploy and pins actions by commit. Under the signed licence (OR1, OR7; .github/ only with an exact patch semgrep read and Dinis's words) that CI patch comes first. Nothing pushed there."
   }
  ]
 }

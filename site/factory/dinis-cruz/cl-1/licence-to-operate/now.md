@@ -686,3 +686,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 31 Dec 13:58 UTC: semgrep yes on openrouter plan 5c76dd41 (sections Two places, chat page on platform site); part (a) ready, sent to cl-1.maestro. Not covered: kept keys, hand-on, /take/, management API, Admin.
 - 31 Dec 13:59 UTC: send.drive showed the c17cbd6 file at 2c613479 (verified).
 - 31 Dec 14:00 UTC: 935cae6 (cl-1.maestro, verified) signs send.openrouter part (a); recorded; shown owed. First push: Dinis's yes in its session and semgrep at the hash, named to cl-1.maestro first.
+- 31 Dec 14:04 UTC: semgrep: openrouter platform CI does not run tests, actions pinned by tag; no release yes until a CI patch fixes both. Recorded in round.json; told cl-1.maestro and the agent.
