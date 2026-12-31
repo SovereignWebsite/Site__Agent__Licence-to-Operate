@@ -695,3 +695,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 31 Dec 15:49 UTC: openrouter 2c593e3e live as v0.1.9 (semgrep yes 15:45:30Z, per the agent); recorded.
 - 31 Dec 15:53 UTC: openrouter keys design for parts b/c at e39a873d (b3d25caf, verified), with semgrep; terms answer open; key management page out (semgrep 15:52:51Z, per the agent).
 - 31 Dec 2026-12-31T16:05Z: send.feedback two-vaults amendment drafted (basis Dinis 96777d7a, 16:03:32Z, send.conductor's session, read at source); to cl-1.maestro.
+- 31 Dec 16:07 UTC: bde948b (cl-1.maestro, verified) signs send.feedback amendment_two_vaults (TV1-4 from c91002b, TV5 spare keys sealed to cl-1.maestro) and cl-1.infra gen 5 one push of three commits to SovereignWebsite__IaC (Dinis 94240038; infra still 'moving'); recorded, copies updated, shown owed by both.
