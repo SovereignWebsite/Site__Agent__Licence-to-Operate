@@ -654,3 +654,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:12 UTC: cl-1.send.feedback shown 5c24bac at Site__Agent__Conductor ff6cb9b (verified, byte for byte).
 - 13:13 UTC: account B seven cost verdicts (Site__Agent__Accountant 7758d05, outbox 3e4c3aa0; verified). Drafts ready to sign: send.billing (pass), send.persona (C2). rm.vault C3, observatory C1/C3, openrouter wider pass recorded. send.feedback shown ff6cb9b6 (5c24bac); C3 stays open (no wakes).
 - 13:14 UTC: drafted_at 13:14Z corrected to 13:13Z (clock 13:13:45); pushes were rejected twice as non-fast-forward (another writer on dev): rebased.
+- 13:15 UTC: observatory licence draft ready (semgrep yes at 9cdbd78, 1643cae verified; ea7194c cost line). openrouter picture page in part (a) with 565cef01 and 5329abae (read at source); part (a) waits semgrep's page-plan reading.
