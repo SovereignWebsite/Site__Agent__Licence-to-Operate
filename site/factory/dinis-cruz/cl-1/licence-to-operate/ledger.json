@@ -610,8 +610,8 @@
    "issued_at": "2026-12-28T15:02Z",
    "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
    "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.drive/license.json",
-   "record_commit": "73f38fc",
-   "record_sha256": "264a207891034645670787504f1830349a4a484e8b31e649efbc969ca3415b93",
+   "record_commit": "c17cbd6",
+   "record_sha256": "c061c61045352a56e62c5e64569e33ddf5feee3b0997b38ac20c57c7aaa00e58",
    "copy": "licences/cl-1.send.drive/gen1/licence.json",
    "result": "licensed with conditions",
    "reviews": {
@@ -670,9 +670,18 @@
      "amended": "amendment_appdata: drive.appdata to see and manage what is in appdata (AD1 to AD5), from draft 6a1eccc",
      "signed_by": "cl-1.maestro@dinis (verified)",
      "recorded_at": "2026-12-31T13:53Z"
+    },
+    {
+     "record_commit_before": "73f38fc",
+     "record_sha256_before": "264a207891034645670787504f1830349a4a484e8b31e649efbc969ca3415b93",
+     "record_commit": "c17cbd6",
+     "record_sha256": "c061c61045352a56e62c5e64569e33ddf5feee3b0997b38ac20c57c7aaa00e58",
+     "amended": "AD2: a copy saved to the person's own device at their press, from draft 2f37525",
+     "signed_by": "cl-1.maestro@dinis (verified)",
+     "recorded_at": "2026-12-31T13:55Z"
     }
    ],
-   "shown_owed": "the agent shows the 73f38fc file byte for byte"
+   "shown_owed": "the agent shows the c17cbd6 file byte for byte"
   },
   {
    "agent": "cl-1.send.design@dinis",
