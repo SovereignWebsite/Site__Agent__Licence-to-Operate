@@ -564,3 +564,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:38 UTC (corrected from 11:39, which was ahead of the clock): cl-1.send.qa gen 1 round opened (key d1facd5, area 690ffb8, verified). Lane confirmed f8ad78ee. Notes to the agent: basis, environment id, present-not-used credentials list, the one live request. JML asked of cl-1.jml; accountant via cl-1.maestro.
 - 11:39 UTC: send.qa JML conditions (Site__Agent__JML a93ed63, verified); published as a pointer; QA1 answered by f8ad78ee, re-check asked once setup.json quotes it.
 - 11:40 UTC: send.qa JML now conditions, none blocking (4e2bb25, verified). Waits: accountant; environment id fix.
+- 11:41 UTC: cl-1.maestro: send.qa accountant asked via b.maestro; rm.conductor incident of small effect (licence stands, cl-1.jml records) noted in the ledger without names.
