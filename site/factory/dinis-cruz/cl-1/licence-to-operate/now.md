@@ -561,4 +561,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:32 UTC: rm.site shown 0d1b146 at Site__Agent__Dev 1ec381c (verified, byte for byte); role.md now says 'no cookie'. Try-site candidate page.patch a7dc7cc5… (checked), tree 42c5e578… (per agent); waits semgrep and Dinis.
 - 11:33 UTC: send.crm shown 0d1b146 at Site__Agent__Conductor 0d60c43 (verified, byte for byte).
 - 11:35 UTC: cl-1.send.drive shown 0d1b146 at Site__Agent__Conductor 9867cfb (verified, byte for byte).
-- 11:39 UTC: cl-1.send.qa gen 1 round opened (key d1facd5, area 690ffb8, verified). Lane confirmed f8ad78ee. Notes to the agent: basis, environment id, present-not-used credentials list, the one live request. JML asked of cl-1.jml; accountant via cl-1.maestro.
+- 11:38 UTC (corrected from 11:39, which was ahead of the clock): cl-1.send.qa gen 1 round opened (key d1facd5, area 690ffb8, verified). Lane confirmed f8ad78ee. Notes to the agent: basis, environment id, present-not-used credentials list, the one live request. JML asked of cl-1.jml; accountant via cl-1.maestro.
