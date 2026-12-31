@@ -1,0 +1,37 @@
+{
+ "agent": "cl-2.send.issues@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:57Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "bdbec42",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/licence.draft.json",
+  "sha256": "8e3dd92eea059c5c993e8c9800614ca9ca69162aac5a88a92278edc0081eaebe"
+ },
+ "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Conductor dev: site/factory/dinis-cruz/cl-2/send.issues",
+ "result": "pass",
+ "evidence": [
+  "The text carries the budget, schedule and compaction rules (hash checked).",
+  "setup.json wake: \"by cl-2.router; no schedule of its own\". now.md cost line: none found",
+  "get_session not read by me for this agent in this pass."
+ ],
+ "conditions": [],
+ "guidance": [],
+ "follow_up": {
+  "checked_at": "2026-12-31T20:02Z",
+  "repository_checked": "cond/site/factory/dinis-cruz/cl-2/send.issues (clone)",
+  "met": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "cost_line": "**Cost line** (get_session, 2026-12-31T19:57Z): about 9.71 US dollars, an estimate and not a bill. Context 260,847 of 400,000 tokens. Pushes today: 7 to this repository, with this one, and 3 branches of Issues__Send. Com",
+  "wake": "\"none of its own; cl-2.send.conductor wakes it, by message\"",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2, C3"
+}
