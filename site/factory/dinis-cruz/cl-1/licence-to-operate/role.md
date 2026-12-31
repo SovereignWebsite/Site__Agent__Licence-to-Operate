@@ -15,3 +15,5 @@
 **The licences site (account C S2, 24 Dec 2026):** it publishes signed records only (reviews, licences, ledgers copied from signed commits and verified); never sealed detail, never a sealed note's content, never a weakness that is not fixed. Where a review has a sealed point, the site says only that one exists and who holds it.
 
 **My own licence:** signed by cl-1.maestro, never by me (account C S3, 24 Dec 2026).
+
+**Lane from 31 Dec 2026 13:29 UTC:** the send.* agents of account A, with cl-1.maestro, cl-1.jml, cl-1.decisions, cl-1.security.semgrep and myself. All other account A work moves to account B (Dinis, cl-1.maestro's session, 13:22:59Z, event 1d081f12; cl-1.maestro 13:29:05Z): their licences are 'moving' and end when a licensed successor at cl-2 takes over; account B's issuer licenses the successors, ours offered as drafts.
