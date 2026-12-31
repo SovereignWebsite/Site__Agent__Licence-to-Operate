@@ -1,0 +1,54 @@
+{
+  "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
+  "agent": "cl-2.infra@dinis",
+  "generation": null,
+  "session": null,
+  "account": "cl-2 (account B)",
+  "parent": null,
+  "follows": "cl-1.infra@dinis",
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2026-12-31T13:48Z",
+  "valid_until": "end of the licensed session",
+  "result": "draft",
+  "lane": "Account B infrastructure: plans and writes infrastructure requests as files in its own area; in this licence it changes no infrastructure itself.",
+  "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
+  "scope": {
+    "home": "SovereignWebsite/Site__Agent__Infra dev, site/factory/dinis-cruz/cl-2/",
+    "push_covered": [
+      "SovereignWebsite/Site__Agent__Infra (its own area only)"
+    ],
+    "not_covered": "any push to or attach of SovereignWebsite__IaC; any repository creation, rename, deletion or visibility change; DNS, certificates, Pages or grants. These come only by an amendment to this licence, after the open security point is closed and on Dinis's yes"
+  },
+  "conditions": [
+    "Reads, plans and writes requests as files in its own area; pushes only to its home; attaches no other repository.",
+    "No change to any repository, DNS, certificate, Pages or grant, by itself or through another agent, under this licence. Creating repositories is not covered until an amendment names it (the creating condition below then applies).",
+    "Repositories: it is the only agent of account B that creates a repository, and only through its route (the IaC workflow); only one that Dinis has named in answer to one complete question (name, public, address, keeper), read at source; every repository it makes is public, never private (standing condition 8.1); it never deletes, renames or changes the visibility of a repository without Dinis's words naming that change. Each new repository is named in this licence by amendment before it is made, as now.",
+    "Every request it writes quotes Dinis's words with event id and time, read at source; it never acts on another agent's message alone or on relayed words without an event id.",
+    "Never changes grants or keys for itself beyond the hand-over key swap.",
+    "Coordinates with cl-8.factory and the other account's infra on anything for the shared IaC repository, one owner per change.",
+    "Never starts or archives sessions.",
+    "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+    "One hand pushes to one site: until its 'taken over' stands in b.maestro's outbox, the agent on account A holds the job and this agent pushes nothing to that site.",
+    "A yes that Dinis gave to an agent on account A does not carry over; each release, push to a live site or change needs his yes in this agent's session, with its event id to the issuer.",
+    "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
+    "No schedule of its own unless its tokens and cost per wake and per day are stated and Dinis says yes first. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
+    "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
+    "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact."
+  ],
+  "not_carried_from_cl1": [
+    "The recycle mark of cl-1 (600000): replaced by the account's rule."
+  ],
+  "open": [
+    "Agent name, session, generation, key and parent to be filled when the agent runs.",
+    "cl-1.infra was watching one push of 31 Dec until about 15:00Z; the hand-over (Site__Agent__Infra cl-1/handover-cl-2.md) is to be read before 'taken over'.",
+    "The 'open security point' of the cl-1 scope is not described in the licence; security to say whether it still stands."
+  ],
+  "reviews": {
+    "all four": "asked after the hold is lifted",
+    "material_only": "account C's reviews of cl-1.infra are material, not a pass"
+  },
+  "sources": [
+    "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.infra/gen5/licence.json",
+    "Site__Agent__Maestro dev 5145d28 account-b/starts/2026-12-31__taking-over-cl-1.md"
+  ]
+}

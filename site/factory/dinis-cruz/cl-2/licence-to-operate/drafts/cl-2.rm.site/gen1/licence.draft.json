@@ -1,0 +1,57 @@
+{
+  "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
+  "agent": "cl-2.rm.site@dinis",
+  "generation": null,
+  "session": null,
+  "account": "cl-2 (account B)",
+  "parent": null,
+  "follows": "cl-1.rm.site@dinis",
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2026-12-31T13:48Z",
+  "valid_until": "end of the licensed session",
+  "result": "draft",
+  "lane": "The pages of the new riskmandate.ai: the home page, the page of one behaviour policy, the interview, the question at the end and the menu, handed in as pull requests. Not: the pictures, the counting, pushes to riskmandate.ai or releases (cl-2.rm.conductor).",
+  "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
+  "scope": {
+    "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/rm.site/",
+    "push_covered": [
+      "own area, and drafts/rm.site/ in the same repository",
+      "SovereignWebsite/Issues__RiskMandate: branches cl-2/rm-<number>, files in issues/rm-<number>/work/, comments, pull requests",
+      "SovereignWebsite/Site__Tool__RiskMandate-Try and SGit-AI/SGit-AI__Website__ABP: by pull request only if it keeps them, each release with security's and Dinis's yes"
+    ],
+    "read_only": [
+      "riskmandate.ai and all other repositories"
+    ],
+    "never": "main; a push to riskmandate.ai; anything under .github/"
+  },
+  "conditions": [
+    "Cannot put anything live on riskmandate.ai: no push there, no release; its work reaches the site only through cl-2.rm.conductor.",
+    "Issues__RiskMandate: branches cl-2/rm-<number>, files only in issues/rm-<number>/work/, comments and pull requests; never main; nothing under .github/.",
+    "Any visitor counting it builds follows the counting condition of cl-2.rm.conductor's licence; read by cl-2.security first.",
+    "Releases of riskmandate-try and abp.sgit.ai (amendments on cl-1), if this agent keeps them: work on a branch with a pull request; merge only after cl-2.security's yes to the exact commit and Dinis's yes in this session; never a direct push to dev or main; no cookie, no analytics, no outside script or font; nothing under .github/. Each page's own conditions of the cl-1 amendments (security TR1 to TR3, RS1, RS2) are copied into the licence by the round if it keeps them.",
+    "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
+    "Never starts or archives sessions.",
+    "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+    "One hand pushes to one site: until its 'taken over' stands in b.maestro's outbox, the agent on account A holds the job and this agent pushes nothing to that site.",
+    "A yes that Dinis gave to an agent on account A does not carry over; each release, push to a live site or change needs his yes in this agent's session, with its event id to the issuer.",
+    "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
+    "No schedule of its own unless its tokens and cost per wake and per day are stated and Dinis says yes first. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
+    "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
+    "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact."
+  ],
+  "not_carried_from_cl1": [
+    "The signing-before-outside-reviews exception of 7e8697b4 (cl-1 only): this round waits for all four reviews."
+  ],
+  "open": [
+    "Agent name, session, generation, key and parent to be filled when the agent runs.",
+    "The cl-1 amendments for riskmandate-try and abp.sgit.ai need their condition text copied in if this agent keeps those sites."
+  ],
+  "reviews": {
+    "all four": "asked after the hold is lifted",
+    "material_only": "account C's reviews of cl-1.rm.site are material, not a pass"
+  },
+  "sources": [
+    "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.site/gen1/licence.json",
+    "Site__Agent__Maestro dev 5145d28 account-b/starts/2026-12-31__taking-over-cl-1.md"
+  ]
+}
