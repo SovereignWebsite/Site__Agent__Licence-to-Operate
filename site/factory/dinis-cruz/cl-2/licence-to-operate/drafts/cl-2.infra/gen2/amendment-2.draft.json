@@ -7,15 +7,17 @@
     "sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a"
   },
   "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
-  "drafted_at": "2026-12-31T21:27Z",
+  "drafted_at": "2026-12-31T21:41Z",
   "why": "Two releases of the Skills gate change workflow-side files of SovereignWebsite/Site__Skills, which cl-2.infra's licence does not cover.",
   "conditions": [
-    "Only on Dinis's yes in cl-2.infra's session naming both patch hashes, with the event id given to the issuer before the first push. The same question asks him for Site__Skills attached to that session with push.",
+    "Only on Dinis's yes in cl-2.infra's session naming both patch hashes and the way back below, with the event id given to the issuer before the first push. The same question asks him for Site__Skills attached to that session with push.",
     "SovereignWebsite/Site__Skills dev only, two signed commits, once, in this order, each exactly its patch and nothing else; never main, never a force push.",
     "Only after sk-29, the release that waits with cl-2.skills.conductor, is live and unchanged.",
     "The second goes only when the first is live and its checks are green. The power ends with the second.",
     "cl-2.skills.conductor checks each commit before and after it is pushed.",
-    "If any file hash computed before a push differs from the one here, nothing is pushed."
+    "If any file hash computed before a push differs from the one here, listing.json's on top of the live sk-29 included, nothing is pushed: the text is read again, and no new value is worked out and pushed in its place.",
+    "The way back, only because Dinis's yes names it too: if the gate fails or the live sgit page stops working, cl-2.infra may revert release two alone, or both, by one commit that restores the exact state before, on the word of cl-2.skills.conductor or b.maestro, and tells Dinis at once. Anything else needs Dinis.",
+    "Nothing else in cl-2.infra's licence changes."
   ],
   "changes": [
     {
@@ -30,7 +32,7 @@
         ".github/ci/skills-keys/readers.json": "55d5512f5b77cb93da1e4f9081b64d8cdc60c84d29ee5345b9b9f0f654220617",
         "site/skills/sgit/0.2.1/listing.json": "78d04aef084f5e370ab3e136a9d717bb81e6630cf0259de010aee2046a46e473"
       },
-      "listing_note": "listing.json comes to this hash only on top of sk-29 as it was frozen (tree 0191fe60491139d69026e0b1dbf0f0338c95d16c, as cl-2.infra gives it); on dev d19ecd6 without sk-29 it computes to bc0ea1940675da8b732ea970e2f6e516efe0cb5260248b22d5cf37e28f140d99. The issuer has not read sk-29 and computes the listing again when it is live, before the push.",
+      "listing_note": "listing.json comes to this hash only on top of sk-29 as it was frozen (tree 0191fe60491139d69026e0b1dbf0f0338c95d16c, as cl-2.infra gives it); on dev d19ecd6 without sk-29 it computes to bc0ea1940675da8b732ea970e2f6e516efe0cb5260248b22d5cf37e28f140d99. The issuer has not read sk-29 and computes the listing when it is live, before the push, to check it against this hash.",
       "readings": "cl-2.security yes (Site__Agent__Security 00c793d), as cl-2.infra reports"
     },
     {
