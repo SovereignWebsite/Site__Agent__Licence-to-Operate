@@ -63,6 +63,7 @@ Dinis did not like: rounds that cost more than they give; agents asking Dinis be
 - cl-1.send.openrouter: may the "Give somebody a key" page go live (its own question in its session, naming the page)?
 
 ## 5. What I would do next
+State at my pause (31 Dec 18:37Z): shown copies still owed by cl-1.send.conductor (05c1e4e) and cl-1.infra (cf733ac; infra has paused, so its copy comes from its successor or not at all). Cross-account signing asked of me at 18:23Z (b.maestro gen 14, cl-2.licence-to-operate gen 16, cl-3.maestro gen 13): declined, not in my licence; on Dinis's page on account B.
 1. cl-1.send.conductor's release-keeper amendment is signed (05c1e4e, with RK7); get its shown copy.
 2. Get cl-1.infra's shown copy of cf733ac (its push is reported and recorded: 32f887b, 957f2d5, 0ab119f).
 3. As each agent pauses, mark its licence "moving" with the time; when your issuer licenses its successor, mark it "ended, taken over" with your licence's commit.
