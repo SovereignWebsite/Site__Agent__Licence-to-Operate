@@ -48,7 +48,11 @@
     "The 'open security point' named in not_covered is not written out anywhere read so far; nothing is amended until it is put in words here.",
     "cl-2.infra has no area in Site__Agent__Infra yet; it asks Dinis for that push.",
     "Key chain checked by cl-2.jml (31 Dec): ok for gen 2; the gen 1 entry is still active; other points go to b.maestro by message and cl-2.jml's record follows.",
-    "Gap on record (cl-2.jml): no gen 1 signature on the hand-over to gen 2."
+    "Gap on record (cl-2.jml): no gen 1 signature on the hand-over to gen 2.",
+    "cl-2.infra: the base does not cover its real work (landings on Site__Tool__CRM and other repositories it has attached, running pipelines, signer overrides, delivery repositories); each needs Dinis's words as a further amendment.",
+    "Which amendments must stand before 'taken over' for infra, or nobody can act on infrastructure.",
+    "The first push of its area cannot rest on the licence: it rests on Dinis's line in its session.",
+    "Whether Send's infrastructure requests come to it needs one sentence on his word."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -61,13 +65,13 @@
   "proposed_amendments": [
     {
       "id": "A1 IaC push",
-      "allows": "push to SovereignWebsite__IaC on a branch, for a change Dinis has named",
-      "stays_forbidden": "main; merging; .github/, build/ and policy/ unless he names the path; force pushes",
+      "allows": "push to SovereignWebsite__IaC on a branch, for a change Dinis has named; to say whether to dev or who merges (pipelines run from dev)",
+      "stays_forbidden": "main; merging; .github/, build/ and policy/ unless he names the path; force pushes; .github/, build/ and policy/ also need a security reading",
       "yes": "open: Dinis, in cl-2.infra's session"
     },
     {
       "id": "A2 repositories (R14)",
-      "allows": "create a repository Dinis names in answer to one complete question (name, public, address, keeper), through the IaC workflow only, public",
+      "allows": "create a repository Dinis names in answer to one complete question (name, public, address, keeper), through the IaC workflow only, public; a delivery repository outside the organisation also changes policy/abp.json and .github/workflows/org-apply.yml, which needs those paths named",
       "stays_forbidden": "private repositories; delete, rename or visibility change without his words naming that change; any other route",
       "yes": "open: Dinis, in cl-2.infra's session"
     },
@@ -75,12 +79,6 @@
       "id": "A3 DNS",
       "allows": "the DNS record changes he names, through the IaC route",
       "stays_forbidden": "any other record, zone or registrar change",
-      "yes": "open: Dinis, in cl-2.infra's session"
-    },
-    {
-      "id": "A4 certificates",
-      "allows": "issue or renew certificates for names he has named",
-      "stays_forbidden": "other names; private keys read or printed",
       "yes": "open: Dinis, in cl-2.infra's session"
     },
     {
@@ -96,7 +94,7 @@
       "yes": "open: Dinis, in cl-2.infra's session"
     }
   ],
-  "revised_at": "2026-12-31T15:14Z",
+  "revised_at": "2026-12-31T15:16Z",
   "agent_key": {
     "repository": "SovereignWebsite/SovereignWebsite__IaC",
     "file": "team/keys.json",
