@@ -36,7 +36,8 @@
     }
   },
   "standing_notes": [
-    "Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's"
+    "Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's",
+    "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet (its round of 9 December was stopped by the hold). b.maestro, 31 Dec 2026 ~17:39 UTC: its signatures of today stand meanwhile; cl-3.security-accountant (account C) does the security review of its licence."
   ],
   "basis": "all four reviewers signed pass",
   "r1": "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2026-12-31T17:32:06Z, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source: 'Yes to all eight license points' (Site__Agent__Maestro dev 12d01e6, account-b/decisions/2026-12-31__the-seven-licence-points.md: point 1 lifts the 9 December hold, point 2 confirms this job word for word, point 3 names the issuer).",
