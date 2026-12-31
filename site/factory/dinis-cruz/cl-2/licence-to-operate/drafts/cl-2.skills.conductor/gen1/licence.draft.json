@@ -16,8 +16,8 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/skills.conductor/",
     "push_covered": [
       "own area",
-      "SovereignWebsite/Issues__Skills dev (its key added as maintainer by the cl-1 agent once this is licensed)",
-      "SovereignWebsite/AgileCell__Service__Skills dev: key, charter, decisions, team, now.md, board",
+      "SovereignWebsite/Issues__Skills dev (its key added as maintainer by the cl-1 agent once this is licensed) [RESTS ON Dinis's answer to the seventh point of b.maestro's question, 31 Dec: not named by him before; struck if he says no. To keep the task lists and take in reviewed work; never main]",
+      "SovereignWebsite/AgileCell__Service__Skills dev: key, charter, decisions, team, now.md, board [RESTS ON Dinis's answer to the seventh point of b.maestro's question, 31 Dec: not named by him before; struck if he says no. To keep the task lists and take in reviewed work; never main]",
       "SovereignWebsite/Site__Skills dev (a push there is live), as its keeper, each push with cl-2.security's yes and Dinis's yes; attach with push given by his words in 'grant' (event 1d22b373)"
     ],
     "never": "main; anything under .github/"
@@ -79,7 +79,7 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.skills.conductor/gen1/licence.json",
     "cl-1/outbox/2026-12-31__to-b-maestro__everything-but-send-moves-to-cl-2.md"
   ],
-  "revised_at": "2026-12-31T13:57Z",
+  "revised_at": "2026-12-31T14:13Z",
   "agent_key": {
     "repository": "SovereignWebsite/Site__Agent__Conductor",
     "file": "site/keys/cl-2.skills.conductor.json",

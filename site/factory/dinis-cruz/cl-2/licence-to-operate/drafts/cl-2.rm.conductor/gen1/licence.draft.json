@@ -16,8 +16,8 @@
     "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/rm.conductor/",
     "push_covered": [
       "own area",
-      "SovereignWebsite/Issues__RiskMandate dev",
-      "SovereignWebsite/AgileCell__Product__RiskMandate dev: key, charter, decisions, team, now.md, board",
+      "SovereignWebsite/Issues__RiskMandate dev [RESTS ON Dinis's answer to the seventh point of b.maestro's question, 31 Dec: not named by him before; struck if he says no. To keep the task lists and take in reviewed work; never main]",
+      "SovereignWebsite/AgileCell__Product__RiskMandate dev: key, charter, decisions, team, now.md, board [RESTS ON Dinis's answer to the seventh point of b.maestro's question, 31 Dec: not named by him before; struck if he says no. To keep the task lists and take in reviewed work; never main]",
       "Risk-Mandate/riskmandate.ai dev (a push there is live): each release with security's yes to the exact files and Dinis's yes in this session; attach with push given by his words in 'grant' (event 1d22b373)"
     ],
     "never": "main; any page of riskmandate.ai without Dinis's yes for that release; anything under .github/; any vault (the RiskMandate evidence vault moves to cl-2.rm.vault)"
@@ -82,7 +82,7 @@
     "Site__Agent__Maestro dev 5145d28 account-b/starts/2026-12-31__taking-over-cl-1.md",
     "cl-1/outbox/2026-12-31__to-b-maestro__everything-but-send-moves-to-cl-2.md"
   ],
-  "revised_at": "2026-12-31T13:54Z",
+  "revised_at": "2026-12-31T14:13Z",
   "agent_key": {
     "repository": "SovereignWebsite/Site__Agent__Conductor",
     "file": "site/keys/cl-2.rm.conductor.json",
