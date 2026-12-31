@@ -2070,8 +2070,7 @@
      "recorded_at": "2026-12-31T16:21Z"
     }
    ],
-   "shown": "Site__Agent__Conductor dev 536dcfa3, site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json (the 935cae6 file, byte for byte; signature verified)",
-   "shown_owed": "the agent shows the 09b4091 file byte for byte"
+   "shown": "Site__Agent__Conductor dev 5d78eceb, site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json (the 09b4091 file, byte for byte; signature verified)"
   },
   {
    "agent": "cl-1.send.issues@dinis",
