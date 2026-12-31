@@ -50,7 +50,7 @@ Session: https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6. Parent: cl-1.m
 - 13:22 UTC: cl-1.maestro: keep the combined request. cl-1.decisions filed it (Site__Agent__Decisions a636bc6; cl-1.jml's marked superseded). a) for new generations of the same agent: yes, already the rule (.agent-setup.md 6.2): matching hashes apart from name, session, key, generation, dates, plus a verifying key-swap chain, mean no further review round. With Dinis (item 11, through cl-1.maestro, answer in this session): a) for twins, b), c), d). c) test first: allowed now only as a dry run on one licensed agent that suspends nothing for real. No-yes items agreed. Title 🟡 🙋 while Dinis's answer is due here.
 
 - 14:14 UTC: DINIS, in this session, on item 11 (verbatim in proposals/2026-12-11__licence-round-cost.answer.md): yes to a, b and d; c test first. a) still an assumptions review, simple to complex; the LtO cache/book kept in this repository, keyed by the LtO hash the requesting repository holds. b) "kinda": subagents inside a parent reviewer on the more expensive model, or separate lower-model sessions reissued more often; watch stats and platform side effects. c) see it in practice with the book. d) yes, twins behave the same. Title 🟢 ▶️ (was 🟡 🙋).
-- 14:15 UTC: wrote book/README.md (LtO book design v0.1: hash key, per-file hashes, assumptions with checks, what each agent may skip) and the answer record; passed his words verbatim to cl-1.decisions (record), cl-1.jml and cl-1.maestro (b is theirs).
+- 14:15 UTC: wrote book/README.md (LtO book design v0.1: hash key, per-file hashes, assumptions with checks, what each agent may skip) and the answer record; passed Dinis's words verbatim to cl-1.decisions (record), cl-1.jml and cl-1.maestro (b is theirs).
 
 - 14:20 UTC: cl-1.jml agreed both hashed-set changes; check-joiner.mjs --hash at Site__Agent__JML b12bbb8 (labels, --compare). Book README updated. cl-1.jml recycles to gen 3 for the trial. Done 14:20: restart.md now has "## After every compaction", "## Recycle" and "## Key" in the template shape (Site__Agent__JML b12bbb8 templates/restart.md), hand-overs kept below.
 
@@ -314,7 +314,7 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 
 ## ~13:08 UTC: Dinis, in this session (verbatim)
 "one of the core ideas is to use a website (which actually should not be yours, since your's is for coordination of all your work in this and all other accounts), which actually would make sense to be licenses-to-operate.sovereignweb.site or licenses-to-operate.promptugal.news which would be the single point of trust to list , see, retrieve and check , all current (and past) issues LtO what do you think?"
-- My answer (in session): sovereignweb.site, not promptugal.news; trust from signatures, the site as a public, static, read-only mirror of the signed ledgers of every account; its own public repository and the domain are Dinis's yes and the maestro's and IaC's to set up. Spelling (licenses vs licences) put back to him. I cannot read cl-3.licence-to-operate's session (account C): list_events returns not found.
+- My answer (in session): sovereignweb.site, not promptugal.news; trust from signatures, the site as a public, static, read-only mirror of the signed ledgers of every account; its own public repository and the domain are Dinis's yes and the maestro's and IaC's to set up. Spelling (licenses vs licences) put back to Dinis. I cannot read cl-3.licence-to-operate's session (account C): list_events returns not found.
 
 ## ~13:20 UTC: Dinis, in this session (verbatim)
 "and yes please ask infa (cc master) to create that licenses-to-operate.sovereignweb.site repo and site , which will be added here"
@@ -383,7 +383,7 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:25 UTC: cl-1.send.usage basis read at source: event 4105abfc, send.conductor's session, 15:10:26Z; Dinis named 'the outreach session or the ambassador session' as possible holders, the conductor made a separate agent (noted for ABP). Bounds from its parent recorded in round.json.
 - 15:26 UTC: cl-1.send.usage e3015d9 (Site__Agent__Conductor, verified, trailers right): basis event recorded, area rebuilt from templates (restart.md headings), Never covers the key, writes before Dinis's number, per-key data, unattended claims; secrets_incidents []. JML re-check to cl-1.jml; account C pending. Key not saved, nothing read on the service (agent's word).
 - 15:27 UTC: cl-1.send.usage JML pass at re-check e3015d9 (Site__Agent__JML 1074d8f), published. US5: its environment also carries cloud credentials by name, not least access; US6: separate agent is the conductor's reading. Both for account C and cl-1.maestro.
-- 15:28 UTC: cl-1.maestro on send.usage: US5 likely no credential (cloud variables are the platform placeholder in containers checked; the agent is testing its own); US6 put to Dinis by cl-1.maestro (separate agent fits his words, conductor's choice).
+- 15:28 UTC: cl-1.maestro on send.usage: US5 likely no credential (cloud variables are the platform placeholder in containers checked; the agent is testing its own); US6 put to Dinis by cl-1.maestro (separate agent fits Dinis's words, conductor's choice).
 - 10:15 UTC 24 Dec: cl-1.send.conductor asked (on Dinis's words in its session ~10:03Z, not read at source) for licence states across the Send cell and how to run ABP/LtO for all agents plus a 'powered by RiskMandate' link. Answered for the Send cell from the licences site (cl-1 0 issued; cl-3.send.conductor and cl-3.send.pm gen 1 issued 23 Dec; no cl-2 or cg-1 entries); 'all agents' passed to cl-1.maestro verbatim (its 22 Dec hold); RiskMandate: only https://riskmandate.ai/ known.
 - 10:19 UTC: Dinis's 10:04:08Z words read at source (event 99a3a90e, send.conductor's session). cl-1.maestro (10:17Z): draft licences with conditions for the Send four now; lifts the 22 Dec hold in part. Drafts written: licences/cl-1.send.{conductor,dev,website,pm}/gen1/licence.draft.json. Checked changes since last pass: conductor and pm none; dev 5d754e8 and website 161af30 added SGit-AI push bases not yet read at source, so those pushes are not covered. Event ids asked of send.dev and send.conductor.
 - 10:21 UTC: account A table for cl-1.maestro: round-2026-12-24__account-a-table.md. 'Powered by RiskMandate' (linked to https://riskmandate.ai/) added to the licences site's home footer, Site__Licences-To-Operate e62306e (check.sh passed); account A has no certificate pages yet; cl-2's certificate pages are cl-2's issuer's.
@@ -418,14 +418,14 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:07 UTC: cl-1.decisions JML pass at 277bb4e (6982206), published; waits only on DA1.
 - 13:08 UTC: cl-1.decisions DA1 met at 39f67a6 (verified; events 6c24aeb6 and 2d43e0c3 read at source by me); licence draft for cl-1.maestro.
 - 13:09 UTC: cl-1.decisions DE-M1 met at 5def74b, still pass (4d91271); draft updated.
-- 13:10 UTC: cl-1.decisions gen 1 issued (cl-1.maestro 215d832, verified): new condition, its decision is never Dinis's yes where a rule needs his own; least access with the four names.
+- 13:10 UTC: cl-1.decisions gen 1 issued (cl-1.maestro 215d832, verified): new condition, its decision is never Dinis's yes where a rule needs their own; least access with the four names.
 - 13:11 UTC: cl-1.decisions shows its licence (12063e0); new conditions in its role.md.
 - 14:15 UTC: cl-1.send.pm scope change on Dinis's words read at source (e72cf9d2 14:10:39Z, 7a9751da 14:11:09Z): curator and creator of issues, one daily wake. Recorded at 171169a (verified). Draft licence version 2 for cl-1.maestro; JML re-check asked.
 - 14:16 UTC: send.pm v2 draft fixed per cl-1.maestro (lane and scope match the curator role; closing rule added); ledger notes v1's read-only line no longer binds; waits on JML re-check; account C asked to look, not holding.
 - 14:18 UTC: send.pm JML mover check pass at c75ce4e (1749bd2), published; v2 draft ready for cl-1.maestro.
 - 14:19 UTC: cl-1.send.pm licence version 2 issued (cl-1.maestro 49714ea, verified), v1 superseded. Scheduled task and environment ids removed from my own files (now.md, restart.md, the v2 draft) per cl-1.maestro: no such ids in public files; verbatim review copies left as signed; no history rewrite.
 - 14:20 UTC: send.pm shows licence v2 (f404827); task id out of its files.
-- 14:26 UTC: cl-1.send.crm erasure test result recorded in its round.json (agent's report, a69df26); a shared trial vault with made-up people and Dinis's own accounts on his words; event ids asked. Passed to cl-1.maestro for account C.
+- 14:26 UTC: cl-1.send.crm erasure test result recorded in its round.json (agent's report, a69df26); a shared trial vault with made-up people and Dinis's own accounts on Dinis's words; event ids asked. Passed to cl-1.maestro for account C.
 - 14:29 UTC: send.crm bases read at source: 66b5b8a5 (14:13:01Z, tests with throwaway tokens and vaults, 'let's create one to collaborate') answering cb4093f4; 19276e0b (14:16:34Z, mails to himself and people he knows; real contacts wait for the licence).
 - 15:14 UTC: send.crm forgetting rule agreed by Dinis (5bc240ec, 15:12:55Z, read at source; rule b3ead54). Open: account C reviews only (none yet). Dinis is asking people to try Send, so the vault is wanted now.
 - 15:24 UTC: send.crm forgetting rule corrected, Dinis 'I agree to the change' (9447741f, 15:23:55Z, read at source); rule at 15f65c1.
@@ -440,7 +440,7 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 17:07 UTC: per cl-1.maestro, removed from round.json and now.md a quotation about keys (it answered a report, not a new rule; no such words in public files). Least access, S1 and S7 unchanged.
 - 17:09 UTC: send.dev-ops request back to branch push on Website__Send (Dinis 8f88856d); role.md and setup.json changed at a7a1be6: JML re-check asked.
 - 17:09 UTC: send.dev-ops JML pass at a7a1be6, all met (b9a6766). Waits on account C.
-- 18:08 UTC: cl-1.maestro: no account C output since 24 Dec; send.crm and send.dev-ops reviews first in its note to cl-3.maestro, which only Dinis can open (he has been asked). Waiting; cl-1.maestro tells me when the four files arrive.
+- 18:08 UTC: cl-1.maestro: no account C output since 24 Dec; send.crm and send.dev-ops reviews first in its note to cl-3.maestro, which only Dinis can open (Dinis has been asked). Waiting; cl-1.maestro tells me when the four files arrive.
 - 10:55 UTC 28 Dec: cl-1.send.design gen 1 round opened (Site__Agent__Conductor send.design/ 6e80592, key 449ab03, verified; basis 1f1e468c read at source; Website__Send branch push not named in it).
 - 10:56 UTC: cl-1.send.design JML conditions (de8ab36): SD1 setup.json fields blocking; SD5 Website__Send push not named, scope Issues__Send only until Dinis names it. Published.
 - 10:58 UTC: send.design JML pass at 7097fde (e76b887); waits on account C; Website__Send push only after Dinis names it.
@@ -457,7 +457,7 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 14:38 UTC: send.design pushed send-design-* branches to Website__Send before its licence (from 11:26Z, per cl-1.maestro); recorded in its round; details asked.
 - 14:39 UTC: send.skill JML pass at ba87209 (ecd23d1); repository created by Dinis by hand. infra gen 5 area a38c9f5 noted; its IaC key entry not yet there.
 - 14:40 UTC: cl-1.infra gen 5 JML mover pass (fe2ded2): narrower scope, no IaC push. Waits on sealed S1 only.
-- 14:41 UTC: new standing condition in ledger.json (send-dev-push-account-a-only, Dinis b3102796 14:38:58Z, read at source): only account A pushes to dev on the Send repositories; Issues__Send once the key is in roles.json; Send site dev is a release with his yes. send.design pre-licence pushes settled (ebe1f694).
+- 14:41 UTC: new standing condition in ledger.json (send-dev-push-account-a-only, Dinis b3102796 14:38:58Z, read at source): only account A pushes to dev on the Send repositories; Issues__Send once the key is in roles.json; Send site dev is a release with Dinis's yes. send.design pre-licence pushes settled (ebe1f694).
 - 14:46 UTC: cl-1.infra gen 5 narrow-scope licence draft for cl-1.maestro (no IaC push or attach; home only; requests as files); account C now runs again and has crm, dev-ops, drive, design; account B only send.skill.
 - 14:49 UTC: send.design's account of its pre-licence branches recorded in its round (9 branches, PR 2 to 8; nothing merged or deployed by it; PR 3 and 4 content in send.conductor's v0.2.39).
 - 14:59 UTC: account C verdicts published (verified): send.crm (ABP 32425bc CM1-3, PD1-5; sec 9a792bd P1-P7, A1-A2; P1-P5 before the first real person), send.design (32425bc DS1-6; 3714972 G1-6, A1-2), send.dev-ops (32425bc DA1-6; 3714972 D1 blocking sealed, D2-4, A1-2), send.drive (32425bc DR1-5; 3714972 V1-6, A1-2), send.pm second look (ABP baf76a6 PMA4-6; scope 01c5cf4 PM1-4, A1), send.usage second look (ABP 2fa22cb US1, US3, US8; recheck 01c5cf4 S1, S2 still blocking).
@@ -494,7 +494,7 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 15:26 UTC: send.tools T1 amended by cl-1.maestro (pinned /v<version>/ Site__Tool__* origins with enforced integrity, never /latest/ cross-site); recorded.
 - 16:10 UTC: send.crm cards: Dinis 4b071f95 read at source; amendment proposal written (cards stay untouched; no new ones until P1 to P5), to cl-1.maestro.
 - 16:10 UTC: send.crm PD5 amendment signed by cl-1.maestro, recorded.
-- 16:18 UTC: send.crm P1/P2: Dinis 56a41480 read at source; P2 met, P1 needs his word on the named basis; P3 to P5 open.
+- 16:18 UTC: send.crm P1/P2: Dinis 56a41480 read at source; P2 met, P1 needs Dinis's word on the named basis; P3 to P5 open.
 - 16:26 UTC: send.crm P1 met (Dinis 9fd15d7f read at source). Open: P3, P4 second half, then P5.
 - 16:28 UTC: send.crm P4 second half read (50da3d2): met in design; one server run with the made-up vault asked before the amendment.
 - 16:45 UTC: send.crm P4 met (server run, only marks and fixed sentences). Only P3 left before the re-check.
@@ -642,7 +642,7 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:53 UTC: cl-1.rm.vault gen 1 round opened (live route; 17f339e, 414f69d verified, clean; 04fc7814 read). Point: rm.conductor's public vault part must end or be set apart in the same signing.
 - 12:54 UTC: rm.vault JML pass dc6d604, plan v2 e3c1fe8 (verified); draft written on cl-1.maestro's five points plus the README first push. semgrep: feedback lane closed from its side; push_issues.py read after v0.2.74.
 - 12:55 UTC: rm.vault JML pass at 13035fd (c4bbcd8); one vault one writer: rm.conductor vault-ends draft; basis of access use asked of cl-1.maestro. Feedback overlap extended to v0.2.75 / 3 Jan 18:00Z (draft; holds on cl-1.maestro's word).
-- 12:56 UTC: rm.vault README 7c34c59 (verified, 6d90c0d4…); basis: the agent asks Dinis one line (cl-1.maestro); the first five runs count as a group until his answer.
+- 12:56 UTC: rm.vault README 7c34c59 (verified, 6d90c0d4…); basis: the agent asks Dinis one line (cl-1.maestro); the first five runs count as a group until Dinis's answer.
 - 12:59 UTC: send.issues border.md 7be1878 (verified): border change and B1 per border drafted; PR intake later; skills/ still out. Standing condition 'decisions-page-answers-count' drafted, not in force; event f6d22a5f not found in cl-1.maestro's session: asked.
 - 13:00 UTC: correction: message to cl-1.maestro stamped 13:00 was sent about 12:59:45.
 - 13:01 UTC: rm.vault semgrep yes (plan v5, README 83abc930) logged at Site__Agent__Security 067dac8 (verified). cl-1.send.persona round opened (7041eb2, d90ef74 verified, clean); basis c464880b relayed (send.design's session): lane confirmation needed.
@@ -656,3 +656,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:14 UTC: drafted_at 13:14Z corrected to 13:13Z (clock 13:13:45); pushes were rejected twice as non-fast-forward (another writer on dev): rebased.
 - 13:15 UTC: observatory licence draft ready (semgrep yes at 9cdbd78, 1643cae verified; ea7194c cost line). openrouter picture page in part (a) with 565cef01 and 5329abae (read at source); part (a) waits semgrep's page-plan reading.
 - 13:17 UTC: SIGNED 0181a95 (verified): send.billing, send.persona (first licences). Recorded, shown owed. rm.vault repairs 2b806e0 (verified) in draft; waits Dinis's answer.
+- 13:18 UTC: pronouns: Dinis named, not 'he', in my living files (role.md, setup.json, now.md) and the open rm.vault draft, as cl-1.maestro did at signing; records and copies of signed text left as they are (signed licences still say 'his'; for cl-1.maestro).

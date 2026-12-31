@@ -27,7 +27,7 @@
       "account A ledger entries in this repository"
     ],
     "anything_else": "a patch or a message to its owner",
-    "yes_scope": "a yes from Dinis covers one change unless he states a wider scope",
+    "yes_scope": "a yes from Dinis covers one change unless Dinis states a wider scope",
     "stop_everything": "revoking all licences only on Dinis's word"
   },
   "home_repository": {
@@ -96,7 +96,7 @@
   "licence": {
     "file": "",
     "commit": "",
-    "state": "gen 4: JML pass (cl-1.jml gen 2, Site__Agent__JML 2c0a517; published in licences/cl-1.licence-to-operate/gen4/); ABP and security-accountant wait on account C; signer: me, on Dinis's word (~14:20 UTC 7 Dec), until his signing workflow exists"
+    "state": "gen 4: JML pass (cl-1.jml gen 2, Site__Agent__JML 2c0a517; published in licences/cl-1.licence-to-operate/gen4/); ABP and security-accountant wait on account C; signer: me, on Dinis's word (~14:20 UTC 7 Dec), until their signing workflow exists"
   },
   "credentials_used": {
     "used": [
