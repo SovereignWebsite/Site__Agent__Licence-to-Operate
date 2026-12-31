@@ -15,7 +15,7 @@
   "drafted_at": "2026-12-31T13:50Z",
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
-  "lane": "Keeper of Agent Activity, the daily view of agents, cells, repositories and events: the page at /activity/ (with /observatory/ leading there) in Site__Agent__Maestro site/observatory/, its public export activity.json (with a part for Send, the data of the Send admin page), its collector, and .github/workflows/observatory.yml. Public repositories only (SovereignWebsite, SovereignWeb-Site, and the public repositories of SGit-AI). Not: the Send admin page (cl-2.send.* and the Send cell, which stay with account A), any private repository.",
+  "lane": "Keeper of Agent Activity, the daily view of agents, cells, repositories and events: the page at /activity/ (with /observatory/ leading there) in Site__Agent__Maestro site/observatory/, its public export activity.json (with a part for Send, the data of the Send admin page), and its collector; the publication workflow .github/workflows/observatory.yml runs it and this agent may not edit that file. Public repositories only (SovereignWebsite, SovereignWeb-Site, and the public repositories of SGit-AI). Not: the Send admin page (cl-2.send.* and the Send cell, which stay with account A), any private repository.",
   "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
   "scope": {
     "home": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-2/observatory/",
@@ -23,7 +23,7 @@
       "own area",
       "site/observatory/ and site/activity/ (live), by the publication workflow only, after this licence and the hand-over"
     ],
-    "never": "main; anything under .github/ unless Dinis names it in this session; any private repository"
+    "never": "main; editing anything under .github/; any private repository"
   },
   "conditions": [
     "ABP OT1: what the workflow runs with a write token is changed only like a workflow change (semgrep's exact-hash yes named to b.maestro, Dinis's words).",
@@ -42,15 +42,18 @@
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
-    "Accountant: the only schedule is the publication workflow's two daily slots (not one of the agent's own); a manual run counts and goes on the cost line."
+    "Accountant: the only schedule is the publication workflow's two daily slots (not one of the agent's own); a manual run counts and goes on the cost line.",
+    "OT1 (cl-2.security): every script the workflow runs with a write token (today the collector observatory.mjs) changes only after cl-2.security's yes to the exact hash, like the workflow itself.",
+    "OB1 (cl-2.security): a headline is taken only when the commit's signature verifies against that agent's active key; an Agent trailer alone is not enough."
   ],
   "not_carried_from_cl1": [
     "The first-publication conditions of cl-1 (exact patches, one push, the reset rule): done or to be checked in the hand-over before anything is run."
   ],
   "open": [
-    "Which workflow files this agent may change, if any, needs Dinis's words.",
     "setup.json to agent.setup/1 before the round.",
-    "The two daily slots are named from the workflow file before the round."
+    "The workflow still runs the collector from cl-1/observatory/; moving that path is a change under .github/ that needs Dinis's words.",
+    "The workflow's two daily slots are 03:17 and 14:47 UTC (read from the file).",
+    "b.maestro to say whether attaching a maestro's repository (cl-4.abp's draft rule R17) has been decided."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -59,5 +62,5 @@
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observatory/gen1/licence.json"
   ],
-  "revised_at": "2026-12-31T13:52Z"
+  "revised_at": "2026-12-31T13:53Z"
 }

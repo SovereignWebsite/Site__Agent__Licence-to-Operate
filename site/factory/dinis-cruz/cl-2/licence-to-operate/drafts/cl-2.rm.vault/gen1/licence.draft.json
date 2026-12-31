@@ -25,11 +25,12 @@
     "read_only": [
       "the vault server, through the read-only key, for checks"
     ],
-    "never": "any other vault; deleting the vault on the server (Dinis's word); main; anything under .github/"
+    "never": "any other vault; deleting the vault on the server (Dinis's word); main; anything under .github/",
+    "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/rm.vault/"
   },
   "conditions": [
     "Security V2: the spare is sealed to b.maestro and confirmed to open before the first run; nobody else holds a copy.",
-    "Security V4 / ABP RV2: two hands on every run, every index version and runs.json: cl-2.security's yes at the exact hash and a recorded machine scan of the same bytes (names outside the made-up list, addresses, phones, mail, key and token shapes, session links, account names; pictures read by security).",
+    "Security V4 / ABP RV2: two hands on every run, every index version and runs.json: cl-2.security's yes at the exact hash and a machine scan run by this agent on those same bytes, its result and hash recorded before the push (names outside the made-up list, addresses, phones, mail, key and token shapes, session links, account names; pictures read by security).",
     "Security V5: a failed scan, a failed read or one changed byte stops the whole group; the run goes back to cl-2.rm.evidence; a bad run already pushed is a leak and means a new vault.",
     "Security V3: the old vault is marked superseded in the new index.",
     "Accountant C3: record the tokens and USD of the first run copied in.",
@@ -47,7 +48,8 @@
     "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
-    "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
+    "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
+    "Making the public vault needs Dinis's yes in this agent's session."
   ],
   "not_carried_from_cl1": [
     "cl-1.rm.vault's draft was withdrawn unsigned and it made no vault.",
@@ -57,7 +59,8 @@
     "How account B reaches the vault server, and Dinis's yes in this agent's session for that use.",
     "One yes per run or per group of runs: Dinis's to answer.",
     "What happens to the old vault and account A's writing key when this licence is signed.",
-    "Who runs and pays for the vault server, and any size limit (cl-2.accountant)."
+    "Who runs and pays for the vault server, and any size limit (cl-2.accountant).",
+    "The vault server's host is named in the scope before issue (R7)."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -67,5 +70,5 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.vault/gen1/licence.draft.json",
     "Site__Agent__Dev 0c8ff01c (hand-over)"
   ],
-  "revised_at": "2026-12-31T13:52Z"
+  "revised_at": "2026-12-31T13:53Z"
 }

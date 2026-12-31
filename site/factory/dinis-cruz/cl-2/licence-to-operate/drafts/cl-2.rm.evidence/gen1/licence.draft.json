@@ -15,7 +15,7 @@
   "drafted_at": "2026-12-31T13:51Z",
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
-  "lane": "Creates and reads Dinis's ONE private append lane for the RiskMandate cell's evidence work, writes the analysis of each run, and hands in runs by pull request to Issues__RiskMandate. Not: the public evidence vault (kept and written by cl-2.rm.conductor), riskmandate.ai, other vaults, the pictures (cl-2.rm.picture), the pages (cl-2.rm.site).",
+  "lane": "Creates and reads Dinis's ONE private append lane for the RiskMandate cell's evidence work, writes the analysis of each run, and hands in runs to cl-2.rm.vault by pull request in Issues__RiskMandate. Not: the public evidence vault (kept and written by cl-2.rm.vault), riskmandate.ai, other vaults, the pictures (cl-2.rm.picture), the pages (cl-2.rm.site).",
   "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
   "scope": {
     "push_covered": [
@@ -59,7 +59,9 @@
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
-    "Accountant: tokens are recorded for each run analysed."
+    "Accountant: tokens are recorded for each run analysed.",
+    "EV8 (cl-2.security): every pull request and comment is scanned for names, mail addresses, keys and session links before it is opened, beside Dinis's yes to the words.",
+    "Sent outside (R7): this scope's grant of pull requests, issues or comments stands only on Dinis's words naming this scope, quoted here with the event before issue."
   ],
   "not_carried_from_cl1": [
     "The amendment reference bc3f898 and the order of making account A's lane and vault.",
@@ -69,7 +71,8 @@
   "open": [
     "Whether this agent takes over account A's lane or makes a new one, and how the lane key reaches it (sealed to its published key only).",
     "How account B reaches the vault server for the lane, and Dinis's yes for that use.",
-    "EV4 exception (who may read one event by id) to be named for account B."
+    "EV4 exception (who may read one event by id) to be named for account B.",
+    "Who checks EV2 and EV3, and how, when no other agent reads this transcript (EV4)."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -78,5 +81,5 @@
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.evidence/gen1/licence.json"
   ],
-  "revised_at": "2026-12-31T13:52Z"
+  "revised_at": "2026-12-31T13:53Z"
 }

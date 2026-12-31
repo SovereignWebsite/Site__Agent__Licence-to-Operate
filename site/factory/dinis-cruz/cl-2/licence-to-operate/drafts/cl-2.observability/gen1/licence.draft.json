@@ -15,7 +15,7 @@
   "drafted_at": "2026-12-31T13:50Z",
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
-  "lane": "Empty the counting lanes of the three sites and write the reports. Counts only; nobody is recognised by name.",
+  "lane": "Empty the counting lanes of send.sgit.ai, newsroom.sgit.ai and riskmandate.ai and write the reports. Counts only; nobody is recognised by name.",
   "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
   "scope": {
     "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/observability/",
@@ -44,7 +44,11 @@
     "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
-    "Accountant: before any scheduled emptying, the tokens and USD per wake and per day are stated."
+    "Accountant: before any scheduled emptying, the tokens and USD per wake and per day are stated.",
+    "Only one agent empties at a time (cl-2.security): equal totals are first shown by a read that deletes nothing, then the emptying switches.",
+    "Totals are written and checked before any row is deleted; the report says what was deleted and when.",
+    "In public comments very small counts are hidden or merged, so a single visitor cannot be picked out.",
+    "Sent outside (R7): this scope's grant of pull requests, issues or comments stands only on Dinis's words naming this scope, quoted here with the event before issue."
   ],
   "not_carried_from_cl1": [
     "cl-1.observability was never issued a licence (round and recheck only): there is no cl-1 licence text to carry."
@@ -64,5 +68,5 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observability/gen1/recheck-2026-12-26.json",
     "Site__Agent__Maestro__Claude__1 cl-1/observability/handover-cl-2.md"
   ],
-  "revised_at": "2026-12-31T13:52Z"
+  "revised_at": "2026-12-31T13:53Z"
 }

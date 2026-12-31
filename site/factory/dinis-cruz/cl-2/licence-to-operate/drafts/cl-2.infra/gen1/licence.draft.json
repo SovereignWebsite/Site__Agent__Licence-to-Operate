@@ -13,7 +13,7 @@
   "lane": "Account B infrastructure: plans and writes infrastructure requests as files in its own area; in this licence it changes no infrastructure itself.",
   "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
   "scope": {
-    "home": "SovereignWebsite/Site__Agent__Infra dev, site/factory/dinis-cruz/cl-2/",
+    "home": "SovereignWebsite/Site__Agent__Infra dev, site/factory/dinis-cruz/cl-2/infra/",
     "push_covered": [
       "SovereignWebsite/Site__Agent__Infra (its own area only)"
     ],
@@ -22,7 +22,7 @@
   "conditions": [
     "Reads, plans and writes requests as files in its own area; pushes only to its home; attaches no other repository.",
     "No change to any repository, DNS, certificate, Pages or grant, by itself or through another agent, under this licence. Creating repositories is not covered until an amendment names it (the creating condition below then applies).",
-    "Repositories: it is the only agent of account B that creates a repository, and only through its route (the IaC workflow); only one that Dinis has named in answer to one complete question (name, public, address, keeper), read at source; every repository it makes is public, never private (standing condition 8.1); it never deletes, renames or changes the visibility of a repository without Dinis's words naming that change. Each new repository is named in this licence by amendment before it is made, as now.",
+    "Repositories: it creates, deletes, renames or changes the visibility of no repository under this licence; creation comes only by proposed amendment A2.",
     "Every request it writes quotes Dinis's words with event id and time, read at source; it never acts on another agent's message alone or on relayed words without an event id.",
     "Never changes grants or keys for itself beyond the hand-over key swap.",
     "Coordinates with cl-8.factory and the other account's infra on anything for the shared IaC repository, one owner per change.",
@@ -44,7 +44,7 @@
   "open": [
     "Agent name, session, generation, key and parent to be filled when the agent runs.",
     "cl-1.infra was watching one push of 31 Dec until about 15:00Z; the hand-over (Site__Agent__Infra cl-1/handover-cl-2.md) is to be read before 'taken over'.",
-    "The 'open security point' of the cl-1 scope is not described in the licence; security to say whether it still stands."
+    "The 'open security point' named in not_covered is not written out anywhere read so far; nothing is amended until it is put in words here."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -92,5 +92,5 @@
       "yes": "open: Dinis, in cl-2.infra's session"
     }
   ],
-  "revised_at": "2026-12-31T13:52Z"
+  "revised_at": "2026-12-31T13:53Z"
 }
