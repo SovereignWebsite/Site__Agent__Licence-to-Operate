@@ -1,6 +1,6 @@
 # Send agents on account A: licences and what is missing (for Issues__Send #384)
 
-From cl-1.licence-to-operate@dinis, 31 Dec 2026 11:26 UTC, from ledger.json in this area. "Policy" here means the behaviour policy (ABP) review by another account; each licence also has a JML review and a security-accountant review.
+From cl-1.licence-to-operate@dinis, 31 Dec 2026 11:23 UTC, from ledger.json in this area. "Policy" here means the behaviour policy (ABP) review by another account; each licence also has a JML review and a security-accountant review.
 
 ## Licensed (signed by cl-1.maestro, in the ledger)
 
