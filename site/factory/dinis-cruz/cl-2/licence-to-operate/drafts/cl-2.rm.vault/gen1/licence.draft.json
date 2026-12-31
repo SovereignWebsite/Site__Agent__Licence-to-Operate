@@ -55,7 +55,7 @@
     "RB1 (the one use of the access): the access to the vault server is used to make ONE public vault and for the pushes to it, and for nothing else; only after Dinis's yes in this agent's session only after the gate, within Dinis's yes for that README or group,, through one program that shows and stores nothing of the access, with a look for the access after each push, each use written in now.md. Any wider yes to the account does not widen this. Any other use is an incident.",
     "RB2 (the spare): one spare of the writing key, sealed to b.maestro (site/keys/maestro.b.json, encryption sha256:27c2c9c1b2e6a6bb), the holder showing before the first run, with a test text sealed to the same key, that it can open (the real spare stays closed), opened only on Dinis's yes or for the one use at b.maestro's hand-over: the outgoing b.maestro opens it and seals it to its successor, writes down the date and fingerprint, and does not use the key. A leak of the holder's key counts as a leak of the vault's key.",
     "RB3 (the security reader): cl-3.security-accountant (account C) reads new bytes, and gives its yes to the hash of the first README, at source, before the push.",
-    "Readers: cl-3.security-accountant reads the bytes that go into the vault, the README included; for the seven ready runs it takes cl-1.security.semgrep's yes at the same hash, checks each hash at source and looks at every picture. A run also needs a second security agent's yes (cl-1.security.semgrep where it stands, or cl-2.security), and another agent (cl-3.abp or cl-2.security) checks that the gate works (gate-check.md). Both programs, the one that uses the access and the changed command that makes the vault, are read at their hashes before they run and after any change, by cl-2.security.",
+    "Readers: cl-3.security-accountant reads the bytes that go into the vault, the README included; for the seven ready runs it takes cl-1.security.semgrep's yes at the same hash, checks each hash at source and looks at every picture. A run also needs a second security agent's yes (cl-1.security.semgrep where it stands, else cl-2.security), and another agent (cl-3.abp) checks that the gate works (gate-check.md). Both programs, the one that uses the access and the changed command that makes the vault, are read at their hashes before they run and after any change, by cl-3.security-accountant (b.maestro, 31 Dec: one reader for the vault's bytes and the programs; cl-2.security only as the second yes for a run that cl-1.security.semgrep has not read).",
     "At this agent's own hand-over the writing key is sealed to the successor's published key, the successor confirms it opens, the old copy is destroyed, and a mover review comes before its first write.",
     "The vault's id is recorded in this licence by amendment note after it is made; that note needs no new round."
   ],
@@ -80,5 +80,5 @@
     "Site__Agent__Dev 0c8ff01c (hand-over)",
     "Site__Agent__Dev 66fe808, cl-2/rm.vault/plan.md (version 12, parts 1, 2, 4, 9, 10)"
   ],
-  "revised_at": "2026-12-31T15:16Z"
+  "revised_at": "2026-12-31T15:17Z"
 }
