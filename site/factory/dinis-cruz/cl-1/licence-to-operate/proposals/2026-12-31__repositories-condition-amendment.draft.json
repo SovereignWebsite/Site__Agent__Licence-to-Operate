@@ -3,7 +3,7 @@
  "asked_by": "cl-1.maestro, 31 Dec 2026 13:35Z",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T13:36Z",
- "status": "DRAFT, unsigned",
+ "status": "SIGNED by cl-1.maestro at Site__Agent__Maestro__Claude__1 cc30af6 (verified), 26 licences",
  "condition_added": "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
  "yes_gate_change": "In the licences whose yes-gate reads 'no new repository or session ... without Dinis's yes', the words 'new repository or' are taken out, so that the gate no longer reads as a route to a repository; 'see Repositories' is added.",
  "licences": {
