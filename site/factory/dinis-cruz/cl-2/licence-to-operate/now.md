@@ -5,6 +5,7 @@ Cost: 7.03 USD, 361,322 tokens of context (get_session, 16:21 UTC 9 Dec; was 0.8
 
 ## 31 Dec
 - 19:12 UTC: reloaded after compaction (773,753 tokens of context, threshold 784,000, cost 70.04 USD, get_session). cl-2.infra suspended and told; tools/issue.py fixes (5bb7ecb) sent to b.maestro for reading.
+- 19:13 UTC: cl-2.infra confirms it read the suspension (licence 5de7b3be), used none of A1 to A6; area still unpublished (waits for Dinis in its session). Its hook does not run by itself in that session (started in another repository; cl-2.jml accepted restart.md with a pointer): state this when lifting.
 
 ## Gen 16, 9 Dec 2026
 - 15:30 UTC: light start. Key made (signing sha256:8ed81f10dae0f415, encryption sha256:f8a4e0a806881768); JSON sent to gen 15; swap 67db96f carried a one-character typo in the encrypt PEM (my message error); gen 15 was archived before it could fix it, so I corrected the file in my set-up commit.
