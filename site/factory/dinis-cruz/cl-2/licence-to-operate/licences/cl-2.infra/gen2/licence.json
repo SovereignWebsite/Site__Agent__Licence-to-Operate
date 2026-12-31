@@ -12,8 +12,15 @@
     "encryption_fingerprint": "sha256:08d2a486363b61e7"
   },
   "compact_hook": {
-    "state": "the root SessionStart compact hook is in Site__Agent__Infra and maps any area by session id; the area is published within the hour after issue (a condition of this licence) and the hook is checked then",
-    "checked": false
+    "repository": "SovereignWebsite/Site__Agent__Infra",
+    "commit": "1c0cc5c9ecd218ea294ab94335b316e753647421",
+    "settings": ".claude/settings.json",
+    "scripts": [
+      "tools/after-compact.sh"
+    ],
+    "matcher": "compact",
+    "checked": true,
+    "state": "checked after issue, when the suspension was lifted; it does not run by itself in the generation 2 session"
   },
   "issued_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
   "issued_at": "2026-12-31T17:47Z",
