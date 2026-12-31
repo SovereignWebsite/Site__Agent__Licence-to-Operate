@@ -737,6 +737,12 @@
           "licence_state_in_ledger": "no entry"
         }
       ]
+    },
+    {
+      "note": "To come, not awaited: a later second look (account C, S6) at cl-2.security's licence reviews of cl-2.send.conductor gen 1 and cl-2.send.dev gen 1, because both may put a live site up. Its job was confirmed by Dinis at 2026-12-31T19:37:37Z (event d9330e20, point 1), which it was not when it reviewed the nine.",
+      "owner": "cl-3.security-accountant",
+      "added_by": "cl-2.licence-to-operate@dinis",
+      "added_at": "2026-12-31T19:44Z"
     }
   ]
 }
