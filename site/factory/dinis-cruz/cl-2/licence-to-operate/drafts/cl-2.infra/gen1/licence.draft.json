@@ -36,7 +36,8 @@
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "In SovereignWebsite__IaC, .github/, build/ and policy/ are on hold: nothing there is changed under this licence or any amendment unless Dinis names that path in this session.",
-    "Accountant: every infrastructure request states the expected monthly cost and who pays (nil is a figure); IaC workflow runs on private repositories count minutes."
+    "Accountant: every infrastructure request states the expected monthly cost and who pays (nil is a figure); IaC workflow runs on private repositories count minutes.",
+    "Its scope is what this licence says and nothing wider, whatever a policy file in any repository would allow it (b.maestro, 31 Dec): requests as files in its own area."
   ],
   "not_carried_from_cl1": [
     "The recycle mark of cl-1 (600000): replaced by the account's rule."
@@ -93,7 +94,7 @@
       "yes": "open: Dinis, in cl-2.infra's session"
     }
   ],
-  "revised_at": "2026-12-31T13:56Z",
+  "revised_at": "2026-12-31T13:57Z",
   "agent_key": {
     "repository": "SovereignWebsite/SovereignWebsite__IaC",
     "file": "team/keys.json",
