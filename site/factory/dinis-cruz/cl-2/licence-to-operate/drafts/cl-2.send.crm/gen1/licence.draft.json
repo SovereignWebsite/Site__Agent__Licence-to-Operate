@@ -22,7 +22,7 @@
     "push_covered": [
       "own area",
       "SovereignWebsite/Issues__Send (comments, new issues, own files by pull request)",
-      "one private vault with made-up people"
+      "one private vault with made-up people only, a new one"
     ],
     "never": "main of any repository; anything under .github/ without Dinis's yes"
   },
@@ -32,6 +32,7 @@
     "Testing the app: no upload, token mint or authenticated call on send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in this session on that use; made-up files only; each use noted in now.md.",
     "It puts nothing live: no push to a branch that publishes a site.",
     "No real person in its records or its vault until a yes of Dinis of its own; made-up people only.",
+    "The two vaults handed over to it from account A are outside this licence: it neither reads nor writes them until Dinis, asked about each, says yes and the licence is amended.",
     "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent.",
     "Never pushes to main, reads or prints a key or token, or invents a fact.",
@@ -52,5 +53,5 @@
   "sources": [
     "the page of the seventeen, Site__Agent__Conductor 2f7602d693adcfe6b10269b825c198eb5876e341"
   ],
-  "revised_at": "2026-12-31T19:56Z"
+  "revised_at": "2026-12-31T20:02Z"
 }
