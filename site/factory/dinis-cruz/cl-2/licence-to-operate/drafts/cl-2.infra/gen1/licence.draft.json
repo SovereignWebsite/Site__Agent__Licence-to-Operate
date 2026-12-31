@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
+  "status": "final text for review",
   "agent": "cl-2.infra@dinis",
   "generation": 2,
   "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
@@ -10,19 +10,24 @@
   "drafted_at": "2026-12-31T13:48Z",
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
-  "lane": "Account B infrastructure: plans and writes infrastructure requests as files in its own area; in this licence it changes no infrastructure itself.",
-  "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
+  "lane": "Account B infrastructure: plans and writes infrastructure requests as files, and carries out, through SovereignWebsite__IaC, the changes that Dinis names first in its session: repository changes (A1), new public repositories (A2), DNS records (A3), Pages settings (A5) and access grants (A6).",
+  "r1": "Dinis, b.maestro's session, 2026-12-31T17:39:52Z, event 84973477-3d5b-8a7c-86e1-c945744235d2 (read at source): 'Yes to' the page account-b/decisions/2026-12-31__what-cl-2.infra-may-do-next.md (Site__Agent__Maestro b445816); and point 2 of 'Yes to all eight license points' (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad) for the job, widened by the five.",
   "scope": {
     "home": "SovereignWebsite/Site__Agent__Infra dev, site/factory/dinis-cruz/cl-2/infra/",
     "push_covered": [
-      "SovereignWebsite/Site__Agent__Infra (its own area only)"
+      "its own area",
+      "SovereignWebsite/SovereignWebsite__IaC dev, only for a change Dinis has named (A1 to A6)"
     ],
-    "not_covered": "any push to or attach of SovereignWebsite__IaC; any repository creation, rename, deletion or visibility change; DNS, certificates, Pages or grants. These come only by an amendment to this licence, after the open security point is closed and on Dinis's yes"
+    "not_covered": "main of any repository; a certificate power (A4, dropped); any change Dinis has not named; private repositories"
   },
   "conditions": [
-    "Reads, plans and writes requests as files in its own area; pushes only to its home; attaches no other repository.",
-    "No change to any repository, DNS, certificate, Pages or grant, by itself or through another agent, under this licence. Creating repositories is not covered until an amendment names it (the creating condition below then applies).",
-    "Repositories: it creates, deletes, renames or changes the visibility of no repository under this licence; creation comes only by proposed amendment A2.",
+    "Reads, plans and writes requests as files in its own area. Every change under A1 to A6 is named by Dinis first, in this agent's session, with its event id to the issuer; none is a standing permission to act alone.",
+    "A1: push a change Dinis has named to dev of SovereignWebsite__IaC, where the pipelines carry it out. Never main, never history; never .github/, build/ or policy/ unless he names that path and security has read the change.",
+    "A2: create a public repository after his yes to one full question (name, address, keeper, public), through the IaC workflow only. Never a private one; no delete, rename or hide unless he names exactly that. A delivery repository outside the organisation also changes policy/abp.json and .github/workflows/org-apply.yml: those paths are named and read as in A1.",
+    "A3: add or change only the DNS records he names; no other record, zone or domain registration.",
+    "A5: turn GitHub Pages on, or change its settings, for a repository he names; never what a site shows.",
+    "A6: give one agent or account access to one repository, as he names them; never access for itself, never more than named, never removed without his words.",
+    "Repositories: it is the one agent of account B that creates a repository, only as A2 says; every one is public (standing condition 8.1); the keeper's licence is amended before the keeper's first push.",
     "Every request it writes quotes Dinis's words with event id and time, read at source; it never acts on another agent's message alone or on relayed words without an event id.",
     "Never changes grants or keys for itself beyond the hand-over key swap.",
     "Coordinates with cl-8.factory and the other account's infra on anything for the shared IaC repository, one owner per change.",
@@ -37,64 +42,29 @@
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "In SovereignWebsite__IaC, .github/, build/ and policy/ are on hold: nothing there is changed under this licence or any amendment unless Dinis names that path in this session.",
     "Accountant: every infrastructure request states the expected monthly cost and who pays (nil is a figure); IaC workflow runs on private repositories count minutes.",
-    "Its scope is what this licence says and nothing wider, whatever a policy file in any repository would allow it (b.maestro, 31 Dec): requests as files in its own area.",
-    "Before issue (cl-2.jml, 31 Dec): Dinis's word on the key entry and the policy entry for cl-2.infra; the factory.b key entry retired; setup.json, agent.json, role.md, now.md and restart.md published in its area; a compaction reload hook."
+    "Before issue (cl-2.jml, 31 Dec): Dinis's word on the key entry and the policy entry for cl-2.infra; the factory.b key entry retired; setup.json, agent.json, role.md, now.md and restart.md published in its area; a compaction reload hook.",
+    "Until 'taken over' for infra stands in b.maestro's outbox, or account A's stop stands in writing, cl-1.infra does this work on Dinis's yes in its session.",
+    "Its scope is what this licence says and nothing wider, whatever a policy file in any repository would allow it (b.maestro, 31 Dec)."
   ],
   "not_carried_from_cl1": [
     "The recycle mark of cl-1 (600000): replaced by the account's rule."
   ],
   "open": [
-    "cl-1.infra was watching one push of 31 Dec until about 15:00Z; the hand-over (Site__Agent__Infra cl-1/handover-cl-2.md) is to be read before 'taken over'.",
-    "The 'open security point' named in not_covered is not written out anywhere read so far; nothing is amended until it is put in words here.",
-    "cl-2.infra has no area in Site__Agent__Infra yet; it asks Dinis for that push.",
-    "Key chain checked by cl-2.jml (31 Dec): ok for gen 2; the gen 1 entry is still active; other points go to b.maestro by message and cl-2.jml's record follows.",
-    "Gap on record (cl-2.jml): no gen 1 signature on the hand-over to gen 2.",
-    "cl-2.infra: the base does not cover its real work (landings on Site__Tool__CRM and other repositories it has attached, running pipelines, signer overrides, delivery repositories); each needs Dinis's words as a further amendment.",
-    "Which amendments must stand before 'taken over' for infra, or nobody can act on infrastructure.",
-    "The first push of its area cannot rest on the licence: it rests on Dinis's line in its session.",
-    "Whether Send's infrastructure requests come to it needs one sentence on his word."
+    "cl-1.infra's last push of 31 Dec and its hand-over are to be read before 'taken over'.",
+    "The security point of the cl-1 scope is in words, sealed, with b.maestro: the security reviewer asks b.maestro for it.",
+    "Whether Dinis has given his word on the key and policy entries, and retired the factory.b entry (b.maestro).",
+    "Landings on other repositories, running pipelines, signer overrides and Send's requests are not covered.",
+    "No area published yet in Site__Agent__Infra: its first push rests on Dinis's line in its session."
   ],
   "reviews": {
-    "all four": "asked after the hold is lifted",
+    "asked": "all four, of this text",
     "material_only": "account C's reviews of cl-1.infra are material, not a pass"
   },
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.infra/gen5/licence.json",
     "Site__Agent__Maestro dev 5145d28 account-b/starts/2026-12-31__taking-over-cl-1.md"
   ],
-  "proposed_amendments": [
-    {
-      "id": "A1 IaC push",
-      "allows": "push to SovereignWebsite__IaC on a branch, for a change Dinis has named; to say whether to dev or who merges (pipelines run from dev)",
-      "stays_forbidden": "main; merging; .github/, build/ and policy/ unless he names the path; force pushes; .github/, build/ and policy/ also need a security reading",
-      "yes": "open: Dinis, in cl-2.infra's session"
-    },
-    {
-      "id": "A2 repositories (R14)",
-      "allows": "create a repository Dinis names in answer to one complete question (name, public, address, keeper), through the IaC workflow only, public; a delivery repository outside the organisation also changes policy/abp.json and .github/workflows/org-apply.yml, which needs those paths named",
-      "stays_forbidden": "private repositories; delete, rename or visibility change without his words naming that change; any other route",
-      "yes": "open: Dinis, in cl-2.infra's session"
-    },
-    {
-      "id": "A3 DNS",
-      "allows": "the DNS record changes he names, through the IaC route",
-      "stays_forbidden": "any other record, zone or registrar change",
-      "yes": "open: Dinis, in cl-2.infra's session"
-    },
-    {
-      "id": "A5 Pages",
-      "allows": "turn Pages on or change its settings for a repository he names",
-      "stays_forbidden": "other repositories; changing what is published by hand",
-      "yes": "open: Dinis, in cl-2.infra's session"
-    },
-    {
-      "id": "A6 grants",
-      "allows": "one grant or access change he names, to the agent and repository named",
-      "stays_forbidden": "a grant to itself; wider scope than named; removing a grant without his words",
-      "yes": "open: Dinis, in cl-2.infra's session"
-    }
-  ],
-  "revised_at": "2026-12-31T15:16Z",
+  "revised_at": "2026-12-31T17:41Z",
   "agent_key": {
     "repository": "SovereignWebsite/SovereignWebsite__IaC",
     "file": "team/keys.json",
@@ -103,5 +73,15 @@
     "encryption_fingerprint": "sha256:08d2a486363b61e7",
     "source": "SovereignWebsite__IaC team/keys.json, checked by cl-2.jml on 31 Dec (dev 6189ab8)"
   },
-  "grant_dev": "Dinis, b.maestro gen 14's session, 2026-12-31T17:39:23Z, event 29cca4ab-7616-852d-aa1b-60029e2b926f (read at source): 'And I'm now authorising you and cl-2 agents to push to dev'. b.maestro reads it as: dev of the repositories each job names; never main; where dev is live a push is a release and needs security's reading and Dinis's yes that names it; not an answer on infra's amendments."
+  "grant_dev": "Dinis, b.maestro gen 14's session, 2026-12-31T17:39:23Z, event 29cca4ab-7616-852d-aa1b-60029e2b926f (read at source): 'And I'm now authorising you and cl-2 agents to push to dev'. b.maestro reads it as: dev of the repositories each job names; never main; where dev is live a push is a release and needs security's reading and Dinis's yes that names it; not an answer on infra's amendments.",
+  "amendments_included": {
+    "ids": [
+      "A1",
+      "A2",
+      "A3",
+      "A5",
+      "A6"
+    ],
+    "yes": "Dinis, b.maestro's session, 2026-12-31T17:39:52Z, event 84973477-3d5b-8a7c-86e1-c945744235d2 (read at source): 'Yes to' the page account-b/decisions/2026-12-31__what-cl-2.infra-may-do-next.md (Site__Agent__Maestro b445816)"
+  }
 }
