@@ -7,7 +7,7 @@
   "agent_key": {
     "repository": "SovereignWebsite/SovereignWebsite__IaC",
     "file": "team/keys.json",
-    "commit": "f30148d4f2ba42c66a5b74dac9ad71aeaa7b9bad",
+    "commit": "c17788648d0c53baa54687ee13608c774f6428d1",
     "signing_fingerprint": "sha256:a519076ced252b5e",
     "encryption_fingerprint": "sha256:08d2a486363b61e7"
   },
@@ -73,5 +73,14 @@
   "draft": {
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen1/licence.draft.json",
     "sha256": "0d6485c09b4d1eeb10952b3a326b5394c2a2fab60764b766cf5b6ec1f0116fc5"
-  }
+  },
+  "corrections": [
+    {
+      "at": "2026-12-31T17:48Z",
+      "field": "agent_key.commit",
+      "was": "f30148d4f2ba42c66a5b74dac9ad71aeaa7b9bad",
+      "is": "c17788648d0c53baa54687ee13608c774f6428d1",
+      "why": "the publishing commit of this agent's key, not the file's latest commit; fingerprints unchanged"
+    }
+  ]
 }
