@@ -23,8 +23,7 @@
       "own area, and its key in site/keys/",
       "after 'taken over': site/factory/dinis-cruz/cl-1/rm.evidence/just-a-chat/ and see-inside/, two live pages that keep their address; each change is a release: cl-2.security's yes to the exact bytes and Dinis's yes in this session",
       "after 'taken over': drafts/rm.evidence/, the sources of the pictures and the runs",
-      "SovereignWebsite/Issues__RiskMandate: branches cl-2/rm-<number> only, files in issues/rm-<number>/work/, comments, pull requests",
-      "drafts/cl-2.rm.evidence/ in Site__Agent__Dev: the lane programs and their tests"
+      "SovereignWebsite/Issues__RiskMandate: branches cl-2/rm-<number> only, files in issues/rm-<number>/work/, comments, pull requests"
     ],
     "read_only": [
       "all other public repositories"
@@ -70,12 +69,12 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.evidence/gen1/licence.json",
     "Site__Agent__Dev ddbcd6bc, cl-2/rm.evidence/licence/licence.draft.json (the agent's own draft, merged here)"
   ],
-  "revised_at": "2026-12-31T15:20Z",
+  "revised_at": "2026-12-31T15:22Z",
   "proposed_amendments": [
     {
       "id": "L1 Dinis's private lane",
       "status": "draft from the agent's plan; separate from the licence; allows nothing",
-      "source": "Site__Agent__Dev 430c10e, site/factory/dinis-cruz/cl-2/rm.evidence/plans/lane.md (third version)",
+      "source": "Site__Agent__Dev a834797, plan in site/factory/dinis-cruz/cl-2/rm.evidence/plans/lane.md; programs in work/lane/ (same bytes as 430c10e)",
       "allows": "make, read and close ONE private append lane on dev.send.sgraph.ai for what Dinis hands in; no other server, lane or address; account A's lane is not taken over and no key moves",
       "before_anything_is_made": [
         "Dinis names cl-2.rm.evidence as the reader of his private lane, in words read at source (his yes of 31 Dec 11:26Z names only account A's agent).",
