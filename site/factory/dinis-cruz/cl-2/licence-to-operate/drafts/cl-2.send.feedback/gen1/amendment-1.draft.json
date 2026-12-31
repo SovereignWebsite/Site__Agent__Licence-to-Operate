@@ -7,13 +7,13 @@
     "sha256": "dd45b2359670723aa9f0cb69460aa27a9a8b79feee0e43ce92ab2f8c3aab60ad"
   },
   "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
-  "drafted_at": "2026-12-31T22:11Z",
+  "drafted_at": "2026-12-31T22:33Z",
   "changes": [
     {
       "part": 1,
       "adds": "the keys of the two Messages vaults",
-      "text": "It takes and uses the keys of the two vaults of the panel Messages, for that lane and nothing else: it reads what is written there and writes its answers, under the licence's own rules on who it answers. Each key is sealed for it (account A is asked to seal them), with a sealed spare for b.maestro; it prints none and commits none unsealed. No other vault. The vaults' ids are not put in public files; cl-2.security holds them with its reading of this licence.",
-      "stands_on": "Dinis, b.maestro's session, 31 December 2026 22:09:33Z, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, read at source: his point '3 yes', to 'Give feedback its two vault keys'."
+      "text": "It takes and uses the keys of the two vaults of the panel Messages, 2jf9zxr7 (the lane of Messages) and 6p3bxsyt (its answers), for that lane and nothing else: it reads what is written there and writes its answers, under the licence's own rules on who it answers. Each key is sealed for it (account A is asked to seal them), with a sealed spare for b.maestro; it prints none and commits none unsealed. No other vault. The ids are names, not keys.",
+      "stands_on": "Dinis, b.maestro's session, 31 December 2026 22:09:33Z, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, read at source: his point '3 yes', to 'Give feedback its two vault keys'. The ids stand in the question as b.maestro put it (same session, 20:36:49Z, event b544a841-39fb-4e98-9981-08bdd3550628, point 3: the keys to vaults 2jf9zxr7 and 6p3bxsyt, and a sealed spare), read at source."
     }
   ],
   "not_changed": "Nothing else in the licence changes.",
