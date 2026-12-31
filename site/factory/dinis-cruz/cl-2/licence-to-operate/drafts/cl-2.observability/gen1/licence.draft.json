@@ -1,0 +1,63 @@
+{
+  "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
+  "agent": "cl-2.observability@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBt4WFp9zi1Vszptkj",
+  "account": "cl-2 (account B)",
+  "parent": "b.maestro gen 14",
+  "follows": "cl-1.observability@dinis",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Dev",
+    "file": "site/keys/cl-2.observability.json",
+    "signing_fingerprint": "sha256:2e42fd077b739b0c"
+  },
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2026-12-31T13:50Z",
+  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
+  "result": "draft",
+  "lane": "Empty the counting lanes of the three sites and write the reports. Counts only; nobody is recognised by name.",
+  "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
+  "scope": {
+    "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/observability/",
+    "push_covered": [
+      "own area",
+      "comments in SovereignWebsite/Issues__Send and SovereignWebsite/Issues__RiskMandate"
+    ],
+    "read_only": [
+      "SovereignWebsite/Site__Template__Observability"
+    ],
+    "never": "main; anything under .github/; any change to what the sites collect"
+  },
+  "conditions": [
+    "Counts only: no name, account, mail or IP address is kept; nobody is recognised.",
+    "S1 (retention): to be worded by cl-2.security. Material: Dinis, 26 Dec 15:35:53Z, event 7de28e86, 'Keep 400 days', answering 'keep notes 400 days and daily totals indefinitely?' on account A.",
+    "S2 (who operates the server the lanes live on and what its logs keep): to be worded by cl-2.security; Dinis's to answer.",
+    "The keys for the lanes come sealed to this agent's published key, never printed, never in a repository file.",
+    "No paid service; no push to any live site.",
+    "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
+    "Never starts or archives sessions.",
+    "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+    "One hand pushes to one site: until its 'taken over' stands in b.maestro's outbox, the agent on account A holds the job and this agent pushes nothing to that site.",
+    "A yes that Dinis gave to an agent on account A does not carry over; each release, push to a live site or change needs his yes in this agent's session, with its event id to the issuer.",
+    "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
+    "No schedule of its own unless its tokens and cost per wake and per day are stated and Dinis says yes first. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
+    "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
+    "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
+    "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13)."
+  ],
+  "not_carried_from_cl1": [
+    "cl-1.observability was never issued a licence (round and recheck only): there is no cl-1 licence text to carry."
+  ],
+  "open": [
+    "cl-1 keeps emptying until this agent has shown one round with the same totals.",
+    "setup.json to agent.setup/1 before the round."
+  ],
+  "reviews": {
+    "all four": "asked after the hold is lifted",
+    "material_only": "account C's and account A's reviews of cl-1.observability are material, not a pass"
+  },
+  "sources": [
+    "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observability/gen1/recheck-2026-12-26.json",
+    "Site__Agent__Maestro__Claude__1 cl-1/observability/handover-cl-2.md"
+  ]
+}

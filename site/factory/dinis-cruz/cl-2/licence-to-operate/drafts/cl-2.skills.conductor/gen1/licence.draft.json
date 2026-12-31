@@ -48,7 +48,6 @@
     "One hand pushes to one site: until its 'taken over' stands in b.maestro's outbox, the agent on account A holds the job and this agent pushes nothing to that site.",
     "A yes that Dinis gave to an agent on account A does not carry over; each release or publication needs his yes in this agent's session, with its event id to the issuer.",
     "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
-    "Skill reading: the gate of Site__Skills and the recipe on its page take only the key of cl-1.security.semgrep (account A; Site__Agent__Security site/keys/cl-1.security.semgrep.json, signing sha256:38b637fa67c2ce1f); it goes on reading skills, asked through the outbox. If that reader is stopped or unavailable, or its key is reset, nothing new is listed until a reader is named; no substitute key without Dinis's yes.",
     "Pushes to Site__Skills are live: Dinis's yes per push. A standing yes counts only if typed in this session, quoted with its event id and scoped (what it covers, how it ends).",
     "No publish without the hash check, and no link-only listing, until the check on every push and the daily run exist, with their builder, place (not this agent's .github/) and write access named.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
@@ -63,7 +62,6 @@
     "setup.json and role.md still say 'by pull request, never push': bring them to this lane before the round.",
     "One release of skills.sovereignweb.site waits for Dinis's yes; it is sealed to this agent's key and stays private until live.",
     "The cl-1 exception for two workflow files in Issues__Skills rested on cl-1.maestro's word: dropped; restore only with Dinis's words.",
-    "Dinis's words are needed for account A's cl-1.security.semgrep to be a condition of this account B licence.",
     "Who builds and runs the hash check, and where.",
     "Precondition: setup.json brought to agent.setup/1 (updated_at, licence, compact_hook, recycle, budget, start_prompt, title) and role.md to the lane."
   ],
@@ -83,5 +81,8 @@
     "repository": "SovereignWebsite/Site__Agent__Conductor",
     "file": "site/keys/cl-2.skills.conductor.json",
     "signing_fingerprint": "sha256:35a604706cb5b938"
-  }
+  },
+  "notes": [
+    "The gate of Site__Skills and the recipe on its page take only the key of cl-1.security.semgrep (Site__Agent__Security site/keys/cl-1.security.semgrep.json, signing sha256:38b637fa67c2ce1f), so its reading stays needed in practice. A fact, not a condition of this licence."
+  ]
 }
