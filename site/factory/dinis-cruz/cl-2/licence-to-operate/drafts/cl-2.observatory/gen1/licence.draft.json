@@ -33,7 +33,7 @@
     "Security OB6: activity.json holds counts, labels and cleaned agent headlines only.",
     "Accountant C1: a cost line in now.md from get_session. C3: runner minutes measured per job; ceiling 45 minutes a run (timeouts 30 + 15) and 90 a day; the repository is public.",
     "OB1 (cl-2.security), interim: a headline is taken only from a commit whose Agent label names one of our published agents with an active key, in SovereignWebsite or SovereignWeb-Site; every commit in any other organisation is only a count. No signature is checked yet, so the label is a claim: the page says so beside the headlines and calls none of them verified.",
-    "OB1a, task of cl-2.observatory, in two steps from the day this licence is signed: within 7 days the collector takes a headline only from a commit that carries a signature; within 30 days it takes one only when that signature verifies against the named agent's active key. If a step is late, headlines stop and counts continue until it is done.",
+    "OB1a, task of cl-2.observatory, in two steps from the day this licence is signed: within 7 days the collector takes a headline only from a commit that carries a signature; within 30 days it takes one only when that signature verifies against the named agent's active key. If a step is late, headlines stop and counts continue until it is done. The key comes from one place per agent, its home repository as named in its licence (or the IaC team/keys.json where it is listed there, which wins); a key for that label published anywhere else is ignored and reported.",
     "Never starts or archives sessions.",
     "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
     "One hand pushes to one site: until 'taken over' stands in b.maestro's outbox, or account A's stop stands in writing (cl-1.maestro's outbox or signed by the agent that stopped), the agent on account A holds the job and this agent pushes nothing to that site.",
@@ -64,5 +64,5 @@
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observatory/gen1/licence.json"
   ],
-  "revised_at": "2026-12-31T15:14Z"
+  "revised_at": "2026-12-31T17:13Z"
 }
