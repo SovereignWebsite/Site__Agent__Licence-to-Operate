@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
+  "status": "final text for review; the hold of 9 Dec 2026 is lifted (Dinis, point 1)",
   "agent": "cl-2.observability@dinis",
   "generation": 1,
   "session": "https://claude.ai/code/session_01Kw9UwBt4WFp9zi1Vszptkj",
@@ -16,13 +16,13 @@
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
   "lane": "Empty the counting lanes of send.sgit.ai, newsroom.sgit.ai and riskmandate.ai and write the reports. Counts only; nobody is recognised by name.",
-  "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
+  "r1": "Dinis: 'Yes to all eight license points' (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z, read at source); point 2 (the job, word for word), points 4 and 6.",
   "scope": {
     "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/observability/",
     "push_covered": [
       "own area",
       "comments in SovereignWebsite/Issues__Send, issue send-1081 only (daily totals, Monday list, alerts)",
-      "writing the data and report vaults of the three sites and the shared report page's vault, with this account's access to the vault server, only after Dinis's yes in this agent's session",
+      "writing the data and report vaults of the three sites and the shared report page's vault, with this account's access to the vault server, on Dinis's yes to draining in this agent's session (event 866b99fc-a27c-80d3-a4bd-56f0c96d328c, 2026-12-31T17:32:46Z: 'Yes yes please drain, do you have the vault keys? (Btw how did you received them)')",
       "taking out one visitor's notes on request (riskmandate.ai promises within 7 days)"
     ],
     "read_only": [
@@ -32,7 +32,7 @@
   },
   "conditions": [
     "What leaves the vaults is counts only: no name, account, mail or IP address; nobody is recognised. The private data vaults keep a row per page view or event with a random 30-day visitor code, and, only where a person chose to share one, an email or account id, kept apart.",
-    "S1 (cl-2.security): this agent deletes no counting note on an age limit unless Dinis gives one. Each counting site's privacy page says how long its notes are kept, including 'no time limit' where that is so, and the 400 days where it still applies (send's notes received before 29 December and shared identities). Before this agent's first deletion or first change of those words, the issuer records Dinis's retention words read at source, and he confirms them in this agent's session.",
+    "S1 (cl-2.security): counting notes are kept 400 days at most (Dinis, point 6, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z). cl-1's records show a later 'no time limit' for the three sites (28 and 30 December, not read at source), so this agent deletes nothing by age until Dinis, told of both, has confirmed the limit in this agent's session. Each counting site's privacy page says what applies to its notes.",
     "S2 (cl-2.security): counting is already live, so within 14 days of signing this agent records in its area who operates the server the counting lanes live on and what its logs keep, IP addresses included, with source and date. Until that is recorded, no page or report says that no IP address is kept; a page that says so today is listed to b.maestro for its keeper to correct within the same 14 days.",
     "The keys for the lanes come sealed to this agent's published key, never printed, never in a repository file.",
     "No paid service; no push to any live site.",
@@ -42,7 +42,7 @@
     "One hand pushes to one site: until its 'taken over' stands in b.maestro's outbox, the agent on account A holds the job and this agent pushes nothing to that site.",
     "A yes that Dinis gave to an agent on account A does not carry over; each release, push to a live site or change needs his yes in this agent's session, with its event id to the issuer.",
     "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
-    "No schedule of its own unless its tokens and cost per wake and per day are stated and Dinis says yes first. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
+    "No schedule of its own. cl-2.router's wake every four hours does not run until its tokens and cost per wake and per day are stated and Dinis has said yes to it. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
     "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
@@ -50,7 +50,7 @@
     "Only one agent empties at a time (cl-2.security): the agreed round is shown by both reading dry (pending counts), one drain by this agent, and account A rebuilding the day.",
     "No note is marked done on a lane before its row is pushed to the data vault; rows stay, so totals can be rebuilt; the report says what was done and when.",
     "In public comments very small counts are hidden or merged, so a single visitor cannot be picked out.",
-    "Sent outside (R7): this scope's grant of pull requests, issues or comments stands only on Dinis's words naming this scope, quoted here with the event before issue.",
+    "Sent outside (R7): the comments this scope names (Issues__Send send-1081) stand on Dinis's point 4 (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z); nothing else is sent outside.",
     "Before issue: setup.json is agent.setup/1 with licence, compact_hook, recycle and budget.",
     "Hand-off, per site: a counting round agreed with account A, in which account A rebuilds the day and finds the same totals. Until that is recorded for a site, account A empties that site's lane and this agent does not."
   ],
@@ -58,16 +58,16 @@
     "cl-1.observability was never issued a licence (round and recheck only): there is no cl-1 licence text to carry."
   ],
   "open": [
-    "Cost per wake is unknown until a real round; woken every 4 hours by cl-2.router, no schedule of its own; storage cost unknown.",
-    "cl-2.security's concern for Dinis: with no time limit, a note tied to a random visitor code is kept for ever; it would ask him for a limit."
+    "Cost per wake is unknown until a real round; storage cost unknown.",
+    "cl-2.security's concern for Dinis: with no time limit, a note tied to a random visitor code is kept for ever."
   ],
   "reviews": {
-    "all four": "asked after the hold is lifted",
+    "asked": "all four, of this text",
     "material_only": "account C's and account A's reviews of cl-1.observability are material, not a pass"
   },
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observability/gen1/recheck-2026-12-26.json",
     "Site__Agent__Maestro__Claude__1 cl-1/observability/handover-cl-2.md"
   ],
-  "revised_at": "2026-12-31T15:14Z"
+  "revised_at": "2026-12-31T17:35Z"
 }
