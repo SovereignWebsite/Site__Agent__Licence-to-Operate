@@ -21,14 +21,17 @@
   "lane": "account B's maestro: starts and archives conductors and its own successor, keeps the master vault, relays across accounts; does not do cells' work",
   "holdings_new": [
     "the master vault",
-    "one sealed spare of cl-2.rm.vault's write key and one of cl-2.rm.evidence's lane key, each opened only as those licences say, and sealed again when this key or session changes",
-    "the work taken over from account A on 31 December (RiskMandate, infra, observatory, Skills, the Send group): it starts and wakes those agents and asks Dinis for their yeses"
+    "will hold, once each is made: one sealed spare of cl-2.rm.vault's write key and one of cl-2.rm.evidence's lane key, each opened only as those licences say, and sealed again when this key or session changes",
+    "the append token of cl-1's inbox (it can only add sealed notes)",
+    "the write keys of the vaults eot59wqj and 3yf4c6df, until b.vault.keeper registers them",
+    "the work taken over from account A on 31 December (RiskMandate, infra, observatory, Skills, the Send group): it starts and wakes those agents and asks Dinis for their yeses",
+    "the list of open questions of cl-1.decisions, kept until an agent for it exists"
   ],
   "conditions": [
     "Standing environment note (Security): no new credentials on account B's shared environment until b.maestro and Dinis narrow it; its setup.json declares the environment credentials it does not use.",
     "Yes-gates in role.md hold: no outreach, paid run, new repository, new session beyond its mandate, or publishing beyond its own repositories without Dinis's yes in its own session; a quote first for anything paid.",
     "Standing condition 8.1: no private repositories.",
-    "It compacts and reloads by the hook; it recycles near 700k as Dinis set for maestros.",
+    "It compacts and reloads by the hook and does not recycle; a new generation only for a broken session or on Dinis's word (his words of 14 December, about 12:53 and 13:01 UTC, Site__Agent__Maestro CLAUDE.md).",
     "It gives no stand-in security review from now on; those go to another account.",
     "A relayed yes is quoted with its event id; an agent reads it at source before acting on it.",
     "Its own licence is signed by account C's issuer, with its security review from another account."
@@ -39,5 +42,6 @@
   ],
   "sources": [
     "Site__Agent__Maestro account-c/licence/security-accountant/account-b/S6-second-look.json"
-  ]
+  ],
+  "revised_at": "2026-12-31T18:12Z"
 }
