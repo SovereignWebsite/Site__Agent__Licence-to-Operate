@@ -585,3 +585,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:59 UTC: openrouter JML pass c8904c5 (verified; pointer). cl-1.send.issues round opened (de87432, 88c6ca7 verified); lane not confirmed (d441a12b a question); same setup.json fixes. rm.site: Dinis 826502a9 (11:56:35Z, read at source) 'Yes, publish the page' recorded; commit ecd4b85 waits semgrep. send.feedback asks overlap of key holders: to cl-1.maestro.
 - 12:00 UTC: send.issues JML conditions, IS1 blocking (title) (bc6c312, verified; pointer).
 - 12:01 UTC: send.issues clean at e44c23e (verified); waits Dinis naming it, cl-1.jml re-check, accountant.
+- 12:02 UTC: rm.site try live v0.1.1 d0c80bf (tree = ecd4b85, checked); semgrep yes reached cl-1.maestro after the merge (order deviation recorded; semgrep asked to confirm). send.feedback overlap condition per cl-1.maestro. send.issues JML pass 08c287b (verified); no draft until Dinis answers.
