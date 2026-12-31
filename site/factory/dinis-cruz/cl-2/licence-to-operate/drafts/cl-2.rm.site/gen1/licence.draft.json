@@ -42,9 +42,9 @@
     "'Only account B pushes to dev' is a rule, not a control: it holds only where the repository runs a signer check, and the cost line or now.md says which repositories have none.",
     "This licence stops if cl-2.rm.conductor's key is swapped without a mover review.",
     "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only.",
-    "Release rule for riskmandate-try and abp.sgit.ai (the one path): work on a branch with a pull request; dev moves only by this agent's fast-forward to the exact commit that cl-2.security said yes to, after Dinis's yes in this session, with its event id to the issuer; no merge commit and no squash; never main; no tag.",
+    "Release rule for riskmandate-try and abp.sgit.ai (the one path): work on a branch with a pull request; dev moves only by this agent's fast-forward to the exact commit or tree that the security reader said yes to, after Dinis's yes in this session, with its event id to the issuer; no merge commit and no squash; never main; no tag.",
     "riskmandate-try: no cookie, no analytics, no outside script or font; nothing under .github/ from this agent.",
-    "riskmandate-try: The page talks to the one lane of cl-2.rm.evidence only; no language model for now.",
+    "riskmandate-try: The page talks to the one lane of cl-2.rm.evidence only, or to none while sending is closed; no language model for now.",
     "riskmandate-try: The visitor's private key never leaves the browser.",
     "riskmandate-try: The page says that it is a trial and that its key may be lost.",
     "riskmandate-try: No word of what somebody wrote is kept by the page or shown to anybody else.",
@@ -52,7 +52,7 @@
     "riskmandate-try: Never main.",
     "riskmandate-try: Security TR1: Nothing in a frame: the page does nothing (no key made, no picture opened, no button) unless window === top; there is no approved parent for this page. A test frames it from another origin and fails if anything shows.",
     "riskmandate-try: Security TR2: Where things live: his private keys are non-extractable and kept only in this origin's IndexedDB; the token is kept only inside the set-up picture's sealed content or encrypted under his key, never in plain storage, a cookie, an address or a log. The page says that clearing the browser's data for this site deletes his keys, and that he then pairs again with a new set-up picture.",
-    "riskmandate-try: Security TR3: connect-src names the lane's server only; the code calls one address on it and a test fails on any other request; no outside script, font or picture; no counting; no language model.",
+    "riskmandate-try: Security TR3 (or connect-src 'none', with no lane, while sending is closed): connect-src names the lane's server only; the code calls one address on it and a test fails on any other request; no outside script, font or picture; no counting; no language model.",
     "riskmandate-try: Security TR5: cl-2.security reads the page at its hash before it goes live.",
     "riskmandate-try: Security TR6: The address is its own host, as lane.md asks, so nothing else shares its storage.",
     "riskmandate-try: Policy: site/policy/abp.json changes only as a commit of its own and only with Dinis's words for it.",
@@ -73,15 +73,19 @@
     "Attach with push: this agent's own session attaches the two repositories, after this licence is issued and not before.",
     "'Who holds the push' says which account B agent it will be; it starts for each site only when 'taken over' stands for that site in b.maestro's outbox (the one-hand condition).",
     "Before the first release of either site, this agent checks and records: whether account A's deploy workflow change for abp.sgit.ai was applied, and whether the lane of cl-2.rm.evidence is new or account A's; cl-2.security reads the answer with the release.",
-    "Sent outside (R7), Issues__RiskMandate and Issues__Skills only: Dinis's join prompt (Site__Agent__Maestro, cl-1/start-prompts/join-riskmandate-and-skills.md lines 17 to 21, read at source): 'this message is my yes, and you do not need to ask me again, to: ... take any free task, comment on issues, and create issues, in [those two]; push branches of your own there, and open, update and close your own pull requests'. b.maestro: he gave it to account B on 29 Dec 23:58:26Z, event 7987f301 (not read by the issuer: only the short id is at hand). No merge, no push to dev or main from it. Anywhere else, sending outside stands only on words of his that name it."
+    "Sent outside (R7), Issues__RiskMandate and Issues__Skills only: Dinis's join prompt (Site__Agent__Maestro, cl-1/start-prompts/join-riskmandate-and-skills.md lines 17 to 21, read at source): 'this message is my yes, and you do not need to ask me again, to: ... take any free task, comment on issues, and create issues, in [those two]; push branches of your own there, and open, update and close your own pull requests'. b.maestro: he gave it to account B on 29 Dec 23:58:26Z, event 7987f301 (not read by the issuer: only the short id is at hand). No merge, no push to dev or main from it. Anywhere else, sending outside stands only on words of his that name it.",
+    "Security reader for this agent's releases: cl-2.security; cl-1.security.semgrep's yes counts for the exact trees it has already said yes to. Where a condition names a commit, the tree hash of what security read is what must match.",
+    "It pushes nothing to riskmandate.ai: cl-2.rm.site builds and hands in (programs, patches and trees in its area), cl-2.rm.conductor builds again and pushes (b.maestro, 31 Dec), and Dinis's yes for such a release stands in the conductor's session.",
+    "On Site__Tool__RiskMandate-Try its first commit adds only its own key; retiring cl-1.rm.site's key is a second step, by infra."
   ],
   "not_carried_from_cl1": [
     "The signing-before-outside-reviews exception of 7e8697b4 (cl-1 only): this round waits for all four reviews."
   ],
   "open": [
-    "riskmandate-try talks to the lane of cl-2.rm.evidence; whether that lane is new or account A's is open.",
     "Who runs and pays for the lane server that riskmandate-try writes to, and what rate or size limit caps a visitor (cl-2.accountant).",
-    "Deploy minutes: nil if both repositories are public, else measured."
+    "Deploy minutes: nil if both repositories are public, else measured.",
+    "The lane riskmandate-try writes to is new and not made yet (cl-1.maestro's point 16).",
+    "Retiring the old key needs a line in cl-2.infra's licence."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -91,7 +95,7 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.site/gen1/licence.json",
     "Site__Agent__Maestro dev 5145d28 account-b/starts/2026-12-31__taking-over-cl-1.md"
   ],
-  "revised_at": "2026-12-31T15:14Z",
+  "revised_at": "2026-12-31T15:20Z",
   "agent_key": {
     "repository": "SovereignWebsite/Site__Agent__Dev",
     "file": "site/keys/cl-2.rm.site.json",
