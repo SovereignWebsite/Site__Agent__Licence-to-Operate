@@ -581,3 +581,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:55 UTC: correction: b3102796 is in cl-1.maestro's session (cl-1.jml; matches our send.design review), not send.design's as I wrote in the feedback draft and to cl-1.jml at 11:54. Fixed.
 - 11:56 UTC: send.feedback b61f0b9 (verified), JML pass e80c71e (verified). Draft waits the accountant. Agent asks for feedback-only branch push on the site: not in this licence.
 - 11:57 UTC: send.feedback at 5a620d1, JML pass f7d93a9 (both verified); draft waits the accountant. cl-1.send.openrouter gen 1 round opened (41776ba, d41bbfa verified); basis d441a12b, 7edcc9c0, ef072106 read at source; same setup.json fixes. cl-1.send.issues to expect.
+- 11:58 UTC: openrouter opened_at corrected from 11:58Z to 11:57Z (was ahead of the clock).
