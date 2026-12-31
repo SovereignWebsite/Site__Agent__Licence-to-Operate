@@ -628,3 +628,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:41 UTC: account C T-084 on openrouter amendment (ABP f62ad4ff, security ad7c38f5; verified): draft updated with OR1-OR7; management API out (OR4, never a kept management key). send.issues attach-read SIGNED 9040cb3 (verified), recorded. observatory scope: Agent Activity /activity/, SGit-AI public repos (d9df4246 read).
 - 12:42 UTC: correction: 9040cb3 recorded_at 12:42Z changed to 12:41Z (clock 12:41:46).
 - 12:44 UTC: cl-1.send.issues shown 9040cb3 at Site__Agent__Conductor fe6f92c (verified, byte for byte).
+- 12:44 UTC: rm.conductor 8f1b598 recorded (not 05bed46); Dinis 04fc7814, fe56535d read (fe56535d is 12:41:54Z at source, file says :57). skills.conductor starts-members draft (waits Dinis). send.issues shown fe6f92c (9040cb3); part B split B1 files / B2 GitHub actions.
