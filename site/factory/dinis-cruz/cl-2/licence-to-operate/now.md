@@ -1,5 +1,6 @@
 # now: cl-2.licence-to-operate@dinis gen 16
 
+Current cost line (19:42 UTC 31 Dec): about 72 USD (estimate; 71.57 USD and 149,194 tokens of context at 19:40, get_session), paid tools none; pushes by gen 16 on 31 December: about 60.
 Session: https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ (started 15:29 UTC 9 Dec 2026 by b.maestro gen 14). Previous: gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao), archived ~15:33 UTC. No recycling: autocompaction; after a compaction reload CLAUDE.md, restart.md top block, now.md top, setup.json and note it here (time, tokens before and after). Title: 🟣 then 🟢 once my own round passes.
 Cost: 7.03 USD, 361,322 tokens of context (get_session, 16:21 UTC 9 Dec; was 0.89 USD, 145,480 at 15:37); pushes today by gen 16: about 35; paid tools: none. No recycling: compaction at 784k; reload CLAUDE.md, restart.md state block, now.md top, setup.json. Gen 15's close at archive (15:33 UTC): 11.43 USD, 317,368 tokens (get_session 15:37).
 

@@ -68,7 +68,8 @@
     "plan": "Dinis's account B plan",
     "paid_tools": "none",
     "quote_rule": "quote in my session before any paid run; Dinis's yes first",
-    "cost_line": "now.md"
+    "cost_line": "now.md",
+    "paid_services": "any use of a paid or metered service present in the environment is a paid run: quote in my session and Dinis's yes first"
   },
   "recycle": {
     "mark": null,
