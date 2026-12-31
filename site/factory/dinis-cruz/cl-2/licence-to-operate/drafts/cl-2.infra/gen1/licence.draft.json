@@ -44,7 +44,8 @@
   "open": [
     "Agent name, session, generation, key and parent to be filled when the agent runs.",
     "cl-1.infra was watching one push of 31 Dec until about 15:00Z; the hand-over (Site__Agent__Infra cl-1/handover-cl-2.md) is to be read before 'taken over'.",
-    "The 'open security point' named in not_covered is not written out anywhere read so far; nothing is amended until it is put in words here."
+    "The 'open security point' named in not_covered is not written out anywhere read so far; nothing is amended until it is put in words here.",
+    "Whether this is a new cl-2.infra or the one that acted on 15 Dec, moved; where its key chain is. JML needs the key file and the first or swap commit before any pass."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",

@@ -4,7 +4,7 @@
   "generation": 1,
   "session": "https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu",
   "account": "cl-2 (account B)",
-  "parent": "b.maestro gen 14 (cell: cl-2.rm.conductor)",
+  "parent": "cl-2.rm.conductor gen 1 (started by it, get_session, per cl-2.jml)",
   "follows": "cl-1.rm.evidence@dinis",
   "agent_key": {
     "repository": "SovereignWebsite/Site__Agent__Dev",
@@ -21,7 +21,8 @@
     "push_covered": [
       "own area",
       "creates and reads ONE private append lane for Dinis's feedback, only after cl-2.security has said yes to its plan; it holds no key of the public vault and never writes it",
-      "Issues__RiskMandate: branches cl-2/rm-<number> only, files in issues/rm-<number>/work/, comments, pull requests"
+      "Issues__RiskMandate: branches cl-2/rm-<number> only, files in issues/rm-<number>/work/, comments, pull requests",
+      "Site__Agent__Dev site/factory/dinis-cruz/cl-1/rm.evidence/just-a-chat/ and see-inside/, and drafts/rm.evidence/, outside its own area, because nobody else may change them after the move; only once cl-1.rm.evidence is 'taken over'"
     ],
     "read_only": [
       "Dinis's append lane",
@@ -61,7 +62,10 @@
     "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
     "Accountant: tokens are recorded for each run analysed.",
     "EV8 (cl-2.security): every pull request and comment is scanned for names, mail addresses, keys and session links before it is opened, beside Dinis's yes to the words.",
-    "Sent outside (R7): this scope's grant of pull requests, issues or comments stands only on Dinis's words naming this scope, quoted here with the event before issue."
+    "Sent outside (R7): this scope's grant of pull requests, issues or comments stands only on Dinis's words naming this scope, quoted here with the event before issue.",
+    "This licence stops if cl-2.rm.conductor's key is swapped without a mover review.",
+    "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only.",
+    "get_session (title, status, token and cost figures, parent) stays allowed to reviewers and the issuer; its title and task summary hold nothing from the lane."
   ],
   "not_carried_from_cl1": [
     "The amendment reference bc3f898 and the order of making account A's lane and vault.",

@@ -4,7 +4,7 @@
   "generation": 1,
   "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx",
   "account": "cl-2 (account B)",
-  "parent": "b.maestro gen 14 (cell: cl-2.rm.conductor)",
+  "parent": "cl-2.rm.conductor gen 1 (started by it, get_session, per cl-2.jml)",
   "follows": "cl-1.rm.vault@dinis",
   "agent_key": {
     "repository": "SovereignWebsite/Site__Agent__Dev",
@@ -29,12 +29,12 @@
     "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/rm.vault/"
   },
   "conditions": [
-    "Security V2: the spare is sealed to b.maestro and confirmed to open before the first run; nobody else holds a copy.",
+    "Security V2: the spare is sealed to maestro.b (key signing sha256:d2f5a4f2f5170943) and confirmed to open before the first run; nobody else holds a copy.",
     "Security V4 / ABP RV2: two hands on every run, every index version and runs.json: cl-2.security's yes at the exact hash and a machine scan run by this agent on those same bytes, its result and hash recorded before the push (names outside the made-up list, addresses, phones, mail, key and token shapes, session links, account names; pictures read by security).",
     "Security V5: a failed scan, a failed read or one changed byte stops the whole group; the run goes back to cl-2.rm.evidence; a bad run already pushed is a leak and means a new vault.",
     "Security V3: the old vault is marked superseded in the new index.",
     "Accountant C3: record the tokens and USD of the first run copied in.",
-    "Spare: one spare of the writing key, sealed to b.maestro, opened only on Dinis's yes.",
+    "Spare: one spare of the writing key, sealed to maestro.b (key signing sha256:d2f5a4f2f5170943), opened only on Dinis's yes.",
     "A run goes in only at the exact hash of cl-2.security's yes, read in its own words; the index and the README too. Runs hold made-up people only.",
     "A run taken out stays in the history; deleting the vault on the server is Dinis's word.",
     "First push: the vault with only a README that cl-2.security has read; with it three checks on the real server: a clone back with the read-only key; a write with that key, which must be refused; the browser page at send.sgit.ai, its counting requests answered locally (plan v2, Site__Agent__Dev e3c1fe8).",
@@ -49,7 +49,9 @@
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
-    "Making the public vault needs Dinis's yes in this agent's session."
+    "Making the public vault needs Dinis's yes in this agent's session.",
+    "This licence stops if cl-2.rm.conductor's key is swapped without a mover review.",
+    "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only."
   ],
   "not_carried_from_cl1": [
     "cl-1.rm.vault's draft was withdrawn unsigned and it made no vault.",

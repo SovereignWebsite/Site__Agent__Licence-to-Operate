@@ -4,7 +4,7 @@
   "generation": 1,
   "session": "https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo",
   "account": "cl-2 (account B)",
-  "parent": "b.maestro gen 14 (cell: cl-2.rm.conductor)",
+  "parent": "cl-2.rm.conductor gen 1 (started by it, get_session, per cl-2.jml)",
   "follows": "cl-1.rm.picture@dinis",
   "agent_key": {
     "repository": "SovereignWebsite/Site__Agent__Dev",
@@ -25,7 +25,8 @@
     ],
     "read_only": [
       "riskmandate.ai and all other repositories"
-    ]
+    ],
+    "never": "main; a push to riskmandate.ai; releases; anything under .github/"
   },
   "conditions": [
     "The picture format is used from cl-1.send.skill's one place at a fixed version whose sha256 is named and checked before use, never copied; no picture carrying files goes out before cl-2.security has read it.",
@@ -44,13 +45,16 @@
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
-    "Sent outside (R7): this scope's grant of pull requests, issues or comments stands only on Dinis's words naming this scope, quoted here with the event before issue."
+    "Sent outside (R7): this scope's grant of pull requests, issues or comments stands only on Dinis's words naming this scope, quoted here with the event before issue.",
+    "This licence stops if cl-2.rm.conductor's key is swapped without a mover review.",
+    "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only."
   ],
   "not_carried_from_cl1": [
     "The signing-before-outside-reviews condition of account A."
   ],
   "open": [
-    "cl-1.send.skill stays on account A: who gives the picture format's fixed version to this agent."
+    "cl-1.send.skill stays on account A: who gives the picture format's fixed version to this agent.",
+    "The picture format version is pinned by commit or hash before the round."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
