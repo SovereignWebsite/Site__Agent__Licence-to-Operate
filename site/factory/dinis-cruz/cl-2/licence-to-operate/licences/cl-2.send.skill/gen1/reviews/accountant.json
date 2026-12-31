@@ -1,0 +1,36 @@
+{
+ "agent": "cl-2.send.skill@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwDPSd11WwyWoxaXDRr",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:57Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "bdbec42",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.skill/gen1/licence.draft.json",
+  "sha256": "796ac966b9e5e087f9f60cb463c7d0772b1131e50dbcbffe38e19efa7210c35d"
+ },
+ "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Dev dev: site/factory/dinis-cruz/cl-2/send.skill",
+ "result": "pass",
+ "evidence": [
+  "The text carries the budget, schedule and compaction rules (hash checked).",
+  "setup.json wake: {\"schedule\": \"none of my own\", \"how\": \"cl-2.router, cl-2.send.conductor or Dinis\"}. now.md cost line: - Cost today: about 3.92 USD at 17:58Z, an estimate by get_session. Paid tools: none.",
+  "get_session not read by me for this agent in this pass."
+ ],
+ "conditions": [],
+ "guidance": [],
+ "follow_up": {
+  "checked_at": "2026-12-31T20:01Z",
+  "repository_checked": "dev2/site/factory/dinis-cruz/cl-2/send.skill (clone)",
+  "met": [
+   "C2",
+   "C3"
+  ],
+  "cost_line": "- Cost today: 10.22 USD at 20:00Z, by get_session, an estimate and no bill. Paid tools: none.",
+  "wake": "{\"schedule\": \"none of my own, and no schedule wakes me\", \"how\": \"a message of cl-2.send.conductor or of another agent, or Dinis\", \"router\": \"cl-2.router does not wake me on a timer: its hourly schedule is for its own session. Checked with list_triggers on 31 December 2026, 19:58 UTC, and cl-2.send.c",
+  "result": "pass"
+ },
+ "first_result": "conditions C2, C3"
+}
