@@ -526,10 +526,10 @@
       "generation": 16,
       "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
       "state": "issued",
-      "state_at": "2026-12-09T15:41Z",
-      "by": "b.maestro gen 14 (bootstrap rule: the issuer does not license itself)",
+      "state_at": "2026-12-31T20:08Z",
+      "by": "b.maestro gen 14",
       "folder": "licences/cl-2.licence-to-operate/gen16/",
-      "licence": "licences/cl-2.licence-to-operate/gen16/licence.json",
+      "licence": "Site__Agent__Maestro 9ce0f73 site/factory/dinis-cruz/account-b/licence/issued/cl-2.licence-to-operate/gen16/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro fae0ad6",
       "standing_condition": "R1 (Dinis's lane yes in this session) open: no other licence issued while R1 is open",
       "account": "cl-2",
@@ -545,7 +545,14 @@
         "cells": [],
         "environment": null,
         "note": "from setup.json home and working repositories; cells and environment not recorded in setup.json"
-      }
+      },
+      "replaced": {
+        "licence": "licences/cl-2.licence-to-operate/gen16/licence.json",
+        "state_at": "2026-12-09T15:41Z",
+        "by": "b.maestro gen 14 (bootstrap rule: the issuer does not license itself)"
+      },
+      "licence_sha256": "0c341bd4b40f96046df8db51516cc9a05235513b32bbd85063f8c65e2a0ae5ed",
+      "reviews_folder": "licences/cl-2.licence-to-operate/gen16/"
     },
     {
       "agent": "cl-2.rm.conductor@dinis",
@@ -774,7 +781,8 @@
       "state_at": "2026-12-31T20:06Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.send.feedback/gen1/",
-      "licence": "licences/cl-2.send.feedback/gen1/licence.json"
+      "licence": "licences/cl-2.send.feedback/gen1/licence.json",
+      "note": "Issued after the issue tool gained one accepted hook hash and before that line had its second reading (L1). The line does not touch this licence: its hook is the one pinned earlier (29838d01)."
     },
     {
       "agent": "cl-2.send.issues@dinis",
@@ -784,7 +792,8 @@
       "state_at": "2026-12-31T20:06Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.send.issues/gen1/",
-      "licence": "licences/cl-2.send.issues/gen1/licence.json"
+      "licence": "licences/cl-2.send.issues/gen1/licence.json",
+      "note": "Issued after the issue tool gained one accepted hook hash and before that line had its second reading (L1). The line does not touch this licence: its hook is the one pinned earlier (29838d01)."
     },
     {
       "agent": "cl-2.send.crm@dinis",
@@ -794,7 +803,8 @@
       "state_at": "2026-12-31T20:06Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.send.crm/gen1/",
-      "licence": "licences/cl-2.send.crm/gen1/licence.json"
+      "licence": "licences/cl-2.send.crm/gen1/licence.json",
+      "note": "Issued after the issue tool gained one accepted hook hash and before that line had its second reading (L1). The line does not touch this licence: its hook is the one pinned earlier (29838d01)."
     }
   ],
   "standing_notes": [
