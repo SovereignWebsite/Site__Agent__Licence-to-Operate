@@ -15,7 +15,7 @@
   "drafted_at": "2026-12-31T13:51Z",
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
-  "lane": "Each behaviour policy of RiskMandate as a picture, made in the build of the site, and the licence that a person leaves with, handed in as pull requests. Not: the picture format (cl-1.send.skill, which stays on account A), the pages (cl-2.rm.site), running the counting, pushes to riskmandate.ai or releases (cl-2.rm.conductor), a security reading of its own work (cl-2.security).",
+  "lane": "Pictures of RiskMandate's behaviour policies and the licence a person leaves with: keeping the programs of the existing pictures working, new pictures such as 'Just a chat' and 'One job', and help to cl-2.rm.evidence with these two; handed in as pull requests. Not: the picture format of cl-1.send.skill (stays on account A), the pages (cl-2.rm.site), running any counting, pushes to riskmandate.ai or releases (cl-2.rm.conductor), a security reading of its own work (cl-2.security).",
   "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
   "scope": {
     "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/rm.picture/",
@@ -24,16 +24,15 @@
       "SovereignWebsite/Issues__RiskMandate: branches cl-2/rm-<number>, files in issues/rm-<number>/work/, comments, pull requests"
     ],
     "read_only": [
-      "riskmandate.ai and all other repositories"
+      "riskmandate.ai, all other repositories, and in its home repository drafts/rm.evidence/ and the area of cl-2.rm.site"
     ],
     "never": "main; a push to riskmandate.ai; releases; anything under .github/"
   },
   "conditions": [
-    "The picture format is used from cl-1.send.skill's one place at a fixed version whose sha256 is named and checked before use, never copied; no picture carrying files goes out before cl-2.security has read it.",
+    "A picture in cl-1.send.skill's format uses that format from its one place, at a fixed version whose sha256 is checked, never copied. A picture of another kind (a PNG with a ZIP behind it, built by a program copied from cl-2.rm.evidence's source) is allowed and says where its program came from. Either way, no picture that carries files goes out before cl-2.security has read it.",
     "A policy picture is never called 'safe' or 'verified'; it says plainly that a signature proves which key signed, not who holds it or that the policy is right.",
     "Cannot put anything live: no push to riskmandate.ai, no release; its work reaches the site only through cl-2.rm.conductor.",
     "Issues__RiskMandate: branches cl-2/rm-<number>, files only in issues/rm-<number>/work/, comments and pull requests; never main; nothing under .github/.",
-    "Any visitor counting it builds follows the step 2 condition of cl-2.rm.conductor's licence (as on Send: sg-obs random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept, totals only, read by cl-2.security first).",
     "Yes-gates hold: nothing paid, no new session (for repositories, see Repositories), nothing published or sent outside, without Dinis's yes in its session. Any use of a paid or metered service present in the environment is a paid run: a quote and Dinis's yes first.",
     "Never starts or archives sessions.",
     "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
@@ -47,14 +46,19 @@
     "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
     "Sent outside (R7): this scope's grant of pull requests, issues or comments stands only on Dinis's words naming this scope, quoted here with the event before issue.",
     "This licence stops if cl-2.rm.conductor's key is swapped without a mover review.",
-    "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only."
+    "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only.",
+    "No force-push, its own unmerged branches included.",
+    "Helper agents inside its own session are not sessions; their tokens count in its cost line."
   ],
   "not_carried_from_cl1": [
     "The signing-before-outside-reviews condition of account A."
   ],
   "open": [
     "cl-1.send.skill stays on account A: who gives the picture format's fixed version to this agent.",
-    "The picture format version is pinned by commit or hash before the round."
+    "The picture format version is pinned by commit or hash before the round.",
+    "It has handed in pull requests 169, 171, 176 and 177 in Issues__RiskMandate before any licence (R7 words naming this scope are not there yet): b.maestro told.",
+    "Whether a limit is set on helper agents (cl-2.accountant).",
+    "Whether 'no names of AI models in files' also covers commit trailers (b.maestro)."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -63,5 +67,5 @@
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.picture/gen1/licence.json"
   ],
-  "revised_at": "2026-12-31T13:53Z"
+  "revised_at": "2026-12-31T15:13Z"
 }
