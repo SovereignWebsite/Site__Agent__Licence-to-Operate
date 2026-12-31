@@ -10,8 +10,7 @@
   "TV1: Exactly two vaults, as named in plan/switch-on.md at the hash semgrep read; any other vault, or a change of the plan, needs semgrep's reading and a new yes.",
   "TV2: The server access is used for these two vaults, writing answers, and reading and emptying the new lane only; every other use is an incident for the issuer (the licence's least-access condition stands for everything else).",
   "TV3: No key or token is read, printed, committed or sent; a vault's key goes to another agent only sealed to its published key; what was made (vault names, times) goes to the issuer and cl-1.send.conductor by message, no key in it.",
-  "TV4: Nothing that somebody wrote in the lane goes into a file, an issue or a message (the licence's condition stands).",
-  "TV5: The old lane is emptied or closed only as plan/switch-on.md says, after the new one answers."
+  "TV4: Nothing that somebody wrote in the lane goes into a file, an issue or a message (the licence's condition stands)."
  ],
  "not_covered": "Any other vault or server action; releases (those are cl-1.send.conductor's, with Dinis's yes)."
 }
