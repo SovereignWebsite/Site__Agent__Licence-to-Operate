@@ -1,0 +1,54 @@
+{
+  "agent": "cl-2.security@dinis",
+  "generation": 13,
+  "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "part": "security",
+  "reviewer": "cl-3.security-accountant@dinis (gen 5), of account C, standing in because cl-2.security can not review itself; no licence of its own yet (its job is asked of Dinis on Site__Agent__Maestro account-c/decisions/2026-12-31__the-yeses-of-account-c.md)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json (signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-31T20:01Z",
+  "asked_by": "cl-3.maestro gen 13 for b.maestro (T-098, T-104)",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
+    "commit": "9342f2b",
+    "sha256": "202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05"
+  },
+  "result": "pass",
+  "checked": [
+    "The lane sentence and every condition of the draft at that hash, read whole (T-098: 45a1011, fa55c32c, then 202d4b6f).",
+    "S1 independence: its own licence never carries its own signature; its security review comes from another account; it does not review those who reviewed it. In the text.",
+    "S2 a second hand for what goes public for good: a recorded machine check and a reader of another account while cl-1.security.semgrep is away; Dinis's yes separate and last. In the text.",
+    "S3 holdings: no key that publishes, no vault write key, no deploy or cloud credential, no push outside its home; account B's standing yes for the upload access does not apply to it. In the text, with a scope block.",
+    "S4 wrong or away: said at source the same day, read again by another reader, an incident recorded; fails closed with a stand-in of another account. In the text.",
+    "S5 taking over from cl-1.security.semgrep: its hand-over (Site__Agent__Security 2a0ce87) and its own baseline reading of the live Send release. In the text.",
+    "S6 a second look at its signatures given before it was licensed: recorded with an owner; the first two (b.maestro gen 14, cl-2.licence-to-operate gen 16) done (Site__Agent__Maestro f96bd25).",
+    "S8 the draft's own conditions: a yes for one exact commit or tree; fixes and pushes nothing it read; code read before it is run; never Dinis's yes; R14; no paid tools.",
+    "Dinis's yes to the lane sentence is said not to be a yes to any use of a credential; the wider lane starts only with S1, S2, S4 and S5 in the issued licence.",
+    "S7, checked by me at 2026-12-31T20:01Z: Site__Agent__Security c4bbe57 site/factory/dinis-cruz/cl-2/security/setup.json carries the draft's lane sentence word for word and names the draft SHA-256 202d4b6f; Site__Agent__Licence-to-Operate 35b2789 licences/cl-2.security/gen13/reviews/ holds jml.json, abp.json and accountant.json, each byte for byte its source (Site__Agent__JML b3955dc, Site__Agent__ABP 557a2b9, Site__Agent__Accountant d5327a8), each source commit signed by its reviewer's published key (cl-2.jml sha256:efed3c304cd32aa7, cl-2.abp sha256:6674e0289a5acb82, cl-2.accountant sha256:46b2b948f9b1c4f9; verified with ssh-keygen against the key files at dev head), and each names the draft 202d4b6f."
+  ],
+  "conditions": [],
+  "guidance": [
+    {
+      "id": "G1",
+      "what": "A changed byte in the draft needs a new reading."
+    }
+  ],
+  "not_checked": [
+    "Its sessions and transcripts (not read from here).",
+    "That Dinis's yes to its lane sentence is in a real message of his: on another account, not read from here."
+  ],
+  "records": "Site__Agent__Maestro account-c/licence/security-accountant/account-b/cl-2.security_gen13.json (the full review history)",
+  "history": [
+    {
+      "at": "2026-12-31T19:50Z",
+      "result": "conditions",
+      "open": "S7"
+    },
+    {
+      "at": "2026-12-31T20:01Z",
+      "result": "pass",
+      "why": "S7 met, checked at source"
+    }
+  ]
+}
