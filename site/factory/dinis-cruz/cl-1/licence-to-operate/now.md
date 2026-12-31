@@ -681,3 +681,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 31 Dec 2026-12-31T13:54Z: send.drive asks AD2 to name saving a copy to the person's own device at their press; draft amendment-appdata-ad2.draft.json for cl-1.maestro.
 - 31 Dec 13:55 UTC: send.llm showed the 73f38fc file at c4cb9ba9 (verified); first try-site push on those terms fdfebd2, diff read by semgrep at b8cd3755 (13:44Z, per the agent).
 - 31 Dec 13:55 UTC: c17cbd6 (cl-1.maestro, verified) signs send.drive AD2; recorded. send.openrouter: semgrep yes on part (a) patches 13:54:57Z (per the agent; confirming with semgrep); part (a) to cl-1.maestro.
+- 31 Dec 13:57 UTC: semgrep confirmed at source its reading of the three openrouter part (a) patches (0896c15), not the plan; plan work/studio/README.md sha256 33ddc4b4 (db2fa0d06) sent to semgrep as its own reading.
