@@ -572,3 +572,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:46 UTC: send.qa clean at ddb6243 (verified); sent to cl-1.maestro for account C. Waits the accountant.
 - 11:46 UTC: cl-1.send.design shown 0d1b146 at Site__Agent__Conductor a4a33df (verified, byte for byte).
 - 11:47 UTC: send.design shown a4a33df (c99ce54). send.qa JML pass at ddb6243 (12fccaa, verified); agent newer 9210157 (verified, no host names): sent to cl-1.maestro, cl-1.jml asked to confirm.
+- 11:48 UTC: send.qa licence draft (licences/cl-1.send.qa/gen1/licence.draft.json) on 9210157; waits accountant and cl-1.jml's word on 9210157. send.feedback clean at eef9b28 (verified); waits Dinis naming it and the accountant.
