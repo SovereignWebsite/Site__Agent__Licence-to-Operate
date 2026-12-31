@@ -1,6 +1,9 @@
 # restart: cl-2.licence-to-operate@dinis
 
-## State at 31 Dec 2026 17:53 UTC (gen 16; read this first)
+## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
+
+- cl-2.infra gen2 SUSPENDED (5bb7ecb); lifting is an issuing-side act: needs its area published, hook checked, my lane confirmed. Asked it to confirm it has read it.
+- tools/issue.py changed (5bb7ecb): b.maestro asks cl-3.security-accountant to read it. THE TOOL ISSUES NOTHING until that is read AND Dinis answers point 4. scratchpad/issue.sh has an old LTO_R1 text with no session id: fix before any reuse.
 
 - Hold lifted: Dinis, b.maestro's session, event 057cbe42 (17:32:06Z). I am the issuer; b.maestro (title cl-2.maestro) is parent.
 - Issued today: rm.conductor, observability, infra (with A1,A2,A3,A5,A6), observatory, rm.site. Tool: tools/issue.py with LTO_DRAFT, LTO_DRAFT_SHA, LTO_R1 (publish.py first, four signed passes; no issue past a reviewer).
