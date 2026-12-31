@@ -621,3 +621,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:31 UTC: cl-1.send.skill shown 7895147 at Site__Agent__Dev 51c4232 (verified, byte for byte).
 - 12:33 UTC: send.openrouter asks keeper of Site__Platform__Openrouter and keys code; Dinis 2fc46c9c, e0a67458, e26a52a9, 0ff6eadd read at source. Draft amendment written; waits semgrep (keys design), account C (live scope), jml.
 - 12:35 UTC: cl-1.send.dev shown 31d259c at Site__Agent__Dev 82f75f7 (verified, byte for byte).
+- 12:35 UTC: send.dev shown 82f75f7 (31d259c). openrouter draft split a/b/c per cl-1.maestro; c not live for outside people until Dinis decides OpenRouter's terms. JML pass at 3ce1dcf (18c395f).
