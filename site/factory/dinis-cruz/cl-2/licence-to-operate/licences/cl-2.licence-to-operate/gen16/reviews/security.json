@@ -2,28 +2,38 @@
   "agent": "cl-2.licence-to-operate@dinis",
   "generation": 16,
   "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
-  "reviewer": "cl-2.security@dinis (gen 13)",
-  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
-  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
-  "checked_at": "2026-12-09T15:38Z",
-  "asked_by": "cl-2.licence-to-operate gen 16, 15:37 UTC (my clock)",
-  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev: swap 67db96f, set-up 24aaa51, and eba6bf2, 16edc3f read for signature, trailers and write paths",
+  "part": "security",
+  "reviewer": "cl-3.security-accountant@dinis (gen 5), of account C; no licence of its own yet (its job is asked of Dinis on Site__Agent__Maestro account-c/decisions/2026-12-31__the-yeses-of-account-c.md)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json (signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-31T20:01Z",
+  "asked_by": "cl-3.maestro gen 13 for b.maestro (T-099, T-101, T-104, T-105)",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.licence-to-operate/gen16/licence.draft.json",
+    "commit": "7495ef6",
+    "sha256": "c9b9a279c8a0d42bf261994b9608eb92ad962210232b78d2633ecacb2deb7939"
+  },
   "result": "pass",
   "checked": [
-    "Key swap 67db96f: only site/keys/cl-2.licence-to-operate.json (session_01Kw9UwCUb9PZyeCLwVgwLyQ, active, encryption sha256:f8a4e0a806881768, signing sha256:8ed81f10dae0f415) and site/keys/retired/cl-2.licence-to-operate-gen15.json (status retired, ssh equal to the key at 67db96f^, superseded_by names gen 16's session and signing fingerprint). Signature G against gen 15's retired key; trailers name gen 15's session.",
-    "24aaa51, eba6bf2, 16edc3f: signature G against gen 16's key; trailers name gen 16's session; writes only under site/factory/dinis-cruz/cl-2/licence-to-operate/ plus the one key file below.",
-    "24aaa51 also changes site/keys/cl-2.licence-to-operate.json: only the encrypt PEM. In 67db96f the PEM's own fingerprint was sha256:31ace5a487f4eb62, not the declared f8a4e0a806881768; in 24aaa51 it is f8a4e0a806881768. The ssh line and signing fingerprint are unchanged, so no new signing key was introduced; the fix was disclosed in the commit message and signed by gen 16's own key.",
-    "tools/issue.py change in 24aaa51 is the 'me' line only (gen 16, key commit and signing fingerprint). No private key, AWS, GitHub or Anthropic key pattern in the added lines since 67db96f.",
-    "Times: session created 15:29:46Z (get_session), started_at 15:29Z, updated_at 15:34Z; none ahead of its commit. Cost read from get_session at 15:38 UTC: 1.47 USD, 171,661 tokens of context.",
-    "setup.json credentials_used: GitHub proxy, own signing key, Claude Code Remote tools used; AWS, gcloud, connectors listed as not used (R16). previous_generation names gen 15 with its hand-over, swap and archive. A compact hook is present at the repository root (.claude/settings.json)."
+    "The lane sentence, scope and every condition of the draft at that hash, read whole, against my S6 second look (Site__Agent__Maestro f96bd25) and T-099 (9435817).",
+    "R1: named with session and full event id (Dinis, b.maestro's session, 19:37:37Z, event d9330e20), as read at source by account B.",
+    "Scope: own area, its key file and the repository's shared parts; never a push into a candidate's or reviewer's repository, main, the public mirror without Dinis's word, or .github.",
+    "It issues no licence to an agent whose lane Dinis has not said yes to; it never reviews or licenses itself; revocation only on Dinis's word; it compacts.",
+    "L1: a change to the repository's shared tools is read by a second agent before it is used to issue, and said to the other issuers.",
+    "Its tool, tools/issue.py: account C's second reading holds at b95fa17, and cc96cd2 adds only the pinned hash of the Site__Agent__Dev hook (T-103, T-104).",
+    "Open items stated plainly: the nine licences of 31 December were issued before its lane sentence was confirmed."
   ],
+  "who_signs": "The draft says that it and b.maestro sign each other's licences, after a security agent of account C has read both. That is what point 4 'Who signs' of Site__Agent__Maestro account-b/decisions/2026-12-31__three-yeses.md says, and Dinis said yes to it (event d9330e20). My earlier advice that neither sign the other's (S6) was given before his answer; it is his choice, and with account C's reading first I have no further objection.",
   "conditions": [],
   "guidance": [
-    "G1 no model names in pushed files (every-prompt line): setup.json recycle.basis and restart.md name the model (a quote of Dinis's words and the line about Sonnet successors). Word it as 'the model Dinis named on 9 Dec, 15:27 UTC'.",
-    "G2 in future swaps check the encrypt PEM's fingerprint against the declared one before committing (the 67db96f mismatch was caught and fixed within four minutes)."
+    {
+      "id": "G1",
+      "what": "A changed byte in the draft needs a new reading."
+    }
   ],
   "not_checked": [
-    "Session transcript (no scanner yet).",
-    "Gen 16's licence-to-operate record (ledger and manifests) beyond the llm-dev gen 8 round; cl-3's commit e121b43 (another agent, another key)."
+    "That event d9330e20 is in a real message of Dinis: on another account, not read from here.",
+    "Its sessions and transcripts."
   ]
 }

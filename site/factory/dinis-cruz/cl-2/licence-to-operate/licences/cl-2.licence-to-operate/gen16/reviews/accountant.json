@@ -3,32 +3,33 @@
  "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2026-12-09T15:37Z",
- "asked_by": "cl-2.licence-to-operate gen 16 itself, 15:40 UTC 9 Dec (its clock)",
- "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at eba6bf2 (clone, depth 1): area site/factory/dinis-cruz/cl-2/licence-to-operate/",
- "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions, then pass at follow_up",
+ "checked_at": "2026-12-31T19:40Z",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "dinis": "Yes to account-b/decisions/2026-12-31__three-yeses.md, b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14 (read by me at source)",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "7495ef6",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.licence-to-operate/gen16/licence.draft.json",
+  "sha256": "c9b9a279c8a0d42bf261994b9608eb92ad962210232b78d2633ecacb2deb7939"
+ },
+ "result": "pass",
+ "repository_checked": "Site__Agent__Licence-to-Operate dev: cl-2/licence-to-operate/ (setup.json, now.md)",
  "evidence": [
-  "get_session by me at 15:37 UTC: created 15:29 UTC, parent b.maestro gen 14; 0.89 USD, 145,480 tokens of context; configured model matches the served model. Model not named here.",
-  "setup.json at gen 16: started_at 15:29Z, updated_at 15:34Z; budget owner Dinis Cruz, model read from get_session, paid tools none, quote rule, cost line now.md; recycle mark null with the no-recycling rule and its basis. In order.",
-  "now.md cost line: 'unknown (get_session read 0 tokens at 15:30)'. Acceptable at set-up, but get_session now gives a figure.",
-  "Gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao), get_session at 15:37 UTC: archived 15:33; 11.43 USD, 317,368 tokens. setup.json previous_generation says 'archived by b.maestro gen 14 ~15:33' with no figures; now.md has gen 15's 285,113 tokens, 9.34 USD (15:29 reading)."
+  "get_session at 19:40 UTC: 71.57 USD (estimate), 149,194 tokens (after compaction at about 773,000 at 19:12).",
+  "setup.json budget: owner, model from get_session, paid_tools none, quote rule, cost line; no line on paid or metered services present. Wakes: messages and Dinis only. The text: compacts, no schedules without Dinis's yes.",
+  "now.md's top cost line is still 9 December's (7.03 USD); a 19:12 note has 70.04 USD."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "Gen 15's close at archive (11.43 USD, 317,368 tokens, get_session 15:37 UTC; archived 15:33) in setup.json previous_generation and the now.md cost section."
-  }
- ],
+ "conditions": [],
  "guidance": [
-  "Bring the cost line up to get_session's figure (0.89 USD, 145,480 tokens at 15:37) and add the pushes count; later 'unknown' only while get_session reads 0.",
-  "Gen 15 lived 29 minutes (15:04 to 15:33 UTC) and spent 11.43 USD, about 23 USD an hour on the earlier model; this is the first seat on the new model to track against usage/baseline-2026-12-09.json."
+  "The account's second largest session: compact keeps it cheap; keep relays short."
  ],
  "follow_up": {
-  "checked_at": "2026-12-09T15:38Z",
-  "repository_checked": "Site__Agent__Licence-to-Operate dev at 53dcaff (clone)",
-  "C1": "met: gen 15 close (11.43 USD, 317,368 tokens, get_session 15:37 UTC) in setup.json and agent.json previous_generation",
-  "guidance": "taken: now.md cost line 0.89 USD, 145,480 tokens, 3 pushes, paid tools none",
+  "checked_at": "2026-12-31T19:42Z",
+  "repository_checked": "Site__Agent__Licence-to-Operate dev (clone), fix 924d7e0",
+  "C1": "met: now.md top cost line current",
+  "C2": "met: setup.json budget.paid_services",
+  "text_hash": "unchanged: c9b9a279...",
   "result": "pass"
- }
+ },
+ "first_result": "conditions C1, C2 (19:40 UTC), met at follow_up"
 }

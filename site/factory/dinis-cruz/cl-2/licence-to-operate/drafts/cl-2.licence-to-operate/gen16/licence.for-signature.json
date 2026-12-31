@@ -1,0 +1,79 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis",
+  "generation": 16,
+  "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
+  "account": "cl-2 (account B)",
+  "parent": "b.maestro gen 14",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "file": "site/keys/cl-2.licence-to-operate.json",
+    "signing_fingerprint": "sha256:8ed81f10dae0f415",
+    "encryption_fingerprint": "sha256:f8a4e0a806881768",
+    "commit": "24aaa51724a0e716efb717ebe57dfbb0a710c082"
+  },
+  "lane": "issue, renew, suspend and revoke Licences to Operate on account B, once the four separate reviewers (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant) have signed; keep the account B ledger",
+  "scope": {
+    "home": "SovereignWebsite/Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-2/licence-to-operate/",
+    "push_covered": [
+      "its own area: drafts, copied reviews, licences, ledger, tools, records",
+      "its key file in that repository",
+      "the repository's shared parts (tools, README, proposal, records layout)"
+    ],
+    "read_only": [
+      "every candidate's and reviewer's repository"
+    ],
+    "never": "a push into a candidate's or reviewer's repository; main; the public mirror without Dinis's word; anything under .github/"
+  },
+  "conditions": [
+    "It never reviews, never licenses itself, and never issues without all four reviews signed on the exact text issued.",
+    "It issues no licence to an agent whose lane Dinis has not said yes to.",
+    "Revocation of every licence only on Dinis's word.",
+    "It compacts rather than recycles (Dinis, 9 December): state is reloaded by the compaction hook and restart.md's top block is kept current.",
+    "It and b.maestro sign each other's licences (Dinis, point 4 'Who signs'), after a security agent of account C has read both; its security review comes from another account.",
+    "Sent outside, paid runs, new sessions and schedules only on Dinis's yes in its session; repositories never; credentials present that this scope does not need are not used; no key or token printed or read; never a model name in files or trailers.",
+    "L1 (account C): a change to the repository's shared tools is read by a second agent before it is used to issue, and said to the other issuers."
+  ],
+  "r1": "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14: 'Yes to' Site__Agent__Maestro account-b/decisions/2026-12-31__three-yeses.md (point 4: the lane sentence, and who signs).",
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.licence-to-operate/gen16/licence.draft.json",
+    "sha256": "c9b9a279c8a0d42bf261994b9608eb92ad962210232b78d2633ecacb2deb7939"
+  },
+  "reviews": {
+    "jml": {
+      "file": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.licence-to-operate/gen16/reviews/jml.json",
+      "sha256": "b765ecd6a987e4d2ab7eb0d9f017c5bb9d9c5f04bfc06d3d385d824391450044",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "5a6e088584135c6ed54987963f1cd6fb733ceb7f",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.licence-to-operate/gen16/reviews/abp.json",
+      "sha256": "258607df203e131f7dee95b0d20b28fcdb5c23b2de1f9661a890a0ce28082199",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "557a2b923e0b575d40ba2daf0b4569ea4e6d03fb",
+      "result": "pass"
+    },
+    "security": {
+      "file": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.licence-to-operate/gen16/reviews/security.json",
+      "sha256": "758ac25fffb12b2478dd74a34f99b0a020e6317fe9ab472923b4000c5f2fd288",
+      "source_repository": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "0fa7cdc4f93b7bef8c552905552c05bfb707c648",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.licence-to-operate/gen16/reviews/accountant.json",
+      "sha256": "bb025b208368027721035b2f0ed088b8b92ed557d1c98efba47ddd7166ab7b9b",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "3f331c993bdba23f62b5bac7ad6ad9bb0ea8bc09",
+      "result": "pass"
+    }
+  },
+  "replaces": "the licence issued 2026-12-09T15:41Z by b.maestro gen 14 (Site__Agent__Maestro account-b/licence/issued/cl-2.licence-to-operate/gen16/licence.json)",
+  "prepared_by": "cl-2.licence-to-operate@dinis, the agent licensed here; it does not issue it",
+  "prepared_at": "2026-12-31T20:07Z",
+  "issued_by": "b.maestro gen 14",
+  "issued": "by b.maestro's signed commit that puts this file at Site__Agent__Maestro site/factory/dinis-cruz/account-b/licence/issued/cl-2.licence-to-operate/gen16/licence.json; not in force before it",
+  "state": "issued",
+  "result": "licensed",
+  "valid_until": "end of this session (gen 16); it compacts rather than recycles"
+}
