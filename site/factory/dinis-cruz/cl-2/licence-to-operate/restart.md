@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 20:20 UTC: tool may run again (account C T-106). Send 15 of 17 issued. Waiting: send.conductor (repaired hook live in Conductor repo), send.pm (cl-2.infra repairs Programme-Manager/ABP hook; NOT to be pinned as is), b.maestro's lane yes. Later amendments: crm spare key, llm model names, how_to_show --state.
+
 - 20:08 UTC: DO NOT RUN tools/issue.py until account C has given its word on the third pin (commit 1f46c77) — b.maestro asks. My licence is signed (Maestro 9ce0f73) and in the ledger. Then: conductor, pm (hook), design, openrouter; later amendments: crm (spare key to b.maestro), llm (model names, as b.maestro agreed).
 
 - 20:08 UTC: cl-2.security licensed; Send 14 of 17. My licence file (drafts/.../gen16/licence.for-signature.json, 0c341bd4) is with b.maestro to sign: add the ledger line after its commit. Waiting: send.conductor (repaired hook 42c496ef live in Conductor repo), pm (Programme-Manager hook unread), design (security), openrouter (17e9c0da, four re-signs); b.maestro (lane yes); llm model-names amendment if b.maestro agrees.
