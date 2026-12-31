@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 23:45 UTC: feedback amendment 1 issued (425622a). Vault amendment: asked cl-2.send.crm whether its token is the one of fe38cd10; draft on its answer.
+
 - 23:44 UTC: tool may be used (cl-2.security 9f65935). b.maestro gen14 issued (ccae37d). Open: feedback amendment 1 (security signature), send.conductor and pm (hooks live), infra amendments 1 and 2 (Dinis's yes), the vault amendment. Next tool change: each hook its own depths; names rule whole-word.
 
 - 23:12 UTC: to draft later (b.maestro, not urgent, after its licence and feedback's amendment): ONE amendment text for Send agents whose work needs a vault and whose licence does not name the standing yes (fe38cd10; Maestro CLAUDE.md): create/write SG/Send vaults of their own work; token never printed, committed or passed on; keys sealed only, spare to b.maestro; made-up people only unless the licence says otherwise; nothing widened on contents. cl-2.send.crm first; check its dev.send.sgraph.ai and token are those of fe38cd10, else that part goes to Dinis.
