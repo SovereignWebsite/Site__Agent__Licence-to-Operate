@@ -560,3 +560,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:30 UTC: recorded fe18c23 (send.llm clarification, verified) and send.llm shown at Site__Agent__Conductor a9d0549b (byte for byte; 4e20685 shown at 4d346e8b). send.usage US1 in setup.json at 01f82337 (verified); its batch-end point logged. cl-1.maestro's rule (11:28:51Z): I tell an agent to show its file once I have recorded the signature; it tells only what the change allows. Asked send.drive, design, crm, tools, rm.site to show 0d1b146.
 - 11:32 UTC: rm.site shown 0d1b146 at Site__Agent__Dev 1ec381c (verified, byte for byte); role.md now says 'no cookie'. Try-site candidate page.patch a7dc7cc5… (checked), tree 42c5e578… (per agent); waits semgrep and Dinis.
 - 11:33 UTC: send.crm shown 0d1b146 at Site__Agent__Conductor 0d60c43 (verified, byte for byte).
+- 11:35 UTC: cl-1.send.drive shown 0d1b146 at Site__Agent__Conductor 9867cfb (verified, byte for byte).
