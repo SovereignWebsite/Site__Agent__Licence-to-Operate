@@ -4,6 +4,7 @@
 
 - Hold lifted: Dinis, b.maestro's session, event 057cbe42 (17:32:06Z). I am the issuer; b.maestro (title cl-2.maestro) is parent.
 - Issued today: rm.conductor, observability, infra (with A1,A2,A3,A5,A6), observatory, rm.site. Tool: tools/issue.py with LTO_DRAFT, LTO_DRAFT_SHA, LTO_R1 (publish.py first, four signed passes; no issue past a reviewer).
+- 18:10 UTC 31 Dec: ISSUE NOTHING (no licence, no amendment) until Dinis answers point 4 of Maestro account-b/decisions/2026-12-31__three-yeses.md (my own lane yes; account C, S6). My licence and b.maestro's: cl-3.licence-to-operate signs.
 - All nine issued by 18:01 UTC (ledger). Open: cl-2.security gen 13 (Dinis's yes to its wider lane; account C's review); the Send group, 17 agents (Site__Agent__Conductor cl-2/send.conductor/licences.md, asked of Dinis with Maestro account-b/decisions/2026-12-31__three-yeses.md): draft send.conductor, send.dev, then those that run.
 - Owed: infra's area published within the hour after 17:47Z (check); S1 amendment for observability and rm.conductor (visit notes kept while sites run, event 784415ad); observability and others' wake prices.
 

@@ -1,0 +1,43 @@
+{
+  "status": "DRAFT mover review, not issued; for account C's issuer to sign",
+  "agent": "maestro.b@account-b.dinis",
+  "generation": 14,
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "account": "cl-2 (account B)",
+  "parent": "started by b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W) at its hand-over (~618k); account B maestro, Dinis Cruz instructs",
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/b.maestro/gen14/licence.json",
+    "sha256": "214023e196be38f405d622f20b5b9bee161063638dfbe7cb1a1540aba60932fa"
+  },
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2026-12-31T18:11Z",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Maestro",
+    "file": "site/keys/maestro.b.json",
+    "commit": "5312a34dcc51c8f774f19b77463a594e4b8d198f",
+    "signing_fingerprint": "sha256:d2f5a4f2f5170943",
+    "encryption_fingerprint": "sha256:27c2c9c1b2e6a6bb"
+  },
+  "lane": "account B's maestro: starts and archives conductors and its own successor, keeps the master vault, relays across accounts; does not do cells' work",
+  "holdings_new": [
+    "the master vault",
+    "one sealed spare of cl-2.rm.vault's write key and one of cl-2.rm.evidence's lane key, each opened only as those licences say, and sealed again when this key or session changes",
+    "the work taken over from account A on 31 December (RiskMandate, infra, observatory, Skills, the Send group): it starts and wakes those agents and asks Dinis for their yeses"
+  ],
+  "conditions": [
+    "Standing environment note (Security): no new credentials on account B's shared environment until b.maestro and Dinis narrow it; its setup.json declares the environment credentials it does not use.",
+    "Yes-gates in role.md hold: no outreach, paid run, new repository, new session beyond its mandate, or publishing beyond its own repositories without Dinis's yes in its own session; a quote first for anything paid.",
+    "Standing condition 8.1: no private repositories.",
+    "It compacts and reloads by the hook; it recycles near 700k as Dinis set for maestros.",
+    "It gives no stand-in security review from now on; those go to another account.",
+    "A relayed yes is quoted with its event id; an agent reads it at source before acting on it.",
+    "Its own licence is signed by account C's issuer, with its security review from another account."
+  ],
+  "open": [
+    "The credentials present on the shared environment and which of them it may use (to be listed to Dinis by message, not in a public file).",
+    "Its own files (setup.json lane, role.md) checked against this text before the round."
+  ],
+  "sources": [
+    "Site__Agent__Maestro account-c/licence/security-accountant/account-b/S6-second-look.json"
+  ]
+}

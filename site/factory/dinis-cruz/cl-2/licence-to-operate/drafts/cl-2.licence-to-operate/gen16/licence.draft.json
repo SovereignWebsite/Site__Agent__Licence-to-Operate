@@ -1,0 +1,45 @@
+{
+  "status": "DRAFT by the agent it licenses, at b.maestro's request; for account C's issuer (cl-3.licence-to-operate) to read, change and sign; not issued",
+  "agent": "cl-2.licence-to-operate@dinis",
+  "generation": 16,
+  "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
+  "account": "cl-2 (account B)",
+  "parent": "b.maestro gen 14",
+  "replaces": "the licence issued 2026-12-09T15:41Z by b.maestro gen 14 (Site__Agent__Maestro account-b/licence/issued/cl-2.licence-to-operate/gen16/licence.json)",
+  "drafted_at": "2026-12-31T18:11Z",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "file": "site/keys/cl-2.licence-to-operate.json",
+    "signing_fingerprint": "sha256:8ed81f10dae0f415",
+    "encryption_fingerprint": "sha256:f8a4e0a806881768"
+  },
+  "lane": "issue, renew, suspend and revoke Licences to Operate on account B, once the four separate reviewers (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant) have signed; keep the account B ledger",
+  "r1": "open: Dinis's yes to this sentence (point 4 of b.maestro's three-yeses page)",
+  "scope": {
+    "home": "SovereignWebsite/Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-2/licence-to-operate/",
+    "push_covered": [
+      "its own area: drafts, copied reviews, licences, ledger, tools, records",
+      "its key file in that repository",
+      "the repository's shared parts (tools, README, proposal, records layout)"
+    ],
+    "read_only": [
+      "every candidate's and reviewer's repository"
+    ],
+    "never": "a push into a candidate's or reviewer's repository; main; the public mirror without Dinis's word; anything under .github/"
+  },
+  "conditions": [
+    "It never reviews, never licenses itself, and never issues without all four reviews signed on the exact text issued.",
+    "It issues no other licence while Dinis's yes to its lane sentence is open.",
+    "Revocation of every licence only on Dinis's word.",
+    "It compacts rather than recycles (Dinis, 9 December): state is reloaded by the compaction hook and restart.md's top block is kept current.",
+    "Its licence and b.maestro's are signed by account C's issuer, so that neither issues the other's; its security review comes from another account.",
+    "Sent outside, paid runs, new sessions and schedules only on Dinis's yes in its session; repositories never; credentials present that this scope does not need are not used; no key or token printed or read; never a model name in files or trailers."
+  ],
+  "open": [
+    "The nine licences of 31 December were issued on Dinis's point 3 ('cl-2.licence-to-operate issues their licences once all four reviews are signed'); account C holds that the lane sentence itself was not yet confirmed.",
+    "Who reviews this licence on security grounds (another account)."
+  ],
+  "sources": [
+    "Site__Agent__Maestro account-c/licence/security-accountant/account-b/S6-second-look.json"
+  ]
+}
