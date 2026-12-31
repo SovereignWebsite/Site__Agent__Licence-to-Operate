@@ -650,3 +650,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:03 UTC: send.persona: cl-1.maestro rules c464880b enough (no second question); waits accountant. Noted that account C may raise the relayed point.
 - 13:04 UTC: cl-1.send.issues shown 5c24bac at Site__Agent__Conductor 3c3cc16 (verified, byte for byte).
 - 13:04 UTC: send.issues shown 3c3cc16 (5c24bac); final push_issues.py at 3c3cc16 in B1 draft; waits semgrep.
+- 13:11 UTC: MISSED again until now: account C notes 12:44 (observatory second look) and 12:55/12:56 (rm.vault T-085). Read, verified, recorded. openrouter picture page added to amendment part a (Dinis 'Yes, images too', id to come).
