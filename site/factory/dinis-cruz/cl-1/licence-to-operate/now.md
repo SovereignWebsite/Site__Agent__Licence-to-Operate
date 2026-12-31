@@ -596,3 +596,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:12 UTC: send.issues 76c54fe (lane matches Dinis), JML 9a171ed covers it (both verified); draft waits only the accountant. cl-1.maestro agrees on 'workflows'.
 - 12:15 UTC: account B cost reviews (Site__Agent__Accountant 389d6b2, outbox 8b7033ea; both verified): conditions put in the four drafts (qa C1 C2 guidance; openrouter C2; feedback C2 C3 with task ids by message; issues C2, reviewer told lane confirmed 591f1cad). qa incident sentence split as cl-1.maestro judged. send.conductor preview-tags one-off amendment drafted. Found: older public files name environment credentials; raised with cl-1.maestro.
 - 12:15 UTC: correction: draft times 12:16Z changed to 12:15Z (were ahead of the clock, 12:15:01).
+- 12:16 UTC: cl-1.send.billing gen 1 round opened (f62cbcd, 484559d verified; clean). Basis 1796243e read at source (conductor's session, relayed): lane confirmation needed.
