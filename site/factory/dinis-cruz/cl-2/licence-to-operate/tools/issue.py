@@ -47,6 +47,7 @@ for s_ in scripts:
 # only if the script is byte for byte one that has been read (its SHA-256 below; a changed hook needs a reading and a new line here)
 # and exactly one area's setup.json at dev head names this session (the key file does, above).
 READ_HOOKS={'29838d010e9233a970fc594d23fff799bcbfb6d81a2dec2200830d0f9204506e'}  # Infra, Conductor, Maestro tools/after-compact.sh, 31 Dec 2026
+READ_HOOKS.add('dd8c736dffb3f8da1a7681a1579ac736fc39f81a456cf25870e146f1157ffb86')  # Dev tools/after-compact.sh; read by account C's security agent (T-103, 19:15 UTC 31 Dec: paths and public fingerprints only, no secret folder)
 if not mapped:
     hit=subprocess.run(['git','-C',K,'grep','-l',sess,hc,'--','site/factory/*setup.json'],capture_output=True,text=True).stdout.split()
     read_=[s_ for s_ in scripts if hashlib.sha256(subprocess.run(['git','-C',K,'show',f'{hc}:{s_}'],capture_output=True).stdout).hexdigest() in READ_HOOKS]
