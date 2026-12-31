@@ -603,3 +603,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:21 UTC: cl-1.send.qa shown 3898b41 at Site__Agent__Conductor 46f1db6 (verified, byte for byte).
 - 12:21 UTC: cl-1.send.issues shown 3898b41 at Site__Agent__Conductor 6c7512f (verified, byte for byte).
 - 12:21 UTC: cl-1.send.conductor shown 3898b41 at Site__Agent__Conductor 322b026 (verified, byte for byte).
+- 12:22 UTC: shown: send.qa 46f1db6, send.issues 6c7512f, send.conductor 322b0268 (all verified). Preview-tags one-off used (4c0948e8, 15 tags; cl-1.maestro accepts). send.billing lane confirmed 10f8d8bf (read at source). cl-1.observatory round opened (LIVE route; 1a81186e verified; 21cfb7e4 read at source). Drafts: send.skill agent pages; send.issues admin activity page + read Website__Send. C2 repairs noted.
