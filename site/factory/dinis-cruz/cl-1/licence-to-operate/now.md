@@ -642,3 +642,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:53 UTC: cl-1.rm.vault gen 1 round opened (live route; 17f339e, 414f69d verified, clean; 04fc7814 read). Point: rm.conductor's public vault part must end or be set apart in the same signing.
 - 12:54 UTC: rm.vault JML pass dc6d604, plan v2 e3c1fe8 (verified); draft written on cl-1.maestro's five points plus the README first push. semgrep: feedback lane closed from its side; push_issues.py read after v0.2.74.
 - 12:55 UTC: rm.vault JML pass at 13035fd (c4bbcd8); one vault one writer: rm.conductor vault-ends draft; basis of access use asked of cl-1.maestro. Feedback overlap extended to v0.2.75 / 3 Jan 18:00Z (draft; holds on cl-1.maestro's word).
+- 12:56 UTC: rm.vault README 7c34c59 (verified, 6d90c0d4…); basis: the agent asks Dinis one line (cl-1.maestro); the first five runs count as a group until his answer.
