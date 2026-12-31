@@ -70,7 +70,10 @@
     "abp.sgit.ai: Security RS5: llms.txt and llms-full.txt describe the site; they never instruct an agent to fetch, run, install or send anything.",
     "Who holds the push (b.maestro, 31 Dec): riskmandate.ai cl-2.rm.conductor; riskmandate-try and abp.sgit.ai cl-2.rm.site; Site__Skills cl-2.skills.conductor.",
     "riskmandate-try: Security TR4 (two hands): this agent keeps the page and never reads the lane; cl-2.rm.evidence reads the lane and never pushes the page.",
-    "Signer check (read 31 Dec): Site__Tool__RiskMandate-Try has a signers workflow, which runs after a push; SGit-AI__Website__ABP has none, so there the release path is a rule only."
+    "Signer check (read 31 Dec): Site__Tool__RiskMandate-Try has a signers workflow, which runs after a push; SGit-AI__Website__ABP has none, so there the release path is a rule only.",
+    "Attach with push: this agent's own session attaches the two repositories, after this licence is issued and not before.",
+    "'Who holds the push' says which account B agent it will be; it starts for each site only when 'taken over' stands for that site in b.maestro's outbox (the one-hand condition).",
+    "Before the first release of either site, this agent checks and records: whether account A's deploy workflow change for abp.sgit.ai was applied, and whether the lane of cl-2.rm.evidence is new or account A's; cl-2.security reads the answer with the release."
   ],
   "not_carried_from_cl1": [
     "The signing-before-outside-reviews exception of 7e8697b4 (cl-1 only): this round waits for all four reviews."
