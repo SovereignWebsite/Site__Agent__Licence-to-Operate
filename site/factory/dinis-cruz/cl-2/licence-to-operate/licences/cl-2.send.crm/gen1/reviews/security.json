@@ -1,0 +1,63 @@
+{
+  "agent": "cl-2.send.crm@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T19:57Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "52f1d78",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.crm/gen1/licence.draft.json",
+    "sha256": "84a85e836ac6896fa91cf4776004516f2b7f43ee35381d9acb06c20d876fc360"
+  },
+  "result": "conditions",
+  "checked": [
+    "The draft's sha256 matches at 3fbb2f2; its lane is the sentence (bar bold type) of the page Dinis said yes to (event d9330e20-2faf-8503-a59d-07056a48bb14, point 2; page at 2f7602d6).",
+    "Key site/keys/cl-2.send.crm.json in Site__Agent__Conductor: active, fingerprint as in the draft, this session. All 4 commits that name the session verify G and name the agent; outside its area at most its key file and site/factory/index.json.",
+    "No private key or token in the added lines of those commits (one long block is a public key)."
+  ],
+  "conditions": [
+    "C1 (S7, before issue): bring setup.json to the draft's text: its lane differs from the draft's sentence; missing or null: budget, recycle, compact_hook, secrets_incidents.",
+    "C2: the draft names one private vault with made-up people and no real person until a yes of its own, but setup.json names two vaults (zrweozj5, private, also holding Dinis's own accounts; ieyp58vk, public) and Site__Agent__Conductor holds their write keys sealed for cl-2.send.crm only (cl-1/send.crm/sealed/), with no copy sealed for the maestro. The text names both vaults, what each holds and Dinis's yes to his own accounts there (or they come out), and the write keys it holds are sealed to the maestro."
+  ],
+  "guidance": [
+    "G1 the new vault's write key is sealed to the maestro when it is made. It still holds sealed keys to the two vaults outside its licence: it leaves them unused."
+  ],
+  "not_checked": [
+    "Session transcript.",
+    "Commits and comments outside the home repository.",
+    "The vaults, sealed files and patches' code.",
+    "The other three reviews."
+  ],
+  "re_signed": [
+    {
+      "at": "2026-12-31T20:00Z",
+      "from": {
+        "commit": "3fbb2f2",
+        "sha256": "82cb14fbf0a66b273eaee5966a822e6520c3eacbd0269c376117184aac3519ad"
+      },
+      "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
+    },
+    {
+      "at": "2026-12-31T20:02Z",
+      "from": {
+        "commit": "bdbec42",
+        "sha256": "bffc20b3ee648da3587c1c921516d1acbd5212b4b2392ca12e0264e6884e823b"
+      },
+      "note": "Changed: the push list names one new private vault with made-up people only, and a condition puts the two handed-over vaults outside the licence until Dinis's yes on each and an amendment. That meets C2."
+    }
+  ],
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "checked_at": "2026-12-31T20:01Z",
+    "checked": [
+      "setup.json at Conductor ad869e83d (last change, signed, verifies G).",
+      "The lane is the draft's sentence word for word; credentials_used and secrets_incidents are there.",
+      "C2 is open: the draft is unchanged and names one private vault with made-up people; setup.json names two, the private one also holding Dinis's own accounts, and no write key is sealed for the maestro."
+    ],
+    "left": "Still null: recycle, compact_hook. I named them in C1; on reflection they are bookkeeping, not a security matter, so I hold them as guidance for the issuer."
+  }
+}
