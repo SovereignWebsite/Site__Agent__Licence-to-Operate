@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 19:39 UTC: LANE CONFIRMED, ISSUING OPEN. Dinis, b.maestro's session, 19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14 (ios, user turn, read at source): 'Yes to' Maestro account-b/decisions/2026-12-31__three-yeses.md at e7aeac2 (sha256 37cd41f3...), four points. Tool b95fa17 holds (account C, Maestro dff3e6d). Order (b.maestro): 1 my gen16 draft and b.maestro gen14 (they sign mine, I sign theirs); 2 cl-2.security gen13 (setup.json matched first, S7); 3 observability amendment 1 + wake (before 20:20Z if possible); 4 send.conductor, send.dev, then 15 others (Conductor 2f7602d6); 5 jml, abp, accountant; infra hour after his yes; rm.evidence L1. Four passes on each text. Report each one issued to b.maestro. The lines below saying ISSUE NOTHING are superseded.
+
 - cl-2.infra gen2 SUSPENDED (5bb7ecb); lifting is an issuing-side act: needs its area published, hook checked, my lane confirmed. Asked it to confirm it has read it.
 - tools/issue.py changed (5bb7ecb): b.maestro asks cl-3.security-accountant to read it. THE TOOL ISSUES NOTHING until that is read AND Dinis answers point 4. Changed again 31 Dec (second reading asked of b.maestro); tests: tools/tests/test_issue_refusals.py. Issuing now needs LTO_R1_RECORD (see issue.py). scratchpad/issue.sh has an old LTO_R1 text with no session id: fix before any reuse.
 
