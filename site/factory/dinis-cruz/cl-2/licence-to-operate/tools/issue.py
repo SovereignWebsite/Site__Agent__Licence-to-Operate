@@ -52,7 +52,7 @@ for s_ in scripts:
 READ_HOOKS={'29838d010e9233a970fc594d23fff799bcbfb6d81a2dec2200830d0f9204506e':'first'}  # Infra, Conductor, Maestro tools/after-compact.sh, 31 Dec 2026
 READ_HOOKS['42c496ef4242e51d6f2a0b6333edbd7881dd7b1f71be4a7f3d11cbc24b789719']='own'  # the repair; read by account C, ten of ten
 READ_HOOKS['f0541d64603bdf61520cc1a8ea7c18dc44400db5154e9ef6f2f15d08f6bbf857']='own'  # Programme-Manager's repair (Infra fbc8764); account C T-109.1
-# (The Dev hook, dd8c736d..., names its areas itself and is covered by the rule above.)
+READ_HOOKS['dd8c736dffb3f8da1a7681a1579ac736fc39f81a456cf25870e146f1157ffb86']='first'  # Site__Agent__Dev tools/after-compact.sh, same selection; account C T-103
 def shown(f): return subprocess.run(['git','-C',K,'show',f'{hc}:{f}'],capture_output=True).stdout
 def own(f):
     try: v=json.loads(shown(f)).get('session')
