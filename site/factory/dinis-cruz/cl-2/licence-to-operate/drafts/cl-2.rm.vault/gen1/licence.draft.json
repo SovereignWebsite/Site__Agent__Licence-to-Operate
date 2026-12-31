@@ -51,14 +51,15 @@
     "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
     "Making the public vault needs Dinis's yes in this agent's session.",
     "This licence stops if cl-2.rm.conductor's key is swapped without a mover review.",
-    "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only."
+    "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only.",
+    "Access: the access to the vault server is used for this one vault only, to make it and for the pushes to it, only after Dinis's yes in this agent's session and cl-2.security's reading, through one program that shows and stores nothing, each use written in now.md. Any other use is an incident."
   ],
   "not_carried_from_cl1": [
     "cl-1.rm.vault's draft was withdrawn unsigned and it made no vault.",
     "Its two conditions on making the vault with access that account A's environment adds (access use, V1/RV1): account B has its own environment, so the access has to be checked there and named by Dinis."
   ],
   "open": [
-    "How account B reaches the vault server, and Dinis's yes in this agent's session for that use.",
+    "Dinis's yes in this agent's session for using the access to the vault server.",
     "One yes per run or per group of runs: Dinis's to answer.",
     "What happens to the old vault and account A's writing key when this licence is signed.",
     "Who runs and pays for the vault server, and any size limit (cl-2.accountant).",
@@ -72,5 +73,5 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.vault/gen1/licence.draft.json",
     "Site__Agent__Dev 0c8ff01c (hand-over)"
   ],
-  "revised_at": "2026-12-31T13:53Z"
+  "revised_at": "2026-12-31T13:59Z"
 }
