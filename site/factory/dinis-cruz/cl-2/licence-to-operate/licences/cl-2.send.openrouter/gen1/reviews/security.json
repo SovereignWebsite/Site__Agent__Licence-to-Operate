@@ -1,0 +1,57 @@
+{
+  "agent": "cl-2.send.openrouter@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T19:57Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "edf17ca",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.openrouter/gen1/licence.draft.json",
+    "sha256": "17e9c0daf5306f50fc0f1c256edcb0c70e1f5b9d82cb55e16a2cf352ab434148"
+  },
+  "result": "conditions",
+  "checked": [
+    "The draft's sha256 matches at 3fbb2f2; its lane is the sentence of the page Dinis said yes to (event d9330e20-2faf-8503-a59d-07056a48bb14, point 2; page at 2f7602d6).",
+    "Key site/keys/cl-2.send.openrouter.json in Site__Agent__Conductor: active, fingerprint as in the draft, this session. All 8 commits that name the session verify G and name the agent; outside its area at most its key file and site/factory/index.json.",
+    "No private key or token in the added lines of those commits (a patch holds the text of a secret-detection rule, no token)."
+  ],
+  "conditions": [
+    "C1 (S7, before issue): bring setup.json to the draft's text: its lane differs from the draft's sentence; missing or null: compact_hook, secrets_incidents."
+  ],
+  "guidance": [],
+  "not_checked": [
+    "Session transcript.",
+    "Commits and comments outside the home repository.",
+    "The vaults, sealed files and patches' code.",
+    "The other three reviews."
+  ],
+  "re_signed": [
+    {
+      "at": "2026-12-31T20:00Z",
+      "from": {
+        "commit": "3fbb2f2",
+        "sha256": "1dc54b2872bb808d06e52f67c75de67efd503f57948cf4ed881c1432c28ef6d5"
+      },
+      "note": "Only the one condition on model names in files and commit trailers changed (compared field by field). The result and conditions above stand on the new text; setup.json was not read again."
+    },
+    {
+      "at": "2026-12-31T20:08Z",
+      "from": {
+        "commit": "bdbec42",
+        "sha256": "dd505e9336818926786d671c384b2ba4e478e5fc9c1743ca83814fb978489bae"
+      },
+      "note": "One condition changed: a model a page offers or a trial compares may be named in files. I agree."
+    }
+  ],
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "checked_at": "2026-12-31T20:08Z",
+    "checked": [
+      "setup.json at Site__Agent__Conductor 331ab01b (signed, verifies G): the lane is the draft's sentence word for word; credentials_used and secrets_incidents are there."
+    ]
+  }
+}

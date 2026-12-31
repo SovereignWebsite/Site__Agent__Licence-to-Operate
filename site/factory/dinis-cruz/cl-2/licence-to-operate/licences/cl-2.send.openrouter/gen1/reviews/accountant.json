@@ -1,0 +1,40 @@
+{
+ "agent": "cl-2.send.openrouter@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:57Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "edf17ca",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.openrouter/gen1/licence.draft.json",
+  "sha256": "17e9c0daf5306f50fc0f1c256edcb0c70e1f5b9d82cb55e16a2cf352ab434148"
+ },
+ "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Conductor dev: site/factory/dinis-cruz/cl-2/send.openrouter",
+ "result": "pass",
+ "evidence": [
+  "The text carries the budget, schedule and compaction rules (hash checked).",
+  "setup.json wake: \"cl-2.send.conductor, by message; no schedule of my own\". now.md cost line: Newest first. Times UTC. Paid tools: none. Cost: not shown by get_session.",
+  "get_session not read by me for this agent in this pass."
+ ],
+ "conditions": [],
+ "guidance": [],
+ "text_update": {
+  "checked_at": "2026-12-31T20:08Z",
+  "change": "edf17ca: models a page offers or a trial compares may be named; the paid-or-metered rule is unchanged, so naming one permits no paid call; read by me; result stands"
+ },
+ "follow_up": {
+  "checked_at": "2026-12-31T20:03Z",
+  "repository_checked": "cond/site/factory/dinis-cruz/cl-2/send.openrouter (clone)",
+  "met": [
+   "C1",
+   "C2"
+  ],
+  "cost_line": "**Cost line,** read by me from get_session at 19:58 on 31 December 2026: USD 15.33 since the start at 17:39 (an estimate, says the tool, not a bill) · context 286,380 of 400,000 tokens · pushes today: 9 to this repositor",
+  "wake": "\"cl-2.send.conductor, by message; no schedule of my own\"",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2"
+}
