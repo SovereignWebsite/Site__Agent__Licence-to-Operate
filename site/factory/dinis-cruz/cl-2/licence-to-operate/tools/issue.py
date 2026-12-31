@@ -49,6 +49,7 @@ for s_ in scripts:
 READ_HOOKS={'29838d010e9233a970fc594d23fff799bcbfb6d81a2dec2200830d0f9204506e'}  # Infra, Conductor, Maestro tools/after-compact.sh, 31 Dec 2026
 READ_HOOKS.add('dd8c736dffb3f8da1a7681a1579ac736fc39f81a456cf25870e146f1157ffb86')  # Dev tools/after-compact.sh; read by account C's security agent (T-103, 19:15 UTC 31 Dec: paths and public fingerprints only, no secret folder)
 READ_HOOKS.add('42c496ef4242e51d6f2a0b6333edbd7881dd7b1f71be4a7f3d11cbc24b789719')  # the repair that takes the setup.json's own session field, not any mention; read by account C (yes, ten of ten; b.maestro 20:03 UTC 31 Dec)
+READ_HOOKS.add('f0541d64603bdf61520cc1a8ea7c18dc44400db5154e9ef6f2f15d08f6bbf857')  # Site__Agent__Programme-Manager's repair (Infra fbc8764); read by account C, yes (T-109.1, Maestro 86c48f0)
 if not mapped:
     hit=subprocess.run(['git','-C',K,'grep','-l',sess,hc,'--','site/factory/*setup.json'],capture_output=True,text=True).stdout.split()
     read_=[s_ for s_ in scripts if hashlib.sha256(subprocess.run(['git','-C',K,'show',f'{hc}:{s_}'],capture_output=True).stdout).hexdigest() in READ_HOOKS]
