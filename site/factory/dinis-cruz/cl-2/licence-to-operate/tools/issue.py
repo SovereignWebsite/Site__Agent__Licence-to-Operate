@@ -37,6 +37,12 @@ for s_ in scripts:
     # Paths only: no printing of state-file text (cl-2.abp gen 4, 4b2fc08, 01:27 UTC 8 Dec).
     bad+=[m.group(0)[:60] for m in re.finditer(r'\b(?:cat|head|tail|sed|awk|less|more|open\()[^\n]*\b(?:restart|now)\.md',body)]
     if bad: sys.exit(f'compact hook: {s_} in {krepo} at {hc[:7]} opens private key material or prints state-file text ({"; ".join(bad)}); paths and public fingerprints only')
+# A hook kept by infra names no agent: it finds the area by session id in the public setup.json files (31 Dec 2026). That counts
+# as mapped only if the script does so and exactly one area's setup.json at dev head names this session (the key file does, above).
+if not mapped:
+    hit=subprocess.run(['git','-C',K,'grep','-l',sess,hc,'--','site/factory/*setup.json'],capture_output=True,text=True).stdout.split()
+    gen_=[s_ for s_ in scripts if all(x in subprocess.run(['git','-C',K,'show',f'{hc}:{s_}'],capture_output=True,text=True).stdout for x in ('CLAUDE_CODE_REMOTE_SESSION_ID','setup.json'))]
+    if len(hit)==1 and gen_: mapped=gen_
 if not mapped: sys.exit(f'compact hook: none of {scripts} in {krepo} at {hc[:7]} names {sorted(names)} (area not mapped)')
 compact_hook={"repository":krepo,"commit":hc,"settings":".claude/settings.json","scripts":mapped,"matcher":"compact"}
 if os.environ.get('LTO_CHECK_ONLY'): print('compact hook ok', compact_hook); sys.exit(0)
@@ -92,6 +98,15 @@ lic={"agent":aid,"session":f"https://claude.ai/code/{sess}","generation":g,"acco
 if den is not None:
     lic['denials']=den
     lic['denials_source']={"review":"reviews/abp.json","sha256":revs['abp']['sha256'],"repository":"SovereignWebsite/Site__Agent__ABP","commit":revs['abp']['source_commit']}
+# A licence from a reviewed draft carries that exact text: LTO_DRAFT (path), LTO_DRAFT_SHA (its sha256, as reviewed), LTO_R1 (Dinis's words).
+if os.environ.get('LTO_DRAFT'):
+    raw=open(os.environ['LTO_DRAFT'],'rb').read()
+    assert hashlib.sha256(raw).hexdigest()==os.environ['LTO_DRAFT_SHA'],'draft is not the reviewed text'
+    dr=json.loads(raw); assert dr['agent']==aid and dr['session'].endswith(sess) and dr['generation']==g
+    for x in ('lane','scope','conditions','valid_until','grant'):
+        if x in dr: lic[x]=dr[x]
+    lic['r1']=os.environ['LTO_R1']; lic['draft']={"path":os.environ['LTO_DRAFT'],"sha256":os.environ['LTO_DRAFT_SHA']}
+    dec['r1']=lic['r1']; dec['draft']=lic['draft']; json.dump(dec,open(out+'/decision.json','w'),indent=2,ensure_ascii=False)
 json.dump(lic,open(out+'/licence.json','w'),indent=2,ensure_ascii=False)
 for fn in ['decision.json','licence.json']:
     b=open(f'{out}/{fn}','rb').read(); m['files']=[x for x in m['files'] if x['path']!=fn]
