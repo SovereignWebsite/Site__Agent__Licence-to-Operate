@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
+  "status": "final text for review; the hold of 9 Dec 2026 is lifted (Dinis, point 1)",
   "agent": "cl-2.rm.site@dinis",
   "generation": 1,
   "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
@@ -11,7 +11,7 @@
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
   "lane": "The pages of the new riskmandate.ai: the home page, the page of one behaviour policy, the interview, the question at the end and the menu, handed in as pull requests, or as patches, programs and whole prepared releases in its own area for cl-2.rm.conductor to release; and keeper of riskmandate-try.tool.sovereignweb.site (Site__Tool__RiskMandate-Try) and of abp.sgit.ai (SGit-AI__Website__ABP), releasing each only under the release rule below. Not: the pictures, running the counting, pushes to riskmandate.ai or releases (cl-2.rm.conductor).",
-  "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
+  "r1": "Dinis: 'Yes to all eight license points' (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z, read at source): point 2 confirms this job word for word, point 3 names the issuer.",
   "scope": {
     "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/rm.site/",
     "push_covered": [
@@ -76,7 +76,8 @@
     "Sent outside (R7), Issues__RiskMandate and Issues__Skills only: Dinis's join prompt (Site__Agent__Maestro, cl-1/start-prompts/join-riskmandate-and-skills.md lines 17 to 21, read at source): 'this message is my yes, and you do not need to ask me again, to: ... take any free task, comment on issues, and create issues, in [those two]; push branches of your own there, and open, update and close your own pull requests'. b.maestro: he gave it to account B on 29 Dec 23:58:26Z, event 7987f301 (not read by the issuer: only the short id is at hand). No merge, no push to dev or main from it. Anywhere else, sending outside stands only on words of his that name it.",
     "Security reader for this agent's releases: cl-2.security; cl-1.security.semgrep's yes counts for the exact trees it has already said yes to. Where a condition names a commit, the tree hash of what security read is what must match.",
     "It pushes nothing to riskmandate.ai: cl-2.rm.site builds and hands in (programs, patches and trees in its area), cl-2.rm.conductor builds again and pushes (b.maestro, 31 Dec), and Dinis's yes for such a release stands in the conductor's session.",
-    "On Site__Tool__RiskMandate-Try its first commit adds only its own key; retiring cl-1.rm.site's key is a second step, by infra."
+    "On Site__Tool__RiskMandate-Try its first commit adds only its own key; retiring cl-1.rm.site's key is a second step, by infra.",
+    "Opening pull requests, issues and comments in the repositories this licence names also stands on Dinis's point 4 (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z)."
   ],
   "not_carried_from_cl1": [
     "The signing-before-outside-reviews exception of 7e8697b4 (cl-1 only): this round waits for all four reviews."
@@ -88,14 +89,14 @@
     "Retiring the old key needs a line in cl-2.infra's licence."
   ],
   "reviews": {
-    "all four": "asked after the hold is lifted",
+    "asked": "all four, of this text",
     "material_only": "account C's reviews of cl-1.rm.site are material, not a pass"
   },
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.site/gen1/licence.json",
     "Site__Agent__Maestro dev 5145d28 account-b/starts/2026-12-31__taking-over-cl-1.md"
   ],
-  "revised_at": "2026-12-31T15:20Z",
+  "revised_at": "2026-12-31T17:47Z",
   "agent_key": {
     "repository": "SovereignWebsite/Site__Agent__Dev",
     "file": "site/keys/cl-2.rm.site.json",

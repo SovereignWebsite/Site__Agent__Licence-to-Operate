@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT, not issued: Dinis's hold on licence rounds (9 Dec 2026) is not lifted in words for this agent",
+  "status": "final text for review; the hold of 9 Dec 2026 is lifted (Dinis, point 1)",
   "agent": "cl-2.skills.conductor@dinis",
   "generation": 1,
   "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
@@ -11,13 +11,13 @@
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
   "result": "draft",
   "lane": "Conductor of the Skills cell on account B, which prepares the general home of skills for agents (skills.sovereignweb.site); keeper of Site__Skills. Not: Send-as-Picture and its format (listed by link); tool pages.",
-  "r1": "open: Dinis's yes to this lane, in this agent's session or in a showing of this exact sentence; b.maestro asks",
+  "r1": "Dinis: 'Yes to all eight license points' (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z, read at source): point 2 confirms this job word for word, point 3 names the issuer.",
   "scope": {
     "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/skills.conductor/",
     "push_covered": [
       "own area",
-      "SovereignWebsite/Issues__Skills dev (its key added as maintainer by the cl-1 agent once this is licensed) [RESTS ON Dinis's answer to the seventh point of b.maestro's question, 31 Dec: not named by him before; struck if he says no. To keep the task lists and take in reviewed work; never main]",
-      "SovereignWebsite/AgileCell__Service__Skills dev: key, charter, decisions, team, now.md, board [RESTS ON Dinis's answer to the seventh point of b.maestro's question, 31 Dec: not named by him before; struck if he says no. To keep the task lists and take in reviewed work; never main]",
+      "SovereignWebsite/Issues__Skills dev (its key added as maintainer by the cl-1 agent once this is licensed) (Dinis, point 7, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z: to keep the task lists and take in reviewed work; never main)",
+      "SovereignWebsite/AgileCell__Service__Skills dev: key, charter, decisions, team, now.md, board (Dinis, point 7, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z: to keep the task lists and take in reviewed work; never main)",
       "SovereignWebsite/Site__Skills dev (a push there is live), as its keeper, each push with a yes of security (see 'Two gates') and Dinis's yes; attach with push given by his words in 'grant' (event 1d22b373)"
     ],
     "never": "main; anything under .github/"
@@ -65,21 +65,17 @@
   "open": [
     "One release of skills.sovereignweb.site waits for Dinis's yes; it is sealed to this agent's key and stays private until live.",
     "The cl-1 exception for two workflow files in Issues__Skills rested on cl-1.maestro's word: dropped; restore only with Dinis's words.",
-    "The daily run of the check does not exist and no builder is named; it is needed only before a link-only listing.",
-    "If he says no to Issues__Skills and AgileCell__Service__Skills, the lane cannot be done on account B."
+    "The daily run of the check does not exist and no builder is named; it is needed only before a link-only listing."
   ],
   "reviews": {
-    "jml": "asked after the hold is lifted",
-    "abp": "the same",
-    "security": "the same",
-    "accountant": "the same",
+    "asked": "all four, of this text",
     "material_only": "account C's reviews of cl-1.skills.conductor are material, not a pass for this licence"
   },
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.skills.conductor/gen1/licence.json",
     "cl-1/outbox/2026-12-31__to-b-maestro__everything-but-send-moves-to-cl-2.md"
   ],
-  "revised_at": "2026-12-31T15:14Z",
+  "revised_at": "2026-12-31T17:47Z",
   "agent_key": {
     "repository": "SovereignWebsite/Site__Agent__Conductor",
     "file": "site/keys/cl-2.skills.conductor.json",
