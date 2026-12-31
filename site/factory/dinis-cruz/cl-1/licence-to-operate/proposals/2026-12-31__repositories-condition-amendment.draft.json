@@ -1,0 +1,45 @@
+{
+ "what": "One amendment for every licence cl-1.maestro has signed on account A, except cl-1.infra: the same repositories condition everywhere.",
+ "asked_by": "cl-1.maestro, 31 Dec 2026 13:35Z",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T13:36Z",
+ "status": "DRAFT, unsigned",
+ "condition_added": "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
+ "yes_gate_change": "In the licences whose yes-gate reads 'no new repository or session ... without Dinis's yes', the words 'new repository or' are taken out, so that the gate no longer reads as a route to a repository; 'see Repositories' is added.",
+ "licences": {
+  "yes_gate_only (a yes could be read as enough)": [
+   "cl-1.rm.conductor",
+   "cl-1.rm.picture",
+   "cl-1.rm.site",
+   "cl-1.send.conductor",
+   "cl-1.send.crm",
+   "cl-1.send.design",
+   "cl-1.send.dev",
+   "cl-1.send.drive",
+   "cl-1.send.llm",
+   "cl-1.send.pm",
+   "cl-1.send.tools",
+   "cl-1.skills.conductor"
+  ],
+  "no repository line at all": [
+   "cl-1.decisions",
+   "cl-1.jml",
+   "cl-1.licence-to-operate",
+   "cl-1.rm.evidence",
+   "cl-1.security.semgrep",
+   "cl-1.send.ambassador",
+   "cl-1.send.skill"
+  ],
+  "already 'Never ... creates or changes a repository' (made the same wording)": [
+   "cl-1.observatory",
+   "cl-1.send.billing",
+   "cl-1.send.feedback",
+   "cl-1.send.issues",
+   "cl-1.send.openrouter",
+   "cl-1.send.persona",
+   "cl-1.send.qa"
+  ]
+ },
+ "not_in_it": "cl-1.infra keeps its own route; its licence should say in the same words that every repository it makes is public and asked of Dinis by one complete question (name, public, address, keeper).",
+ "basis": "Standing condition 8.1 of the licence proposal (Dinis, 7 Dec: no licence carries the mandate to create a private repository); R14 (infra creates repositories); cl-1.maestro 13:35Z."
+}

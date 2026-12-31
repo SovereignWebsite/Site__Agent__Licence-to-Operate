@@ -668,3 +668,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:32 UTC: SIGNED e7cc2df (verified): semgrep Site__Skills-for-cl-2 exception; recorded; shown owed.
 - 13:33 UTC: cl-1.security.semgrep shown e7cc2df at Site__Agent__Security 122dda7 (verified, byte for byte).
 - 13:34 UTC: cl-1.send.persona shown 0181a95 at Site__Agent__Conductor e17f319 (verified, byte for byte).
+- 13:36 UTC: drafted one repositories-condition amendment for all account A licences except infra (proposals/2026-12-31__repositories-condition-amendment.draft.json); 12 have only a yes-gate, 7 none, 7 an absolute Never.
