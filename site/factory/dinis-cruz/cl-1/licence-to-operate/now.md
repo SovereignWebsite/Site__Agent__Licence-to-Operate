@@ -593,3 +593,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:08 UTC: openrouter: page kept in the draft (cl-1.maestro); JML pass at 7b8e7df (3271edf, verified); keys work by amendment after semgrep reads the design.
 - 12:10 UTC: send.issues named by Dinis 591f1cad (12:05:37Z, its session, read at source): owns issues UX and workflows. Draft written (6614c19). Waits accountant and jml's word on 6614c19.
 - 12:12 UTC: send.issues JML covers 6614c19 (bda6fc2, verified).
+- 12:12 UTC: send.issues 76c54fe (lane matches Dinis), JML 9a171ed covers it (both verified); draft waits only the accountant. cl-1.maestro agrees on 'workflows'.
