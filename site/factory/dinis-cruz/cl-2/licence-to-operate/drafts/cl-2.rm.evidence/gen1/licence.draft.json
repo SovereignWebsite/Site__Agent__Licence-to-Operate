@@ -28,7 +28,7 @@
     "read_only": [
       "all other public repositories"
     ],
-    "never": "dev of Issues__RiskMandate or a merge there; riskmandate.ai; any vault; main; anything under .github/"
+    "never": "dev of Issues__RiskMandate or a merge there; riskmandate.ai; any vault; main; anything under .github/; hold a key of the public vault for the feedback runs, or write to that vault; cl-2.rm.vault alone writes there"
   },
   "conditions": [
     "Made-up people only, and each run says so. No real account and no person outside without Dinis's yes in this session.",
@@ -71,7 +71,7 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.rm.evidence/gen1/licence.json",
     "Site__Agent__Dev ddbcd6bc, cl-2/rm.evidence/licence/licence.draft.json (the agent's own draft, merged here)"
   ],
-  "revised_at": "2026-12-31T14:11Z",
+  "revised_at": "2026-12-31T14:17Z",
   "proposed_amendments": [
     {
       "id": "L1 Dinis's private lane",
