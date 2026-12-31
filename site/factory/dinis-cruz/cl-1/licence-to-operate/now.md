@@ -587,3 +587,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:01 UTC: send.issues clean at e44c23e (verified); waits Dinis naming it, cl-1.jml re-check, accountant.
 - 12:02 UTC: rm.site try live v0.1.1 d0c80bf (tree = ecd4b85, checked); semgrep yes reached cl-1.maestro after the merge (order deviation recorded; semgrep asked to confirm). send.feedback overlap condition per cl-1.maestro. send.issues JML pass 08c287b (verified); no draft until Dinis answers.
 - 12:03 UTC: cl-1.maestro: a record is enough; if semgrep confirms its yes to ecd4b85 came before the merge (with time), the order counts as kept and only the message as late; if after, a deviation to tell cl-1.maestro. Its own live compare: 50 files, no difference beyond version lines. Waiting for semgrep.
+- 12:04 UTC: semgrep confirmed its yes to ecd4b85 at ~11:59Z, before the merge: order kept, message late; ledger updated.
