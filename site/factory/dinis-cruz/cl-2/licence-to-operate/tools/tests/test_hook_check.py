@@ -13,13 +13,13 @@ def setup(session,parent=None):
 def run(name,want_ok,kind,areas):
     t=tempfile.mkdtemp(); o=f'{t}/origin'; os.makedirs(o); git(o,'init','-q','-b','dev')
     files={'.claude/settings.json':json.dumps({"hooks":{"SessionStart":[{"matcher":"compact","hooks":[{"type":"command","command":"$CLAUDE_PROJECT_DIR/tools/after-compact.sh"}]}]}}),
-           'tools/after-compact.sh':HOOKS[kind],'site/keys/x.json':json.dumps({"agent":"made-up@test","session":ME,"signing_fingerprint":"sha256:0"})}
+           'tools/after-compact.sh':HOOKS[kind],'site/keys/qqzzv.json':json.dumps({"agent":"qqzzv@test","session":ME,"signing_fingerprint":"sha256:0"})}
     for a,body in areas.items(): files[f'site/factory/{a}/setup.json']=body
     for p,b in files.items():
         os.makedirs(os.path.dirname(f'{o}/{p}'),exist_ok=True); open(f'{o}/{p}','wb').write(b if isinstance(b,bytes) else b.encode())
     git(o,'add','-A'); git(o,'commit','-q','-m','x')
     subprocess.run(['git','clone','-q',o,f'{t}/src-Fake'],check=True,capture_output=True)
-    r=subprocess.run([sys.executable,'-O',tool,'x','gen1','made-up@test',ME,'x','x','made/Fake','site/keys/x.json','origin/dev'],env=dict(os.environ,LTO_SCRATCH=t,LTO_CHECK_ONLY='1'),capture_output=True,text=True)
+    r=subprocess.run([sys.executable,'-O',tool,'x','gen1','qqzzv@test',ME,'x','x','made/Fake','site/keys/qqzzv.json','origin/dev'],env=dict(os.environ,LTO_SCRATCH=t,LTO_CHECK_ONLY='1'),capture_output=True,text=True)
     ok=(r.returncode==0)==want_ok and (want_ok or 'area not mapped' in r.stderr)
     print('ok  ' if ok else 'FAIL',name); return ok
 res=[]
