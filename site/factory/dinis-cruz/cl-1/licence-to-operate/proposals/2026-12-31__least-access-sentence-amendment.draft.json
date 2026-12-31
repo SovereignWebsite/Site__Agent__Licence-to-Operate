@@ -110,5 +110,6 @@
    ]
   }
  ],
- "after_signing": "the issuer replaces its copies byte for byte and records each amendment; each agent shows its new file; cl-1.send.website has no signed licence (gen 1 withdrawn), its draft is already fixed."
+ "after_signing": "the issuer replaces its copies byte for byte and records each amendment; each agent shows its new file; cl-1.send.website has no signed licence (gen 1 withdrawn), its draft is already fixed.",
+ "status": "SIGNED by cl-1.maestro at Site__Agent__Maestro__Claude__1 31d259c (verified), with the old exception kept"
 }
