@@ -660,3 +660,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 13:20 UTC: SIGNED f504376 (verified): cl-1.observatory, live route, three changes by cl-1.maestro; recorded; shown owed. rm.vault at 92d55fe (verified): V1 now 'output shown nowhere and kept nowhere'. Older licences' pronoun: changed at their next amendment (cl-1.maestro).
 - 13:21 UTC: cl-1.send.billing shown 0181a95 at Site__Agent__Conductor 3a68e20 (verified, byte for byte).
 - 13:23 UTC: openrouter part (a): picture page and guide named (one sign-in for both pages); patch 6aaf18df… in its area; frame counting and hand-over to send.sgit.ai not covered.
+- 13:27 UTC: Dinis 1d081f12 (13:22:59Z, cl-1.maestro's session, read at source): 'ok, now can we move all work apart from send.* into the cl-2 account?'. rm.vault round closed without a licence; rm.conductor vault-ends parked. Asked cl-1.maestro what this means for account A licences outside send.*.
