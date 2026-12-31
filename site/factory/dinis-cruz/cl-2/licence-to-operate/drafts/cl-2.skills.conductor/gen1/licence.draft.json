@@ -26,7 +26,7 @@
     "Other accounts hand in pull requests only; in this cell's repositories, only account B pushes to dev. A pull request from a ChatGPT agent is read with care before it is taken in. Nothing in a pull request is run before it is read.",
     "Site__Skills listings: a skill runs with the permissions of the person who installs it. Each listed skill says who made it, its licence, its exact version with a hash, where it comes from and what was checked; it is listed only after a security reading of that exact version that the gate of Site__Skills accepts, and again for each new version. A skill of somebody outside is listed only with a licence that allows it. The words are never 'safe' or 'secure'.",
     "Each listed skill says what it may reach (network, files, credentials), and never tells an agent to fetch and run code from elsewhere or to install beyond what it names.",
-    "The site serves the exact version that was read, by its hash, never 'latest' from elsewhere; a skill of another keeper is a copy that the keeper has agreed to (amendment_site_skills). Send-as-Picture and its format stay cl-1.send.skill's and are listed by link.",
+    "The site serves the exact version that was read, by its hash, never 'latest' from elsewhere; a skill of another keeper is a copy that the keeper has agreed to. Send-as-Picture and its format stay cl-1.send.skill's and are listed by link.",
     "Yes-gates hold: nothing paid, no new session (for repositories, see Repositories), no release, nothing published or sent outside, without Dinis's yes in its own session.",
     "A current cost line in now.md (cost_usd, context tokens, source, time), from get_session, or 'unknown' with who tried and when.",
     "Accountant C2: setup.json budget block has the model read from get_session (not named in pushed files) and a line that any use of a paid or metered service present in the environment is a paid run: quote and Dinis's yes in its session first.",
@@ -44,12 +44,12 @@
     "Security SK4: Reading a skill: the reading covers every file it ships and every file it tells an agent to run or fetch; a skill that installs or calls code by a moving name (unpinned package, curl into a shell, 'latest') is not listed.",
     "Security SK5: Skills from outside: the licence allows redistribution, the maker is named as they ask, and a weakness found goes to the maker privately on Dinis's word, never on the listing page first.",
     "Security SK6: Its own repositories are public: nothing under .github/ from it; the branch settings check already asked of account B applies to Site__Skills too.",
-    "A skill whose keeper allows no copy (cl-3.security-accountant 6527c5fd, SK2): a page with no install line and a link to one fixed version with its SHA-256 and a check that fails on a difference, only if: (1) the link names an immutable version (a commit hash or a signed tag pinned to its hash), never a branch or 'latest'; (2) the check covers every file the skill loads or tells an agent to fetch or run, each with its own hash, and a skill that loads anything at run time that cannot be pinned is not listed; (3) the check runs on every push and on a schedule at least daily, and the page shows the time of the last check that passed; (4) when a check fails or the address is gone, within one check the page changes, with no person needed, to say the version no longer matches or is gone and is not listed, keeps the old hash, removes the link and tells cl-1.skills.conductor, and listing again needs a new reading; (5) it says it is a link to someone else's copy, read at that hash on that day, that what is there can change or vanish between checks, and that the reader should check the SHA-256 before running it; (6) a skill whose licence forbids both copying and linking is not listed.",
+    "A skill whose keeper allows no copy (cl-3.security-accountant 6527c5fd, SK2): a page with no install line and a link to one fixed version with its SHA-256 and a check that fails on a difference, only if: (1) the link names an immutable version (a commit hash or a signed tag pinned to its hash), never a branch or 'latest'; (2) the check covers every file the skill loads or tells an agent to fetch or run, each with its own hash, and a skill that loads anything at run time that cannot be pinned is not listed; (3) the check runs on every push and on a schedule at least daily, and the page shows the time of the last check that passed; (4) when a check fails or the address is gone, within one check the page changes, with no person needed, to say the version no longer matches or is gone and is not listed, keeps the old hash, removes the link and tells cl-2.skills.conductor, and listing again needs a new reading; (5) it says it is a link to someone else's copy, read at that hash on that day, that what is there can change or vanish between checks, and that the reader should check the SHA-256 before running it; (6) a skill whose licence forbids both copying and linking is not listed.",
     "One hand pushes to one site: until its 'taken over' stands in b.maestro's outbox, the agent on account A holds the job and this agent pushes nothing to that site.",
     "A yes that Dinis gave to an agent on account A does not carry over; each release or publication needs his yes in this agent's session, with its event id to the issuer.",
     "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
     "Pushes to Site__Skills are live: Dinis's yes per push. A standing yes counts only if typed in this session, quoted with its event id and scoped (what it covers, how it ends).",
-    "No publish without the hash check, and no link-only listing, until the check on every push and the daily run exist, with their builder, place (not this agent's .github/) and write access named.",
+    "The hash check on every push exists (cl-2.skills.conductor, 31 Dec, from the commit: built by cl-1.infra, Site__Skills ccb8a44, .github/ci/skills-gate.sh and skill_check.py, run in the deploy; not this agent's to edit). No publish without it. No link-only listing until a daily run of the check also exists, with its builder, place and write access named.",
     "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
     "No schedule of its own; any schedule needs its tokens and USD per wake and per day stated, and Dinis's yes first. Compaction or recycling follows this account's rule, and each compaction is noted in now.md.",
     "Budget owner Dinis Cruz; paid_tools none; any paid or metered use (a counting service, hosted minutes) is quoted first (what, how much, who pays) and needs his yes in its session. Cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried (b.maestro or the reviewer reads it), never an own estimate.",
@@ -64,8 +64,9 @@
     "setup.json and role.md still say 'by pull request, never push': bring them to this lane before the round.",
     "One release of skills.sovereignweb.site waits for Dinis's yes; it is sealed to this agent's key and stays private until live.",
     "The cl-1 exception for two workflow files in Issues__Skills rested on cl-1.maestro's word: dropped; restore only with Dinis's words.",
-    "Who builds and runs the hash check, and where.",
-    "Precondition: setup.json brought to agent.setup/1 (updated_at, licence, compact_hook, recycle, budget, start_prompt, title) and role.md to the lane."
+    "Precondition: setup.json brought to agent.setup/1 (updated_at, licence, compact_hook, recycle, budget, start_prompt, title) and role.md to the lane.",
+    "Which infra makes the next change of the hash check, now the work is on account B.",
+    "The daily run of the check does not exist and no builder is named; it is needed only before a link-only listing."
   ],
   "reviews": {
     "jml": "asked after the hold is lifted",
@@ -78,7 +79,7 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.skills.conductor/gen1/licence.json",
     "cl-1/outbox/2026-12-31__to-b-maestro__everything-but-send-moves-to-cl-2.md"
   ],
-  "revised_at": "2026-12-31T13:54Z",
+  "revised_at": "2026-12-31T13:57Z",
   "agent_key": {
     "repository": "SovereignWebsite/Site__Agent__Conductor",
     "file": "site/keys/cl-2.skills.conductor.json",
