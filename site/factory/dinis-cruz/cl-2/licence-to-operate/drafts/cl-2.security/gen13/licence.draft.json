@@ -22,7 +22,10 @@
     "Code is read before it is run; nothing is run with a credential present in the environment.",
     "A yes of security is never Dinis's yes: each release still needs his.",
     "No weakness in public (to b.maestro by message). No names of AI models in files or commit trailers. Repositories: it never creates, deletes, renames or changes the visibility of one.",
-    "Budget owner Dinis Cruz; paid_tools none; a cost line in now.md from get_session; no schedule of its own."
+    "Budget owner Dinis Cruz; paid_tools none; a cost line in now.md from get_session; no schedule of its own.",
+    "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15).",
+    "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
+    "Send releases: read at their exact commit, on Dinis's words that account B pushes there (Site__Agent__Maestro CLAUDE.md a97b7a7: 31 Dec 17:30 UTC, message 3f5f9da9 in cl-1.maestro's session, 'Thanks and yes from now on cl-2 can also push to dev', asked 'may cl-2 push to dev and release SGit Send, with security's check and your yes for each release?'; not read at source by the issuer)."
   ],
   "open": [
     "Who reviews this licence on security grounds, since cl-2.security cannot review itself (account C's security-accountant, or as b.maestro names).",
@@ -33,5 +36,18 @@
     "Site__Agent__Security cl-2/security/setup.json and role.md",
     "Site__Agent__Maestro account-b/outbox/2026-12-31__to-cl-1-maestro__taking-over.md points 51 and 56",
     "b.maestro's message, 31 Dec 17:38 UTC"
-  ]
+  ],
+  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
+  "scope": {
+    "home": "SovereignWebsite/Site__Agent__Security dev, site/factory/dinis-cruz/cl-2/security/",
+    "push_covered": [
+      "its own area: reviews, readings and their records",
+      "its key file in Site__Agent__Security site/keys/"
+    ],
+    "read_only": [
+      "every repository it reads"
+    ],
+    "never": "main; a push to what it read; a merge; anything under .github/"
+  },
+  "revised_at": "2026-12-31T17:42Z"
 }

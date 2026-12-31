@@ -13,9 +13,11 @@
   "lane": "Account B infrastructure: plans and writes infrastructure requests as files, and carries out, through SovereignWebsite__IaC, the changes that Dinis names first in its session: repository changes (A1), new public repositories (A2), DNS records (A3), Pages settings (A5) and access grants (A6).",
   "r1": "Dinis, b.maestro's session, 2026-12-31T17:39:52Z, event 84973477-3d5b-8a7c-86e1-c945744235d2 (read at source): 'Yes to' the page account-b/decisions/2026-12-31__what-cl-2.infra-may-do-next.md (Site__Agent__Maestro b445816); and point 2 of 'Yes to all eight license points' (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad) for the job, widened by the five.",
   "scope": {
-    "home": "SovereignWebsite/Site__Agent__Infra dev, site/factory/dinis-cruz/cl-2/infra/",
+    "home": "SovereignWebsite/Site__Agent__Infra dev, site/factory/dinis-cruz/cl-2/",
     "push_covered": [
-      "its own area",
+      "its own area, site/factory/dinis-cruz/cl-2/",
+      "one line in Site__Agent__Infra site/factory/index.json",
+      "its key file, Site__Agent__Infra site/keys/cl-2.infra.json",
       "SovereignWebsite/SovereignWebsite__IaC dev, only for a change Dinis has named (A1 to A6)"
     ],
     "not_covered": "main of any repository; a certificate power (A4, dropped); any change Dinis has not named; private repositories"
@@ -64,7 +66,7 @@
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.infra/gen5/licence.json",
     "Site__Agent__Maestro dev 5145d28 account-b/starts/2026-12-31__taking-over-cl-1.md"
   ],
-  "revised_at": "2026-12-31T17:41Z",
+  "revised_at": "2026-12-31T17:42Z",
   "agent_key": {
     "repository": "SovereignWebsite/SovereignWebsite__IaC",
     "file": "team/keys.json",
