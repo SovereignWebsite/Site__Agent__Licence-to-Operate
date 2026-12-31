@@ -75,5 +75,15 @@
   "issued": "by b.maestro's signed commit that puts this file at Site__Agent__Maestro site/factory/dinis-cruz/account-b/licence/issued/cl-2.licence-to-operate/gen16/licence.json; not in force before it",
   "state": "issued",
   "result": "licensed",
-  "valid_until": "end of this session (gen 16); it compacts rather than recycles"
+  "valid_until": "end of this session (gen 16); it compacts rather than recycles",
+  "compact_hook": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "b1eed5612843f71f3c8d418e827632a0c89e5059",
+    "settings": ".claude/settings.json",
+    "scripts": [
+      "tools/after-compact.sh"
+    ],
+    "matcher": "compact",
+    "checked": true
+  }
 }
