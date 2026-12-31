@@ -3,40 +3,49 @@
   "generation": 14,
   "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
   "decision": "issue",
-  "decided_by": "cl-2.licence-to-operate@dinis (gen 11, key site/keys/cl-2.licence-to-operate.json 78c4d10, signing sha256:0a491bccc03ee311)",
-  "decided_at": "2026-12-08T23:05Z",
+  "decided_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
+  "decided_at": "2026-12-31T23:44Z",
   "reviews": {
     "jml": {
       "file": "reviews/jml.json",
-      "sha256": "66066247a7494dcc813fb835a15db734c90e1d048b495acf15bf5f8d2e2dff04",
-      "source_commit": "60454aea290efcafe57182e1cdd9e47feb82e2b9",
-      "result": "pass after follow-up",
-      "shown": "conditions, then pass"
+      "sha256": "3b36d0c359a04a6e481841cba2f6dca64c3df49d7e5f88c78b25747cd9062051",
+      "source_commit": "0df41e810c1ba5d2e843749fee801a9efc9ea3e2",
+      "result": "pass",
+      "shown": "pass"
     },
     "abp": {
       "file": "reviews/abp.json",
-      "sha256": "73adc480dfe46886fbfc22780ac323f8387f991a635b8707c8aded7c6ebdfae5",
-      "source_commit": "f89b8a03e69b8b01b54c480d8e05610eb46fa369",
+      "sha256": "702f734ec77fe44589489ab2a5efb1bed2369e3a21c60268bd5abe5d96f526bd",
+      "source_commit": "a5b51f5c8def3a9cb4824be3df8062730311a833",
       "result": "pass",
       "shown": "pass"
     },
     "security": {
       "file": "reviews/security.json",
-      "sha256": "3474f05edc8ad06388eff4733a59360c6d482b5d9f153a48e40108d76c1619a4",
-      "source_commit": "92f168c3e721ad37375c0419120deaec12a12bfa",
-      "result": "pass after follow-up",
-      "shown": "conditions, then pass"
+      "sha256": "277d81360d8afb431b871e8d4cbfb29cdf6efa42dd219ab3e556f714a4a13b95",
+      "source_commit": "371e0ee2e7cbacd5a9f8cacc4cf8452c426b08c7",
+      "result": "pass",
+      "shown": "pass"
     },
     "accountant": {
       "file": "reviews/accountant.json",
-      "sha256": "7aa371e5518f7994ad1fcc0b0e24d7661bd12ae4ebe8425055e72fa2d917c374",
-      "source_commit": "b01a0d9d0a99d747bd18d052884e403edffd1237",
-      "result": "pass (conditions met a1f72f5)",
-      "shown": "pass (conditions met a1f72f5)"
+      "sha256": "fe7075eede0ea5b6869b3d190ae5707c9b7615ccb50ef26fd60c656601d41b2e",
+      "source_commit": "a3c84ef356f9c957e88d042dffd896833183d144",
+      "result": "pass",
+      "shown": "pass"
     }
   },
   "standing_notes": [
     "Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's"
   ],
-  "basis": "all four reviewers signed pass"
+  "basis": "all four reviewers signed pass",
+  "r1": "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2026-12-31T22:09:33Z, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a, read at source: '2 yes', to point 2 'My job' of the question (the lane sentence word for word at event b544a841-39fb-4e98-9981-08bdd3550628).",
+  "r1_record": {
+    "path": "evidence/r1.json",
+    "sha256": "2017681e2a1dd4cf48bfbd3e490cbf256c31acc83acdca65b42bd53411e11fca"
+  },
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/b.maestro/gen14/licence.draft.json",
+    "sha256": "7da61eac198694fead4f94638bb5578ac177b557e636383c33bc672ec3292d14"
+  }
 }
