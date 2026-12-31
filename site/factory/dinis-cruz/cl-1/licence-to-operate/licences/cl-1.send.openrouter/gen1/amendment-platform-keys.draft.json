@@ -63,5 +63,7 @@
  "account_b": "pass on cost (Site__Agent__Accountant 7758d05)",
  "basis_added": [
   "Dinis, the agent's session, 2026-12-31T15:39:00Z, event 05a97a8d (read at source): 'the other one is to be able to give somebody an image that contains an open key, or do the workflow where the person gives me their public key and I send them an open key. So I'm going to have also my own disposable keys, so I should be able to share that with somebody else ...' (for parts b and c); 'we should have that page to allow me to manage my open router keys from our website' (not in any part: OR4 says never; needs account C security again and its own amendment)."
- ]
+ ],
+ "keys_design": "Site__Agent__Conductor e39a873d (signature verified), site/factory/dinis-cruz/cl-1/send.openrouter/work/keys/hand-on.md, sha256 b3d25caf...; with cl-1.security.semgrep to read. Dinis's answer on OpenRouter's terms (transferring access) still open.",
+ "management_page": "out for now: cl-1.security.semgrep 15:52:51Z (OpenRouter does not say what a management key may do), per the agent; OR4 stands."
 }
