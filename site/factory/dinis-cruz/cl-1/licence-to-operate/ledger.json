@@ -1627,11 +1627,11 @@
    "open": [
     "outside reviews (owed)"
    ],
-   "shown_owed": "the agent shows the 3898b41 file byte for byte",
    "notes": [
     "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent."
    ],
-   "amendments": []
+   "amendments": [],
+   "shown": "Site__Agent__Conductor dev 6c7512f, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
   }
  ],
  "signers": {
