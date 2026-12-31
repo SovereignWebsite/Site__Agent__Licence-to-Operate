@@ -1011,7 +1011,7 @@
    "open": [
     "least access (Dinis)"
    ],
-   "shown": "Site__Agent__Decisions dev a46fe94, site/factory/dinis-cruz/cl-1/licence/licence.json (signature verified; sha256 equal to the record); JML-DC1 fixed in the same commit",
+   "shown": "Site__Agent__Decisions dev 74cab53, site/factory/dinis-cruz/cl-1/licence/licence.json (the 31d259c file, byte for byte; signature verified)",
    "notes": [
     "Carried forward from gen 1 (carry-forward-2026-12-30.json); JML mover pass Site__Agent__JML d2421c0."
    ],
@@ -1025,8 +1025,7 @@
      "signed_by": "cl-1.maestro@dinis (verified)",
      "recorded_at": "2026-12-31T12:24Z"
     }
-   ],
-   "shown_owed": "the agent shows the 31d259c file byte for byte"
+   ]
   },
   {
    "agent": "cl-1.rm.conductor@dinis",
