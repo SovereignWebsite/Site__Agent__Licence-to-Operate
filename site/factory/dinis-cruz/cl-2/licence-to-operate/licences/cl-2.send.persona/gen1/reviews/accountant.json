@@ -1,0 +1,40 @@
+{
+ "agent": "cl-2.send.persona@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:57Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "bdbec42",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.persona/gen1/licence.draft.json",
+  "sha256": "97d89454f9e4efacc759641b069a9064dcba415f2e57e321621c5bbc3e64f88e"
+ },
+ "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Conductor dev: site/factory/dinis-cruz/cl-2/send.persona",
+ "result": "pass",
+ "evidence": [
+  "The text carries the budget, schedule and compaction rules (hash checked).",
+  "setup.json wake: \"none of its own; cl-2.send.conductor wakes it\". now.md cost line: none found",
+  "get_session not read by me for this agent in this pass."
+ ],
+ "conditions": [],
+ "guidance": [],
+ "follow_up": {
+  "checked_at": "2026-12-31T20:00Z",
+  "repository_checked": "cond/site/factory/dinis-cruz/cl-2/send.persona (clone)",
+  "met": [
+   "C1",
+   "C2"
+  ],
+  "cost_line": "**Cost, from get_session at 19:57 UTC, 31 December 2026: 16.60 USD since 17:58 UTC today (an estimate of the platform, not a bill), 212,789 tokens of context; pushes to this repository today: 16, this one included.** Pai",
+  "wake": "\"none of its own; cl-2.send.conductor wakes it\"",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2",
+ "text_update": {
+  "checked_at": "2026-12-31T20:00Z",
+  "change": "one line on commit trailers (bdbec42: whether a trailer may name the model is open with Dinis, no condition meanwhile); nothing in my scope changed; result stands"
+ }
+}
