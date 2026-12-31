@@ -1,0 +1,30 @@
+{
+  "status": "DRAFT amendment, not issued: needs four reviews of this text and Dinis's yes for each push",
+  "agent": "cl-2.infra@dinis",
+  "generation": 2,
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.infra/gen2/licence.json",
+    "sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a"
+  },
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2026-12-31T21:09Z",
+  "why": "Two repaired compaction hooks have to reach repositories that cl-2.infra's licence does not cover; cl-2.send.conductor and cl-2.send.pm cannot be licensed until they are live.",
+  "changes": [
+    {
+      "part": 1,
+      "adds": "one push to Site__Agent__Conductor dev",
+      "text": "One push, once: one signed commit on dev of SovereignWebsite/Site__Agent__Conductor that changes tools/after-compact.sh and nothing else, so that the file's SHA-256 is 42c496ef4242e51d6f2a0b6333edbd7881dd7b1f71be4a7f3d11cbc24b789719. Only after Dinis has said yes, naming this push, with the event id given to the issuer before the push; never main, never a force push, no other file. The power ends with that push. It then says at which commit the file is, so that the issuer can check it.",
+      "stands_on": "Pending: Dinis's yes naming the push into Site__Agent__Conductor. The bytes are those account C read with a yes (T-103 round, 31 December, about 20:01 UTC), as b.maestro reports."
+    },
+    {
+      "part": 2,
+      "adds": "one push to Site__Agent__Programme-Manager dev",
+      "text": "One push, once: one signed commit on dev of SovereignWebsite/Site__Agent__Programme-Manager that changes tools/after-compact.sh and nothing else, so that the file's SHA-256 is f0541d64603bdf61520cc1a8ea7c18dc44400db5154e9ef6f2f15d08f6bbf857. Only after Dinis has said yes, naming this push, with the event id given to the issuer before the push; never main, never a force push, no other file. The power ends with that push. It then says at which commit the file is, so that the issuer can check it.",
+      "stands_on": "Pending: Dinis's yes naming the push into Site__Agent__Programme-Manager. The bytes are those account C read with a yes (T-109.1, Site__Agent__Maestro 86c48f0), as b.maestro reports."
+    }
+  ],
+  "not_here": "The Skills gate (patch 63e43e8d, four files in Site__Skills) comes as its own amendment once its four files are named.",
+  "reviews": {
+    "asked": "all four, of this text"
+  }
+}
