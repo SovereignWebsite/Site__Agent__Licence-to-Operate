@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 23:12 UTC: to draft later (b.maestro, not urgent, after its licence and feedback's amendment): ONE amendment text for Send agents whose work needs a vault and whose licence does not name the standing yes (fe38cd10; Maestro CLAUDE.md): create/write SG/Send vaults of their own work; token never printed, committed or passed on; keys sealed only, spare to b.maestro; made-up people only unless the licence says otherwise; nothing widened on contents. cl-2.send.crm first; check its dev.send.sgraph.ai and token are those of fe38cd10, else that part goes to Dinis.
+
 - 22:26 UTC: DO NOT ISSUE with tools/issue.py until d5297dc (hook check: whose area the script loads) has a second reading (asked cl-2.security). Then: b.maestro gen14 (four passes on 7da61eac; keep the Dec licence.json aside before issue, mark the old gen14 ledger entry superseded, R1 record for e0ba932a), feedback amendment 1 (by hand, no tool needed), send.conductor and pm when hooks are live.
 
 - 22:13 UTC: b.maestro's lane sentence read at source: it is point 2 of its question, event b544a841-39fb-4e98-9981-08bdd3550628 (20:36:49Z), answered '2 yes' by e0ba932a. Draft 7da61eac word for word. Waits for account C's signed security review (perhaps not before 6 January); its present licence goes on.
