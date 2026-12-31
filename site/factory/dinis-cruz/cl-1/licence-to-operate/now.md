@@ -575,3 +575,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:48 UTC: send.qa licence draft (licences/cl-1.send.qa/gen1/licence.draft.json) on 9210157; waits accountant and cl-1.jml's word on 9210157. send.feedback clean at eef9b28 (verified); waits Dinis naming it and the accountant.
 - 11:49 UTC: send.qa JML covers 9210157 (94f231e, verified); draft waits only the accountant.
 - 11:51 UTC: cl-1.send.tools shown 0d1b146 at Site__Agent__Conductor 860b167 (verified, byte for byte).
+- 11:52 UTC: send.feedback named by Dinis 65469283 (11:50:02Z, read at source); licence draft written. Waits: basis in setup.json, cl-1.jml re-check, accountant, semgrep before key hand-over.
