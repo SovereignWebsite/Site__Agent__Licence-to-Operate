@@ -510,7 +510,7 @@
    "supersedes": "version 1 (sha256 ce81df9c248fcf644c23897c9a1fc56f0f2c2ec4736224d90cb3a70035b55f7f)",
    "recorded_at": "2026-12-26T14:19Z",
    "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-   "shown": "Site__Agent__Programme-Manager f404827, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (agent's report)",
+   "shown": "Site__Agent__Programme-Manager dev 69f2b61, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (the 31d259c file, byte for byte; signature verified)",
    "amendments": [
     {
      "record_commit_before": "49714ea",
@@ -521,8 +521,7 @@
      "signed_by": "cl-1.maestro@dinis (verified)",
      "recorded_at": "2026-12-31T12:24Z"
     }
-   ],
-   "shown_owed": "the agent shows the 31d259c file byte for byte"
+   ]
   },
   {
    "agent": "cl-1.send.drive@dinis",
