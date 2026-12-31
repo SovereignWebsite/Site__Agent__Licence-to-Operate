@@ -624,3 +624,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:35 UTC: send.dev shown 82f75f7 (31d259c). openrouter draft split a/b/c per cl-1.maestro; c not live for outside people until Dinis decides OpenRouter's terms. JML pass at 3ce1dcf (18c395f).
 - 12:38 UTC: MISSED earlier this turn: account C outbox notes T-081 (send.qa ABP pass, security conditions), T-081 ABP status (DR1/DS1/CM1/US1/SI1/RE1 met), T-083 observatory (ABP OT1-2, security OB1-6). Read now, verified (2d41c190, 1016627c, 4f17d5d2, d0a950f5, 11788dfc), published as pointers. send.issues attach-to-read amendment drafted (Dinis 96e5ec48 read at source).
 - 12:39 UTC: restart.md top block brought up to date.
+- 12:40 UTC: send.issues: Dinis b4b41240 (12:37:16Z, read at source) 'one of the main owners of that repo'. Part B (writes on Issues__Send) drafted as not ready: border with send.pm and conductor, roles.json key, cl-1.maestro's reading.
