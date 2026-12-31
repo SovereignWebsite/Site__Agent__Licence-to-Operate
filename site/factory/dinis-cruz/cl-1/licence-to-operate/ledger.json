@@ -1645,7 +1645,8 @@
     "outside reviews (owed)"
    ],
    "notes": [
-    "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent."
+    "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent.",
+    "C2 repaired at dca8362b; C3 open: no regular look or scheduled task yet (figures from the first real look, after the key hand-over)."
    ],
    "amendments": [],
    "shown": "Site__Agent__Conductor dev dca8362, site/factory/dinis-cruz/cl-1/send.feedback/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
