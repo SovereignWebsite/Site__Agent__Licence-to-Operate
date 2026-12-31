@@ -1,0 +1,51 @@
+{
+  "agent": "cl-2.send.dev@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J",
+  "decision": "issue",
+  "decided_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
+  "decided_at": "2026-12-31T19:57Z",
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "91f4a31ad5ad480ede00f80f1147774d7659662cc1e0fdccde82125bae6a059a",
+      "source_commit": "0294ae3d769a2be1d103a3b6c09a73653637cd90",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "caa74f37d6d4ccbdf0d732d7c33103cd995ef59216d875cbb3e921454ad18140",
+      "source_commit": "f022ed0a923865e43b9ee48729eaf3bc9893932f",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "7b41677d4371966c42c4ceba55d6be5e38b7545267ae5acc875d5df7f60d6289",
+      "source_commit": "ddbb0fd725429e774e2b362cf00e1fcaafb0a9c5",
+      "result": "pass",
+      "shown": "conditions, then pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "165c0a336ed962b0e1002399a3044fa56516817fab037b4fdaad423ea59f56a3",
+      "source_commit": "54a69112c9afd0e1c6f48adf3913137d8b585ef2",
+      "result": "pass",
+      "shown": "pass"
+    }
+  },
+  "standing_notes": [
+    "Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's"
+  ],
+  "basis": "all four reviewers signed pass",
+  "r1": "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14, read at source: 'Yes to' Site__Agent__Maestro account-b/decisions/2026-12-31__three-yeses.md (point 2: the Send agents' jobs, page 2f7602d6).",
+  "r1_record": {
+    "path": "evidence/r1.json",
+    "sha256": "7f4e7034b37938c1331aa1c6334ce3b5edfaa2578f97c2f964370d55bf428f6f"
+  },
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.dev/gen1/licence.draft.json",
+    "sha256": "8b43fa52346a39f637fbb9854d8e40ef1c89cee591ac9bb41c6925406c0ec008"
+  }
+}

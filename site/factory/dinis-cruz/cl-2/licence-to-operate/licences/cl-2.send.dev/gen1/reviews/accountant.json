@@ -1,0 +1,34 @@
+{
+ "agent": "cl-2.send.dev@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:44Z",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "hold": "Hold lifted (057cbe42); Dinis's yes to the Send page: d9330e20, point 2 (read by me at source)",
+ "result": "pass",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "a252fbe",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.dev/gen1/licence.draft.json",
+  "sha256": "8b43fa52346a39f637fbb9854d8e40ef1c89cee591ac9bb41c6925406c0ec008"
+ },
+ "repository_checked": "Site__Agent__Dev dev: cl-2/send.dev/",
+ "evidence": [
+  "get_session at 19:44 UTC: 11.98 USD (estimate), 349,635 tokens.",
+  "setup.json budget: owner, paid_tools none, daily_budget none, cost_line; no quote_rule, model or paid-services line. Wake: cl-2.send.conductor or Dinis; no router. now.md has no cost line."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Say what 'daily_budget none' means."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T19:51Z",
+  "repository_checked": "Site__Agent__Dev dev (clone), fix e66ef58",
+  "C1": "met: now.md cost line 11.98 USD, 349,635 tokens (get_session 19:43 UTC), 8 pushes, no paid tool",
+  "C2": "met: setup.json budget fields complete",
+  "text_hash": "unchanged: 8b43fa52...",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2 (19:44 UTC), met at follow_up"
+}
