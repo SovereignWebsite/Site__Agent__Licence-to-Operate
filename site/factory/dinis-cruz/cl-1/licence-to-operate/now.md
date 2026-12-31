@@ -616,3 +616,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:28 UTC: shown 31d259c files: send.conductor 3d2d3387, send.pm 69f2b61, send.ambassador 5f3e828, decisions 74cab53, jml 91b0a5a (all verified). Owed: send.dev. observatory JML conditions b1103f7 (OB1 blocking; OB5 actions by tag).
 - 12:29 UTC: observatory JML pass at 4673f53 (df676db), commits verified; pinned patch waits semgrep; accounts B and C pending.
 - 12:30 UTC: cl-1.send.feedback shown 3898b41 at Site__Agent__Conductor dca8362 (verified, byte for byte).
+- 12:30 UTC: cl-1.send.issues shown 7895147 at Site__Agent__Conductor 5c8a63f (verified, byte for byte).
