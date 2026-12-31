@@ -1749,8 +1749,7 @@
      "recorded_at": "2026-12-31T12:41Z"
     }
    ],
-   "shown": "Site__Agent__Conductor dev 5c8a63f, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 7895147 file, byte for byte; signature verified)",
-   "shown_owed": "the agent shows the 9040cb3 file byte for byte"
+   "shown": "Site__Agent__Conductor dev fe6f92c, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 9040cb3 file, byte for byte; signature verified)"
   }
  ],
  "signers": {
