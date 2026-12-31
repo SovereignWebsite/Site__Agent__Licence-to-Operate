@@ -1,0 +1,27 @@
+{
+ "agent": "cl-2.send.crm@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T23:46Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "8ecdf09",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.crm/gen1/amendment-1.draft.json",
+  "sha256": "eae2cbcf5a86d50c1896a23c860cd562df830e8a1b930be338c5750af4662426"
+ },
+ "amends": {
+  "licence_sha256": "614e7365f394ed97a98e810dd8466c50347173598584afb1fd4ed3a4cad4b835",
+  "checked": "matches licences/cl-2.send.crm/gen1/licence.json"
+ },
+ "dinis": "Dinis Cruz, 2026-12-16T00:22:11Z, event fe38cd10-9895-8998-a1d8-c593b1dd0be1, read by me at source; recorded in Site__Agent__Maestro CLAUDE.md, read by me",
+ "result": "pass",
+ "evidence": [
+  "The cost is a little S3 storage, and his words cover it: \"it literally doesn't cost us almost anything to use these tokens. Just a little bit of S3 storage.\"",
+  "No new wake, schedule or session. Budget, quote rule and cost line of the licence are unchanged; the exception covers testing and credentials conditions only, for one vault."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Any other metered or paid use of that server is still quoted first."
+ ]
+}
