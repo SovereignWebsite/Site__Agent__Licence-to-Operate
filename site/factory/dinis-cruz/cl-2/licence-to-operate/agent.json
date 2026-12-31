@@ -16,10 +16,10 @@
     "fingerprint": "sha256:f8a4e0a806881768",
     "signing_fingerprint": "sha256:8ed81f10dae0f415"
   },
-  "state": "🟡 licensed (Site__Agent__Maestro fae0ad6); R1 open: needs Dinis's lane yes in this session; no recycling",
+  "state": "issuing: lane confirmed 2026-12-31T19:37:37Z (event d9330e20-2faf-8503-a59d-07056a48bb14); licensed under the 9 December licence, a replacing one in review",
   "previous_generation": "gen 15, session_01Kw9UwFBLuizC7pzNqgKtao (hand-over in restart.md, last commit e83b9ec; key swap 67db96f signed by gen 15, its key retired to site/keys/retired/cl-2.licence-to-operate-gen15.json; archived by b.maestro gen 14 15:33 UTC 9 Dec, close 11.43 USD, 317,368 tokens (get_session 15:37 UTC); licence Maestro deec963 to expire)",
-  "updated_at": "2026-12-09T15:41Z",
-  "updated": "2026-12-09T15:41Z",
+  "updated_at": "2026-12-31T19:43Z",
+  "updated": "2026-12-31T19:43Z",
   "licence": {
     "file": "licences/cl-2.licence-to-operate/gen16/licence.json",
     "commit": "Site__Agent__Maestro fae0ad6",
