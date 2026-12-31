@@ -1,0 +1,36 @@
+{
+ "agent": "cl-2.send.ambassador@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwEuPhvC4PDo1u11pTK",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:58Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "bdbec42",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.ambassador/gen1/licence.draft.json",
+  "sha256_prefix": "28936ba5",
+  "sha256": "c91852321adc8198ec517c914b424927d30bcdaee5384d929953f70515d5a061"
+ },
+ "hold": "Lifted (057cbe42); Send jobs: d9330e20 point 2",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Outreach dev: cl-2/send-ambassador/",
+ "result": "pass",
+ "evidence": [
+  "setup.json budget holds only paid_tools. Wake: cl-2.send.conductor, when there is a task or answer.",
+  "The text carries the budget, schedule and compaction rules (hash prefix checked). get_session not read by me in this pass."
+ ],
+ "conditions": [],
+ "guidance": [],
+ "follow_up": {
+  "checked_at": "2026-12-31T20:01Z",
+  "repository_checked": "outr/site/factory/dinis-cruz/cl-2/send-ambassador (clone)",
+  "met": [
+   "C1",
+   "C2"
+  ],
+  "cost_line": "Cost, 31 December 2026, 19:58 UTC (get_session): 5.55 USD, 312,934 tokens of context. Pushes today: 8 to dev of this repository, with this one; none elsewhere. Paid or metered services: none.",
+  "wake": "\"none of my own: cl-2.send.conductor wakes me when there is a task or an answer\"",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2"
+}
