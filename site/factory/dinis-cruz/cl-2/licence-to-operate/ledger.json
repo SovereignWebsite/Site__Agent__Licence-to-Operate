@@ -580,7 +580,8 @@
           "amendment": 1,
           "state": "issued",
           "state_at": "2026-12-31T19:42Z",
-          "file": "licences/cl-2.observability/gen1/amendments/1/amendment.json"
+          "file": "licences/cl-2.observability/gen1/amendments/1/amendment.json",
+          "note": "2026-12-31T21:05Z: the stop at a day well over 3 USD reads 'until Dinis says otherwise', and he has: b.maestro's session, 2026-12-31T21:04:18Z, event 8581e46d-cff7-84c2-88a8-2db796f38e73 (read at source), answering b.maestro's report of a round at about 1.12 USD (as b.maestro gives it): \"So don't pause it because we have plenty of usage left. So don't worry about those costs ...\". The schedule goes on; no change to the text. It grants no other wake, pace or power."
         }
       ]
     },
