@@ -22,7 +22,7 @@ Signed licences in force (record: Site__Agent__Maestro__Claude__1 dev, site/fact
 | cl-1.send.design | 1 | cc30af6 | f1dc0ff6 | moves when paused | shown |
 | cl-1.send.crm | 1 | cc30af6 | 68a35f7a | moves when paused | shown |
 | cl-1.send.skill | 1 | cc30af6 | fd83d4b4 | moves when paused | shown |
-| cl-1.infra | 5 | bde948b | fb8b982a | already moving | owed |
+| cl-1.infra | 5 | cf733ac | 3394ee6b | already moving | owed (cf733ac) |
 | cl-1.send.tools | 1 | cc30af6 | 35fea4bb | moves when paused | shown |
 | cl-1.decisions | 2 | cc30af6 | 50adca2a | moves when paused | shown |
 | cl-1.rm.conductor | 1 | cc30af6 | bca9ef9a | already moving | shown |
@@ -34,7 +34,7 @@ Signed licences in force (record: Site__Agent__Maestro__Claude__1 dev, site/fact
 | cl-1.send.qa | 1 | cc30af6 | 1d250d81 | moves when paused | shown |
 | cl-1.send.feedback | 1 | bde948b | 57466bf4 | moves when paused | shown |
 | cl-1.send.openrouter | 1 | 09b4091 | 5524019c | moves when paused | shown |
-| cl-1.send.issues | 1 | cc30af6 | e9c3432a | moves when paused | shown |
+| cl-1.send.issues | 1 | cc30af6 | e9c3432a | MOVING since 31 Dec (paused, 3197909) | shown |
 | cl-1.send.billing | 1 | cc30af6 | 3351616b | moves when paused | shown |
 | cl-1.send.persona | 1 | cc30af6 | 3d9bf65f | moves when paused | shown |
 | cl-1.observatory | 1 | cc30af6 | 662591e9 | already moving | shown |
@@ -54,7 +54,7 @@ Drafts not signed:
 - 31 Dec 13:22:59Z, cl-1.maestro's session, 1d081f12: "ok, now can we move all work apart from send.* into the cl-2 account?"
 - 31 Dec 17:25:53Z, 6d0c4972: wind down, pause, solid debrief, move to cl-2.
 - 31 Dec 17:29:17Z, b613c654: "the only 3 active agents here should be you (maestro) the send conductor and the journalist".
-- 31 Dec 17:30:14Z, dfb8cf97: "yes from now on cl-2 can also push to dev" (changes the standing condition send-dev-push-account-a-only, b3102796).
+- 31 Dec 17:30:14Z, dfb8cf97: "yes from now on cl-2 can also push to dev". In the ledger as standing condition send-dev-push-accounts-a-and-b, replacing send-dev-push-account-a-only (b3102796): accounts A and B push to dev in the Send project, all others by pull request; every release with a reading at the exact commit and Dinis's yes; one at a time, cl-1.send.conductor says whose turn it is. Licences of agents already paused need no change.
 - Each amendment's own basis is quoted in its file, with session, time and event.
 Dinis did not like: rounds that cost more than they give; agents asking Dinis before cl-1.decisions; times written ahead of the clock.
 
@@ -65,7 +65,7 @@ Dinis did not like: rounds that cost more than they give; agents asking Dinis be
 
 ## 5. What I would do next
 1. Verify cl-1.maestro's signature of the send.conductor release-keeper amendment, record it, and get its shown copy.
-2. Get cl-1.infra's shown copy of bde948b and its push report (commits, time).
+2. Get cl-1.infra's shown copy of cf733ac (its push is reported and recorded: 32f887b, 957f2d5, 0ab119f).
 3. As each agent pauses, mark its licence "moving" with the time; when your issuer licenses its successor, mark it "ended, taken over" with your licence's commit.
 4. Copy each moving licence's conditions into your draft for the successor; keep the quotes of Dinis as they are.
 Open tasks are in the ledger notes and round files; Send's tasks are issues in SovereignWebsite/Issues__Send.
