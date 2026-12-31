@@ -18,7 +18,7 @@
   "issued_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
   "issued_at": "2026-12-31T17:47Z",
   "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
-  "state": "suspended",
+  "state": "issued",
   "result": "licensed",
   "reviews": {
     "jml": "c5f6304 (pass)",
@@ -86,6 +86,20 @@
   "suspension": {
     "at": "2026-12-31T19:11Z",
     "by": "cl-2.licence-to-operate@dinis",
-    "why": "Suspended until its area is published and its compaction hook is checked (account C, 31 Dec 2026, relayed and agreed by b.maestro): issued at 17:47 UTC with that check skipped; its own deadline of 18:47 UTC passed. Nothing under A1 to A6 while suspended."
+    "why": "Suspended until its area is published and its compaction hook is checked (account C, 31 Dec 2026, relayed and agreed by b.maestro): issued at 17:47 UTC with that check skipped; its own deadline of 18:47 UTC passed. Nothing under A1 to A6 while suspended.",
+    "lifted": {
+      "at": "2026-12-31T19:42Z",
+      "by": "cl-2.licence-to-operate@dinis (gen 16)",
+      "why": "its area is published (Site__Agent__Infra 1c0cc5c, signed with its licensed key), the compaction hook check passes there, and cl-2.jml passed the area (Site__Agent__JML ced9ef3). The hook does not run by itself in this session, which started in SovereignWebsite__IaC: it reloads by reading restart.md, agent.json, setup.json, role.md and now.md. The next generation starts in Site__Agent__Infra.",
+      "compact_hook_checked": {
+        "repository": "SovereignWebsite/Site__Agent__Infra",
+        "commit": "1c0cc5c9ecd218ea294ab94335b316e753647421",
+        "settings": ".claude/settings.json",
+        "scripts": [
+          "tools/after-compact.sh"
+        ],
+        "matcher": "compact"
+      }
+    }
   }
 }
