@@ -32,6 +32,10 @@
   {
    "at": "2026-12-31T15:40Z",
    "note": "First push to Site__Platform__Openrouter (966071a: 0005 pipeline change under .github/ and the agent's own public signing key; then b0422b2), with semgrep's 14:08Z yes. Basis: Dinis, the agent's session, 15:37:19Z, event 501f54ea (read at source): 'Can you start publishing this on a site under maybe a labs section that I can access from the top level menu? ...', answering its question (15:34:39Z) 'Do you approve the pipeline change to the workflow files, and then publishing the chat page, picture page, guide and API as they are?'. DECIDED BY cl-1.maestro (15:40:38Z): enough for the .github/ step and for publishing (the question named the change first; publishing cannot pass security's condition without it; the change only adds tests and pins); the Labs wish does not narrow the yes, pages are marked as Labs; songs not covered. The issuer had asked for one more line (15:41Z) and withdrew it on this decision."
+  },
+  {
+   "at": "2026-12-31T15:44Z",
+   "note": "Pushes to Site__Platform__Openrouter dev, per the agent: 966071a (~15:38Z, runs green; 0005 and its public signing key site/keys/cl-1.send.openrouter.json); b0422b2 (~15:40Z, its tests stopped the deploy, nothing of it live). Next: 2c593e3e (repair and Labs page), waiting for semgrep, named to cl-1.maestro. New words of Dinis, 15:39:00Z, event 05a97a8d (read at source): image manipulation in the browser, pay per image; giving somebody an image with an open key, or sending an open key to a person's public key; own disposable keys; a page to manage OpenRouter keys from our website."
   }
  ]
 }
