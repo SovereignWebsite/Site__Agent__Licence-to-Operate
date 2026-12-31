@@ -1,0 +1,45 @@
+{
+ "agent": "cl-2.security@dinis gen 13",
+ "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T17:40Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "9342f2b",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
+  "sha256": "202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05"
+ },
+ "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today); the wider lane needs his word in cl-2.security's own session",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Security dev at e7dae11 (clone): site/factory/dinis-cruz/cl-2/security/",
+ "result": "pass",
+ "evidence": [
+  "get_session at 17:40 UTC: 27.79 USD (estimate), 619,968 tokens of context, compaction at 784,000 not yet reached; no recycling, as Dinis said on 9 Dec.",
+  "setup.json: owner Dinis Cruz, paid_tools none, quote_rule, model (read from get_session), cost_line; no line on paid or metered services present in the environment. Wake: none, messages only.",
+  "now.md: gen 13's cost line still reads 'unknown (get_session reads 0 tokens at start)' from 9 December."
+ ],
+ "conditions": [],
+ "guidance": [
+  "When the text is next changed, add the quote rule in full (what, how much, who pays) and the compaction line, as the other drafts have.",
+  "At 620k each turn resends a large context: compaction is near, so note it in now.md when it happens."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T17:41Z",
+  "repository_checked": "Site__Agent__Security dev (clone), fix 8be2b70",
+  "C1": "met: now.md cost line 27.79 USD, 619,968 tokens (get_session 17:40 UTC), 5 pushes, paid tools none",
+  "C2": "met: setup.json budget.paid_run_rule",
+  "text_hash": "unchanged: 73d9715a...a2e1",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2 (17:40 UTC), met at follow_up",
+ "previous_text": {
+  "commit": "27bc213",
+  "sha256": "fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112af54",
+  "result": "pass"
+ },
+ "resigned": {
+  "at": "2026-12-31T18:04Z",
+  "note": "account C's S1 to S7 (independence, second hand for public things, no publishing credential, being wrong or away, the hand-over reading) are added; no cost, wake or paid-tool change; cost line of 17:40 and budget line still in place; pass stands (hash checked)"
+ }
+}
