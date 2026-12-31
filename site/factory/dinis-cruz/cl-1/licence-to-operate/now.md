@@ -706,3 +706,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 2026-12-31T17:31Z: drafted cl-1.send.conductor release-keeper amendment (cl-1.maestro 17:29:41Z); bases 6d0c4972, b613c654, dfb8cf97 read at source; RK1 to RK6.
 - 2026-12-31T17:32Z: handover-cl-2.md written for cl-2.licence-to-operate.
 - 31 Dec 17:33 UTC: standing condition send-dev-push-accounts-a-and-b replaces send-dev-push-account-a-only (Dinis dfb8cf97); send.issues marked moving (paused 3197909); infra cf733ac (maestro 16:40Z, verified) recorded late; infra push and runs recorded; debrief and RK5 updated.
+- 31 Dec 17:34 UTC: 05c1e4e (cl-1.maestro, verified) signs send.conductor release keeper (RK1-6, RK7); recorded; shown owed. Marked moving: send.feedback, tools, openrouter, decisions, jml, infra (paused per cl-1.maestro 17:33Z).
