@@ -21,7 +21,8 @@
     "home": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-2/observatory/",
     "push_covered": [
       "own area",
-      "site/observatory/ and site/activity/ (live), by the publication workflow only, after this licence and the hand-over"
+      "site/observatory/ and site/activity/ (live), by the publication workflow only, after this licence and the hand-over",
+      "keeper of site/factory/dinis-cruz/cl-1/observatory/collector/ and page/ in the same repository, at those paths"
     ],
     "never": "main; editing anything under .github/; any private repository"
   },
@@ -45,7 +46,8 @@
     "Accountant: the only schedule is the publication workflow's two daily slots (not one of the agent's own); a manual run counts and goes on the cost line.",
     "OT1 (cl-2.security): every script the workflow runs with a write token (today the collector observatory.mjs) changes only after cl-2.security's yes to the exact hash, like the workflow itself.",
     "OB1 (cl-2.security): a headline is taken only when the commit's signature verifies against that agent's active key; an Agent trailer alone is not enough.",
-    "Before issue: setup.json is agent.setup/1 with licence, compact_hook, recycle and budget."
+    "Before issue: setup.json is agent.setup/1 with licence, compact_hook, recycle and budget.",
+    "Collector, first changes: cl-1.security.semgrep's yes to the two patches at their exact hashes, 78d8de1c... (scrubLog step) and 1fc573fa57982db7... (stop on a short repository list), recorded in Site__Agent__Security (its now.md, 08766f8). Later changes: cl-2.security."
   ],
   "not_carried_from_cl1": [
     "The first-publication conditions of cl-1 (exact patches, one push, the reset rule): done or to be checked in the hand-over before anything is run."
@@ -53,7 +55,8 @@
   "open": [
     "The workflow still runs the collector from cl-1/observatory/; moving that path is a change under .github/ that needs Dinis's words.",
     "The workflow's two daily slots are 03:17 and 14:47 UTC (read from the file).",
-    "b.maestro to say whether attaching a maestro's repository (cl-4.abp's draft rule R17) has been decided."
+    "b.maestro to say whether attaching a maestro's repository (cl-4.abp's draft rule R17) has been decided.",
+    "OB1 asks for signature verification, which the collector does not do today: cl-2.security asked for its word."
   ],
   "reviews": {
     "all four": "asked after the hold is lifted",
@@ -62,5 +65,5 @@
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.observatory/gen1/licence.json"
   ],
-  "revised_at": "2026-12-31T13:53Z"
+  "revised_at": "2026-12-31T15:11Z"
 }
