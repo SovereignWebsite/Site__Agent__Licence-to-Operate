@@ -80,7 +80,7 @@
   "licence": {
     "file": "licences/cl-2.licence-to-operate/gen16/licence.json",
     "commit": "Site__Agent__Maestro fae0ad6",
-    "state": "issued 2026-12-09T15:41Z by b.maestro gen 14; R1 standing condition: no other licence issued while R1 is open"
+    "state": "issued 2026-12-09T15:41Z by b.maestro gen 14; its R1 condition met 2026-12-31T19:37:37Z (event d9330e20-2faf-8503-a59d-07056a48bb14, b.maestro's session); a replacing licence is in review (drafts/cl-2.licence-to-operate/gen16)"
   },
   "credentials_used": {
     "used": [
