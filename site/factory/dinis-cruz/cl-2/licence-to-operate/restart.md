@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 22:13 UTC: b.maestro's lane sentence read at source: it is point 2 of its question, event b544a841-39fb-4e98-9981-08bdd3550628 (20:36:49Z), answered '2 yes' by e0ba932a. Draft 7da61eac word for word. Waits for account C's signed security review (perhaps not before 6 January); its present licence goes on.
+
 - 22:11 UTC: Dinis's yes (b.maestro's session, 22:09:33Z, event e0ba932a): b.maestro's job, feedback's vault keys, commits name and are signed by their agent (co-author plain Claude; answers the trailer question). In review: b.maestro gen14 licence (7da61eac; I sign it after four passes, security from account C) and cl-2.send.feedback amendment 1 (152d9838). issue.py cannot issue b.maestro (mover, outside its R1 event list only if record made): use the tool with a new R1 record for e0ba932a.
 
 - 21:52 UTC: cl-2.infra amendment 2 is 285f0a32 with four passes (jml c314747, abp 7955674, accountant 687f1f5, security from account C: Maestro 03fe5cc account-c/licence/security-accountant/account-b/cl-2.infra/gen2/amendment-2.security.json, key cl-3.security-accountant). Waits only for Dinis's yes (both hashes, the way back, Site__Skills attached) after sk-29 is live; check listing.json then.
