@@ -626,3 +626,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 12:39 UTC: restart.md top block brought up to date.
 - 12:40 UTC: send.issues: Dinis b4b41240 (12:37:16Z, read at source) 'one of the main owners of that repo'. Part B (writes on Issues__Send) drafted as not ready: border with send.pm and conductor, roles.json key, cl-1.maestro's reading.
 - 12:41 UTC: account C T-084 on openrouter amendment (ABP f62ad4ff, security ad7c38f5; verified): draft updated with OR1-OR7; management API out (OR4, never a kept management key). send.issues attach-read SIGNED 9040cb3 (verified), recorded. observatory scope: Agent Activity /activity/, SGit-AI public repos (d9df4246 read).
+- 12:42 UTC: correction: 9040cb3 recorded_at 12:42Z changed to 12:41Z (clock 12:41:46).
