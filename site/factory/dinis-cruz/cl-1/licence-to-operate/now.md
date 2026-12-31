@@ -568,3 +568,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:42 UTC: send.qa 60b1421 (verified): basis in; environment id and present-not-used list still there, asked again. Its look by account C passed to cl-1.maestro, with the agent's disclosure of more live page opens (until 11:41 UTC).
 - 11:43 UTC: cl-1.maestro: send.qa parallel pages not an incident (QA1 kept); no signature before setup.json is clean; send it the clean hash for account C.
 - 11:44 UTC: cl-1.send.feedback gen 1 round opened (key 087ec3f, area 4c9eb10, verified). Basis 0dc38883 read at source: relayed, does not name it; lane confirmation needed. Same setup.json fixes as send.qa.
+- 11:45 UTC: send.feedback JML conditions, FB1 blocking (b585403, verified; pointer).
