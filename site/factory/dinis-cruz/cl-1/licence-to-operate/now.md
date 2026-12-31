@@ -565,3 +565,4 @@ Session: https://claude.ai/code/session_018yvwtLoTip7n9WYfP6Q2NB. Parent: cl-1.m
 - 11:39 UTC: send.qa JML conditions (Site__Agent__JML a93ed63, verified); published as a pointer; QA1 answered by f8ad78ee, re-check asked once setup.json quotes it.
 - 11:40 UTC: send.qa JML now conditions, none blocking (4e2bb25, verified). Waits: accountant; environment id fix.
 - 11:41 UTC: cl-1.maestro: send.qa accountant asked via b.maestro; rm.conductor incident of small effect (licence stands, cl-1.jml records) noted in the ledger without names.
+- 11:42 UTC: send.qa 60b1421 (verified): basis in; environment id and present-not-used list still there, asked again. Its look by account C passed to cl-1.maestro, with the agent's disclosure of more live page opens (until 11:41 UTC).
