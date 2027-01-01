@@ -1,0 +1,32 @@
+{
+ "agent": "cl-2.security@dinis, gen 13",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-01T11:54Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "JML review of amendment 1: what the second reader reads of a Send release (scope of who reads what; same key and session)",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "3eec982",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
+  "sha256": "fc17c9b46f00499a56106323ebc194d699e92716d8b678c234cac9994dc8a2a2"
+ },
+ "checked": {
+  "amends": "ok: the issued licence, sha256 b97a8d1e...",
+  "dinis_words": "none claimed by the text",
+  "account_c": "its seven conditions (Maestro 84cd71c) not read by me"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: by its own words it needs Dinis's yes and account C's yes to this text before it counts; neither is claimed, and S2 stands as it is until then. My pass is on the text.",
+  "G2 (set-up): the second reader is 'from another account' and not named; b.maestro or the issuer should say who reads, and whether a third account's reader exists for the parts of (5), or a release waits."
+ ],
+ "history": [
+  "2027-01-01T11:35Z c991f6bf (f775648): pass on the text; withdrawn by the issuer",
+  "2027-01-01T11:39Z b8b92060 (8b9c0f1): pass on the text; replaced",
+  "2027-01-01T11:42Z c413d270 (b9b977d): pass on the text; replaced",
+  "2027-01-01T11:44Z c5eff3fd (240fa73): pass on the text; replaced"
+ ],
+ "recheck": "New text 3eec982 (diff against 240fa73): every change to an existing file under tests/ is read; only a wholly new test file is left out; sources updated. Tighter. PASS stands on the text."
+}

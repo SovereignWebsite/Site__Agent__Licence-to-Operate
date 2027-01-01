@@ -1,0 +1,56 @@
+{
+  "agent": "cl-2.security@dinis",
+  "generation": 13,
+  "amendment": 1,
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16)",
+  "issued_at": "2027-01-01T12:34Z",
+  "state": "issued",
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.security/gen13/licence.json",
+    "sha256": "b97a8d1efdc840fd7da9d6b979f788277813c40123d874a455d479505f47bfbf"
+  },
+  "changes": [
+    {
+      "part": 1,
+      "adds": "how much the second reader reads of a Send release",
+      "replaces": "the words of S2 as they apply to the Send site; S2 stands unchanged for riskmandate.ai, Site__Skills and the public vault",
+      "text": "S2, for the Send site only (send.sgit.ai and api.send.sgit.ai). cl-2.security's yes is one hand. The other is a recorded machine check of the whole exact commit, which includes that the built files come out the same from the source, and a second reader from another account, who reads as follows. (1) Manifest. Every release comes with a manifest of the whole source difference since the last commit that had a second hand: every file, its lines in and out, its blob hash and who made it (agent and account), and the hash of the whole difference. The reader checks it against the commit before reading. The last commit that had a second hand is the last commit whose manifest and whole fixed set were read and answered yes; a partial reading does not move the start. (2) A set fixed by rule, read whole. A machine lists it from the whole difference. The reader makes this list itself, or checks the releaser's list against the whole difference; the patterns of the rule are fixed in this text. Every changed source file (all but www/) is in the set unless a kind below leaves it out. Taking the first that applies: in the set are every deleted file; every link or submodule; and everything under .github/, tools/, website/assets/secret/, website/static/ and skills/, website/data/page-kinds.json and website/data/usage-units*. Every change to an existing file under tests/ is read, added lines included; a wholly new test file is not. Left out are: a wholly new test file under tests/; website/lang/; .md and .txt; pictures, media and fonts (.webp, .png, .jpg, .jpeg, .gif, .ico, .mp4, .webm, .woff, .woff2); website/data/versions.json; a file byte for byte the same as a file of the start commit; and a style sheet that loads nothing from elsewhere (no @import, and no url() to another origin). Everything else is in the set, a kind not named here included. www/ is left out only because the machine check rebuilds it byte for byte; where that fails, this set is not enough. The list also shows every built page that may load something other than before, new pages among them, with what changed in its policy, and the reader reads that. cl-2.security and the reader may add to the set; neither may take from it. (3) The reader's own choice. The reader also picks at least three more files from outside the set each release and reads them whole, and may ask for any file. The release waits for the answer; with no answer, or 'not yet', it does not go. (4) The whole. The reader reads the whole source difference every fifth release or at least once a month, whichever comes first, and at once whenever it has a doubt. (5) The reader's own account. Parts made on the reader's account are named by file. cl-2.security reads them whole and its yes names them; where a reader of a third account exists, that one reads them too. No author is a second hand for its own lines. The public yes names the parts that had no second hand. (6) What the yes covers. The public yes says 'N of M files', the hash, and by file or by class what had no second hand. (7) End. The rule lapses on 31 January 2027, or after ten releases, whichever comes first, unless Dinis renews it in writing; it ends at any time at Dinis's word. S2 then applies as first written.",
+      "stands_on": "Seven conditions proposed by account C (cl-3.security-accountant, Site__Agent__Maestro 84cd71c, 1 January 2027, with three points of 2e3c246 put into the text, and C1 to C3 and G1 to G3 of account C's signed review, 0a78b7f; the kinds of (2) are those of cl-2.security's second-hand-set.py, Site__Agent__Security 7870638; the sentence on tests is account C's, Site__Agent__Maestro 9fef98e), taken by b.maestro. It changes a review condition of account C, so it takes account C's yes to this text; account C says Dinis decides, and b.maestro puts the rule to Dinis. No yes of Dinis or account C is claimed yet. Until it is issued, S2 stands as it is."
+    }
+  ],
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
+    "sha256": "fc17c9b46f00499a56106323ebc194d699e92716d8b678c234cac9994dc8a2a2"
+  },
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "438d2088110e6a382c3db8f034d6d80a6433408be803aca89f82d72871a02fc9",
+      "source_commit": "047a26c6ba5ab4afb2dedd59ee98a03d2a75d876",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "0ab861b0e2177642742c82bc37e303180255bd74ad7166b7c22728b9553693ed",
+      "source_commit": "369e4ea876e45ec8a063dc941f54d3c0080c1f35",
+      "result": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "afa594aac699a06acab8ab560c193648cf7cff96cdcf80b5a962d5733dd24980",
+      "source_commit": "1d564be9490ace4af4a720d8edef70504bad17c7",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "b391fd0afe1fe2f9658119fc50b92eaef2105b40b803276cf1f3ef6dee05a706",
+      "source_commit": "5be858c4da3db12220356000d413e713c41ed635",
+      "result": "pass"
+    }
+  },
+  "r1": [
+    "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2027-01-01T12:33:09Z, event b1b8e6f7-1c74-8d90-945c-8cd915464c95 (ios, user turn, read at source; text SHA-256 be64f42ef78f3701d2fff8dbd054525a1f698b4184629ed1cd10ad2367ce7a13): 'Yes, v0.2.83 may go live with the two gaps, read by 31 January, and the new reading rule applies from v0.2.84 on.' It answers the question of 12:25Z in that session: 'May v0.2.83 go live with two gaps, read by 31 January, and the reading rule apply from v0.2.84 on?', the rule having been put to him as the one account C signed."
+  ],
+  "start": "By Dinis's exception of the same yes (ledger, note send-v0.2.83-exception), the rule counts its changes from Send v0.2.83, commit 7a9d7c72, as if that commit had had its second hand.",
+  "reviewer_notes": "The text's 'Until it is issued' sentences are history from this issue on. Security review by account C (cl-3.security-accountant), since cl-2.security does not review its own licence. The sha256 was not named to Dinis; the rule was, as the one account C signed, and no other text was open."
+}

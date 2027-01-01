@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 12:34 UTC 1 Jan: Dinis's yes (b1b8e6f7, 12:33:09Z): security amendment 1 ISSUED (fc17c9b4) and v0.2.83 exception recorded. Open: both unread parts read by 31 January or the next release waits; cl-2.security's record of the seven waits Dinis in its session.
+
 - 1 Jan 12:25 UTC: newer words for (A) (account C, Maestro dc82050): long test lines now read; account C's lines and carried v0.2.81/82 parts read by 31 January or the next release waits; rule counts from 7a9d7c72. Record the text Dinis's yes actually names.
 
 - 1 Jan 12:00 UTC: account C signed fc17c9b4 pass (Maestro 1d564be). b.maestro asks Dinis (A) v0.2.83 exception (rule then counts from 7a9d7c72) and (B) fc17c9b4. On the event: read it at source, publish the four reviews, issue amendment 1 (licences/cl-2.security/gen13/amendments/1), record the exception in the ledger.

@@ -1,0 +1,33 @@
+{
+ "agent": "cl-2.security@dinis gen 13",
+ "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-01T11:54Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "3eec982",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
+  "sha256": "fc17c9b46f00499a56106323ebc194d699e92716d8b678c234cac9994dc8a2a2"
+ },
+ "amends": {
+  "licence_sha256": "b97a8d1efdc840fd7da9d6b979f788277813c40123d874a455d479505f47bfbf",
+  "checked": "matches licences/cl-2.security/gen13/licence.json"
+ },
+ "dinis": "no yes of Dinis or account C is claimed; the text needs both",
+ "result": "pass",
+ "evidence": [
+  "On cost only: account C's seven conditions. The other account's reader reads a fixed set plus three files, and the whole difference every fifth release or monthly: no more than reading every release whole. cl-2.security adds a manifest and list for each release, which is turns of a licensed session.",
+  "No new wake, paid tool, session or outreach; budget and quote rules unchanged."
+ ],
+ "conditions": [],
+ "guidance": [
+  "At the renewal (31 January or ten releases), put the reader's and cl-2.security's cost per release (get_session) beside what the rule caught."
+ ],
+ "previous_text": {
+  "commit": "240fa73",
+  "sha256": "c5eff3fddfbc6558b38df659a5d22f4f6537344a78d62f419f7e667477194e3b",
+  "result": "pass"
+ },
+ "text_update": "changes to existing test files are read too; a little more reading, still no more than the whole; no cost rule changed; result stands"
+}

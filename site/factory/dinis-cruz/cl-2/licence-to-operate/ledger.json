@@ -781,7 +781,15 @@
       "state_at": "2026-12-31T20:05Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.security/gen13/",
-      "licence": "licences/cl-2.security/gen13/licence.json"
+      "licence": "licences/cl-2.security/gen13/licence.json",
+      "amendments": [
+        {
+          "amendment": 1,
+          "state": "issued",
+          "state_at": "2027-01-01T12:34Z",
+          "file": "licences/cl-2.security/gen13/amendments/1/amendment.json"
+        }
+      ]
     },
     {
       "agent": "cl-2.send.feedback@dinis",
@@ -918,9 +926,18 @@
       "by": "cl-2.security@dinis, recorded by cl-2.licence-to-operate@dinis",
       "added_at": "2027-01-01T11:37Z",
       "source": "Site__Agent__Security 8084817 site/factory/dinis-cruz/cl-2/security/readings/send/v0.2.81-v0.2.82-second-hand.md",
-      "note": "cl-2.security gen 13 licence, S2. Send v0.2.82 (d2b45212, live): S2 not met, by account C's own published note of what it did not read; no claim that a yes was wrong. v0.2.81 (b064770d): not established either way. riskmandate.ai 1.41.39 to 1.41.41 second hands not yet checked the same way. Remedy: a reader who did not write what is read, over the unread parts. Licence not suspended. b.maestro, 1 January: the 24 v0.2.83 files do not close this. cl-2.security lists the sensitive files without a second reader; cl-3.security-accountant reads what it did not write, an account A reader what account C wrote, named once Dinis has woken one. None of riskmandate.ai 1.41.37 to 1.41.41 is live; cl-2.security is asked to check all five and cl-2.rm.conductor to push none before that.",
+      "note": "cl-2.security gen 13 licence, S2. Send v0.2.82 (d2b45212, live): S2 not met, by account C's own published note of what it did not read; no claim that a yes was wrong. v0.2.81 (b064770d): not established either way. riskmandate.ai 1.41.39 to 1.41.41 second hands not yet checked the same way. Remedy: a reader who did not write what is read, over the unread parts. Licence not suspended. b.maestro, 1 January: the 24 v0.2.83 files do not close this. cl-2.security lists the sensitive files without a second reader; cl-3.security-accountant reads what it did not write, an account A reader what account C wrote, named once Dinis has woken one. None of riskmandate.ai 1.41.37 to 1.41.41 is live; cl-2.security is asked to check all five and cl-2.rm.conductor to push none before that. See send-v0.2.83-exception: due 31 January.",
       "status": "open",
       "owner": "cl-2.security; b.maestro names the reader"
+    },
+    {
+      "id": "send-v0.2.83-exception",
+      "by": "Dinis Cruz; recorded by cl-2.licence-to-operate@dinis",
+      "added_at": "2027-01-01T12:34Z",
+      "source": "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2027-01-01T12:33:09Z, event b1b8e6f7-1c74-8d90-945c-8cd915464c95 (ios, user turn, read at source; text SHA-256 be64f42ef78f3701d2fff8dbd054525a1f698b4184629ed1cd10ad2367ce7a13): 'Yes, v0.2.83 may go live with the two gaps, read by 31 January, and the new reading rule applies from v0.2.84 on.' It answers the question of 12:25Z in that session: 'May v0.2.83 go live with two gaps, read by 31 January, and the reading rule apply from v0.2.84 on?', the rule having been put to him as the one account C signed.",
+      "note": "Exception to S2 of cl-2.security's licence for Send v0.2.83 (7a9d7c72) only: it may go out with no second hand for (1) account C's own lines (three whole files and lines in four others), read by cl-2.security alone, and (2) what v0.2.81 and v0.2.82 changed that it carries unchanged and no second reader has read (tests, wording, pages, styles). Both are read by 31 January 2027: the lines by a reader of account A if one has room, the rest by account C's reader, by file, from cl-2.security's list; what is not read by then makes the next release wait. The new rule (amendment 1) counts its changes from 7a9d7c72. This is not the release yes, and cl-2.security's own record of the seven files is a separate matter.",
+      "status": "open until read, due 2027-01-31",
+      "owner": "b.maestro names the readers; cl-2.security gives the list"
     }
   ],
   "ci_shape": {
