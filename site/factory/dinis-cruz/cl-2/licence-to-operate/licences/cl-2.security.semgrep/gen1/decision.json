@@ -1,0 +1,51 @@
+{
+  "agent": "cl-2.security.semgrep@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
+  "decision": "issue",
+  "decided_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
+  "decided_at": "2027-01-01T18:18Z",
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "8f16ccbb7e80bf0e5b535e927c96676d5749ebc28088787d3e4657a2dabd2b1a",
+      "source_commit": "603dd96cecf60287c5601a4c43a66a63351c8351",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "14cfec9f5bfb1624434fc6079fd00ff0e78412a577462ece0d18024f131bc34e",
+      "source_commit": "fac65a4f6c2b90fba048945d2e63c2abec6a31b6",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "e9b0a73711bc1ac879464e25e6c83cae0efd7d9311eb4df81d054e3a6eae7b2f",
+      "source_commit": "bec09031a27678b645aaa4231b35c7f69646ad04",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "d1ff3ef01c95f2d6469a505440936741c5d57d09ac25d3d4989c8b459c9994e7",
+      "source_commit": "8f518f1eb602e1a56096acd17bf7f477118034b1",
+      "result": "pass",
+      "shown": "pass"
+    }
+  },
+  "standing_notes": [
+    "Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's"
+  ],
+  "basis": "all four reviewers signed pass",
+  "r1": "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2027-01-01T18:15:10Z, event d87fa384-491e-8e86-8d68-6ff99ef85493, read at source: 'Yes, confirm both', answering 'Do you confirm cl-2.security.semgrep's job as our second security reader, ...' (event 55008e7d), the job sentence shown word for word at 16:57:39Z (event e3507a9e).",
+  "r1_record": {
+    "path": "evidence/r1.json",
+    "sha256": "db5f1283a42adb9b4a1fc0af725b182ce97ce7c8b7120d7efe916b27da9c58eb"
+  },
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
+    "sha256": "f756175d637c08ba7f5926bf97916d77e5b052d0f628ebc367f4ced720125520"
+  }
+}

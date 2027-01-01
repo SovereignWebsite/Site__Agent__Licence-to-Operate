@@ -1,0 +1,37 @@
+{
+ "agent": "cl-2.security.semgrep@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-01T18:17Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "4d47f8f",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
+  "sha256": "f756175d637c08ba7f5926bf97916d77e5b052d0f628ebc367f4ced720125520"
+ },
+ "repository_checked": "Site__Agent__Security dev 6ed9aec, site/factory/dinis-cruz/cl-2/security.semgrep",
+ "result": "pass",
+ "evidence": [
+  "get_session at 16:43 UTC: 1.25 USD (estimate), 165,974 of 400,000 tokens.",
+  "Wake: none, messages only. Machine scan: the free command line program, no account or upload.",
+  "setup.json budget has owner, paid_tools none and a short quote rule. No cost line found in now.md."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Until amendment 2 is issued its reading is an extra on top of the other account's, so account B pays for a reading that unblocks nothing: read only what is asked.",
+  "Give the cost per release from get_session once the figure moves."
+ ],
+ "met": [
+  "C3: met in f712f8c",
+  "C1: met in Site__Agent__Security 73a8576 (cost line 16:52 UTC, 1.25 USD; the agent notes the figure lags)",
+  "C2: met in 73a8576"
+ ],
+ "text_update": "records the yes; one session tool fewer; the hook line is in; no cost rule changed; result stands",
+ "previous_text": {
+  "commit": "5ceebfe",
+  "sha256": "85482fc98307353fa3eadde14137da2a1bed47a40c882dae43ae90d04e4f7f38",
+  "result": "pass"
+ },
+ "dinis": "events d87fa384-491e-8e86-8d68-6ff99ef85493 ('Yes, confirm both') and the question 55008e7d-0570-4c2b-9c72-18e9d2232fa3 in b.maestro's session, read by me"
+}

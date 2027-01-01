@@ -1,0 +1,12 @@
+{
+  "events": [
+    {
+      "session": "session_01Kw9UwFF68a65ZgYuy11P3x",
+      "event_id": "d87fa384-491e-8e86-8d68-6ff99ef85493",
+      "role": "user",
+      "client_platform": "ios",
+      "text_sha256": "693f08d249efcee644433da2b61129798c5395b2b78e3efe578e49e9d0d1dd56",
+      "read_at": "2027-01-01T18:16Z"
+    }
+  ]
+}
