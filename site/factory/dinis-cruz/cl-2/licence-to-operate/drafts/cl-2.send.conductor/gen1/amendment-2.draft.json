@@ -16,6 +16,6 @@
    "stands_on": "Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 1 January 2027 16:55:08Z, event 7db2ade4-a633-880a-b190-7e094bcfc4db, read at source: 'Great, please keep releasing these up to v0.2.88', after the conductor's table of 16:52:51Z naming v0.2.86, v0.2.87 and v0.2.88 and what each holds (read at source). 'and after it the stopped key' is as the conductor reports it was told."
   }
  ],
- "not_changed": "Nothing else in the licence changes; from v0.2.85 the release rule stands as before.",
+ "not_changed": "Nothing else in the licence changes; from v0.2.89 the release rule stands as before.",
  "after": "licences/cl-2.send.conductor/gen1/amendments/1/amendment.json"
 }
