@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 22:33 UTC 1 Jan: when send.llm amendment 2 is issued, say in its reviewer_notes that the trials (PR 1395, 1404) already existed and that no plan was read before building (ledger note send-llm-trials-before-amendment).
+
 - 22:29 UTC 1 Jan: six Send drafts at 04fa8b8 passed all four (names: feedback a2, llm a1, design a1, conductor a3; trials: openrouter a2, llm a2; openrouter a1 withdrawn). Wait Dinis's yes (b.maestro asks). Then publish and issue by hand.
 
 - 19:59 UTC 1 Jan: the two 'run the key paths' drafts are set aside, not issued (Dinis, 9d9d121f, 19:58Z). No licence line. Readers run such paths where cheap and report; no release held for that alone.
