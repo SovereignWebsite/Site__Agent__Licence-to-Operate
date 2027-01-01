@@ -5,6 +5,7 @@ Session: https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ (started 15:29 
 Cost: 7.03 USD, 361,322 tokens of context (get_session, 16:21 UTC 9 Dec; was 0.89 USD, 145,480 at 15:37); pushes today by gen 16: about 35; paid tools: none. No recycling: compaction at 784k; reload CLAUDE.md, restart.md state block, now.md top, setup.json. Gen 15's close at archive (15:33 UTC): 11.43 USD, 317,368 tokens (get_session 15:37).
 
 ## 31 Dec
+- 12:37 UTC (1 Jan): told by cl-2.send.conductor: v0.2.83 (7a9d7c72, tree 2da6af6a, parent d2b45212) pushed to dev 12:37 UTC, nothing under .github/; Dinis's yes events fd2ec486 and a4914d3f (ahead of time, its amendment 1); the exception b1b8e6f7; security 731d2a3, account C d8a1e4c and dc82050, QA; run 53139447533 (as it states; not checked here).
 - 11:36 UTC (1 Jan): reloaded after a compaction (get_session read 782,266 tokens, threshold 784,000, cost 108.41 USD; that token figure may be from before the compaction).
 - 19:12 UTC: reloaded after compaction (773,753 tokens of context, threshold 784,000, cost 70.04 USD, get_session). cl-2.infra suspended and told; tools/issue.py fixes (5bb7ecb) sent to b.maestro for reading.
 - 19:13 UTC: cl-2.infra confirms it read the suspension (licence 5de7b3be), used none of A1 to A6; area still unpublished (waits for Dinis in its session). Its hook does not run by itself in that session (started in another repository; cl-2.jml accepted restart.md with a pointer): state this when lifting.
