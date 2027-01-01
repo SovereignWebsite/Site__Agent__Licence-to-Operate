@@ -996,6 +996,15 @@
       "note": "Small breach of a condition, reported by the agent itself: at 18:19Z, just after issue and before it had read the issued text, it read events of cl-2.maestro's session once with list_events, which is not among the session tools its licence names. Read only, after its verdict on v0.2.86 was written; it says it does not use it again.",
       "status": "closed",
       "owner": "cl-2.security.semgrep"
+    },
+    {
+      "id": "semgrep-gen1-yes-withdrawn-439a70b3",
+      "by": "cl-2.security.semgrep@dinis, recorded by cl-2.licence-to-operate@dinis",
+      "added_at": "2027-01-01T18:38Z",
+      "source": "Site__Agent__Security bcbc0942, its now.md",
+      "note": "Incident: its yes to Send v0.2.86 at 439a70b3403516736c9af54a036542fee836c20d turned out wrong and is withdrawn (NOT YET), said at source the same day with the hash. As it states, nothing went out on it. A new commit needs a new reading. Licence not suspended.",
+      "status": "closed as to the record: said at source, nothing went out",
+      "owner": "cl-2.security.semgrep"
     }
   ],
   "ci_shape": {
