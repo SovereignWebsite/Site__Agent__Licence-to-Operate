@@ -1,0 +1,32 @@
+{
+ "agent": "cl-2.send.conductor@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-01T10:38Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "cd53fd7",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-1.draft.json",
+  "sha256": "0f9d00359643e450022427efe579764629da09d0f22ecd1109c5fd5488cb66f1"
+ },
+ "amends": {
+  "licence_sha256": "9d8f11e4440941734ac0e14258a366228405d9253367fff615056f7d9bdd75ea",
+  "checked": "matches licences/cl-2.send.conductor/gen1/licence.json"
+ },
+ "dinis": "cl-2.send.conductor's session, events a4914d3f-60f9-8815-b468-7af78e177909 (1 Jan 00:44:40Z) and fd2ec486-8b45-8cb5-9cc4-061ae07ce644 (10:35:18Z, 'you can release that to 84'), both read by me at source",
+ "result": "pass",
+ "evidence": [
+  "A yes ahead of time for v0.2.82 to v0.2.84 only, once each, ending on 8 January 2027; the text itself excludes money, new pieces and .github/ changes.",
+  "No new wake, schedule, paid tool or session; budget and quote rules unchanged. The cost is the turns of the releases already planned.",
+  "82 and 83 are not said one by one; the text says so. Not a cost matter."
+ ],
+ "conditions": [],
+ "guidance": [],
+ "previous_text": {
+  "commit": "c95aa78",
+  "sha256": "6d95da8ade6cd0c270397d28faa41809b0edc2f53cfcc5c8562b45c67e85f66e",
+  "result": "pass"
+ },
+ "text_update": "names the drafts by commit, says which conditions the yes answers, and that the conductor pushes the three; no cost, wake or paid tool added"
+}

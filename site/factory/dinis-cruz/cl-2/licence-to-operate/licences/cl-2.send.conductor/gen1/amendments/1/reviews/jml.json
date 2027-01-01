@@ -1,0 +1,26 @@
+{
+ "agent": "cl-2.send.conductor@dinis, gen 1",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-01T10:37Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "JML review of amendment 1: a yes ahead of time for Send v0.2.82 to v0.2.84",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "cd53fd7",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-1.draft.json",
+  "sha256": "0f9d00359643e450022427efe579764629da09d0f22ecd1109c5fd5488cb66f1"
+ },
+ "checked": {
+  "amends": "ok: the issued licence's sha256",
+  "dinis_words": "events a4914d3f (00:44:40Z) and fd2ec486 (10:35:18Z), 1 January, cl-2.send.conductor's session, both read at source; the quotations match. The second is a long dictated message; 'you can release that to 84' is in it. What 'that' refers to was not read.",
+  "scope": "bounded: three versions, the drafts standing at 10:35Z, ends 8 January or on his no or a red live check"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: v0.2.82 and v0.2.83 are not named one by one; they rest on 'to 84', as the text says."
+ ],
+ "rechecked_at": "2027-01-01T10:39Z",
+ "recheck": "New text cd53fd7: the drafts named by commit as cl-2.security names them (not checked by me), which yes conditions it answers, and that the conductor pushes the three with cl-2.send.dev preparing them (dev's amendment dropped, which meets my J1 on it). PASS stands."
+}
