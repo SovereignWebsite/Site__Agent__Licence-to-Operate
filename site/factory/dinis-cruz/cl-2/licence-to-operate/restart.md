@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 1 Jan 12:25 UTC: newer words for (A) (account C, Maestro dc82050): long test lines now read; account C's lines and carried v0.2.81/82 parts read by 31 January or the next release waits; rule counts from 7a9d7c72. Record the text Dinis's yes actually names.
+
 - 1 Jan 12:00 UTC: account C signed fc17c9b4 pass (Maestro 1d564be). b.maestro asks Dinis (A) v0.2.83 exception (rule then counts from 7a9d7c72) and (B) fc17c9b4. On the event: read it at source, publish the four reviews, issue amendment 1 (licences/cl-2.security/gen13/amendments/1), record the exception in the ledger.
 
 - 1 Jan 11:54 UTC: security amendment 1 fc17c9b4 (3eec982): jml, abp 369e4ea8, accountant 5be858c pass; script follows (Security a38f242). Waits account C's signature, then Dinis's yes.
