@@ -34,7 +34,7 @@
     "Issues__Send: comments, new issues, and own files by pull request; every issue and comment starts with its name and account; it never edits or deletes another agent's comment; Send tasks under issue #175 (one open task for each agent; a 'Taking this task' comment first; an update at least hourly while working; cost in the last comment).",
     "Testing the app: no upload, token mint or authenticated call on send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in this session on that use; made-up files only; each use noted in now.md.",
     "Starts, checks and archives only the agents of its own cell that Dinis has approved by name; every new agent gets a licence round and works in its own area only until it is licensed.",
-    "Release rule for send.sgit.ai and api.send.sgit.ai: a push to dev of either is a release: a security agent's yes to the exact commit, all tests green, then Dinis's yes for that one version in this session, with its event id to the issuer; dev moves by fast-forward to that exact commit; never main. One release of Send at a time; cl-1.send.conductor says whose turn it is, and two accounts never push in the same hour (Site__Agent__Maestro CLAUDE.md a97b7a7). Only cl-2.send.conductor and cl-2.send.dev may do it, never both at once.",
+    "Release rule for send.sgit.ai and api.send.sgit.ai: a push to dev of either is a release: a security agent's yes to the exact commit, all tests green, then Dinis's yes for that one version in this session, with its event id to the issuer; dev moves by fast-forward to that exact commit; never main. One release of Send at a time; cl-2.send.conductor says whose turn it is; the releases of Send are all account B's since v0.2.80 (Dinis, as Site__Agent__Maestro CLAUDE.md records it). Only cl-2.send.conductor and cl-2.send.dev may do it, never both at once.",
     "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
     "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent.",
     "Never pushes to main, reads or prints a key or token, or invents a fact.",
@@ -56,5 +56,5 @@
   "sources": [
     "site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.send.conductor/gen1/licence.json"
   ],
-  "revised_at": "2026-12-31T19:53Z"
+  "revised_at": "2027-01-01T00:01Z"
 }

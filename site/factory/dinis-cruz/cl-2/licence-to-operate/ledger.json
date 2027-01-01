@@ -672,7 +672,7 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.send.dev/gen1/",
       "licence": "licences/cl-2.send.dev/gen1/licence.json",
-      "note": "The condition on model names: its part about commit trailers is open with Dinis (b.maestro, 31 December 2026) and is not enforced until he answers."
+      "note": "The condition on model names: its part about commit trailers is open with Dinis (b.maestro, 31 December 2026) and is not enforced until he answers. 1 January: its line 'cl-1.send.conductor says whose turn it is' is out of date; all releases of Send are account B's since v0.2.80 and cl-2.send.conductor says whose turn (b.maestro, Dinis's words in Site__Agent__Maestro b0b5491). To change at its next amendment."
     },
     {
       "agent": "cl-2.send.dev-ops@dinis",
