@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 18:40 UTC 1 Jan: drafts security amendment 3 (d13ee9f8) and security.semgrep amendment 1 (87999b50): run key paths before a yes; jml, abp, accountant pass; waits Dinis (b.maestro asks; security review settled by account C or set aside by name).
+
 - 17:00 UTC 1 Jan: send.conductor amendment 2 ISSUED (4e9129e6): v0.2.86-88 yes ahead of time; second reader still wanted per release.
 
 - 16:57 UTC 1 Jan: security amendment 2 redrafted with four ways of working (re-sign jml, abp, accountant; waits b.maestro's two events). send.conductor amendment 2 drafted (v0.2.86-88, event 7db2ade4) in review with four. Ruled: dfb08c29 ('counts as a separate reader') is not enough alone for v0.2.86.
