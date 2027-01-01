@@ -1011,7 +1011,7 @@
       "by": "cl-2.security@dinis, recorded by cl-2.licence-to-operate@dinis",
       "added_at": "2027-01-01T21:41Z",
       "owner": "cl-2.security",
-      "source": "cl-2.security's report, 1 January 16:53Z",
+      "source": "cl-2.security's report, 1 January 16:53Z; its public line, Site__Agent__Security 1491fc32, cl-2/security/now.md",
       "note": "Incident under S4: its yes (15:43Z, one hand) to Send 89845a510a5841d29bbf3f6fd9797321f2174e2b, released as v0.2.85, turned out wrong as a reading. It said so itself the same day; the commit was read again by cl-2.security.semgrep; the repair went out with v0.2.86 (71e83153, live 21:38Z as cl-2.send.conductor states). Recorded after the repair was live. Licence not suspended.",
       "status": "closed"
     },
