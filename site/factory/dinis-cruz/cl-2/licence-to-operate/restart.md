@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 1 Jan 11:37 UTC: ledger note send-s2-v0.2.81-82 (S2 not met for live v0.2.82; v0.2.81 not established; 1.41.39-41 unchecked; reader to be named by b.maestro). Security amendment 1 text stays as is (b.maestro: reader named per release); waits account C's word.
+
 - 1 Jan 11:36 UTC: cl-2.security amendment 1 (c991f6bf, f775648): jml 071eeef, accountant 98de784 and abp 7c6a59ba pass; waits only account C's review and written word. jml's gap (no named second reader; first reader chooses what the second reads) sent to b.maestro, with abp's guidance for account C (reader confirms the full list; built-files check recorded; is api.send.sgit.ai covered).
 
 - 1 Jan 10:42 UTC: send.issues amendment 1 issued (941a150). Waiting only on Dinis: observability amendment 2, infra amendment 2 (also sk-29 live).
