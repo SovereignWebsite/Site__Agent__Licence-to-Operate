@@ -1,0 +1,21 @@
+{
+ "status": "DRAFT amendment, not in review: waits for Dinis's yes in the one list of licence changes for Issues__Send #1388, and four reviews of this text",
+ "agent": "cl-2.send.feedback@dinis",
+ "generation": 1,
+ "amendment": 2,
+ "amends": {
+  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.feedback/gen1/licence.json",
+  "sha256": "dd45b2359670723aa9f0cb69460aa27a9a8b79feee0e43ce92ab2f8c3aab60ad"
+ },
+ "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+ "drafted_at": "2027-01-01T21:57Z",
+ "changes": [
+  {
+   "part": 1,
+   "adds": "model names as facts about products and examples",
+   "text": "A model's name may stand in a file where it is a fact about what was made or what a product offers (which model made an example, at what price, on which day), with a source that names it. This takes the place of 'No names of AI models in files' for such facts only. Still never: the name of the model that an agent of ours runs on; a model name in a commit trailer; and the model that Dinis keeps every session off, which is named in no pushed file.",
+   "stands_on": "b.maestro's ask, 1 January 2027. No yes of Dinis is claimed; it loosens a condition, so it goes to him."
+  }
+ ],
+ "not_changed": "Every other condition stands."
+}
