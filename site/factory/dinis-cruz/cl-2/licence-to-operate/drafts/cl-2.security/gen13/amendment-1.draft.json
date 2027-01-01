@@ -1,0 +1,24 @@
+{
+  "status": "DRAFT amendment, not issued: needs account C's written word, and four reviews of this text",
+  "agent": "cl-2.security@dinis",
+  "generation": 13,
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.security/gen13/licence.json",
+    "sha256": "b97a8d1efdc840fd7da9d6b979f788277813c40123d874a455d479505f47bfbf"
+  },
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2027-01-01T11:35Z",
+  "changes": [
+    {
+      "part": 1,
+      "adds": "what the second reader reads of a Send release",
+      "replaces": "the words of S2 as they apply to the Send site; S2 stands unchanged for riskmandate.ai, Site__Skills and the public vault",
+      "text": "S2, for the Send site only. Its yes is one hand. The other is: (a) a recorded machine check of the whole exact commit; and (b) a reader from another account who reads (i) whole and without selection, every change under .github/, to tools/signers.json or to the release gate itself; and (ii) every changed source file that handles keys, tokens, access, deletion, sealing or money, that decides where a page may connect or what it may load or store, or that is code agents or visitors run to do one of these. cl-2.security names those files, and gives the reader with them the full list of every other changed file by name and the statement that the built files come out the same from the source. Changes are counted since the last commit that had a second hand. The reader may ask for any listed file, and the release waits until it is read. An author is no second hand for its own lines: those are named, and the other account's reader carries them only where they fall in none of (i) or (ii); where they do, another reader takes them. On any doubt, the whole release is read. Account C's written word is a condition: until the licence records it, the reader covers everything the release changes.",
+      "stands_on": "Proposed by b.maestro, 1 January 2027, and the issuer's reading of S2 of the same day (the reader covers the whole change). It narrows a review condition of account C (T-098), so it takes account C's written word. No word of Dinis is claimed; b.maestro tells Dinis that it is asked."
+    }
+  ],
+  "not_changed": "S1, S4, S5 and every other condition stand. Dinis's yes stays separate and last.",
+  "reviews": {
+    "asked": "all four, of this text; security from account C, since cl-2.security does not review its own licence"
+  }
+}
