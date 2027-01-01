@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 16:57 UTC 1 Jan: security amendment 2 redrafted with four ways of working (re-sign jml, abp, accountant; waits b.maestro's two events). send.conductor amendment 2 drafted (v0.2.86-88, event 7db2ade4) in review with four. Ruled: dfb08c29 ('counts as a separate reader') is not enough alone for v0.2.86.
+
 - semgrep draft 85482fc9: accountant pass; jml and abp wait only Dinis's lane yes. When it comes: put the event in r1, drop list_sessions (abp guidance), re-sign all four.
 
 - 16:55 UTC 1 Jan: security.semgrep draft revised (security C1, C2; jml J3; abp tools; compact_hook); re-signs asked. Needs: Dinis's lane yes, hook line by cl-2.infra. One incident record held out of the repository until cl-2.security says its line is public (scratchpad held-incident.txt).

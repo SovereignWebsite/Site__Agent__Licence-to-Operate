@@ -1,0 +1,21 @@
+{
+ "status": "DRAFT amendment, not issued: needs four reviews of this text",
+ "agent": "cl-2.send.conductor@dinis",
+ "generation": 1,
+ "amends": {
+  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.conductor/gen1/licence.json",
+  "sha256": "9d8f11e4440941734ac0e14258a366228405d9253367fff615056f7d9bdd75ea"
+ },
+ "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+ "drafted_at": "2027-01-01T16:57Z",
+ "changes": [
+  {
+   "part": 1,
+   "adds": "a yes ahead of time for v0.2.86 to v0.2.88",
+   "text": "For v0.2.86, v0.2.87 and v0.2.88 of Send only, Dinis's yes given before the commits exist counts as the yes that the release rule asks for. It counts for a version only once, on the exact last commit: cl-2.security's yes, the second hand where one is due, QA's yes, and all tests green. A version holds what Dinis was told before his yes: v0.2.86 the repairs on the sign-in page; v0.2.87 the large set (repairs to the workflows, one menu, the picture first for small files, and the set made ready before); v0.2.88 a persona from the first page, with the line on the page and the privacy page, and after it the stopped key. Notes and the readers' repairs come with each. Nothing under .github/, no money; anything a visitor would not expect from what Dinis was told goes back to him for a yes of its own. One release at a time, in order, each looked at live before the next. It ends for all that is left on his no, when something is red live, and on 8 January 2027 at 16:55Z. Each release is still told to the issuer with the event ids. For these three versions only, this answers the yes of Dinis that is asked in the first condition, in the release rule and in the condition that each release needs his yes in this session. It pushes the three, cl-2.send.dev preparing them.",
+   "stands_on": "Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 1 January 2027 16:55:08Z, event 7db2ade4-a633-880a-b190-7e094bcfc4db, read at source: 'Great, please keep releasing these up to v0.2.88', after the conductor's table of 16:52:51Z naming v0.2.86, v0.2.87 and v0.2.88 and what each holds (read at source). 'and after it the stopped key' is as the conductor reports it was told."
+  }
+ ],
+ "not_changed": "Nothing else in the licence changes; from v0.2.85 the release rule stands as before.",
+ "after": "licences/cl-2.send.conductor/gen1/amendments/1/amendment.json"
+}
