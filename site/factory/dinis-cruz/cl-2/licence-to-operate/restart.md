@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 1 Jan 13:28 UTC: v0.2.84 pushed (first of at most ten under the reading rule; it lapses 31 January). send.conductor's amendment 1 used up. Due 31 January: unread parts of v0.2.81/82 and account C's lines of v0.2.83.
+
 - 12:34 UTC 1 Jan: Dinis's yes (b1b8e6f7, 12:33:09Z): security amendment 1 ISSUED (fc17c9b4) and v0.2.83 exception recorded. Open: both unread parts read by 31 January or the next release waits; cl-2.security's record of the seven waits Dinis in its session.
 
 - 1 Jan 12:25 UTC: newer words for (A) (account C, Maestro dc82050): long test lines now read; account C's lines and carried v0.2.81/82 parts read by 31 January or the next release waits; rule counts from 7a9d7c72. Record the text Dinis's yes actually names.
