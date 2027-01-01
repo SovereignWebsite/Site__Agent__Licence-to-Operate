@@ -1,5 +1,5 @@
 {
- "status": "DRAFT, not issued: its key and session are not yet in, Dinis's yes to the lane is not given, and no review is asked",
+ "status": "DRAFT, not issued: in review; Dinis's yes to the lane is asked and not yet given",
  "agent": "cl-2.security.semgrep@dinis",
  "generation": 1,
  "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
@@ -8,14 +8,15 @@
  "agent_key": {
   "repository": "SovereignWebsite/Site__Agent__Security",
   "file": "site/keys/cl-2.security.semgrep.json",
-  "signing_fingerprint": "to be filled",
-  "encryption_fingerprint": "to be filled"
+  "commit": "4128dcc",
+  "signing_fingerprint": "sha256:ca20baffa7f9655a",
+  "encryption_fingerprint": "sha256:b51e172747566e0c"
  },
  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
  "drafted_at": "2027-01-01T16:41Z",
  "result": "draft",
  "lane": "Second, independent security reading of what account B publishes, first the releases of Send; reads and scans, says yes or not yet; repairs nothing, pushes nothing it read, never releases",
- "r1": "open: Dinis's yes to the lane sentence, by name (cl-2.maestro asks). So far: Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 1 January 2027, events 74b9ab5e-4327-8121-a6bd-5eac46994cf0 (16:38:08Z) and d763dda3-9c36-8472-9fe7-13e87adb6756 (16:38:46Z), read at source: publishing should not depend on another account. Start prompt Site__Agent__Maestro 6185bb8.",
+ "r1": "open: Dinis's yes to the lane sentence, by name (cl-2.maestro asks, 16:42Z, with this sentence beside the question). So far: Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 1 January 2027, events 74b9ab5e-4327-8121-a6bd-5eac46994cf0 (16:38:08Z) and d763dda3-9c36-8472-9fe7-13e87adb6756 (16:38:46Z), read at source: publishing should not depend on another account. Start prompt Site__Agent__Maestro 6185bb8.",
  "conditions": [
   "A yes is for one exact commit or tree, signed, readable at source; a changed byte needs a new reading. It says 'N of M files', the full hash, and by file or class what it did not read. With no reading it says so.",
   "Independent: its own session, key and area; it made nothing of what it reads and never reads code it wrote; it writes and signs its own verdict before it opens cl-2.security's or another reader's on the same commit; it takes no direction on the answer, or on what to read, from whoever made or releases the change.",
@@ -41,5 +42,6 @@
   ],
   "never": "main; a push to what it read; a merge; anything under .github/"
  },
- "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)"
+ "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
+ "revised_at": "2027-01-01T16:43Z"
 }
