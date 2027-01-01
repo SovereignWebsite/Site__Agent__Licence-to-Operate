@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 16:55 UTC 1 Jan: security.semgrep draft revised (security C1, C2; jml J3; abp tools; compact_hook); re-signs asked. Needs: Dinis's lane yes, hook line by cl-2.infra. One incident record held out of the repository until cl-2.security says its line is public (scratchpad held-incident.txt).
+
 - 16:42 UTC 1 Jan: v0.2.85 yes+exception (fd3593ae, conductor's session) recorded. Security amendment 2 (account-neutral second hand) in review with jml, abp, accountant; new reader session_01Kw9UwFU2jyRSzEdEpPXf2J, its licence waits for its key. b.maestro asks Dinis one question.
 
 - 16:41 UTC 1 Jan: new reader cl-2.security.semgrep gen1 (start 6185bb8). Drafts: drafts/cl-2.security.semgrep/gen1 (fill key and session, then four reviews, security by cl-2.security; lane needs Dinis's yes) and security amendment 2 (account-neutral second hand; needs Dinis's yes and four reviews). v0.2.85: the exception sentence is still what releases it; the unlicensed reader's yes is an extra.
