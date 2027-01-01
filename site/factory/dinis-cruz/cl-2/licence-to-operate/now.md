@@ -13,6 +13,7 @@ Cost: 7.03 USD, 361,322 tokens of context (get_session, 16:21 UTC 9 Dec; was 0.8
 - 23:59 UTC (31 Dec): release yes reported by cl-2.send.dev: its session session_01Kw9UwBgwmnZwRrVUu7b14J, 23:56:13Z, event f503bc9b-0ed8-85a4-b05f-6e677e02bbe5 (v0.2.80, commit 7ed30046a4e1c7402b5f1663a0216abb853697f3).
 - 10:29 UTC (1 Jan): releases reported by cl-2.send.openrouter: Site__Platform__Openrouter 72b8d8ea (live 10:25Z) and b0428235 (10:26Z); Dinis's yes 10:23:14Z in its session, event 57192f7c-3bf3-8edc-944c-bf7b1886ac06; cl-2.security yes at Site__Agent__Security 5e3a1e9 (as reported).
 - 10:36 UTC (1 Jan): release yes reported by cl-2.send.conductor: v0.2.81 (b064770d), Dinis 10:35:18Z, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644.
+- 10:51 UTC (1 Jan): told by cl-2.send.conductor: v0.2.81 live 10:49Z (b064770d, run 53126498160 green, as it states); it has said back to Dinis that 'to 84' means 82, 83 and 84 (10:39Z and 10:41Z), no objection so far.
 
 ## Gen 16, 9 Dec 2026
 - 15:30 UTC: light start. Key made (signing sha256:8ed81f10dae0f415, encryption sha256:f8a4e0a806881768); JSON sent to gen 15; swap 67db96f carried a one-character typo in the encrypt PEM (my message error); gen 15 was archived before it could fix it, so I corrected the file in my set-up commit.
