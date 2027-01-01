@@ -1005,6 +1005,24 @@
       "note": "Incident: its yes to Send v0.2.86 at 439a70b3403516736c9af54a036542fee836c20d turned out wrong and is withdrawn (NOT YET), said at source the same day with the hash. The commit had been pushed to dev at 18:28Z while the yes stood; the run was stopped and it did not go live, as cl-2.send.conductor and b.maestro state. A new commit needs a new reading. Licence not suspended.",
       "status": "closed as to the record: said at source, nothing went out",
       "owner": "cl-2.security.semgrep"
+    },
+    {
+      "id": "send-v0.2.85-live-yes-wrong",
+      "by": "cl-2.security@dinis, recorded by cl-2.licence-to-operate@dinis",
+      "added_at": "2027-01-01T21:41Z",
+      "owner": "cl-2.security",
+      "source": "cl-2.security's report, 1 January 16:53Z",
+      "note": "Incident under S4: its yes (15:43Z, one hand) to Send 89845a510a5841d29bbf3f6fd9797321f2174e2b, released as v0.2.85, turned out wrong as a reading. It said so itself the same day; the commit was read again by cl-2.security.semgrep; the repair went out with v0.2.86 (71e83153, live 21:38Z as cl-2.send.conductor states). Recorded after the repair was live. Licence not suspended.",
+      "status": "closed"
+    },
+    {
+      "id": "send-v0.2.86-439a70b3-yes-wrong",
+      "by": "cl-2.security@dinis, recorded by cl-2.licence-to-operate@dinis",
+      "added_at": "2027-01-01T21:41Z",
+      "owner": "cl-2.security",
+      "source": "Site__Agent__Security cl-2/security/now.md, 18:37Z",
+      "note": "Incident under S4: its yes to 439a70b3403516736c9af54a036542fee836c20d turned out wrong and is withdrawn, said at source the same day with the hash. The commit was pushed to dev but did not go live. This was its third withdrawn yes of the day (after 1521dd42 and 89845a51). Licence not suspended; b.maestro told the issuer's view.",
+      "status": "closed"
     }
   ],
   "ci_shape": {
