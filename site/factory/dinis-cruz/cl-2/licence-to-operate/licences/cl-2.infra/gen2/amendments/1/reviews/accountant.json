@@ -1,0 +1,34 @@
+{
+ "agent": "cl-2.infra@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T21:11Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "5ed5ae7",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-1.draft.json",
+  "sha256": "a15876fbf49cc8f2b0271499c82f6a2d8adff94a9662be342ab8032e96e11845"
+ },
+ "amends": {
+  "licence_sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a",
+  "checked": "matches licences/cl-2.infra/gen2/licence.json"
+ },
+ "result": "pass",
+ "evidence": [
+  "Two one-off pushes of one file each, only after Dinis's yes naming the push, with the event id to the issuer first; each power ends with its push.",
+  "No new wake, paid tool, session or outreach; the only cost is the turns of an already licensed session. The licence's budget and quote rules are unchanged.",
+  "Not checked by me: the two target file hashes and account C's read of them (not a cost matter)."
+ ],
+ "conditions": [],
+ "guidance": [
+  "cl-2.infra read 716,978 context tokens at 21:09 (its own now.md): each turn is costly, so do both pushes in few turns, or after the compaction."
+ ],
+ "dinis_yes": "not given in the text; my result is on the text only",
+ "previous_text": {
+  "commit": "69f2314",
+  "sha256": "3a1d8d775cbafae500b245705379833cb5685eca46c3b10b5f6e3b4acb26bb8e",
+  "result": "pass"
+ },
+ "text_update": "the change adds the source commit and path of each file's bytes, and a drafting time; nothing on cost, wakes or paid tools"
+}

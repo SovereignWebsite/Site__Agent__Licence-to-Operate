@@ -1,0 +1,62 @@
+{
+  "agent": "cl-2.infra@dinis",
+  "generation": 2,
+  "amendment": 1,
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16)",
+  "issued_at": "2027-01-01T10:24Z",
+  "state": "issued",
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.infra/gen2/licence.json",
+    "sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a"
+  },
+  "changes": [
+    {
+      "part": 1,
+      "adds": "one push to Site__Agent__Conductor dev",
+      "text": "One push, once: one signed commit on dev of SovereignWebsite/Site__Agent__Conductor that changes tools/after-compact.sh and nothing else, so that the file's SHA-256 is 42c496ef4242e51d6f2a0b6333edbd7881dd7b1f71be4a7f3d11cbc24b789719. Only after Dinis has said yes, naming this push, with the event id given to the issuer before the push; never main, never a force push, no other file. The power ends with that push. It then says at which commit the file is, so that the issuer can check it.",
+      "stands_on": "Pending: Dinis's yes naming the push into Site__Agent__Conductor. The bytes are those account C read with a yes (T-103 round, 31 December, about 20:01 UTC), as b.maestro reports.",
+      "source": "SovereignWebsite/Site__Agent__Infra e2205a1 site/factory/dinis-cruz/cl-2/drafts/after-compact/after-compact.sh"
+    },
+    {
+      "part": 2,
+      "adds": "one push to Site__Agent__Programme-Manager dev",
+      "text": "One push, once: one signed commit on dev of SovereignWebsite/Site__Agent__Programme-Manager that changes tools/after-compact.sh and nothing else, so that the file's SHA-256 is f0541d64603bdf61520cc1a8ea7c18dc44400db5154e9ef6f2f15d08f6bbf857. Only after Dinis has said yes, naming this push, with the event id given to the issuer before the push; never main, never a force push, no other file. The power ends with that push. It then says at which commit the file is, so that the issuer can check it.",
+      "stands_on": "Pending: Dinis's yes naming the push into Site__Agent__Programme-Manager. The bytes are those account C read with a yes (T-109.1, Site__Agent__Maestro 86c48f0), as b.maestro reports.",
+      "source": "SovereignWebsite/Site__Agent__Infra fbc8764 site/factory/dinis-cruz/cl-2/drafts/after-compact-status/after-compact.sh"
+    }
+  ],
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-1.draft.json",
+    "sha256": "a15876fbf49cc8f2b0271499c82f6a2d8adff94a9662be342ab8032e96e11845"
+  },
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "7315a916a87d88872de2ee0e2506d368b468b7540df306d2384e740f345f6a1b",
+      "source_commit": "16c41827c13c12466642f0de2eeb69155ebc03d4",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "e49a50d6e36d5e3e50629c7a4016f64b19c57a41d1aaf713881270e373315953",
+      "source_commit": "561b3c2abfda1ffa618f0f096198c70c1dca9e68",
+      "result": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "38424588cf3b1c0b2ac1b5a34a85eeb0e12abbb3b429acb1e26d10be18c5dc1a",
+      "source_commit": "dfde3429a408c491f6b3b15ac0eaed3bc7162f35",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "8c8a4dddfc9818b56d99c1430fa4ffab9f69687f11f9c0ee8d07561b05a36390",
+      "source_commit": "f0217760415468c534ba26f525c40df06932f232",
+      "result": "pass"
+    }
+  },
+  "r1": [
+    "Dinis Cruz, cl-2.infra's session (session_01Kw9UwDombdEfrXbwuCjcJY), 2027-01-01T10:22:50Z, event 6dc3f65b-2b17-8964-a718-3c1c1a7ba70e, typed on ios, read at source: 'Yes to the push of the repaired tools/after-compact.sh into Site__Agent__Conductor and into Site__Agent__Programme-Manager.' It names each push."
+  ],
+  "reviewer_notes": "cl-2.abp: after each push someone other than the author checks the file's hash on dev and that it prints only paths and public fingerprints; tell each repository's keeper. cl-2.jml: part 2 needs Site__Agent__Programme-Manager attached with push. The licence file it amends is unchanged; read the two together."
+}
