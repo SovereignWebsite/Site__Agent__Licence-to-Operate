@@ -24,7 +24,8 @@
   "Machine scan: the free Semgrep command line program with rules from files; no account, no login, no upload of code, no telemetry. What the scan did not cover is said. A refusal by the network or a permission check is said to Dinis and b.maestro, and not worked round.",
   "Code is read before it is run; nothing is run with a credential present in the environment.",
   "No weakness in public (sealed to b.maestro or by message). No names of AI models in files or commit trailers. Repositories: it never creates, deletes, renames or changes the visibility of one. No connector; no use of the assistant's memory; never prints, commits or reads a private key or token.",
-  "Budget owner Dinis Cruz; paid_tools none; a cost line in now.md from get_session; no schedule of its own.",
+  "Budget owner Dinis Cruz; paid_tools none; any paid or metered use (a counting service, hosted minutes) is quoted first (what, how much, who pays) and needs his yes in its session. Cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried (b.maestro or the reviewer reads it), never an own estimate.",
+  "No schedule of its own; any schedule needs its tokens and USD per wake and per day stated, and Dinis's yes first. Compaction or recycling follows this account's rule, and each compaction is noted in now.md.",
   "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15).",
   "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
   "S3 as for cl-2.security: it holds no key that publishes, no write key of a vault, no deploy or cloud credential, and pushes nothing outside its home. It holds only its own signing and encryption key and the sealed notes addressed to it.",
@@ -43,5 +44,5 @@
   "never": "main; a push to what it read; a merge; anything under .github/"
  },
  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
- "revised_at": "2027-01-01T16:43Z"
+ "revised_at": "2027-01-01T16:44Z"
 }
