@@ -13,7 +13,7 @@
   {
    "part": 1,
    "adds": "a trial outside its job sentence",
-   "text": "It may also build a trial of translation and of voice to text (Issues__Send #1384 and #1385). Trial only: made-up answers in place of any model's; no code that a model wrote or chose freely runs (a model's choice is only among steps that we wrote); no real call to a model and nothing paid; made-up files and people only; nothing goes live; cl-2.security has read the plan before the building starts. The trial's files stand in its own area, as its own files by pull request in Issues__Send, or on a branch of a repository its licence already names.",
+   "text": "It may also build a trial of translation (Issues__Send #1384). Trial only: made-up answers in place of any model's; no code that a model wrote or chose freely runs (a model's choice is only among steps that we wrote); no real call to a model and nothing paid; made-up files and people only; nothing goes live; cl-2.security has read the plan before the building starts. The trial's files stand in its own area, as its own files by pull request in Issues__Send, or on a branch of a repository its licence already names.",
    "stands_on": "cl-2.send.conductor's ask, 1 January 2027, for the one question b.maestro brings to Dinis. No yes of Dinis is claimed."
   }
  ],
