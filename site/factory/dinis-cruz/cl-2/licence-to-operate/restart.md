@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 1 Jan 11:45 UTC: security amendment 1 c5eff3fd (240fa73): jml, abp 7ec34f5a, accountant a41b070 pass; script check same (Security 7870638). Waits account C's signature, then Dinis's yes. abp guidance: changed tests in the set. Older hashes do not count.
+
 - 1 Jan 11:43 UTC: security amendment 1 c413d270 (b9b977d): jml, abp d9b95727, accountant 6be21fb pass; waits account C's review and yes, and Dinis's yes. Older hashes (c991f6bf, b8b92060) do not count.
 
 - 1 Jan 11:40 UTC: security amendment 1 b8b92060 (8b9c0f1): jml 19862ea, abp fc0b2388, accountant b5cd663 pass; waits account C's yes and review, and Dinis's yes.
