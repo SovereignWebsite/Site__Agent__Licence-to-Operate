@@ -1,0 +1,23 @@
+{
+ "status": "DRAFT amendment, not issued and not yet in review: asked by cl-2.send.conductor as a draft only. Needs: b.maestro's reading and the reader named; four reviews of this text, security from account C; account C's yes to the text, unless Dinis sets it aside by name; Dinis's yes; and the reader's own licence.",
+ "agent": "cl-2.security@dinis",
+ "generation": 13,
+ "amends": {
+  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.security/gen13/licence.json",
+  "sha256": "b97a8d1efdc840fd7da9d6b979f788277813c40123d874a455d479505f47bfbf"
+ },
+ "after": "licences/cl-2.security/gen13/amendments/1/amendment.json",
+ "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+ "drafted_at": "2027-01-01T16:40Z",
+ "changes": [
+  {
+   "part": 1,
+   "adds": "a second reader on account B for Send releases",
+   "replaces": "the words 'from another account' of S2 and of amendment 1, for the Send site, as one more way to meet them",
+   "text": "S2, for the Send site only (send.sgit.ai and api.send.sgit.ai). The second hand may also be a reader of account B in place of a reader from another account. That reader is a separate licensed session with its own signing key, whose job is confirmed by Dinis; it made none of what it reads and fixes none of it; it takes no direction on what to read from whoever made or releases the change; and it gives its answer without first reading cl-2.security's verdict on the same commit. Everything else of amendment 1 stands for it: the manifest, the start, the fixed set, its own choice of files, the whole reading, and what the public yes covers. Point (5) is read for the reader itself in place of its account: a part it made is named, and it is no second hand for it. The public yes also says that both hands are of account B. This stands until Dinis ends it by his word. It does not lapse with amendment 1: when amendment 1 lapses, such a reader reads the whole change, as S2 was first read.",
+   "stands_on": "Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 1 January 2027, events 74b9ab5e-4327-8121-a6bd-5eac46994cf0 (16:38:08Z) and d763dda3-9c36-8472-9fe7-13e87adb6756 (16:38:46Z), read at source: he says publishing should not depend on another account. These show what he wants; they are not a yes to this text."
+  }
+ ],
+ "not_changed": "riskmandate.ai, Site__Skills and the public vault keep the reader from another account. S1, S4, S5 stand. Dinis's release yes stays separate and last.",
+ "lost": "Both hands share one account: its limits, its keeper and perhaps its blind spots."
+}
