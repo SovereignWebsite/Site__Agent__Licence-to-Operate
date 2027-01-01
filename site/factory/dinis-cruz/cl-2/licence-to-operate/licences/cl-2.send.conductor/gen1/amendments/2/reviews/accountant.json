@@ -1,0 +1,30 @@
+{
+ "agent": "cl-2.send.conductor@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-01T16:59Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "27ab582",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-2.draft.json",
+  "sha256": "4e9129e66e2d9943fd7cba2432c5044b7b5db38bf72eb3a1a20a096b03630a9e"
+ },
+ "amends": {
+  "licence_sha256": "9d8f11e4440941734ac0e14258a366228405d9253367fff615056f7d9bdd75ea",
+  "checked": "matches licences/cl-2.send.conductor/gen1/licence.json"
+ },
+ "dinis": "cl-2.send.conductor's session, 1 January 2027 16:55:08Z, event 7db2ade4-a633-880a-b190-7e094bcfc4db ('Great, please keep releasing these up to v0.2.88'), read by me; the table of 16:52:51Z it follows not read by me",
+ "result": "pass",
+ "evidence": [
+  "A yes ahead of time for v0.2.86 to v0.2.88, ending 8 January 2027; no money, nothing under .github/. No new wake, paid tool or session; the cost is the turns of the releases."
+ ],
+ "conditions": [],
+ "guidance": [],
+ "previous_text": {
+  "commit": "c602cae",
+  "sha256": "f27049abc3bf940229a5dee75fcb729419abe67227082786fb8bd762d161cca3",
+  "result": "pass"
+ },
+ "text_update": "narrower: the stopped key is out, and a security yes withdrawn before the push stops the version; no cost change; result stands"
+}
