@@ -1,0 +1,23 @@
+{
+  "status": "DRAFT amendment, not issued: needs four reviews of this text",
+  "agent": "cl-2.send.issues@dinis",
+  "generation": 1,
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.issues/gen1/licence.json",
+    "sha256": "1befa440d97ceb6aa8338619091354fe6c169f9e0275f34a43801e6af81f96d8"
+  },
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2027-01-01T11:17Z",
+  "changes": [
+    {
+      "part": 1,
+      "adds": "maintainer of SovereignWebsite/Issues__Send",
+      "text": "It is the maintainer of SovereignWebsite/Issues__Send: it takes in the pull requests of others and pushes to its dev branch. Its own work, and every change under rules/, goes in only after cl-2.send.conductor has read the exact commit. Nothing under .github/ without Dinis's yes; never main, never a force push. For this repository only, this takes the place of the licence's limit to its own files by pull request, and of the yes in 'anything that goes live' for what a push to its dev publishes. The repository lets it in only once its key stands in rules/roles.json, which an agent of account A adds.",
+      "stands_on": "Dinis, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 1 January 2027 11:15:56Z, event eab56e2a-4377-83d1-ab16-85e1ec162b30, read at source: 'Yes agreed, ...', answering the question before it (11:11:22Z): 'Shall I make cl-2.send.issues the maintainer of the Send issues repository, with the Send conductor reading its own work and any rule changes first?'"
+    }
+  ],
+  "not_changed": "Nothing else in the licence or its amendment 1 changes.",
+  "reviews": {
+    "asked": "all four, of this text"
+  }
+}
