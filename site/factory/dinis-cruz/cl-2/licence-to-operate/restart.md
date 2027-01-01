@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 1 Jan 11:40 UTC: security amendment 1 b8b92060 (8b9c0f1): jml 19862ea, abp fc0b2388, accountant b5cd663 pass; waits account C's yes and review, and Dinis's yes.
+
 - 1 Jan 11:39 UTC: security amendment 1 c991f6bf withdrawn; new draft with account C's seven conditions (Maestro 84cd71c). Needs Dinis's yes (b.maestro asks), account C's yes to the text, four passes. Until then S2 as it is (whole change).
 
 - 1 Jan 11:37 UTC: ledger note send-s2-v0.2.81-82 (S2 not met for live v0.2.82; v0.2.81 not established; 1.41.39-41 unchecked; reader to be named by b.maestro). Security amendment 1 text stays as is (b.maestro: reader named per release); waits account C's word.
