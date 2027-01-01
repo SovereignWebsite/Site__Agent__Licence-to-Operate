@@ -1,0 +1,23 @@
+{
+  "status": "DRAFT amendment, not issued: needs Dinis's yes that names the repository, and four reviews of this text",
+  "agent": "cl-2.observability@dinis",
+  "generation": 1,
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.observability/gen1/licence.json",
+    "sha256": "38ef5f7715c5a519fc36dbfebbca39b54a20ec0b783e8991a604cad3120af2cd"
+  },
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2027-01-01T01:26Z",
+  "changes": [
+    {
+      "part": 1,
+      "adds": "push to dev of the observability template, as its keeper",
+      "text": "It is the keeper of SovereignWebsite/Site__Template__Observability and may push to its dev branch: each push only after cl-2.security's yes to the exact patch, with the tests green. A new counted name or field needs Dinis's yes to it by name. Never main, never a force push, no change under .github/. A site that uses the template takes a new version only by its own release.",
+      "stands_on": "Pending: Dinis's yes naming this repository. His words of 31 December 2026 17:39:23Z in b.maestro's session (event 29cca4ab-7616-852d-aa1b-60029e2b926f, read at source: 'And I'm now authorising you and cl-2 agents to push to dev') name no repository, and what was before him then concerned the take-over and the riskmandate.ai releases."
+    }
+  ],
+  "not_changed": "Nothing else in the licence or its amendment 1 changes.",
+  "reviews": {
+    "asked": "all four, once Dinis's yes is recorded"
+  }
+}
