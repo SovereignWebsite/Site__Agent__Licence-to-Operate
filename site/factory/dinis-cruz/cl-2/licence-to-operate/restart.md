@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 1 Jan 16:40 UTC: v0.2.85 (89845a51, 20 files): send.conductor asks Dinis 'Yes, release v0.2.85 without a reader from another account.' (enough for that one release). On the event: read at source, record a one-release exception in the ledger (start stays 568b0550). Asked too: second reader on account B from v0.2.86 (new amendment + licensed reader; draft only if Dinis wants it).
+
 - 1 Jan 14:34 UTC: to draft when the repository exists (b.maestro): amendment for cl-2.send.design as keeper of docs.send.sgit.ai (Dinis 'yes to the menu and docs', send.conductor's session, 14:33:33Z, event 9bf402e6-f01c-8985-bd4f-c2039d95f1e4, read at source; the question it answers still to read). Scope: dev of that repository only; each version cl-2.security's yes to the exact commit + green tests; Dinis's yes for first publication, anything under .github/, and (until he says otherwise) later versions; pictures and films only in one public vault after cl-2.security looked at the screens.
 
 - 1 Jan 13:28 UTC: v0.2.84 pushed (first of at most ten under the reading rule; it lapses 31 January). send.conductor's amendment 1 used up. Due 31 January: unread parts of v0.2.81/82 and account C's lines of v0.2.83.
