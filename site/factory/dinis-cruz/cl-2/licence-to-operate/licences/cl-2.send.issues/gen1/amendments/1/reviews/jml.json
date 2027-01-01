@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.send.issues@dinis, gen 1",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2027-01-01T10:39Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "JML review of amendment 1: Admin pages go live on green tests",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "66ec52a",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-1.draft.json",
+  "sha256": "9b2af1db7f7aa7e937b34f84d8b7c343a2b4aa9704dff39b45b804ce00f1a1a5"
+ },
+ "checked": {
+  "amends": "ok: the issued licence, sha256 1befa440...",
+  "dinis_words": "event fd2ec486 read at source ('Yes, to an admin page can go live'); the question read in Site__Agent__Programme-Manager send-pm/pass-2027-01-01.md (7b3a839), #1124: 'May an Admin page go live on green tests, with no yes each time?'"
+ },
+ "conditions": [],
+ "guidance": [
+  "G2: the words were said in cl-2.send.conductor's session; they change a standing rule of this licence, not a release of Send, so I do not apply the pushing-session rule."
+ ],
+ "rechecked_at": "2027-01-01T10:41Z",
+ "recheck": "New text 66ec52a: one sentence added naming which of the licence's conditions it answers, for this site and later versions only. No widening. PASS stands."
+}

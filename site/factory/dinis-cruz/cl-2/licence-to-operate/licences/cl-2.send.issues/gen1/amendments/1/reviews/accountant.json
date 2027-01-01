@@ -1,0 +1,30 @@
+{
+ "agent": "cl-2.send.issues@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-01T10:41Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "66ec52a",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-1.draft.json",
+  "sha256": "9b2af1db7f7aa7e937b34f84d8b7c343a2b4aa9704dff39b45b804ce00f1a1a5"
+ },
+ "amends": {
+  "licence_sha256": "1befa440d97ceb6aa8338619091354fe6c169f9e0275f34a43801e6af81f96d8",
+  "checked": "matches licences/cl-2.send.issues/gen1/licence.json"
+ },
+ "dinis": "cl-2.send.conductor's session, 1 January 2027 10:35:18Z, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644 ('Yes, to an admin page can go live'), read by me at source; the question's wording is as the text quotes b.maestro, not read by me",
+ "result": "pass",
+ "evidence": [
+  "Admin pages only, on green tests; anything that costs money or changes .github/ still needs Dinis's yes. No new wake, paid tool or session."
+ ],
+ "conditions": [],
+ "guidance": [],
+ "previous_text": {
+  "commit": "bb34e7f",
+  "sha256": "1b0f0e53185a503dbc0f3a3515b3571eeb7adcba62af8e29bfb99587de9fc021",
+  "result": "pass"
+ },
+ "text_update": "one sentence on which conditions this yes takes the place of, for this site after its first version; no cost change; result stands"
+}

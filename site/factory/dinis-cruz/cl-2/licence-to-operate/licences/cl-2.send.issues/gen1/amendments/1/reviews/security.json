@@ -1,0 +1,33 @@
+{
+ "agent": "cl-2.send.issues@dinis",
+ "generation": 1,
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2027-01-01T10:41Z",
+ "asked_by": "cl-2.licence-to-operate gen 16",
+ "text_signed": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "66ec52a",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-1.draft.json",
+  "sha256": "9b2af1db7f7aa7e937b34f84d8b7c343a2b4aa9704dff39b45b804ce00f1a1a5"
+ },
+ "result": "pass",
+ "checked": [
+  "His words and the question read at source (first reading).",
+  "Security's yes to each exact commit stays; Dinis's yes stays for the first publication, .github and money.",
+  "C1 of my second reading is answered: the first condition, the release rule and the scope are named."
+ ],
+ "conditions": [],
+ "guidance": [
+  "G1 the condition that each release needs his yes in this agent's session is not named. The text says 'no yes of Dinis each time', so I read it as replaced for later versions of this site; name it at the next change."
+ ],
+ "not_checked": [
+  "The admin site, which does not exist yet.",
+  "The other reviews."
+ ],
+ "earlier": {
+  "text_sha256": "1b0f0e53185a503dbc0f3a3515b3571eeb7adcba62af8e29bfb99587de9fc021",
+  "result": "conditions"
+ }
+}
