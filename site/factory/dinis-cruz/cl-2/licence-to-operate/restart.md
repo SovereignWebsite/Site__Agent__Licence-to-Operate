@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 1 Jan 10:27 UTC: ALL 17 Send licensed (conductor c384475, pm 8166dbd). Hooks live (Conductor 8a50ce5, PM 5989fb2); cl-2.infra amendment 1 used up. Open: infra amendment 2 (sk-29 live, Dinis's yes), observability amendment 2 (Dinis's yes), tool tidy-ups (own depths per hook, whole-word names, carry holdings_new/amends/open, --state in how_to_show) with a second reading.
+
 - 1 Jan 10:24 UTC: cl-2.infra amendment 1 issued (2f377c0; Dinis 10:22:50Z, event 6dc3f65b). When infra sends its two commits: check the two file hashes (42c496ef Conductor, f0541d64 Programme-Manager), then issue2.sh cl-2.send.conductor and cl-2.send.pm (R1 d9330e20; conductor draft is the 3f14c5f9 text, publish new reviews).
 
 - 23:55 UTC: crm amendment 1 issued (def785f). send.conductor: Dinis asked in its session (5b78deaa) for its licence to release; only the Conductor hook holds it (29838d01). Offered: send.dev releases, or hook pushed (cl-8.infra, or Dinis's yes for cl-2.infra's amendment 1 part 1). Issue conductor at once when 42c496ef is there.
