@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 1 Jan 12:00 UTC: account C signed fc17c9b4 pass (Maestro 1d564be). b.maestro asks Dinis (A) v0.2.83 exception (rule then counts from 7a9d7c72) and (B) fc17c9b4. On the event: read it at source, publish the four reviews, issue amendment 1 (licences/cl-2.security/gen13/amendments/1), record the exception in the ledger.
+
 - 1 Jan 11:54 UTC: security amendment 1 fc17c9b4 (3eec982): jml, abp 369e4ea8, accountant 5be858c pass; script follows (Security a38f242). Waits account C's signature, then Dinis's yes.
 
 - 1 Jan 11:53 UTC: ruling to b.maestro: S2 NOT met for Send v0.2.83 (7a9d7c72) even with cl-2.security's record (account C's lines have no second hand; long test lines; unread parts of v0.2.81/82 carried unchanged). Exception for one release is Dinis's. Security amendment 1 redrafted with tests sentence; older hashes do not count.
