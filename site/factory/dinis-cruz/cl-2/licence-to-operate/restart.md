@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 1 Jan 11:36 UTC: cl-2.security amendment 1 (c991f6bf, f775648): jml 071eeef and accountant 98de784 pass; waits ABP, account C's review and written word. jml's gap (no named second reader; first reader chooses what the second reads) sent to b.maestro.
+
 - 1 Jan 10:42 UTC: send.issues amendment 1 issued (941a150). Waiting only on Dinis: observability amendment 2, infra amendment 2 (also sk-29 live).
 
 - 1 Jan 10:40 UTC: send.conductor amendment 1 issued (96a8d94; v0.2.82-84). send.dev amendment dropped. send.issues amendment 1 (9b2af1db, 66ec52a) in review. observability amendment 2 waits for one yes in its session (counts + template push).
