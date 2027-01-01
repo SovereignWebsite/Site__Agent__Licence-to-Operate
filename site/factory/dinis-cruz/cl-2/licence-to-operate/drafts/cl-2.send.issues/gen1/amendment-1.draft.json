@@ -1,0 +1,23 @@
+{
+  "status": "DRAFT amendment, not issued: needs four reviews of this text",
+  "agent": "cl-2.send.issues@dinis",
+  "generation": 1,
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.issues/gen1/licence.json",
+    "sha256": "1befa440d97ceb6aa8338619091354fe6c169f9e0275f34a43801e6af81f96d8"
+  },
+  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+  "drafted_at": "2027-01-01T10:38Z",
+  "changes": [
+    {
+      "part": 1,
+      "adds": "Admin pages go live on green tests, with no yes each time",
+      "text": "A push that puts live a page of admin.send.sgit.ai needs all tests green on the exact commit, and no yes of Dinis each time and no security reading; each one is told to the issuer with its commit. Not under this: a page that asks for a key, stores or sends data, loads code from elsewhere or changes who can see something needs security's yes to the exact commit first; anything under .github/ or that costs money still needs Dinis's yes. Only admin.send.sgit.ai (SGit-AI/SGit-AI__Website__Send__Admin, once it exists); never main. It ends on his no, or when something is red live.",
+      "stands_on": "Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 1 January 2027 10:35:18Z, event fd2ec486-8b45-8cb5-9cc4-061ae07ce644, read at source: 'Yes, to an admin page can go live.' It answers the line of the page pass-2027-01-01.md, part c (Site__Agent__Programme-Manager, #1124), as b.maestro quotes it: 'May an Admin page go live on green tests, with no yes each time?'. The limits are b.maestro's proposal, narrower than the question."
+    }
+  ],
+  "not_changed": "Nothing else in the licence changes.",
+  "reviews": {
+    "asked": "all four, of this text"
+  }
+}
