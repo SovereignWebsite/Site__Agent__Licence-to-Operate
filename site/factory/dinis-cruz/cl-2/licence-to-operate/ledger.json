@@ -818,6 +818,12 @@
           "state": "issued",
           "state_at": "2027-01-01T10:41Z",
           "file": "licences/cl-2.send.issues/gen1/amendments/1/amendment.json"
+        },
+        {
+          "amendment": 2,
+          "state": "issued",
+          "state_at": "2027-01-01T11:20Z",
+          "file": "licences/cl-2.send.issues/gen1/amendments/2/amendment.json"
         }
       ]
     },

@@ -1,0 +1,31 @@
+{
+ "agent": "cl-2.send.issues@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-01T11:18Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "3b31107",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-2.draft.json",
+  "sha256": "97f8a2688d5c9ac880c7047f94b1a5f2e0f51f981b6320b48a3b339967103509"
+ },
+ "amends": {
+  "licence_sha256": "1befa440d97ceb6aa8338619091354fe6c169f9e0275f34a43801e6af81f96d8"
+ },
+ "dinis": "b.maestro's session, 1 January 2027 11:15:56Z, event eab56e2a-4377-83d1-ab16-85e1ec162b30 ('Yes agreed, ...'), and the question before it at 11:11:22Z, both read by me at source",
+ "result": "pass",
+ "evidence": [
+  "Maintainer of one repository: pushes to dev and takes in others' pull requests. No new wake, schedule, paid tool or session; budget and quote rules unchanged."
+ ],
+ "conditions": [],
+ "guidance": [
+  "The waiting pull requests (23, as b.maestro counts) cost turns: take them in batches and give the cost in the task's last comment."
+ ],
+ "previous_text": {
+  "commit": "0198add",
+  "sha256": "44faf6f985bc2819cbd5fbb66e274b67b9c08663182f19b86273aacff6265fdf",
+  "result": "pass"
+ },
+ "text_update": "names every yes it replaces, for this repository only; no cost change; result stands"
+}
