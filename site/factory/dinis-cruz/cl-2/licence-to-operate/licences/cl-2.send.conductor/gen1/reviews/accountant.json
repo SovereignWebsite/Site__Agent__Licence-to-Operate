@@ -9,9 +9,9 @@
  "result": "pass",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "bdbec42",
+  "commit": "b250274",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
-  "sha256": "cfb7158854d243c5f5f4b3268c8d44c7c4a6e4898322fee65a1c42f900eace79"
+  "sha256": "3f14c5f928e81cd984cf21225aee912845a82a4aea50c4618191bd667c387a7f"
  },
  "repository_checked": "Site__Agent__Conductor dev: cl-2/send.conductor/",
  "evidence": [
@@ -44,7 +44,7 @@
   "note": "the hourly (faster) wake is struck: two-hourly only unless Dinis names a faster one; narrower and cheaper; cost figures and his-no rule kept. Pass stands (hash checked)."
  },
  "text_update": {
-  "checked_at": "2026-12-31T20:00Z",
-  "change": "one line on commit trailers (bdbec42: whether a trailer may name the model is open with Dinis, no condition meanwhile); nothing in my scope changed; result stands"
+  "checked_at": "2027-01-01T00:01Z",
+  "change": "b250274: one line on who says whose turn a Send release is; no cost, wake or paid tool changed; result stands"
  }
 }

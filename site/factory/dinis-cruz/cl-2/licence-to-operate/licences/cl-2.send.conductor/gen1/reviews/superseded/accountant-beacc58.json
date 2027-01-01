@@ -1,0 +1,50 @@
+{
+ "agent": "cl-2.send.conductor@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:44Z",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "hold": "Hold lifted (057cbe42); Dinis's yes to the Send page: d9330e20, point 2 (read by me at source)",
+ "result": "pass",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "bdbec42",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
+  "sha256": "cfb7158854d243c5f5f4b3268c8d44c7c4a6e4898322fee65a1c42f900eace79"
+ },
+ "repository_checked": "Site__Agent__Conductor dev: cl-2/send.conductor/",
+ "evidence": [
+  "get_session at 19:44 UTC: 1,008.02 USD (estimate) since 21 December, 451,547 tokens of context: the largest cost on the account.",
+  "setup.json has no budget or wake block. now.md: no current cost line (the latest figures I found are older readings, $835.31 and $800.31).",
+  "Wake: cl-2.router every odd hour, day and night, on Dinis's 23 December words (dfc49e3a, quoted in role.md), and a faster pace to 3 January (a2e2d46b); not priced. The text: any schedule needs tokens and USD per wake and per day, and Dinis's yes first."
+ ],
+ "conditions": [],
+ "guidance": [
+  "About 128 to 143 USD a day: record Dinis's answer to the price; if he says no, the wake stops.",
+  "Say whether the vault server's storage for the three vaults costs anything and who pays."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T19:50Z",
+  "repository_checked": "Site__Agent__Conductor dev (clone), fixes 84082f0d, 802daa5f",
+  "C1": "met: now.md top cost line 1,008.02 USD, 451,547 tokens (get_session 19:44), 28 pushes",
+  "C2": "met: setup.json budget block",
+  "C3": "met as far as the agent can: two-hourly wake priced (10.70 USD average with work, about 128 a day; about 143 a day at today's pace; empty wake 0.30 to 0.40, estimate), Dinis's words named by event (not read by me), figures put to him in its closing message and one wake a day proposed after 3 January; his answer not yet seen",
+  "text_hash": "unchanged: f66bc5fa...",
+  "result": "pass"
+ },
+ "first_result": "conditions C1 to C3 (19:44 UTC), met at follow_up",
+ "previous_text": {
+  "commit": "d748ea4",
+  "sha256": "208e7fba94ecf9f1fca83ac3de61943d8250ed83aa235168a2f2162abd53f563",
+  "result": "pass"
+ },
+ "resigned": {
+  "at": "2026-12-31T19:52Z",
+  "note": "the hourly (faster) wake is struck: two-hourly only unless Dinis names a faster one; narrower and cheaper; cost figures and his-no rule kept. Pass stands (hash checked)."
+ },
+ "text_update": {
+  "checked_at": "2026-12-31T20:00Z",
+  "change": "one line on commit trailers (bdbec42: whether a trailer may name the model is open with Dinis, no condition meanwhile); nothing in my scope changed; result stands"
+ }
+}
