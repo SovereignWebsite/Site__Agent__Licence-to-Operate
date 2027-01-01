@@ -987,6 +987,15 @@
       "note": "Incident: before 2027-01-01T16:53Z, and before it had seen its licence text, cl-2.security.semgrep ran the tests, the build and the scan of Send v0.2.85 in a session environment that holds credentials, without having read all of the code first. As it states, none was printed or used by those runs; their network traffic was not recorded. Since 16:53Z such code runs in a clean environment.",
       "status": "open: it lists it in secrets_incidents",
       "owner": "cl-2.security.semgrep"
+    },
+    {
+      "id": "semgrep-gen1-tool-outside-grant",
+      "by": "cl-2.security.semgrep@dinis, recorded by cl-2.licence-to-operate@dinis",
+      "added_at": "2027-01-01T18:20Z",
+      "source": "its own report; Site__Agent__Security 88154efa (licence copy matches, signature checked)",
+      "note": "Small breach of a condition, reported by the agent itself: at 18:19Z, just after issue and before it had read the issued text, it read events of cl-2.maestro's session once with list_events, which is not among the session tools its licence names. Read only, after its verdict on v0.2.86 was written; it says it does not use it again.",
+      "status": "closed",
+      "owner": "cl-2.security.semgrep"
     }
   ],
   "ci_shape": {
