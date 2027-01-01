@@ -1,0 +1,21 @@
+{
+ "status": "DRAFT amendment, not in review: needs Dinis's yes and four reviews of this text",
+ "agent": "cl-2.send.llm@dinis",
+ "generation": 1,
+ "amendment": 2,
+ "amends": {
+  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.llm/gen1/licence.json",
+  "sha256": "57a6fdadc8958463168166b53ed47e7a147f56b9a5a248aeb5bccdfde0155f30"
+ },
+ "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+ "drafted_at": "2027-01-01T22:22Z",
+ "changes": [
+  {
+   "part": 1,
+   "adds": "a trial outside its job sentence",
+   "text": "It may also build a trial of translation and of voice to text (Issues__Send #1384 and #1385). Trial only: made-up answers in place of any model's; no code that a model wrote or chose freely runs (a model's choice is only among steps that we wrote); no real call to a model and nothing paid; made-up files and people only; nothing goes live; cl-2.security has read the plan before the building starts. The trial's files stand in its own area, as its own files by pull request in Issues__Send, or on a branch of a repository its licence already names.",
+   "stands_on": "cl-2.send.conductor's ask, 1 January 2027, for the one question b.maestro brings to Dinis. No yes of Dinis is claimed."
+  }
+ ],
+ "not_changed": "Every other condition stands, the release rule included."
+}

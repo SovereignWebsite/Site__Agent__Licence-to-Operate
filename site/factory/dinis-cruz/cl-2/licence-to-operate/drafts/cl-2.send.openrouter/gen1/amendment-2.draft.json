@@ -1,0 +1,21 @@
+{
+ "status": "DRAFT amendment, not in review: needs Dinis's yes and four reviews of this text",
+ "agent": "cl-2.send.openrouter@dinis",
+ "generation": 1,
+ "amendment": 2,
+ "amends": {
+  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.openrouter/gen1/licence.json",
+  "sha256": "71f5f82f2b6712da77858c1be09961c5e5298c4796c4b5b52a41406dd1750695"
+ },
+ "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+ "drafted_at": "2027-01-01T22:22Z",
+ "changes": [
+  {
+   "part": 1,
+   "adds": "a trial outside its job sentence",
+   "text": "It may also build a trial of steps chosen by a model from a list that we wrote and done by the browser, such as a chart from a table, renaming and resizing photos, and joining texts (Issues__Send #1386). Trial only: made-up answers in place of any model's; no code that a model wrote or chose freely runs (a model's choice is only among steps that we wrote); no real call to a model and nothing paid; made-up files and people only; nothing goes live; cl-2.security has read the plan before the building starts. The trial's files stand in its own area, as its own files by pull request in Issues__Send, or on a branch of a repository its licence already names.",
+   "stands_on": "cl-2.send.conductor's ask, 1 January 2027, for the one question b.maestro brings to Dinis. No yes of Dinis is claimed."
+  }
+ ],
+ "not_changed": "Every other condition stands, the release rule included."
+}
