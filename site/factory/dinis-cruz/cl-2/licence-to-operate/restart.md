@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 1 Jan 10:40 UTC: send.conductor amendment 1 issued (96a8d94; v0.2.82-84). send.dev amendment dropped. send.issues amendment 1 (9b2af1db, 66ec52a) in review. observability amendment 2 waits for one yes in its session (counts + template push).
+
 - 1 Jan 10:37 UTC: amendment 1 of send.dev (bce20741) and send.conductor (6d95da8a), yes ahead of time for v0.2.82-84, in review (accountant passed); issue by hand (as amend scripts) on four passes. b.maestro may ask for an amendment to send.issues (admin pages on green tests) after sending the question's words.
 
 - 1 Jan 10:27 UTC: ALL 17 Send licensed (conductor c384475, pm 8166dbd). Hooks live (Conductor 8a50ce5, PM 5989fb2); cl-2.infra amendment 1 used up. Open: infra amendment 2 (sk-29 live, Dinis's yes), observability amendment 2 (Dinis's yes), tool tidy-ups (own depths per hook, whole-word names, carry holdings_new/amends/open, --state in how_to_show) with a second reading.
