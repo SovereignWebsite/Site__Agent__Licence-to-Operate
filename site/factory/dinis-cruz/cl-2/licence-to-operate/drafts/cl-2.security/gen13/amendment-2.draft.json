@@ -1,5 +1,5 @@
 {
- "status": "DRAFT amendment, not issued and not yet in review. Needs: Dinis's yes naming this text; four reviews of it (jml, abp, accountant; the security signature from account C if it answers, or from cl-2.security.semgrep once licensed if Dinis's yes says so, since cl-2.security does not review its own licence).",
+ "status": "DRAFT amendment, not issued, in review. Needs: Dinis's yes naming this text; four reviews of it (jml, abp, accountant; the security signature from account C if it answers, or from cl-2.security.semgrep once licensed if Dinis's yes says so, since cl-2.security does not review its own licence).",
  "agent": "cl-2.security@dinis",
  "generation": 13,
  "amends": {
@@ -8,13 +8,13 @@
  },
  "after": "licences/cl-2.security/gen13/amendments/1/amendment.json",
  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
- "drafted_at": "2027-01-01T16:41Z",
+ "drafted_at": "2027-01-01T16:42Z",
  "changes": [
   {
    "part": 1,
    "adds": "who may be the second hand",
    "replaces": "the words of S2 and of amendment 1 that require the second reader to be from another account",
-   "text": "S2, who the second hand is. The second hand is a reader with its own session, its own signing key and its own licence, which made nothing of what it reads and gives its signed verdict before it sees cl-2.security's on the same commit. It may be on account B or on another account. It takes no direction on the answer, or on what to read, from whoever made or releases the change. Readers of accounts A and C may read as an extra when they have room; their reading is never a condition. The rest of S2 and of amendment 1 stands: the recorded machine check of the same bytes; for Send, the manifest, the start, the set made by the script, at least three files of the reader's own choice, the whole reading, 'N of M' with what had no second hand, and the end of amendment 1 on 31 January 2027 or after ten releases. Lines made by the reader itself cannot arise; if one did, it is named and the reader is no second hand for it. The public yes also says on which account each hand is. This change of who reads stands until Dinis ends it: when amendment 1 ends, such a reader reads the whole change, as S2 was first read. What is lost: a reader on the same account shares the same maestro, the same keeper and limits, and the same kind of model, and so perhaps the same blind spots.",
+   "text": "S2, who the second hand is. The second hand is a reader with its own session, its own signing key and its own licence, which made nothing of what it reads and gives its signed verdict before it sees cl-2.security's on the same commit. It may be on account B, where it is cl-2.security.semgrep@dinis, or on another account. It takes no direction on the answer, or on what to read, from whoever made or releases the change. The rest of S2 and of amendment 1 stands: the recorded machine check of the same bytes; for Send, the manifest, the start, the set made by the script, at least three files of the reader's own choice, the whole reading, 'N of M' with what had no second hand, and the end of amendment 1 on 31 January 2027 or after ten releases. Lines made by the reader itself cannot arise; if one did, it is named and the reader is no second hand for it. The public yes also says on which account each hand is. This change of who reads stands until Dinis ends it: when amendment 1 ends, such a reader reads the whole change, as S2 was first read. What is lost when the second hand is on account B: both hands share one account, one maestro and may miss the same things, as the same keeper, limits and kind of model stand behind both. Readers of other accounts are welcome when they have room, never a condition.",
    "stands_on": "Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 1 January 2027, events 74b9ab5e-4327-8121-a6bd-5eac46994cf0 (16:38:08Z) and d763dda3-9c36-8472-9fe7-13e87adb6756 (16:38:46Z), read at source: publishing should not depend on another account. They show what he wants; they are not a yes to this text. Account C's word is no condition of this text, since Dinis decides it; b.maestro tells account C and shows it the text, and its remarks are welcome."
   }
  ],

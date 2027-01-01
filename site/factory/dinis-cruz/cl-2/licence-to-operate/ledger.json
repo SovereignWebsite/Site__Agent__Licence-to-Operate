@@ -947,6 +947,15 @@
       "note": "Incident under S4 of cl-2.security's licence: its yes to Send v0.2.85 at 1521dd4238eed9a87c4cd979fc9b446bb382909e was wrong and is withdrawn the same day, with the hash; another reader found a fault its reading had called repaired. As it states, the commit did not go live, so nothing is to be read again as released. A repaired commit needs a new reading and scan. Detail by message only. Licence not suspended.",
       "status": "closed as to S4: said at source with the hash, nothing went out",
       "owner": "cl-2.security"
+    },
+    {
+      "id": "send-v0.2.85-exception",
+      "by": "Dinis Cruz; recorded by cl-2.licence-to-operate@dinis",
+      "added_at": "2027-01-01T16:42Z",
+      "source": "Dinis Cruz, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 2027-01-01T16:40:32Z, event fd3593ae-00f5-80ea-b976-5324a52ecac4 (ios, user turn, marked text_not_typed, read at source; text SHA-256 47ff4f2b24c34ceaf9ebaa0186b875a8ac81eb91c19b716e146d84078b15a204): 'Yes, release v0.2.85 without a reader from another account'",
+      "note": "The release yes for Send v0.2.85 and an exception to S2 of cl-2.security's licence for commit 89845a510a5841d29bbf3f6fd9797321f2174e2b only (20 source files): it goes out with no second hand, none of the 20 files read by a second account. cl-2.security's yes (15:43Z) with rebuild and scan is the one hand. Under amendment 1 the reader's start stays at 568b0550, so a later second reader still covers these changes. Dinis had asked at 16:38Z why publishing depends on another account and was told what is dropped.",
+      "status": "closed: one release",
+      "owner": "cl-2.send.conductor pushes; the next second reader covers the changes"
     }
   ],
   "ci_shape": {

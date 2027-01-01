@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 16:42 UTC 1 Jan: v0.2.85 yes+exception (fd3593ae, conductor's session) recorded. Security amendment 2 (account-neutral second hand) in review with jml, abp, accountant; new reader session_01Kw9UwFU2jyRSzEdEpPXf2J, its licence waits for its key. b.maestro asks Dinis one question.
+
 - 16:41 UTC 1 Jan: new reader cl-2.security.semgrep gen1 (start 6185bb8). Drafts: drafts/cl-2.security.semgrep/gen1 (fill key and session, then four reviews, security by cl-2.security; lane needs Dinis's yes) and security amendment 2 (account-neutral second hand; needs Dinis's yes and four reviews). v0.2.85: the exception sentence is still what releases it; the unlicensed reader's yes is an extra.
 
 - 1 Jan 16:40 UTC: v0.2.85 (89845a51, 20 files): send.conductor asks Dinis 'Yes, release v0.2.85 without a reader from another account.' (enough for that one release). On the event: read at source, record a one-release exception in the ledger (start stays 568b0550). Asked too: second reader on account B from v0.2.86 (new amendment + licensed reader; draft only if Dinis wants it).
