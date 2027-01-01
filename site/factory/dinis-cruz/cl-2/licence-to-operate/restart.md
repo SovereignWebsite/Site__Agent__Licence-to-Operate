@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 19:59 UTC 1 Jan: the two 'run the key paths' drafts are set aside, not issued (Dinis, 9d9d121f, 19:58Z). No licence line. Readers run such paths where cheap and report; no release held for that alone.
+
 - 18:40 UTC 1 Jan: drafts security amendment 3 (d13ee9f8) and security.semgrep amendment 1 (87999b50): run key paths before a yes; jml, abp, accountant pass; waits Dinis (b.maestro asks; security review settled by account C or set aside by name).
 
 - 17:00 UTC 1 Jan: send.conductor amendment 2 ISSUED (4e9129e6): v0.2.86-88 yes ahead of time; second reader still wanted per release.

@@ -1,11 +1,11 @@
 {
- "status": "DRAFT amendment, not issued: needs jml, abp and accountant, and Dinis's yes; neither of the two readers reviews a condition on its own work, so a security review comes from account C or is set aside by Dinis by name",
- "agent": "cl-2.security@dinis",
- "generation": 13,
- "amendment": 3,
+ "status": "SET ASIDE 2027-01-01T19:59Z, never issued: Dinis was asked and did not say yes to it (b.maestro's session, event 9d9d121f-26c2-82da-b21c-251e76d1c052, read at source).",
+ "agent": "cl-2.security.semgrep@dinis",
+ "generation": 1,
+ "amendment": 1,
  "amends": {
-  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.security/gen13/licence.json",
-  "sha256": "b97a8d1efdc840fd7da9d6b979f788277813c40123d874a455d479505f47bfbf"
+  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.security.semgrep/gen1/licence.json",
+  "sha256": "811ca748afcb8fa2ea98369af951ae05eb523c98b511d37f12f1e2548cdf5e63"
  },
  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
  "drafted_at": "2027-01-01T18:38Z",
