@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 1 Jan 11:53 UTC: ruling to b.maestro: S2 NOT met for Send v0.2.83 (7a9d7c72) even with cl-2.security's record (account C's lines have no second hand; long test lines; unread parts of v0.2.81/82 carried unchanged). Exception for one release is Dinis's. Security amendment 1 redrafted with tests sentence; older hashes do not count.
+
 - 1 Jan 11:45 UTC: security amendment 1 c5eff3fd (240fa73): jml, abp 7ec34f5a, accountant a41b070 pass; script check same (Security 7870638). Waits account C's signature, then Dinis's yes. abp guidance: changed tests in the set. Older hashes do not count.
 
 - 1 Jan 11:43 UTC: security amendment 1 c413d270 (b9b977d): jml, abp d9b95727, accountant 6be21fb pass; waits account C's review and yes, and Dinis's yes. Older hashes (c991f6bf, b8b92060) do not count.
