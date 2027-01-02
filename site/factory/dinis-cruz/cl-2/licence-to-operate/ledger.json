@@ -605,9 +605,10 @@
         },
         {
           "amendment": 3,
-          "state": "issued",
-          "state_at": "2027-01-02T01:33Z",
-          "file": "licences/cl-2.infra/gen2/amendments/3/amendment.json"
+          "state": "used up",
+          "state_at": "2027-01-02T01:59Z",
+          "file": "licences/cl-2.infra/gen2/amendments/3/amendment.json",
+          "note": "One push at 01:47 UTC 2 Jan 2027, Site__Tool__CRM dev 53801d6..691303803ff671a1832c596bed70a293d4991cc4 (three commits, nothing under .github/), the head cl-2.security signed (Site__Agent__Security releases/2027-01-02__crm-landing__69130380.json); live v0.1.317, commit 6913038, checked by the issuer."
         }
       ]
     },
