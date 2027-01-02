@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 2027-01-02 00:15 UTC: paid-calls amendments (openrouter a3 bb02f876, llm a3 bbba654d, tools a1 905d8366, 4fbb925) passed all four; wait Dinis's yes. Conductor drafts a31fe1e (crm gen12 fc58d728, google gen1 782c8b6f) wait their areas, reviews, Dinis's yes.
+
 - 2027-01-02T00:12Z : six Send amendments issued (a3c9c85) on 8deb710e. Keys: drafts openrouter a3, llm a3, tools a1 (10 USD) wait a yes naming agents, keys, limit. CRM and Google conductors: need lane-sentence yes, then rounds (b.maestro's list); no licence for either yet.
 
 - 22:33 UTC 1 Jan: when send.llm amendment 2 is issued, say in its reviewer_notes that the trials (PR 1395, 1404) already existed and that no plan was read before building (ledger note send-llm-trials-before-amendment).
