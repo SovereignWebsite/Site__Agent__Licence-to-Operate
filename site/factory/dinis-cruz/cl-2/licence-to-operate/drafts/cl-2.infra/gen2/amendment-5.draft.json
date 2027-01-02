@@ -12,7 +12,7 @@
  "conditions": [
   "Only on Dinis's yes in cl-2.infra's session to a question naming the five repositories, the .github/workflows/site.yml change and that the four sites go live, with the event id given to the issuer before the first push. The yes covers attaching the five repositories to that session with push.",
   "One push to each of five SovereignWebsite repositories, signed commits, dev branch (each list's own branch that its site is built from), never main, never a force push, no access or settings change, no pull-request.yml and no other file. The powers end with those pushes and lapse unused on 31 January 2027.",
-  "GitHub-Issues-FS: two commits on dev 4050281e5fb1ff3f9203df1ea61a0acd1a60b362 that are exactly the patch below (check.py, rules.json, tests/test.py). If dev has moved, nothing is pushed until cl-2.security has read it again.",
+  "GitHub-Issues-FS: two commits on dev 4050281e5fb1ff3f9203df1ea61a0acd1a60b362 that are exactly the patch below (check.py, rules.json, tests/test.py). If dev has moved, nothing is pushed until cl-2.security has read it again. Before that push, cl-2.security has said yes in a signed record to this exact patch on this base.",
   "Each list: .github/workflows/site.yml only, changing the check's commit id (one line); in Issues__CRM also --handover with the id of cl-2.crm.conductor's hand-over commit and a comment that the line stays.",
   "Before each list's push: the base is listed, and cl-2.security has said yes to that exact workflow change in a signed record.",
   "Within one hour. The Issues__CRM push comes only after cl-2.crm.conductor's two hand-over commits; if they cannot be made in that hour, it may follow later, once, with the same check commit.",
@@ -25,7 +25,8 @@
    "repository": "SovereignWebsite/GitHub-Issues-FS",
    "branch": "dev",
    "base": "4050281e5fb1ff3f9203df1ea61a0acd1a60b362",
-   "patch_sha256": "5742c36bc7681ae44d0112df3aadd392313da3339bb2dfaefe2e2f03a0586efe"
+   "patch_sha256": "5742c36bc7681ae44d0112df3aadd392313da3339bb2dfaefe2e2f03a0586efe",
+   "patch_held_by": "cl-2.infra, which gives it to cl-2.security and the other reviewers"
   },
   {
    "part": 2,
@@ -51,5 +52,6 @@
  "words_for_dinis": "Yes, cl-2.infra may put the patch for the check on the dev branch of SovereignWebsite/GitHub-Issues-FS, after a security reading, and let SovereignWebsite/Issues__CRM, SovereignWebsite/Issues__Send, SovereignWebsite/Issues__RiskMandate and SovereignWebsite/Issues__Skills take the new version in their .github/workflows/site.yml, within one hour, Issues__CRM after its hand-over commits, which goes live with each site; one push by cl-2.infra to each of the five repositories.",
  "reviews": {
   "asked": "all four, of this text"
- }
+ },
+ "revised_at": "2027-01-02T12:24Z"
 }
