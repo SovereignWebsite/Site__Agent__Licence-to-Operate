@@ -45,12 +45,12 @@
   "repository": "SovereignWebsite/Site__Agent__CRM",
   "settings": ".claude/settings.json",
   "scripts": [
-   "tools/after-compact.sh"
+   ".claude/hooks/after-compact.sh"
   ],
   "matcher": "compact"
  },
  "sources": [
   "Site__Agent__Maestro account-b/starts/2027-01-02__crm-conductor-builds-again.md"
  ],
- "revised_at": "2027-01-02T00:20Z"
+ "revised_at": "2027-01-02T00:22Z"
 }
