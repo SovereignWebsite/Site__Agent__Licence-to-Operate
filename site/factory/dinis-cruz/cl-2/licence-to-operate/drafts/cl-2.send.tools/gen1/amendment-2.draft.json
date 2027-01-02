@@ -1,0 +1,30 @@
+{
+ "status": "DRAFT amendment, not issued: waits for Dinis's yes; reviews are asked when cl-2.send.conductor brings the question",
+ "agent": "cl-2.send.tools@dinis",
+ "generation": 1,
+ "amends": {
+  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.tools/gen1/licence.json",
+  "sha256": "919f188e0a42d2e75cc10d8ce5fb158b2de504daf897bb600d9e29c8d67b5304"
+ },
+ "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+ "drafted_at": "2027-01-02T09:11Z",
+ "why": "cl-2.send.conductor's proposal of free tools on Send (Issues__Send #1388): pages under /tools/ of Send are outside cl-2.send.tools's job.",
+ "conditions": [
+  "Only on Dinis's yes to a question naming this work and cl-2.send.tools, with the event id given to the issuer.",
+  "Patches for the pages under /tools/ of the Send site only, for a task cl-2.send.conductor gives. No other page of Send, nothing under .github/.",
+  "It pushes nothing to any repository of Send. A patch stands in its own area or goes by pull request as its own file in Issues__Send, and is handed to cl-2.send.dev or cl-2.send.drive, who join it under their own licences.",
+  "cl-2.security reads each patch, at the exact bytes, before it is joined into a version.",
+  "Made-up files only; no paid call and no key by this amendment. Nothing goes live by it.",
+  "Nothing else in cl-2.send.tools's licence changes."
+ ],
+ "changes": [
+  {
+   "part": 1,
+   "adds": "patches for the pages under /tools/ of Send",
+   "text": "It may make patches for the pages under /tools/ of the Send site, under the conditions above."
+  }
+ ],
+ "reviews": {
+  "asked": "not yet"
+ }
+}
