@@ -602,6 +602,12 @@
           "state": "issued",
           "state_at": "2027-01-01T10:24Z",
           "file": "licences/cl-2.infra/gen2/amendments/1/amendment.json"
+        },
+        {
+          "amendment": 3,
+          "state": "issued",
+          "state_at": "2027-01-02T01:33Z",
+          "file": "licences/cl-2.infra/gen2/amendments/3/amendment.json"
         }
       ]
     },

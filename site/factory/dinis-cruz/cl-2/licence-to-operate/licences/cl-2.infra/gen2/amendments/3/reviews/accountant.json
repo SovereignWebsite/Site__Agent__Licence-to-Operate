@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.infra@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "amends": {
+  "licence_sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a",
+  "checked": "matches licences/cl-2.infra/gen2/licence.json"
+ },
+ "checked_at": "2027-01-02T00:27Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "267742b",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-3.draft.json",
+  "sha256": "87d80df7c9d1bb2edb76c8d34efc2c3952ba9d5b5016db30a72b3dd09e0a0fc7"
+ },
+ "dinis": "no yes yet; the text puts the words to him",
+ "result": "pass",
+ "evidence": [
+  "One push to an existing site's dev branch, once. The text says no monthly cost; it adds no new resource, wake, paid tool or session. The cost is turns of cl-2.infra and of the security reading.",
+  "Not checked by me: what Site__Tool__CRM's pipeline deploys to, the patch and the test results."
+ ],
+ "conditions": [],
+ "guidance": []
+}
