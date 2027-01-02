@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+**2 Jan 02:24Z:** infra amendment 4 (3555f585, da21870; second CRM landing) has four passes (jml, abp bfc780e, security 1538705, accountant); waits Dinis yes in infra's session, then issue as amendments/4 (pattern scratchpad amend_infra3.sh).
+
 **2 Jan 01:33Z:** infra amendment 3 ISSUED (87d80df7; Dinis 'Yes' 9a31bad2): one CRM landing, live; security's yes to the head still to come before the push.
 
 **2 Jan 00:32Z:** b.maestro asks: when adding Dinis's event to the CRM conductor and builder drafts, also add the condition 'gives up no copy of a key that may be the last before its keeper has confirmed the key opens' (that round re-signs anyway).
