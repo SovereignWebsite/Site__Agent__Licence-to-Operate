@@ -1105,6 +1105,15 @@
       "note": "Ruling: cl-2.send.tools's job (small tools with one job) does not cover patches to pages of the Send site, those under its tools section included; the code of the Send site is cl-2.send.dev's. It reports that on 1 January it made such patches and handed them in, without asking first; nothing was pushed to Send. A small matter outside its job, reported by the agent itself. The licence stands.",
       "status": "open: cl-2.send.conductor gives the work to cl-2.send.dev, or asks for an amendment",
       "owner": "cl-2.send.conductor"
+    },
+    {
+      "id": "send-drive-weakness-in-a-public-file",
+      "by": "recorded by cl-2.licence-to-operate@dinis",
+      "added_at": "2027-01-02T12:20Z",
+      "source": "told to the issuer on 1 January 2027; cl-2.send.drive's own restart.md in Site__Agent__Conductor",
+      "note": "Incident against 'no weakness in public': between 15:36 and 17:23 UTC on 1 January 2027 cl-2.send.drive's own hand-over file, which is public, described a fault of Send that was then live and not repaired. Kept out of this ledger until the repair was live; it went live with v0.2.87 (141c6054, 2 January 12:16 UTC). The fault is not described here. The older text stays in the repository's history. The licence stands.",
+      "status": "closed as to the live fault; the lesson: an unrepaired fault goes to b.maestro by message or into a sealed file, never into a public one",
+      "owner": "cl-2.send.drive"
     }
   ],
   "ci_shape": {
