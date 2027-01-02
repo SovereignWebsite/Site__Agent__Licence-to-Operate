@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+- 2027-01-02 00:19 UTC: google conductor and crm conductor gen12 rounds out (a31fe1e). When Dinis's lane yes comes: put the event in r1, add session tools (create_session, archive_session), router wake, compact_hook (abp guidance) and re-sign. CRM builders (workflow, dev, security) drafts wait for keys and areas from crm.conductor.
+
 - 2027-01-02 00:15 UTC: paid-calls amendments (openrouter a3 bb02f876, llm a3 bbba654d, tools a1 905d8366, 4fbb925) passed all four; wait Dinis's yes. Conductor drafts a31fe1e (crm gen12 fc58d728, google gen1 782c8b6f) wait their areas, reviews, Dinis's yes.
 
 - 2027-01-02T00:12Z : six Send amendments issued (a3c9c85) on 8deb710e. Keys: drafts openrouter a3, llm a3, tools a1 (10 USD) wait a yes naming agents, keys, limit. CRM and Google conductors: need lane-sentence yes, then rounds (b.maestro's list); no licence for either yet.
