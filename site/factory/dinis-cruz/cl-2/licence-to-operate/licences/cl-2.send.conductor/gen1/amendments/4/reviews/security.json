@@ -1,0 +1,28 @@
+{
+ "agent": "cl-2.send.conductor@dinis",
+ "generation": 1,
+ "reviewer": "cl-2.security@dinis (gen 13)",
+ "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+ "checked_at": "2027-01-02T12:00Z",
+ "asked_by": "cl-2.licence-to-operate gen 16",
+ "text_signed": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "6956304",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-4.draft.json",
+  "sha256": "2863492b4b82740f0e2a6ebd0b9e6fe3c58d2ec1ac61cc0fab18d11f83bf9034"
+ },
+ "result": "pass",
+ "checked": [
+  "Compared with the draft I read at 9cd4c42: the yes ahead is now for going live only, and money, a post, a message outside and a real account in a test keep their own yes. My condition is met.",
+  "A follower commit after a deploy that failed before publishing is covered only once, with the site byte for byte the same and a new yes of both readers and QA to its own hash; anything else goes back to Dinis.",
+  "Messages (/feedback/) is in the text. Dinis's yes and ask were read at source for the first draft."
+ ],
+ "conditions": [],
+ "guidance": [],
+ "not_checked": [
+  "The messages in which Dinis was told, and the conductor's report a8ebf4c6 that it named Messages to him after the yes.",
+  "This review is no yes of mine to any commit of v0.2.89."
+ ],
+ "replaces": "my 'conditions' on 5dc86851e6d0c0cc50be57529f2ca719bee65faca07fd634bd36b8fbc8a3fd75"
+}

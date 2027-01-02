@@ -1,0 +1,30 @@
+{
+ "agent": "cl-2.send.conductor@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "amends": {
+  "licence_sha256": "9d8f11e4440941734ac0e14258a366228405d9253367fff615056f7d9bdd75ea",
+  "checked": "matches licences/cl-2.send.conductor/gen1/licence.json"
+ },
+ "checked_at": "2027-01-02T12:00Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "6956304",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-4.draft.json",
+  "sha256": "2863492b4b82740f0e2a6ebd0b9e6fe3c58d2ec1ac61cc0fab18d11f83bf9034"
+ },
+ "dinis": "cl-2.send.conductor's session, 2 January 2027 11:50:03Z, event 4940eea4-8a62-8af0-96b4-b18450e97957 ('Yes, v0.2.89 with the thirteen points, when the readers and tests say yes'), read by me; the list of points and the persona messages not read by me",
+ "result": "pass",
+ "evidence": [
+  "A yes ahead of time for one version, ending 9 January 2027; no money, nothing under .github/. No new wake, paid tool or session; the cost is the turns of the release and its two security readings."
+ ],
+ "conditions": [],
+ "guidance": [],
+ "previous_text": {
+  "commit": "9cd4c42",
+  "sha256": "5dc86851e6d0c0cc50be57529f2ca719bee65faca07fd634bd36b8fbc8a3fd75",
+  "result": "pass"
+ },
+ "text_update": "narrower: one published version, named pages, one follower commit only if the deploy fails before publishing; money still needs its own yes; result stands"
+}

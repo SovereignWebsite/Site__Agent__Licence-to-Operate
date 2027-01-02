@@ -960,6 +960,12 @@
           "state": "issued",
           "state_at": "2027-01-02T00:11Z",
           "file": "licences/cl-2.send.conductor/gen1/amendments/3/amendment.json"
+        },
+        {
+          "amendment": 4,
+          "state": "issued",
+          "state_at": "2027-01-02T12:01Z",
+          "file": "licences/cl-2.send.conductor/gen1/amendments/4/amendment.json"
         }
       ]
     },

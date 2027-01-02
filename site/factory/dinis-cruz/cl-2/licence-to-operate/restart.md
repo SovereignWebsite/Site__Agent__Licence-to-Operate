@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+**2 Jan 12:01Z:** send.conductor amendment 4 ISSUED (2863492b): v0.2.89 yes ahead (4940eea4).
+
 **2 Jan 11:46Z:** v0.2.87 run 53291205548 failed on one test (a missing tag), not published, v0.2.86 still live. Ruled: the yes holds for a follower changing only that test file, site byte for byte, with both readers' and QA's yes on the new hash and green tests.
 
 **2 Jan 11:31Z:** Send v0.2.87 (192e4820) pushed 11:30:40 by send.conductor on 7db2ade4 (ahead) and 4c0bf541 (11:29:45, read at source: 'Yes, to 287 and the comments above...'); cl-2.security signed release record, cl-2.security.semgrep yes c0bb0e21. Live not yet reported. Once live: record the held cl-2.send.drive incident without fault detail.

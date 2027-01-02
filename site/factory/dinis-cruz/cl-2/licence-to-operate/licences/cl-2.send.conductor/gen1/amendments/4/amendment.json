@@ -1,0 +1,54 @@
+{
+  "agent": "cl-2.send.conductor@dinis",
+  "generation": 1,
+  "amendment": 4,
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16)",
+  "issued_at": "2027-01-02T12:01Z",
+  "state": "issued",
+  "amends": {
+    "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.conductor/gen1/licence.json",
+    "sha256": "9d8f11e4440941734ac0e14258a366228405d9253367fff615056f7d9bdd75ea"
+  },
+  "changes": [
+    {
+      "part": 1,
+      "adds": "a yes ahead of time for v0.2.89",
+      "text": "For v0.2.89 of Send only, Dinis's yes given before the commit exists counts as the yes that the release rule asks for, for one published version, on the exact last commit: cl-2.security's yes and cl-2.security.semgrep's yes on that commit (one withdrawn before the push stops the version), QA's yes, and all tests green, and only after v0.2.88 is live and looked at. The version holds the thirteen points Dinis was shown and the persona name in place of two random words on the sign-in page (/login/) and on Messages (/feedback/), with the sentence that a key is free and can be replaced; notes and the readers' repairs come with them. Nothing under .github/, no money; what is not on that list, or what a visitor would not expect from it, goes back to Dinis for a yes of its own. If the deploy fails before anything is published, one follower commit that changes only what the failure needs, with the site byte for byte the same, is covered, once both readers and QA have said yes to its own hash and the tests are green; a repair that changes the site, or anything after a publication, goes back to Dinis. It ends on his no, when something is red live, and on 9 January 2027 at 11:50Z. The release is still told to the issuer with the event ids and the commit. For this version only, and for going live only, this answers the yes of Dinis asked in the first condition, in the release rule and in the condition that each release needs his yes in this session; money, a post, a message to anybody outside and a real account in a test still need their own yes.",
+      "stands_on": "Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 2 January 2027 11:50:03Z, event 4940eea4-8a62-8af0-96b4-b18450e97957, read at source: 'Yes, v0.2.89 with the thirteen points, when the readers and tests say yes' (the same message answers a second question that is not part of this). The thirteen points were shown to him at 10:30:40Z (read at source) and are kept word for word enough in Site__Agent__Conductor dfa696d04, site/factory/dinis-cruz/cl-2/send.conductor/told-dinis__v0.2.86-to-88.md. The persona name on the sign-in page and the sentence about a free key were told at 11:42:22Z (read at source), after his own ask at 11:29:45Z (event 4c0bf541-456e-864f-b909-af6f0996d91e). The Messages page (/feedback/) was not named to him in what the issuer read; it stands on that ask, for the name only, and the conductor names it to him before the push (it reports it did so after the yes, Site__Agent__Conductor a8ebf4c6)."
+    }
+  ],
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-4.draft.json",
+    "sha256": "2863492b4b82740f0e2a6ebd0b9e6fe3c58d2ec1ac61cc0fab18d11f83bf9034"
+  },
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "bbdad0e1b7d99e807ac20dfcedc0ab311ffb2c2a22fb1a81b68fee7c956265de",
+      "source_commit": "a72c157591d410aa8303e01633783938e61558d6",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "cf27496e2ba682a40eef6e10633df3cdb1163b012152fbb960b26eab05f60c2d",
+      "source_commit": "fa74dd48a4adb745067ad4a680614576a9e1c020",
+      "result": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "7260d335d649f5921b7498e03dd0a8d837ed951908919bb9568d7b5189e386fd",
+      "source_commit": "1d7b13dbe671f05e5d138018b87fe66bdfbcb138",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "8666244211f447843cbb3cd1e06635066474334f7f4b27e65e73fbed2e9d27bb",
+      "source_commit": "363a45271ff4b623af6473937fa5b6adc1a85b20",
+      "result": "pass"
+    }
+  },
+  "r1": [
+    "Dinis Cruz, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 2027-01-02T11:50:03Z, event 4940eea4-8a62-8af0-96b4-b18450e97957 (ios, user turn, read at source): the part of the message that answers this is 'Yes, v0.2.89 with the thirteen points, when the readers and tests say yes'"
+  ],
+  "reviewer_notes": "cl-2.abp: points 1, 3 and 9 touch how keys are kept or stopped, so each security reader runs those paths before its yes. The Messages page is named to Dinis before the push (the conductor reports it did so)."
+}
