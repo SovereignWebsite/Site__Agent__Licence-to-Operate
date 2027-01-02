@@ -1,0 +1,24 @@
+{
+ "agent": "cl-2.send.llm@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-01T22:28Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "04fa8b8",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.llm/gen1/amendment-1.draft.json",
+  "sha256": "d578682462eb71fe506f25daf56b7f8f25c10e1e0a86eda84d9545a71ca90c66"
+ },
+ "amends": {
+  "licence_sha256": "57a6fdadc8958463168166b53ed47e7a147f56b9a5a248aeb5bccdfde0155f30",
+  "checked": "matches licences/cl-2.send.llm/gen1/licence.json"
+ },
+ "dinis": "no yes of Dinis is claimed by the text",
+ "result": "pass",
+ "evidence": [
+  "Which model names may be written as facts: no cost, wake, paid tool or session."
+ ],
+ "conditions": [],
+ "guidance": []
+}

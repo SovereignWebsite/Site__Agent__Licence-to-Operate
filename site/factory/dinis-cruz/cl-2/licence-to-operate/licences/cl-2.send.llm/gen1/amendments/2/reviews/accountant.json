@@ -1,0 +1,26 @@
+{
+ "agent": "cl-2.send.llm@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-01T22:28Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "04fa8b8",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.llm/gen1/amendment-2.draft.json",
+  "sha256": "6cc158124890d21b5a32f04795588cae7502162d2e6e1d74e73794749012681c"
+ },
+ "amends": {
+  "licence_sha256": "57a6fdadc8958463168166b53ed47e7a147f56b9a5a248aeb5bccdfde0155f30",
+  "checked": "matches licences/cl-2.send.llm/gen1/licence.json"
+ },
+ "dinis": "no yes of Dinis is claimed by the text",
+ "result": "pass",
+ "evidence": [
+  "A trial with made-up answers: no real model call, nothing paid, nothing live, no new wake or session; the only cost is turns."
+ ],
+ "conditions": [],
+ "guidance": [
+  "The trial has no stated size: give its cost from get_session when it is shown, before more is built on it."
+ ]
+}
