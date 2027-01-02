@@ -1,0 +1,48 @@
+{
+ "status": "DRAFT amendment, not issued: needs four reviews of this text and Dinis's yes",
+ "agent": "cl-2.infra@dinis",
+ "generation": 2,
+ "amends": {
+  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.infra/gen2/licence.json",
+  "sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a"
+ },
+ "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+ "drafted_at": "2027-01-02T00:27Z",
+ "why": "Three CRM changes wait to land and cl-2.infra's licence does not cover SovereignWebsite/Site__Tool__CRM.",
+ "conditions": [
+  "Only on Dinis's yes in cl-2.infra's session, naming Site__Tool__CRM dev, the three changes and that the push puts them live, with the event id given to the issuer before the push. The yes covers attaching Site__Tool__CRM to that session with push.",
+  "A push to dev of Site__Tool__CRM is a release: its pipeline deploys to crm.tool.sovereignweb.site.",
+  "SovereignWebsite/Site__Tool__CRM, branch dev only, one push of three signed commits on dev 53801d67231233b25f59ae4d836972bdba534f79, in the order below; never main, never another branch, never a force push, nothing under .github/, no access or settings change. The power ends with that push.",
+  "Before the push: the tests are green on the exact head to be pushed, and cl-2.security has said yes to that exact commit in a signed record. Readings by cl-2.crm.security of the original commits are reported with it and do not replace this.",
+  "If dev has moved, it rebases, checks each change is the same, runs the tests again and gets the yes on the new head. A change that is no longer the same is not pushed.",
+  "After the push it checks that the pipeline passed and the live site serves the new version, and says so. A failed pipeline or a broken live page is told to Dinis and b.maestro at once; a revert needs Dinis's words.",
+  "No monthly cost. Nothing else in cl-2.infra's licence changes."
+ ],
+ "changes": [
+  {
+   "part": 1,
+   "what": "row 44: next-step due dates in Open tasks",
+   "source": "original commit 86fe600, rebased by cl-2.infra as 84881f6 (as cl-2.infra gives them)",
+   "readings": "cl-2.crm.security PASS a354e9b, as cl-2.infra reports"
+  },
+  {
+   "part": 2,
+   "what": "row 45: changes to test waits only",
+   "source": "original commit 2360a17, rebased by cl-2.infra as 6d607f9 (as cl-2.infra gives them)",
+   "readings": "cl-2.crm.security PASS aec2c5e, as cl-2.infra reports"
+  },
+  {
+   "part": 3,
+   "what": "the mail link",
+   "patch": {
+    "source": "SovereignWebsite/Site__Agent__Conductor 273b6c36 site/factory/dinis-cruz/cl-2/crm/patches/2027-01-02__ML1-mail-link.patch",
+    "sha256": "33d10a7579569e939561ec7b6a4fcbfcf80023c964ac361f84b8ef8d7e7c2f35"
+   },
+   "readings": "cl-2.security read it (Site__Agent__Security 4b97978); the signed yes of the condition above is still needed"
+  }
+ ],
+ "words_for_dinis": "Yes, cl-2.infra may land in Site__Tool__CRM, on dev, which puts it live at crm.tool.sovereignweb.site: rows 44 and 45 and the mail link (patch 33d10a75), once, after their reviews and green tests.",
+ "reviews": {
+  "asked": "all four, of this text"
+ }
+}
