@@ -1,0 +1,21 @@
+{
+ "status": "DRAFT amendment, not issued: needs four reviews of this text",
+ "agent": "cl-2.send.conductor@dinis",
+ "generation": 1,
+ "amends": {
+  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.conductor/gen1/licence.json",
+  "sha256": "9d8f11e4440941734ac0e14258a366228405d9253367fff615056f7d9bdd75ea"
+ },
+ "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+ "drafted_at": "2027-01-02T11:51Z",
+ "changes": [
+  {
+   "part": 1,
+   "adds": "a yes ahead of time for v0.2.89",
+   "text": "For v0.2.89 of Send only, Dinis's yes given before the commit exists counts as the yes that the release rule asks for, once, on the exact last commit: cl-2.security's yes and cl-2.security.semgrep's yes on that commit (one withdrawn before the push stops the version), QA's yes, and all tests green, and only after v0.2.88 is live and looked at. The version holds the thirteen points Dinis was shown and the persona name in place of two random words, with the sentence that a key is free and can be replaced; notes and the readers' repairs come with them. Nothing under .github/, no money; what is not on that list, or what a visitor would not expect from it, goes back to Dinis for a yes of its own. It ends on his no, when something is red live, and on 9 January 2027 at 11:50Z. The release is still told to the issuer with the event ids and the commit. For this version only, this answers the yes of Dinis asked in the first condition, in the release rule and in the condition that each release needs his yes in this session.",
+   "stands_on": "Dinis, cl-2.send.conductor's session (session_01Kw9UwCZhyz7xjcztF63RSX), 2 January 2027 11:50:03Z, event 4940eea4-8a62-8af0-96b4-b18450e97957, read at source: 'Yes, v0.2.89 with the thirteen points, when the readers and tests say yes' (the same message answers a second question that is not part of this). The thirteen points were shown to him at 10:30:40Z (read at source) and are kept word for word enough in Site__Agent__Conductor dfa696d04, site/factory/dinis-cruz/cl-2/send.conductor/told-dinis__v0.2.86-to-88.md. The persona name on the sign-in page and the sentence about a free key were told at 11:42:22Z (read at source), after his own ask at 11:29:45Z (event 4c0bf541-456e-864f-b909-af6f0996d91e). The Messages page (/feedback/) was not named to him in what the issuer read; it stands on that ask, for the name only, and the conductor names it to him before the push."
+  }
+ ],
+ "not_changed": "Nothing else in the licence changes; from v0.2.90 the release rule stands as before.",
+ "after": "licences/cl-2.send.conductor/gen1/amendments/2/amendment.json"
+}
