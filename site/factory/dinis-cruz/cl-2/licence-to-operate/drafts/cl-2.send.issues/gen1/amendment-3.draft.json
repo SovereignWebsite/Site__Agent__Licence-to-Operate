@@ -11,8 +11,8 @@
  "why": "SovereignWebsite/Issues__CRM has one maintainer and its key is lost; the proposed hand-over (Site__Agent__Conductor c379d02e) names cl-2.send.issues as spare maintainer.",
  "conditions": [
   "Only on Dinis's yes in cl-2.infra's session to the hand-over words that name cl-2.send.issues as spare, with the event id given to the issuer.",
-  "SovereignWebsite/Issues__CRM: it may be listed as spare maintainer in rules/. It signs and pushes a change to rules/roles.json there (with the entry in rules/ that says why) only when cl-2.crm.conductor's key is lost or changes, to put that conductor's next key or successor in, on the ask of Dinis or of cl-2.maestro quoting it; it tells Dinis and the issuer each time.",
-  "No daily work there, no other file, never main, never a force push, nothing under .github/.",
+  "SovereignWebsite/Issues__CRM: it may be listed as spare maintainer in rules/. It signs and pushes a change there only when cl-2.crm.conductor's key is lost or changes, to put that conductor's next key or successor in and take the lost or old key out, on Dinis's ask, or on cl-2.maestro quoting Dinis's ask with its event id; it tells Dinis and the issuer each time.",
+  "Only two files of Issues__CRM: rules/roles.json and rules/exceptions.json (the entry that says why). dev only, never main, never a force push, nothing under .github/, no daily work there.",
   "Its own key, named in its licence; a changed key of its own takes a new round.",
   "Nothing else in cl-2.send.issues's licence changes."
  ],
@@ -20,10 +20,14 @@
   {
    "part": 1,
    "adds": "spare maintainer of Issues__CRM",
-   "text": "It may be the spare maintainer of SovereignWebsite/Issues__CRM, under the conditions above."
+   "text": "It may be the spare maintainer of SovereignWebsite/Issues__CRM, under the conditions above. Its push_covered gains SovereignWebsite/Issues__CRM dev, rules/roles.json and rules/exceptions.json only."
   }
  ],
  "reviews": {
   "asked": "all four, of this text"
- }
+ },
+ "push_covered_adds": [
+  "SovereignWebsite/Issues__CRM dev, rules/roles.json and rules/exceptions.json only, as the conditions say"
+ ],
+ "revised_at": "2027-01-02T12:17Z"
 }
