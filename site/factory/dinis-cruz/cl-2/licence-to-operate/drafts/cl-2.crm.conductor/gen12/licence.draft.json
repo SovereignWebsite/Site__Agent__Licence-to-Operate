@@ -8,7 +8,7 @@
  "agent_key": {
   "repository": "SovereignWebsite/Site__Agent__Conductor",
   "file": "site/keys/cl-2.crm.conductor.json",
-  "commit": "185e108",
+  "commit": "43cb1e9",
   "signing_fingerprint": "sha256:5c8dedb3cf4f3b93",
   "encryption_fingerprint": "sha256:18b5337bf403916b"
  },
@@ -30,8 +30,9 @@
  "conditions": [
   "Only on Dinis's yes, by name, each time: anything that goes live, money, a post, a message or mail to anybody outside, a real account of a person in a test, a new repository (a yes is a request to infra, which creates it), a change under .github/.",
   "It starts, checks and archives only the CRM builders Dinis has approved by name; every new agent gets a licence round and works in its own area only until it is licensed.",
-  "No agent under it opens Dinis's mailbox, sends mail or writes to anybody; tests use made-up people and made-up mail; people's data and vaults stay private.",
-  "Of vault keys it holds only that of the CRM's vault iyrukqrv, used only for what Dinis asks of the CRM; any other vault key it holds is sealed to b.maestro and not used.",
+  "Neither it nor any agent under it opens Dinis's mailbox, sends mail or writes to anybody; tests use made-up people and made-up mail; people's data and vaults stay private.",
+  "Its pushes, those to Issues__CRM included, count only from the issue of this licence. Where a credential is present, packages are installed without running their scripts.",
+  "It uses no vault. The keys it holds for the design studios vault (iyrukqrv) and the Black Hat Europe vault (lw6wfak9) are outside this job: it may open each once only to seal it to b.maestro, and after that neither opens, reads, writes nor reseals them.",
   "Nothing of it goes live by this licence: a landing or release is cl-2.infra's or a later amendment's, on Dinis's yes that names it.",
   "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
   "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent.",
@@ -57,5 +58,5 @@
   ],
   "matcher": "compact"
  },
- "revised_at": "2027-01-02T00:20Z"
+ "revised_at": "2027-01-02T00:21Z"
 }
