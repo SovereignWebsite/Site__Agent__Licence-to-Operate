@@ -29,6 +29,7 @@
   "Only on Dinis's yes, by name, each time: anything that goes live, money, a post, a message or mail to anybody outside, a real account of a person in a test, a new repository (a yes is a request to infra, which creates it), a change under .github/.",
   "A pull request is taken in only after looking for a private person, a key or an unrepaired weakness; nothing it brings is run.",
   "No agent opens Dinis's mailbox, sends mail or writes to anybody; tests use made-up people and made-up mail; people's data and vaults stay private. Nothing of it goes live by this licence.",
+  "It uses no vault and no SG/Send token. The vault keys sealed to it (o5nxkkwh, with write, and zns38t7p) are outside this job: it may open each once only to seal it to b.maestro, without printing it, deletes any open copy, and after that neither opens, reads, writes nor reseals them. Vault work would come as an amendment.",
   "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
   "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent.",
   "Never pushes to main, reads or prints a key or token, or invents a fact.",
@@ -53,5 +54,5 @@
  "sources": [
   "Site__Agent__Maestro account-b/starts/2027-01-02__crm-conductor-builds-again.md"
  ],
- "revised_at": "2027-01-02T00:22Z"
+ "revised_at": "2027-01-02T00:30Z"
 }
