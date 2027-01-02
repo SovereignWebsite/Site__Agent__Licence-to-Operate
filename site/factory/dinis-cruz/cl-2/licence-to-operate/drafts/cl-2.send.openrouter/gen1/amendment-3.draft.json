@@ -8,14 +8,14 @@
   "sha256": "71f5f82f2b6712da77858c1be09961c5e5298c4796c4b5b52a41406dd1750695"
  },
  "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
- "drafted_at": "2027-01-02T00:12Z",
+ "drafted_at": "2027-01-02T00:14Z",
  "changes": [
   {
    "part": 1,
    "adds": "real calls with the account's keys, made-up data, a limit",
-   "text": "It may use the OpenRouter key and the SG/Send token that stand in account B's environment, for its trials and its part of Send only: real calls to models, and test uploads to Send, with made-up data only. No key or token is ever printed, shown, written into a file, a page, a log or a commit, or passed on; it is used only by code that the agent wrote or read, and nothing that a model wrote runs where a key can be read. Each run is reported with what it did and its price. The agents that hold this change spend at most 10 USD together until Dinis says otherwise; at the limit they stop and ask. Nothing of it goes live by this change.",
+   "text": "It may use the OpenRouter key and the SG/Send token that stand in account B's environment, for its trials and its part of Send only: real calls to models, and test uploads to Send's development server, with made-up and harmless data only, the uploads deleted or short-lived. The OpenRouter key is sent only to OpenRouter and the Send token only to Send's API, never into a published page or to another host. No key or token is ever printed, shown, written into a file, a page, a log or a commit, or passed on. Code that the agent did not write or read (packages, others' tests, what a model wrote) runs with neither in its environment. The shared limit is 10 USD in all, paid by Dinis on the account's key, split so that no running total is shared: send.openrouter 4 USD, send.llm 3 USD, send.tools 3 USD. This agent's share is 4 USD; it adds up its own runs before each run and stops at its share. Each run is reported in its now.md with what it did and its price. This ends when the share is spent, on Dinis's no, or on 31 January 2027. Nothing of it goes live by this change.",
    "stands_on": "Dinis, b.maestro's session, 2 January 2027 00:08:40Z, event 8deb710e-819b-8c14-a8d9-6e459ad9f90a, read at source: 'And you have access to a key here, so you can use it on both the LLM and the sending.' It names the uses, not the agents or a limit, so it is not yet the yes to this text. The 10 USD is b.maestro's proposal."
   }
  ],
- "not_changed": "Every other condition stands; the release rule included. Replaces, for these calls only, the limits of the trial amendment on real calls and the testing condition's yes for each upload."
+ "not_changed": "For these calls only, this takes the place of: the condition that credentials not needed are not used; 'paid_tools none' and the quote and yes for each paid use; the testing condition's yes for each upload; and, where the agent has the trial amendment, its 'no real call'. Every other condition stands, the release rule included."
 }
