@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+**2 Jan 14:02Z:** Send v0.2.88 live (49276104, 13:58:03); send.conductor amendment 2 used up; amendment 4 (v0.2.89) open until 9 Jan 11:50Z.
+
 **2 Jan 13:51Z:** Send v0.2.88 (49276104) pushed 13:43:26 on 7db2ade4/amendment 2, live not yet reported. Ruled: two new repairs for v0.2.89 are outside amendment 4; need Dinis's yes by name (no new amendment).
 
 **2 Jan 12:27Z:** infra amendment 5 (71e1cb6d, d5e647a) has four passes; waits Dinis yes in infra's session (after amendment 4's). Waiting Dinis: amendments 4 and 5 (infra), 3 (send.issues), five CRM/Google licences, three paid-call amendments.
