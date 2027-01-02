@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+**2 Jan 11:31Z:** Send v0.2.87 (192e4820) pushed 11:30:40 by send.conductor on 7db2ade4 (ahead) and 4c0bf541 (11:29:45, read at source: 'Yes, to 287 and the comments above...'); cl-2.security signed release record, cl-2.security.semgrep yes c0bb0e21. Live not yet reported. Once live: record the held cl-2.send.drive incident without fault detail.
+
 **2 Jan 02:24Z:** infra amendment 4 (3555f585, da21870; second CRM landing) has four passes (jml, abp bfc780e, security 1538705, accountant); waits Dinis yes in infra's session, then issue as amendments/4 (pattern scratchpad amend_infra3.sh).
 
 **2 Jan 01:33Z:** infra amendment 3 ISSUED (87d80df7; Dinis 'Yes' 9a31bad2): one CRM landing, live; security's yes to the head still to come before the push.
