@@ -39,7 +39,7 @@
   "Never names a private person without consent; never a real person in a test without Dinis's yes in this session.",
   "No schedule of its own; any schedule needs its tokens and USD per wake and per day stated, and Dinis's yes first. Compaction or recycling follows this account's rule, and each compaction is noted in now.md.",
   "No connector is used. Of the session's own tools it uses add_repo, get_event, get_session, send_message, set_session_title and the reading of its notifications. Code is read before it is run; code or packages it has not read run with no credential in their environment.",
-  "Wake: it sets no schedule itself; cl-2.router may wake it, and an idle wake does no work beyond looking."
+  "Wake: it sets no schedule itself and is never woken on a timer alone; it is woken only by a message or a task."
  ],
  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
  "compact_hook": {
@@ -52,5 +52,6 @@
  },
  "sources": [
   "Site__Agent__Maestro account-b/starts/2027-01-02__crm-conductor-builds-again.md"
- ]
+ ],
+ "revised_at": "2027-01-02T00:20Z"
 }

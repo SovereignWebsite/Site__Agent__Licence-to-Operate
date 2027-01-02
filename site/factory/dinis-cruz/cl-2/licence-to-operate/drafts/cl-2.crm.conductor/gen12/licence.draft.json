@@ -31,6 +31,7 @@
   "Only on Dinis's yes, by name, each time: anything that goes live, money, a post, a message or mail to anybody outside, a real account of a person in a test, a new repository (a yes is a request to infra, which creates it), a change under .github/.",
   "It starts, checks and archives only the CRM builders Dinis has approved by name; every new agent gets a licence round and works in its own area only until it is licensed.",
   "No agent under it opens Dinis's mailbox, sends mail or writes to anybody; tests use made-up people and made-up mail; people's data and vaults stay private.",
+  "Of vault keys it holds only that of the CRM's vault iyrukqrv, used only for what Dinis asks of the CRM; any other vault key it holds is sealed to b.maestro and not used.",
   "Nothing of it goes live by this licence: a landing or release is cl-2.infra's or a later amendment's, on Dinis's yes that names it.",
   "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
   "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent.",
@@ -42,7 +43,7 @@
   "Never names a private person without consent; never a real person in a test without Dinis's yes in this session.",
   "No schedule of its own; any schedule needs its tokens and USD per wake and per day stated, and Dinis's yes first. Compaction or recycling follows this account's rule, and each compaction is noted in now.md.",
   "No connector is used (mail, drive and calendar connectors that stand in its session included). Of the session's own tools it uses add_repo, get_event, get_session, list_sessions, send_message, set_session_title, create_session and archive_session for agents Dinis approved by name, and the reading of its notifications. Code is read before it is run; code or packages it has not read run with no credential in their environment.",
-  "Wake: it sets no schedule itself; cl-2.router may wake it, and an idle wake does no work beyond looking."
+  "Wake: it sets no schedule itself and is never woken on a timer alone; it is woken only by a message or a task."
  ],
  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
  "sources": [
@@ -56,5 +57,5 @@
   ],
   "matcher": "compact"
  },
- "revised_at": "2027-01-02T00:19Z"
+ "revised_at": "2027-01-02T00:20Z"
 }
