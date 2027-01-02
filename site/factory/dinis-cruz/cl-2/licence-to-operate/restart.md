@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+**2 Jan 12:12Z:** Issues__CRM hand-over proposed (Conductor a7ccb4a3): needs an infra amendment (GitHub-Issues-FS patch, Issues__CRM site.yml) once infra sends exact hashes; crm.conductor licence issued first; send.issues as spare needs an amendment if it agrees; security reading of the patch.
+
 **2 Jan 12:01Z:** send.conductor amendment 4 ISSUED (2863492b): v0.2.89 yes ahead (4940eea4).
 
 **2 Jan 11:46Z:** v0.2.87 run 53291205548 failed on one test (a missing tag), not published, v0.2.86 still live. Ruled: the yes holds for a follower changing only that test file, site byte for byte, with both readers' and QA's yes on the new hash and green tests.
