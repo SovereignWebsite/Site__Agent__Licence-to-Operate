@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+**2 Jan 00:32Z:** b.maestro asks: when adding Dinis's event to the CRM conductor and builder drafts, also add the condition 'gives up no copy of a key that may be the last before its keeper has confirmed the key opens' (that round re-signs anyway).
+
 **2 Jan 00:31Z:** all four reviews done, waiting Dinis lane yes only: crm.conductor dddbcc47, google.conductor f482d9e2, crm.workflow ab6dc394, crm.dev ebef1830, crm.security cecc9a76 (put event in r1, re-sign, issue.py). Also: infra amendment 3 (87d80df7), three paid-call amendments.
 
 **2 Jan 00:31Z:** wait Dinis lane yes only: crm.conductor (dddbcc47), google.conductor (f482d9e2), crm.dev gen4 (ebef1830), crm.security gen6 (cecc9a76). crm.workflow gen2 new text ab6dc394 (550a096): security, accountant pass; jml J1-J4, abp R1 + role.md old lane: workflow fixing its own files.
