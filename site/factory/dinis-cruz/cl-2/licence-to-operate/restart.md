@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+**2 Jan 12:24Z:** infra amendment 5 (e4a5db92) HELD: its patch replaced; redraft when infra sends the new hash and base with security's yes. Amendment 4 unaffected.
+
 **2 Jan 12:20Z:** v0.2.87 live (141c6054, 12:16:23, follower of one test file, checked). Held send.drive incident recorded in ledger without fault detail.
 
 **2 Jan 12:17Z:** send.issues amendment 3 (adddd357, 61b3e63; spare maintainer) has four passes; waits Dinis hand-over yes (infra session), then issue (amendments/3).
