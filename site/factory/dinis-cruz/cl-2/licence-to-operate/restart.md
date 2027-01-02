@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+**2 Jan 00:31Z:** wait Dinis lane yes only: crm.conductor (dddbcc47), google.conductor (f482d9e2), crm.dev gen4 (ebef1830), crm.security gen6 (cecc9a76). crm.workflow gen2 new text ab6dc394 (550a096): security, accountant pass; jml J1-J4, abp R1 + role.md old lane: workflow fixing its own files.
+
 **2 Jan 00:28Z:** cl-2.infra amendment 3 (87d80df7, 267742b; CRM landing, goes live) has four passes (security 8cf241d); waits Dinis yes in infra's session. At issue: record in reviewer_notes abp's guidance (full head hash security said yes to). CRM builders gen 2/4/6 (f4b92329, ebef1830, cecc9a76 at 267742b) asked for four reviews. crm.conductor and google.conductor wait Dinis's yes only.
 
 **2 Jan 00:23Z:** cl-2.crm.conductor gen12 dddbcc47 reviewed: security pass (c374dec), accountant pass, jml conditions J1-J3, abp conditions R1 and files (032e485). J2, J3 and files look met in Conductor c0834df; jml and abp asked to re-check. Then waits Dinis's yes only (r1 changes the hash: four re-sign).
