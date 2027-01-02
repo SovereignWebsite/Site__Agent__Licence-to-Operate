@@ -1,0 +1,29 @@
+{
+ "status": "DRAFT amendment, not issued: needs four reviews of this text and Dinis's yes",
+ "agent": "cl-2.send.issues@dinis",
+ "generation": 1,
+ "amends": {
+  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.send.issues/gen1/licence.json",
+  "sha256": "1befa440d97ceb6aa8338619091354fe6c169f9e0275f34a43801e6af81f96d8"
+ },
+ "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+ "drafted_at": "2027-01-02T12:13Z",
+ "why": "SovereignWebsite/Issues__CRM has one maintainer and its key is lost; the proposed hand-over (Site__Agent__Conductor c379d02e) names cl-2.send.issues as spare maintainer.",
+ "conditions": [
+  "Only on Dinis's yes in cl-2.infra's session to the hand-over words that name cl-2.send.issues as spare, with the event id given to the issuer.",
+  "SovereignWebsite/Issues__CRM: it may be listed as spare maintainer in rules/. It signs and pushes a change to rules/roles.json there (with the entry in rules/ that says why) only when cl-2.crm.conductor's key is lost or changes, to put that conductor's next key or successor in, on the ask of Dinis or of cl-2.maestro quoting it; it tells Dinis and the issuer each time.",
+  "No daily work there, no other file, never main, never a force push, nothing under .github/.",
+  "Its own key, named in its licence; a changed key of its own takes a new round.",
+  "Nothing else in cl-2.send.issues's licence changes."
+ ],
+ "changes": [
+  {
+   "part": 1,
+   "adds": "spare maintainer of Issues__CRM",
+   "text": "It may be the spare maintainer of SovereignWebsite/Issues__CRM, under the conditions above."
+  }
+ ],
+ "reviews": {
+  "asked": "all four, of this text"
+ }
+}
