@@ -1,0 +1,74 @@
+{
+ "status": "DRAFT amendment, not issued: needs four reviews of this text and Dinis's yes",
+ "agent": "cl-2.infra@dinis",
+ "generation": 2,
+ "amends": {
+  "licence": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.infra/gen2/licence.json",
+  "sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a"
+ },
+ "drafted_by": "cl-2.licence-to-operate@dinis gen 16",
+ "drafted_at": "2027-01-02T02:18Z",
+ "why": "A second CRM landing; amendment 3 is used up.",
+ "conditions": [
+  "Only on Dinis's yes in cl-2.infra's session to a question naming Site__Tool__CRM dev, the five changes, that the push puts them live, and the one line in .github/workflows/crm-tests.yml, with the event id given to the issuer before the push. The yes covers attaching Site__Tool__CRM to that session with push.",
+  "A push to dev of Site__Tool__CRM is a release: its pipeline deploys to crm.tool.sovereignweb.site.",
+  "SovereignWebsite/Site__Tool__CRM, branch dev only, one push of five signed commits on dev 691303803ff671a1832c596bed70a293d4991cc4, in the order below; never main, never another branch, never a force push, no access or settings change. The power ends with that push, and lapses unused on 31 January 2027.",
+  "Under .github/ only this: part 3 adds the one name ask-replay-empty to the list of browser tests in .github/workflows/crm-tests.yml. Nothing else under .github/ changes.",
+  "Before the push: the tests are green on the exact head to be pushed, and cl-2.security has said yes to that exact commit in a signed record that says it read the .github line. Readings by cl-2.crm.security are reported with it and do not replace this.",
+  "The head's tree is 4c61d5e32c110b81ff40d227093e770efab9ce6a. If dev has moved, it rebases, checks each change is the same, runs the tests again and gets the yes on the new head. A change that is no longer the same is not pushed.",
+  "After the push it checks that the pipeline passed and the live site serves the new version, and says so with the head's full hash. A failed pipeline or a broken live page is told to Dinis and b.maestro at once; a revert needs Dinis's words.",
+  "No monthly cost. Nothing else in cl-2.infra's licence changes."
+ ],
+ "changes": [
+  {
+   "part": 1,
+   "what": "row 46: the Ask button in its own header column",
+   "patch": {
+    "source": "SovereignWebsite/Site__Agent__CRM site/factory/dinis-cruz/cl-2/crm-dev/patches/2026-12-21__VA1-ask-header-column-chatgpt-19.patch",
+    "sha256": "763b3dbbf9a855cd06e29ecfc5b3053f422fe9a605c3ffefcef6d0ad7ca685ec"
+   },
+   "readings": "cl-2.crm.security PASS in December, as cl-2.crm.conductor reports"
+  },
+  {
+   "part": 2,
+   "what": "row 47: a button from Ask to the task status",
+   "patch": {
+    "source": "SovereignWebsite/Site__Agent__CRM site/factory/dinis-cruz/cl-2/crm-dev/patches/2026-12-21__VA2-ask-task-status-link-chatgpt-20.patch",
+    "sha256": "34ff1dbd97fb628daec4e41b2c77761b100e0ace438e146de2deef1880524046"
+   },
+   "readings": "cl-2.crm.security PASS in December, as cl-2.crm.conductor reports"
+  },
+  {
+   "part": 3,
+   "what": "T4: keyboard focus in Ask; adds one test name to crm-tests.yml",
+   "patch": {
+    "source": "SovereignWebsite/Site__Agent__LLM site/factory/dinis-cruz/cl-2/crm/llm-dev/patches/2026-12-22__T4-ask-hello-replay-pr21-pr22.patch",
+    "sha256": "e3ac65b207ed8174cffe6a8f3b638b7fe284258ea4927f4e9e41ae9725e6d379"
+   },
+   "readings": "cl-2.crm.security PASS in December, as cl-2.crm.conductor reports"
+  },
+  {
+   "part": 4,
+   "what": "row 48: changed or missing tasks are flagged",
+   "patch": {
+    "source": "SovereignWebsite/Site__Agent__CRM site/factory/dinis-cruz/cl-2/crm-dev/patches/2026-12-22__VT5-task-listing-narrowed-chatgpt-23.patch",
+    "sha256": "562f179ca89494093f55d33f8a2021d0cc6f3c27f1ac98338fd322b7dbe5c55b"
+   },
+   "readings": "cl-2.crm.security PASS in December, as cl-2.crm.conductor reports"
+  },
+  {
+   "part": 5,
+   "what": "follow-up days",
+   "patch": {
+    "source": "SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/patches/2027-01-02__FU1-sent-mail-follow-up.patch",
+    "sha256": "c1fa1bc8526108933662317f638b16d133bec1018ab32f7ad9ebbb72f8e8b995"
+   },
+   "readings": "read by cl-2.security on 2 January, as cl-2.crm.conductor reports"
+  }
+ ],
+ "checked_by_issuer": "The five patch hashes, that they apply in this order on 6913038 to tree 4c61d5e3, and that .github/ changes by that one line (applied to an index only, nothing run).",
+ "words_for_dinis": "Yes, cl-2.infra may land in Site__Tool__CRM, on dev, which puts it live at crm.tool.sovereignweb.site: rows 46, 47 and 48, T4 and the follow-up days, once, after their reviews and green tests, including the one added test name in .github/workflows/crm-tests.yml.",
+ "reviews": {
+  "asked": "all four, of this text"
+ }
+}
