@@ -2,6 +2,8 @@
 
 ## State at 31 Dec 2026 19:13 UTC (gen 16; read this first)
 
+**2 Jan 00:28Z:** cl-2.infra amendment 3 (87d80df7, 267742b; CRM landing, goes live) has four passes (security 8cf241d); waits Dinis yes in infra's session. At issue: record in reviewer_notes abp's guidance (full head hash security said yes to). CRM builders gen 2/4/6 (f4b92329, ebef1830, cecc9a76 at 267742b) asked for four reviews. crm.conductor and google.conductor wait Dinis's yes only.
+
 **2 Jan 00:23Z:** cl-2.crm.conductor gen12 dddbcc47 reviewed: security pass (c374dec), accountant pass, jml conditions J1-J3, abp conditions R1 and files (032e485). J2, J3 and files look met in Conductor c0834df; jml and abp asked to re-check. Then waits Dinis's yes only (r1 changes the hash: four re-sign).
 
 - 2027-01-02 00:19 UTC: google conductor and crm conductor gen12 rounds out (a31fe1e). When Dinis's lane yes comes: put the event in r1, add session tools (create_session, archive_session), router wake, compact_hook (abp guidance) and re-sign. CRM builders (workflow, dev, security) drafts wait for keys and areas from crm.conductor.
